@@ -5298,5 +5298,125 @@
       }
     ],
     "classification": "application"
+  },
+  "pax-cli": {
+    "repository_url": "https://github.com/pydantic/pydantic-ai",
+    "source_model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/pydantic/pydantic-ai/blob/main/src/pydantic_ai_pax/LICENSE",
+    "maintenance": {
+      "status": "maintained",
+      "checked_at": "2026-11-30",
+      "github_archived": false,
+      "last_push_at": "2026-11-29T21:48:41Z"
+    },
+    "notes": "本次核验 pydantic-ai 单仓 `src/pydantic_ai_pax` 包级 LICENSE 正文为 MIT（GitHub SPDX MIT；版权 Pydantic Services Inc.）。结论仅限已核查的 Pax CLI 源码，不外推 Pydantic AI 框架其余包或所连接的模型供应商。维护状态参考公开 PyPI 0.77.0，非仅依据 monorepo push 时间。未运行或安装。",
+    "sources": [
+      {
+        "url": "https://github.com/pydantic/pydantic-ai/blob/main/src/pydantic_ai_pax/LICENSE",
+        "title": "包级 LICENSE：MIT"
+      },
+      {
+        "url": "https://github.com/pydantic/pydantic-ai/tree/main/src/pydantic_ai_pax",
+        "title": "官方 Pax 源码路径"
+      }
+    ],
+    "classification": "application"
+  },
+  "hub-web": {
+    "repository_url": "https://github.com/icons8/hub",
+    "source_model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/icons8/hub/blob/main/LICENSE",
+    "maintenance": {
+      "status": "maintained",
+      "checked_at": "2026-11-30",
+      "github_archived": false,
+      "last_push_at": "2026-11-29T07:09:03Z"
+    },
+    "notes": "本次核验上游主分支 LICENSE 正文为 Apache License 2.0（GitHub SPDX Apache-2.0；NOTICE 版权 2026 Icons8 LLC）。结论仅限已核查的 icons8/hub 自托管应用源码，不外推所调度的 Claude Code / Codex 等第三方 Agent。维护状态参考公开非预发布 v1.11.0，非仅依据 push 时间。未运行或安装。",
+    "sources": [
+      {
+        "url": "https://github.com/icons8/hub/blob/main/LICENSE",
+        "title": "官方 LICENSE：Apache-2.0"
+      },
+      {
+        "url": "https://github.com/icons8/hub",
+        "title": "官方仓库与自托管发行"
+      }
+    ],
+    "classification": "application"
+  },
+  "stardust-desktop": {
+    "repository_url": "https://github.com/zds-xiaoxin/stardust",
+    "source_model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/zds-xiaoxin/stardust/blob/main/LICENSE",
+    "maintenance": {
+      "status": "maintained",
+      "checked_at": "2026-11-30",
+      "github_archived": false,
+      "last_push_at": "2026-11-29T07:52:59Z"
+    },
+    "notes": "本次核验上游主分支 LICENSE 正文为 MIT（GitHub SPDX MIT；版权含 T3 Tools Inc. 与开源小新）。结论仅限已核查的 zds-xiaoxin/stardust 桌面应用源码，不把上游 T3 Code 或所连接的第三方 Agent 一并视为本条许可证范围。维护状态参考公开非预发布 v1.2.9，非仅依据 push 时间。未运行或安装。",
+    "sources": [
+      {
+        "url": "https://github.com/zds-xiaoxin/stardust/blob/main/LICENSE",
+        "title": "官方 LICENSE：MIT"
+      },
+      {
+        "url": "https://github.com/zds-xiaoxin/stardust",
+        "title": "官方仓库与桌面发行"
+      }
+    ],
+    "classification": "application"
+  },
+  "deskfleet-desktop": {
+    "repository_url": "https://github.com/yet-another-ai/deskfleet",
+    "source_model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/yet-another-ai/deskfleet/blob/main/LICENSE",
+    "maintenance": {
+      "status": "maintained",
+      "checked_at": "2026-11-30",
+      "github_archived": false,
+      "last_push_at": "2026-11-29T23:18:13Z"
+    },
+    "notes": "本次核验上游主分支 LICENSE 正文为 Apache License 2.0（GitHub SPDX Apache-2.0；版权 Yet Another AI Ltd.）。结论仅限已核查的 yet-another-ai/deskfleet 桌面应用源码，不外推所连接的第三方 Agent 或模型。维护状态参考公开非预发布 v0.25.0，非仅依据 push 时间。未运行或安装。",
+    "sources": [
+      {
+        "url": "https://github.com/yet-another-ai/deskfleet/blob/main/LICENSE",
+        "title": "官方 LICENSE：Apache-2.0"
+      },
+      {
+        "url": "https://github.com/yet-another-ai/deskfleet",
+        "title": "官方仓库与桌面发行"
+      }
+    ],
+    "classification": "application"
+  },
+  "deskfleet-web": {
+    "repository_url": "https://github.com/yet-another-ai/deskfleet",
+    "source_model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/yet-another-ai/deskfleet/blob/main/LICENSE",
+    "maintenance": {
+      "status": "maintained",
+      "checked_at": "2026-11-30",
+      "github_archived": false,
+      "last_push_at": "2026-11-29T23:18:13Z"
+    },
+    "notes": "本次核验上游主分支 LICENSE 正文为 Apache License 2.0，覆盖仓库 apps/web Web 客户端。结论仅限已核查的 DeskFleet Web 源码，不外推所连接的第三方 Agent 或模型。维护状态参考公开非预发布 v0.25.0，非仅依据 push 时间。未运行或安装。",
+    "sources": [
+      {
+        "url": "https://github.com/yet-another-ai/deskfleet/blob/main/LICENSE",
+        "title": "官方 LICENSE：Apache-2.0"
+      },
+      {
+        "url": "https://github.com/yet-another-ai/deskfleet/blob/main/apps/web/README.md",
+        "title": "官方 apps/web Web 客户端"
+      }
+    ],
+    "classification": "application"
   }
 }

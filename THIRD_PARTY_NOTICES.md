@@ -385,3 +385,14 @@ PNG 原样保存，未改后缀、未矢量化。官方站点素材以其来源�
 | 文件 | 来源 | SHA-256 |
 | --- | --- | --- |
 | `assets/icons/fleetify.svg` | [fleetifydev/fleetify `public/logo-mark-dark.svg`](https://raw.githubusercontent.com/fleetifydev/fleetify/main/public/logo-mark-dark.svg) | `7e30321c521d2f49d0986cb3811a2628c215f7794bb2fd8789a00d31cee0f8a4` |
+
+## v0.58 Logo 收录（2026-11-30）
+
+本批 SVG 均原样保存，未重绘、未改后缀。Lobe Icons 素材继续适用随附 [MIT 文本](./licenses/lobehub.txt)，不授予 Pydantic 商标或背书。官方仓库/网站素材以其来源与权利人规则为准，仓库软件许可证不自动授予商标或背书授权。MyClaw 官网品牌为 PNG；DeskFleet 仓库品牌为 PNG，未找到可核验官方纯矢量 SVG，保持空 `icon`。
+
+| 文件 | 来源 | SHA-256 |
+| --- | --- | --- |
+| `assets/icons/pax.svg` | [Lobe Icons `pydanticai-color.svg`](https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/pydanticai-color.svg) | `c01456b3818dffe22efc16362575f3ff61ff0b29f2ffb583c6f37dad2a3eca9e` |
+| `assets/icons/hub.svg` | [icons8/hub `modules/web/favicon.svg`](https://raw.githubusercontent.com/icons8/hub/main/modules/web/favicon.svg) | `d99e62ad3b2ac1674eb98c3a219f1eff4c5d100cdf71d5291462249928e692d9` |
+| `assets/icons/stardust.svg` | [zds-xiaoxin/stardust `assets/brand/stardust-icon-animated.svg`](https://raw.githubusercontent.com/zds-xiaoxin/stardust/main/assets/brand/stardust-icon-animated.svg) | `7052994165add1cd1b2c5d5cfbfb9f093c6d2c7d57177de2e131cd7f48df5bbc` |
+| `assets/icons/doodle.svg` | [Doodle 官网 `/icon.svg`](https://www.getdoodle.app/icon.svg) | `b677cd39188c0f059c86da623771deec2f1e0dc9d4749a4d042729821289f5b3` |

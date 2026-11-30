@@ -4998,6 +4998,72 @@
         }
       ],
       "notes": "2026-11-24 新增已核验 Web 入口 work.builditomi.com。营销路径与 /app 共用该主机。"
+    },
+    {
+      "id": "hub-web",
+      "name": "Hub",
+      "website": "https://usehub.dev/",
+      "status": "self-hosted",
+      "domains": [],
+      "sources": [
+        {
+          "url": "https://usehub.dev/",
+          "title": "Hub 官方首页：开源自托管 Agent 会话调度"
+        },
+        {
+          "url": "https://github.com/icons8/hub/blob/main/README.md",
+          "title": "官方 README：自托管；浏览器 / Telegram"
+        },
+        {
+          "url": "https://github.com/icons8/hub/blob/main/LICENSE",
+          "title": "官方 LICENSE：Apache-2.0"
+        },
+        {
+          "url": "https://github.com/icons8/hub/releases/tag/v1.11.0",
+          "title": "GitHub Releases · Hub v1.11.0（2026-11-29）"
+        }
+      ],
+      "notes": "2026-11-30 新增自托管 Web；无统一公共应用域名。Mac / iPhone 应用尚未发布。"
+    },
+    {
+      "id": "myclaw-web",
+      "name": "MyClaw",
+      "website": "https://myclaw.ai/",
+      "status": "verified",
+      "domains": [
+        "myclaw.ai"
+      ],
+      "sources": [
+        {
+          "url": "https://myclaw.ai/",
+          "title": "MyClaw 官网"
+        },
+        {
+          "url": "https://myclaw.ai/login",
+          "title": "已核验 Web 应用入口 myclaw.ai/login"
+        }
+      ],
+      "notes": "2026-11-30 新增已核验 Web 入口 myclaw.ai。营销站点与登录/控制台共用该主机。"
+    },
+    {
+      "id": "deskfleet-web",
+      "name": "DeskFleet",
+      "website": "https://www.deskfleet.org/",
+      "status": "verified",
+      "domains": [
+        "deskfleet.yetanother.ai"
+      ],
+      "sources": [
+        {
+          "url": "https://deskfleet.yetanother.ai/",
+          "title": "已核验 Web 应用入口 deskfleet.yetanother.ai"
+        },
+        {
+          "url": "https://github.com/yet-another-ai/deskfleet/blob/main/apps/web/README.md",
+          "title": "官方 apps/web README：hosted URL deskfleet.yetanother.ai"
+        }
+      ],
+      "notes": "2026-11-30 新增已核验 Web 入口 deskfleet.yetanother.ai。营销站 www.deskfleet.org 不是应用主机。"
     }
   ],
   "added_web_records_20261013": 4,
@@ -5022,5 +5088,6 @@
   "added_web_records_20261118": 1,
   "added_web_records_20261119": 1,
   "added_web_records_20261120": 1,
-  "added_web_records_20261124": 2
+  "added_web_records_20261124": 2,
+  "added_web_records_20261130": 3
 }

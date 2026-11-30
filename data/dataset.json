@@ -15778,5 +15778,182 @@
     "web_domains": [],
     "web_domain_status": "not-applicable",
     "web_domain_verified_at": ""
+  },
+  {
+    "id": "pax-cli",
+    "name": "Pax",
+    "aliases": [
+      "pydantic-ai-pax"
+    ],
+    "vendor": "Pydantic Services Inc.",
+    "type": "AI 编程",
+    "website": "https://pydantic.dev/docs/ai/pax/",
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "icon": "icons/pax.svg",
+    "vendor_id": "pydantic",
+    "product_id": "pax",
+    "interfaces": [
+      "CLI"
+    ],
+    "svg_status": "已验证 SVG · 图标库",
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [],
+    "web_domain_status": "not-applicable",
+    "web_domain_verified_at": ""
+  },
+  {
+    "id": "hub-web",
+    "name": "Hub",
+    "aliases": [],
+    "vendor": "Icons8 LLC",
+    "type": "AI 编程",
+    "website": "https://usehub.dev/",
+    "platforms": [
+      "Web"
+    ],
+    "icon": "icons/hub.svg",
+    "vendor_id": "icons8",
+    "product_id": "hub",
+    "interfaces": [
+      "Web"
+    ],
+    "svg_status": "已验证 SVG · 官方素材",
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [],
+    "web_domain_status": "self-hosted",
+    "web_domain_verified_at": ""
+  },
+  {
+    "id": "myclaw-web",
+    "name": "MyClaw",
+    "aliases": [
+      "MyClaw 3.0"
+    ],
+    "vendor": "MyClaw",
+    "type": "通用任务 Agent",
+    "website": "https://myclaw.ai/",
+    "platforms": [
+      "Web"
+    ],
+    "icon": "",
+    "vendor_id": "myclaw",
+    "product_id": "myclaw",
+    "interfaces": [
+      "Web"
+    ],
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [
+      "myclaw.ai"
+    ],
+    "web_domain_status": "verified",
+    "web_domain_verified_at": "2026-11-30"
+  },
+  {
+    "id": "stardust-desktop",
+    "name": "星尘 Agent",
+    "aliases": [
+      "Stardust",
+      "Stardust Agent"
+    ],
+    "vendor": "开源小新",
+    "type": "AI 编程",
+    "website": "https://www.xiaoxin666.cn/stardust",
+    "platforms": [
+      "macOS",
+      "Windows"
+    ],
+    "icon": "icons/stardust.svg",
+    "vendor_id": "xiaoxin",
+    "product_id": "stardust",
+    "interfaces": [
+      "GUI"
+    ],
+    "svg_status": "已验证 SVG · 官方素材",
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [],
+    "web_domain_status": "not-applicable",
+    "web_domain_verified_at": ""
+  },
+  {
+    "id": "deskfleet-desktop",
+    "name": "DeskFleet",
+    "aliases": [],
+    "vendor": "Yet Another AI Ltd.",
+    "type": "AI 编程",
+    "website": "https://www.deskfleet.org/",
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "icon": "",
+    "vendor_id": "yet-another-ai",
+    "product_id": "deskfleet",
+    "interfaces": [
+      "GUI"
+    ],
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [],
+    "web_domain_status": "not-applicable",
+    "web_domain_verified_at": ""
+  },
+  {
+    "id": "deskfleet-web",
+    "name": "DeskFleet",
+    "aliases": [],
+    "vendor": "Yet Another AI Ltd.",
+    "type": "AI 编程",
+    "website": "https://www.deskfleet.org/",
+    "platforms": [
+      "Web"
+    ],
+    "icon": "",
+    "vendor_id": "yet-another-ai",
+    "product_id": "deskfleet",
+    "interfaces": [
+      "Web"
+    ],
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [
+      "deskfleet.yetanother.ai"
+    ],
+    "web_domain_status": "verified",
+    "web_domain_verified_at": "2026-11-30"
+  },
+  {
+    "id": "doodle-desktop",
+    "name": "Doodle",
+    "aliases": [],
+    "vendor": "Joshua Barrass",
+    "type": "通用任务 Agent",
+    "website": "https://www.getdoodle.app/",
+    "platforms": [
+      "Windows"
+    ],
+    "icon": "icons/doodle.svg",
+    "vendor_id": "joshua-barrass",
+    "product_id": "doodle",
+    "interfaces": [
+      "GUI"
+    ],
+    "svg_status": "已验证 SVG · 官方素材",
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [],
+    "web_domain_status": "not-applicable",
+    "web_domain_verified_at": ""
   }
 ]
