@@ -14414,5 +14414,203 @@
       }
     ],
     "verified_at": "2026-11-25"
+  },
+  "pax-cli": {
+    "notes": "Pydantic Services Inc. 出品的终端编码 Agent（TUI）。本条仅 CLI。官方文档称 Pax 处于 beta、通向 1.0；PyPI 分类仍为 Alpha。PyPI 包 pydantic-ai-pax 最新 **0.77.0**（wheel 上传 2026-11-28T00:01:28Z）。源码在 pydantic/pydantic-ai 单仓 `src/pydantic_ai_pax`，入口命令 `pax` / `pydantic-ai-pax`。包级 LICENSE 为 MIT，版权 Pydantic Services Inc.。官方文档将 `pax --web` 标为 alpha 实验，不是已独立交付的 Web 应用，不单列。服务条款确认 Pydantic Services Inc., a Delaware corporation。跨 macOS / Windows / Linux。Logo 使用 Lobe Icons `pydanticai-color.svg` 原样矢量（MIT；不授予 Pydantic 商标）。未发现独立付费套餐，不写入 commercial.json。官网/PyPI/仓库资料核验，未做安装、运行或区域可用性测试。",
+    "sources": [
+      {
+        "url": "https://pydantic.dev/docs/ai/pax/",
+        "title": "官方文档：Pax 终端编码 Agent（beta）"
+      },
+      {
+        "url": "https://pydantic.dev/articles/pax-harness-beta",
+        "title": "官方公告：Pax harness beta"
+      },
+      {
+        "url": "https://pypi.org/project/pydantic-ai-pax/0.77.0/",
+        "title": "PyPI pydantic-ai-pax 0.77.0（2026-11-28）"
+      },
+      {
+        "url": "https://github.com/pydantic/pydantic-ai/tree/main/src/pydantic_ai_pax",
+        "title": "官方源码路径 src/pydantic_ai_pax"
+      },
+      {
+        "url": "https://github.com/pydantic/pydantic-ai/blob/main/src/pydantic_ai_pax/LICENSE",
+        "title": "包级 LICENSE：MIT；Copyright Pydantic Services Inc."
+      },
+      {
+        "url": "https://pydantic.dev/legal/terms-of-service",
+        "title": "服务条款：Pydantic Services Inc., a Delaware corporation"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/pydanticai-color.svg",
+        "title": "Lobe Icons pydanticai-color.svg 原样矢量"
+      }
+    ],
+    "verified_at": "2026-11-30"
+  },
+  "hub-web": {
+    "notes": "Icons8 LLC 出品的自托管 Agent 会话调度器：在浏览器或 Telegram 中调度多路 Claude Code / Codex 等。本条仅 Web（自托管）。官网标明 Mac / iPhone 应用即将推出，尚未交付，不单列。安装脚本与 `hub` 控制命令是自托管安装器，不是目录 CLI 形态。GitHub 最新非预发布 **v1.11.0**（发布 2026-11-29T07:08:59Z），资产为 Linux / macOS / Windows 服务端 tarball，不是桌面 GUI。LICENSE Apache-2.0；NOTICE「Hub by Icons8 Copyright 2026 Icons8 LLC」。无统一公共托管应用域名，web_domains 为空。Logo 使用官方 `modules/web/favicon.svg` 原样矢量；Apache-2.0 不授予商标。未发现已核验付费托管套餐，不写入 commercial.json。官网/仓库/发布页资料核验，未做安装、登录、运行或区域可用性测试。",
+    "sources": [
+      {
+        "url": "https://usehub.dev/",
+        "title": "Hub 官网：自托管 Agent 会话调度"
+      },
+      {
+        "url": "https://github.com/icons8/hub",
+        "title": "官方仓库 icons8/hub；homepage https://usehub.dev/"
+      },
+      {
+        "url": "https://github.com/icons8/hub/releases/tag/v1.11.0",
+        "title": "GitHub 非预发布 v1.11.0（2026-11-29T07:08:59Z）"
+      },
+      {
+        "url": "https://github.com/icons8/hub/blob/main/LICENSE",
+        "title": "官方 LICENSE：Apache License 2.0"
+      },
+      {
+        "url": "https://github.com/icons8/hub/blob/main/NOTICE",
+        "title": "NOTICE：Hub by Icons8 Copyright 2026 Icons8 LLC"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/icons8/hub/main/modules/web/favicon.svg",
+        "title": "官方 modules/web/favicon.svg 产品标"
+      }
+    ],
+    "verified_at": "2026-11-30"
+  },
+  "myclaw-web": {
+    "notes": "MyClaw 出品的托管云端 AI 队友平台，与已收录的 OpenClaw 不是同一产品。本条仅 Web。Slack / Telegram / WhatsApp 等是消息通道，不是独立形态。登录与控制台在 myclaw.ai（/login 返回 200；未登录访问 /dashboard 跳转登录）。官网未发布独立软件版本号；Product Hunt 以 MyClaw 3.0 为产品名，不把 3.0 当作已核验软件版本。服务条款、隐私政策与关于页主体为 MyClaw / MyClaw.ai；页脚主文案为 © {year} MyClaw。次级 i18n 文案出现 Cubo World Inc. 与托管语句，未出现在条款/隐私/关于页，不把 Cubo World Inc. 当作已核验 vendor。未发现公开应用源码仓，不写入 open-source.json。定价页提供付费 Pro / Max / ULTRA，见 commercial.json，不记录易变价格。官网品牌为 PNG，未找到可核验官方纯矢量 SVG，icon 留空。官网资料核验，未做登录、运行或区域可用性测试。官方品牌资产归权利人，未推定商标许可。",
+    "sources": [
+      {
+        "url": "https://myclaw.ai/",
+        "title": "MyClaw 官网：托管云端 AI 队友"
+      },
+      {
+        "url": "https://myclaw.ai/login",
+        "title": "已核验 Web 应用入口 myclaw.ai/login"
+      },
+      {
+        "url": "https://myclaw.ai/pricing",
+        "title": "官方定价：付费 Pro / Max / ULTRA"
+      },
+      {
+        "url": "https://myclaw.ai/terms",
+        "title": "服务条款：主体 MyClaw / MyClaw.ai"
+      },
+      {
+        "url": "https://myclaw.ai/privacy",
+        "title": "隐私政策：主体 MyClaw"
+      },
+      {
+        "url": "https://myclaw.ai/about",
+        "title": "关于页：未公布独立法律实体；不采用次级 i18n 中的 Cubo World Inc."
+      }
+    ],
+    "verified_at": "2026-11-30"
+  },
+  "stardust-desktop": {
+    "notes": "开源小新维护的中文编码 Agent 桌面工作台，与已收录的 t3-code-desktop 不是同一产品。本条仅桌面 GUI。GitHub 最新非预发布 **v1.2.9**（发布 2026-11-28T06:58:24Z），资产含 Stardust-v1.2.9-macOS-arm64.zip 与 Stardust-v1.2.9-Windows-x64-Setup.exe。官网 FAQ / Releases / README 下载提供 Windows；首页仍有「目前仅支持 Apple Silicon」遗留文案，README 仍称 Windows 为测试版，platforms 按已发布安装包记 macOS 与 Windows，不记 Linux。LICENSE MIT；版权含 T3 Tools Inc. 与开源小新。未公布独立公司名，vendor 用 开源小新。Logo 使用官方仓库 assets/brand/stardust-icon-animated.svg 原样矢量。不收录移动端。开源免费，不写入 commercial.json。官网/仓库/发布页资料核验，未做安装、运行或区域可用性测试。官方品牌资产归权利人，仓库软件许可证不自动授予商标许可。",
+    "sources": [
+      {
+        "url": "https://www.xiaoxin666.cn/stardust",
+        "title": "星尘 Agent 官网：中文编码 Agent 桌面工作台"
+      },
+      {
+        "url": "https://github.com/zds-xiaoxin/stardust",
+        "title": "官方仓库 zds-xiaoxin/stardust；homepage https://www.xiaoxin666.cn/stardust"
+      },
+      {
+        "url": "https://github.com/zds-xiaoxin/stardust/releases/tag/v1.2.9",
+        "title": "GitHub 非预发布 v1.2.9（2026-11-28T06:58:24Z）：macOS-arm64 与 Windows-x64"
+      },
+      {
+        "url": "https://github.com/zds-xiaoxin/stardust/blob/main/LICENSE",
+        "title": "官方 LICENSE：MIT；T3 Tools Inc. 与开源小新"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/zds-xiaoxin/stardust/main/assets/brand/stardust-icon-animated.svg",
+        "title": "官方 assets/brand/stardust-icon-animated.svg 产品标"
+      }
+    ],
+    "verified_at": "2026-11-30"
+  },
+  "deskfleet-desktop": {
+    "notes": "Yet Another AI Ltd. 出品的团队编码 Agent 桌面端。本条仅桌面 GUI。GitHub 最新非预发布 **v0.25.0**（发布 2026-11-29T15:51:55Z；线索中仅写 v0.24.0 已过时），资产含 macOS arm64/x64 .dmg、Windows x64 .exe、Linux x86_64/arm64 AppImage/.deb/.rpm。LICENSE Apache-2.0，版权 Yet Another AI Ltd.；CLA 收件方写 Yet Another AI Global Ltd.，vendor 以 LICENSE 为准。不收录 Android APK / iOS（当前 applicationScope 为桌面与浏览器）。独立 Web 客户端见 deskfleet-web。官网 /pricing 与 /guide/web 返回 404，未核验付费托管套餐，不写入 commercial.json。官方仓库品牌为 PNG，未找到可核验官方纯矢量 SVG，icon 留空。官网/仓库/发布页资料核验，未做安装、运行或区域可用性测试。官方品牌资产归权利人，未推定商标许可。",
+    "sources": [
+      {
+        "url": "https://www.deskfleet.org/",
+        "title": "DeskFleet 官网：团队编码 Agent 桌面"
+      },
+      {
+        "url": "https://github.com/yet-another-ai/deskfleet",
+        "title": "官方仓库 yet-another-ai/deskfleet；homepage https://www.deskfleet.org/"
+      },
+      {
+        "url": "https://github.com/yet-another-ai/deskfleet/releases/tag/v0.25.0",
+        "title": "GitHub 非预发布 v0.25.0（2026-11-29T15:51:55Z）：macOS / Windows / Linux"
+      },
+      {
+        "url": "https://github.com/yet-another-ai/deskfleet/blob/main/LICENSE",
+        "title": "官方 LICENSE：Apache-2.0；Copyright Yet Another AI Ltd."
+      }
+    ],
+    "verified_at": "2026-11-30"
+  },
+  "deskfleet-web": {
+    "notes": "同一 DeskFleet 产品的官方 Web 客户端（仓库 apps/web，可安装 PWA）。已核验托管入口 https://deskfleet.yetanother.ai/（HTTP 200；官方 apps/web README 将其标为 same DeskFleet service）。亦可自托管。营销站 www.deskfleet.org 的演示为样例数据，不是应用主机，不写入 web_domains。版本同桌面，GitHub 非预发布 **v0.25.0**（2026-11-29T15:51:55Z）。不收录 Android APK / iOS。官网 /pricing 404，未核验付费托管套餐，不写入 commercial.json。官方品牌为 PNG，未找到可核验纯矢量 SVG。官网/仓库资料核验，未做登录、运行或区域可用性测试。",
+    "sources": [
+      {
+        "url": "https://deskfleet.yetanother.ai/",
+        "title": "已核验 Web 应用入口 deskfleet.yetanother.ai"
+      },
+      {
+        "url": "https://www.deskfleet.org/",
+        "title": "DeskFleet 官网；营销演示不是应用主机"
+      },
+      {
+        "url": "https://github.com/yet-another-ai/deskfleet/blob/main/apps/web/README.md",
+        "title": "官方 apps/web README：PWA；hosted URL deskfleet.yetanother.ai"
+      },
+      {
+        "url": "https://github.com/yet-another-ai/deskfleet/releases/tag/v0.25.0",
+        "title": "GitHub 非预发布 v0.25.0（2026-11-29T15:51:55Z）"
+      },
+      {
+        "url": "https://github.com/yet-another-ai/deskfleet/blob/main/LICENSE",
+        "title": "官方 LICENSE：Apache-2.0"
+      }
+    ],
+    "verified_at": "2026-11-30"
+  },
+  "doodle-desktop": {
+    "notes": "Joshua Barrass 出品的 Windows 11 64-bit 个人桌面 Agent（预览构建）。本条仅桌面 GUI。官方 `/api/download` 跳转到 **Doodle-v0.0.1-build.25-windows-x64-setup.exe**（线索中的 v0.0.1-build.9 已过时）。页脚「© 2026 Doodle, by Joshua Barrass」；隐私与条款称英国 sole trader，联系 barrass.software@gmail.com，不发明公司名。官网 #plans 提供付费套餐，见 commercial.json，不记录易变价格。`/play` 与账户页不是独立最终用户 Agent Web 应用，不单列。无公开应用源码仓，不写入 open-source.json。Logo 使用官网 `/icon.svg` 原样矢量。官网资料核验，未做安装、运行或区域可用性测试。官方品牌资产归权利人，未推定商标许可。",
+    "sources": [
+      {
+        "url": "https://www.getdoodle.app/",
+        "title": "Doodle 官网：Windows 11 个人桌面 Agent"
+      },
+      {
+        "url": "https://www.getdoodle.app/api/download",
+        "title": "官方下载：Doodle-v0.0.1-build.25-windows-x64-setup.exe"
+      },
+      {
+        "url": "https://www.getdoodle.app/#plans",
+        "title": "官网套餐：付费计划（#plans）"
+      },
+      {
+        "url": "https://www.getdoodle.app/terms",
+        "title": "服务条款：Joshua Barrass，英国 sole trader"
+      },
+      {
+        "url": "https://www.getdoodle.app/privacy",
+        "title": "隐私政策：barrass.software@gmail.com"
+      },
+      {
+        "url": "https://www.getdoodle.app/icon.svg",
+        "title": "官网 /icon.svg 原样矢量"
+      }
+    ],
+    "verified_at": "2026-11-30"
   }
 }

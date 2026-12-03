@@ -178,7 +178,7 @@ import dataset from '@alienhub/agent-atlas/dataset.json' with { type: 'json' };
 
 ## 数据含义与限制
 
-当前导入快照为 v0.57（2026-11-25），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围及 `provider_count`。`website/` 中不维护第二份数据。
+当前导入快照为 v0.58（2026-11-30），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围及 `provider_count`。`website/` 中不维护第二份数据。
 
 - `id` 标识应用的具体条目、形态或版本；已有 ID 应保持稳定
 - `product_id` 关联同一产品的不同条目，`vendor_id` 关联供应商，不能用条目数量冒充独立产品数量
@@ -879,3 +879,18 @@ Logo：Chat with Work / MinGent / Pi Bot 使用官方网站纯矢量 SVG；Omi W
 - Fleetify 桌面端（Fleetify）：开源编码 Agent 命令中心。GitHub 非预发布 **v0.3.2**（2026-11-24）。Apache-2.0。macOS 11+ / Windows 10–11 / Linux x86_64。app.fleetify.dev 为账户/同步仪表盘，不单列 Web。服务目前免费。
 
 Logo：Fleetify 使用官方仓库 `public/logo-mark-dark.svg`；Granular 无纯矢量 SVG，空 `icon`。
+
+## v0.58 周更（2026-11-30）
+
+新增 7 条应用、6 个产品，目录共 621 条应用、428 个产品。主 Schema 与已有稳定 ID 不变。相对 v0.57 / `main` @ `3a5c087`。未改 `schema.json` 与供应商分类。未吸收其他未合入 PR 分支。
+
+- Pax CLI（Pydantic Services Inc.）：官方终端编码 Agent（TUI）。PyPI pydantic-ai-pax **0.77.0**（2026-11-28）。MIT。`pax --web` 为 alpha 实验，不单列 Web。
+- Hub Web（Icons8 LLC）：自托管 Agent 会话调度。GitHub 非预发布 **v1.11.0**（2026-11-29）。Apache-2.0。Mac / iPhone 应用尚未发布，不单列。
+- MyClaw Web（MyClaw）：托管云端 AI 队友，与已收录 OpenClaw 不是同一产品。官网未发布独立版本号（Product Hunt 称 3.0，不采用）。条款/关于页未确认 Cubo World Inc.。付费 Pro / Max / ULTRA。无公开应用仓。
+- 星尘 Agent 桌面端（开源小新）：中文编码 Agent 工作台。GitHub 非预发布 **v1.2.9**（2026-11-28）。MIT。macOS 与 Windows（按已发布安装包；首页仍有仅 Apple Silicon 遗留文案）。与 t3-code-desktop 不是同一产品。
+- DeskFleet 桌面端与 Web（Yet Another AI Ltd.）：团队编码 Agent。GitHub 非预发布 **v0.25.0**（2026-11-29；不仅 v0.24.0）。Apache-2.0。桌面 macOS / Windows / Linux；Web 已核验 deskfleet.yetanother.ai。不收录 Android APK / iOS。官网定价页 404，未写入 commercial.json。
+- Doodle 桌面端（Joshua Barrass）：Windows 11 个人 Agent 预览。官方下载 **v0.0.1-build.25**（线索 build.9 已过时）。付费套餐见官网 #plans。无公开应用仓。不单列 Web。
+
+未收录：Pax Web（alpha）、Hub 桌面/手机（尚未交付）、DeskFleet / Doodle 移动端、线索 DO NOT ADD 列表中的退役或范围外项目。
+
+Logo：Pax 使用 Lobe Icons `pydanticai-color.svg`；Hub 使用官方 `modules/web/favicon.svg`；星尘 Agent 使用官方 `stardust-icon-animated.svg`；Doodle 使用官网 `/icon.svg`。MyClaw / DeskFleet 无纯矢量 SVG，空 `icon`。
