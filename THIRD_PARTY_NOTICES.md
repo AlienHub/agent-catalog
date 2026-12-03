@@ -396,3 +396,11 @@ PNG 原样保存，未改后缀、未矢量化。官方站点素材以其来源�
 | `assets/icons/hub.svg` | [icons8/hub `modules/web/favicon.svg`](https://raw.githubusercontent.com/icons8/hub/main/modules/web/favicon.svg) | `d99e62ad3b2ac1674eb98c3a219f1eff4c5d100cdf71d5291462249928e692d9` |
 | `assets/icons/stardust.svg` | [zds-xiaoxin/stardust `assets/brand/stardust-icon-animated.svg`](https://raw.githubusercontent.com/zds-xiaoxin/stardust/main/assets/brand/stardust-icon-animated.svg) | `7052994165add1cd1b2c5d5cfbfb9f093c6d2c7d57177de2e131cd7f48df5bbc` |
 | `assets/icons/doodle.svg` | [Doodle 官网 `/icon.svg`](https://www.getdoodle.app/icon.svg) | `b677cd39188c0f059c86da623771deec2f1e0dc9d4749a4d042729821289f5b3` |
+
+## v0.59 Logo 收录（2026-12-03）
+
+本批 PNG 原样保存，未改后缀、未矢量化。官方网站素材以其来源与权利人规则为准，仓库软件许可证不自动授予商标或背书授权。未找到豆包工作可核验纯矢量 SVG，不复用豆包聊天 `icons/doubao.svg`。
+
+| 文件 | 来源 | SHA-256 |
+| --- | --- | --- |
+| `assets/icons/doubao-work.png` | [官网 `doubaowork_logo_390.png`](https://lf-flow-web-cdn.doubao.com/obj/flow-doubao/doubao/doubaowork_logo_390.png) | `499830ce9a68783f7be891b9db09c550ca8baf140999c272a7e1fdbf69cb2849` |

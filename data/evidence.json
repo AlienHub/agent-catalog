@@ -3976,7 +3976,7 @@
         "title": "Lobe Icons MIT 许可，品牌商标归原权利人"
       }
     ],
-    "notes": "豆包官方桌面客户端，与原 doubao 网页记录共用 product_id=doubao，不重复计为独立产品。2026-10-02 实际读取官方网页，可见工作模式、自动规划执行任务、操作虚拟桌面和浏览器、AI 编辑及飞书联动；因此纳入任务 Agent 集合。下载页公开前端包含 macOS（Universal、Intel x64、Apple Silicon）及 Windows（x64、ARM）下载选择；已核验官方发布/下载入口与页面能力声明，未实际安装或验证所有架构。未找到 Linux 官方安装支持证据，不添加 Linux。网页/移动端能力不据此推断。官网页脚列运营主体北京春田知韵科技有限公司；沿用现有字节跳动厂商分组。",
+    "notes": "豆包官方桌面客户端，与原 doubao 网页记录共用 product_id=doubao，不重复计为独立产品。2026-10-02 实际读取官方网页，可见工作模式、自动规划执行任务、操作虚拟桌面和浏览器、AI 编辑及飞书联动；因此纳入任务 Agent 集合。下载页公开前端包含 macOS（Universal、Intel x64、Apple Silicon）及 Windows（x64、ARM）下载选择；已核验官方发布/下载入口与页面能力声明，未实际安装或验证所有架构。未找到 Linux 官方安装支持证据，不添加 Linux。网页/移动端能力不据此推断。官网页脚列运营主体北京春田知韵科技有限公司；沿用现有字节跳动厂商分组。 2026-12-03：官方将豆包工作列为独立产品及品牌，已从本条别名移除“豆包工作”；独立客户端与网页版改由 product_id=doubao-work 收录。豆包桌面端内的工作标签仍是进入豆包工作的入口，不另计为应用。",
     "verified_at": "2026-10-02"
   },
   "openclaw-cli": {
@@ -14612,5 +14612,93 @@
       }
     ],
     "verified_at": "2026-11-30"
+  },
+  "doubao-work-desktop": {
+    "sources": [
+      {
+        "url": "https://www.doubao.com/work",
+        "title": "豆包工作官网：独立产品站与桌面客户端下载入口"
+      },
+      {
+        "url": "https://www.doubao.com/work/docs/zh-cn/articles/095732655658-about-doubao-work.md",
+        "title": "官方介绍：豆包工作是豆包面向生产力场景打造的 AI 产品及品牌"
+      },
+      {
+        "url": "https://www.doubao.com/work/docs/zh-cn/articles/562542181047-which-product.md",
+        "title": "官方区分：豆包工作与豆包、飞书不是同一产品；主入口为独立客户端、网页版及豆包/飞书入口"
+      },
+      {
+        "url": "https://www.doubao.com/work/docs/zh-cn/articles/462191106451-access.md",
+        "title": "官方入口说明：独立桌面客户端（Windows/macOS，暂仅桌面端）；豆包与飞书内入口不另计为应用"
+      },
+      {
+        "url": "https://www.doubao.com/work/docs/zh-cn/articles/069516812827-app-requirement.md",
+        "title": "官方桌面端配置：macOS 12.0+、Windows 10（1809）+"
+      },
+      {
+        "url": "https://www.doubao.com/work/docs/llms.txt",
+        "title": "官方文档索引：产品定位、入口、订阅与豆包 CLI 分列"
+      },
+      {
+        "url": "https://www.doubao.com/work/docs/zh-cn/articles/810661422517-privacy-white-paper.md",
+        "title": "隐私白皮书：运营主体为北京春田知韵科技有限公司"
+      },
+      {
+        "url": "https://www.doubao.com/legal/terms",
+        "title": "用户协议：北京春田知韵科技有限公司及/或关联方提供豆包及豆包工作客户端"
+      },
+      {
+        "url": "https://www.doubao.com/service/settings/v3/?device_platform=web&brand=doubaowork&aid=1044603",
+        "title": "官方独立客户端更新配置：aid=1044603、brand=doubaowork，与豆包桌面端 aid=582478 区分"
+      },
+      {
+        "url": "https://lf-flow-web-cdn.doubao.com/obj/flow-doubao/doubao_pc/2.39.17/DoubaoWork_universal_2.39.17.dmg",
+        "title": "官方 macOS Universal 安装包 DoubaoWork_universal_2.39.17.dmg"
+      },
+      {
+        "url": "https://lf-flow-web-cdn.doubao.com/obj/flow-doubao/doubao_pc/2.38.25/DoubaoWork_online_installer_2.38.25.exe",
+        "title": "官方 Windows x64 在线安装包 DoubaoWork_online_installer_2.38.25.exe"
+      },
+      {
+        "url": "https://lf-flow-web-cdn.doubao.com/obj/flow-doubao/doubao/doubaowork_logo_390.png",
+        "title": "官网豆包工作品牌 PNG（doubaowork_logo_390.png），未找到可核验纯矢量 SVG"
+      }
+    ],
+    "notes": "豆包工作是官方独立产品及品牌，与豆包聊天（product_id=doubao）分开计数，不因共用账号、域名或集团归并为同一产品。用户协议与隐私白皮书列运营主体北京春田知韵科技有限公司及/或关联方；介绍页写明依托字节自研模型，目录沿用现有字节跳动厂商分组（vendor_id=bytedance）。独立客户端官方文档仅列 Windows 与 macOS，暂仅支持桌面端；未找到 Linux 官方安装证据。官方更新配置（brand=doubaowork, aid=1044603）saman_update_address.version 为 2.39.17，对应 macOS DoubaoWork_*_2.39.17.dmg（Universal / Apple Silicon / Intel）；Windows 在线安装包文件名为 DoubaoWork_*_online_installer_2.38.25.exe（x64 / ARM64）。这与豆包聊天桌面端 Doubao_* 安装包（同接口 brand=doubao 时为 2.38.20 / 2.37.18）不是同一客户端。官网核对不等于安装或运行测试。飞书内入口与豆包 App/网页的工作标签是进入本产品的渠道，不另建记录。豆包 CLI（@bytedance/doubao-cli）虽出现在豆包工作文档中，官方名称与说明指向豆包能力而非豆包工作形态，本快照不收录。无公开应用源码仓库。Logo 使用官网独立 PNG，不复用豆包聊天 SVG。",
+    "verified_at": "2026-12-03"
+  },
+  "doubao-work-web": {
+    "sources": [
+      {
+        "url": "https://www.doubao.com/work",
+        "title": "豆包工作官网：产品站；官方将网页版列为主要入口之一"
+      },
+      {
+        "url": "https://www.doubao.com/work/docs/zh-cn/articles/562542181047-which-product.md",
+        "title": "官方区分：豆包工作主要入口包括独立客户端与网页版"
+      },
+      {
+        "url": "https://www.doubao.com/work/docs/zh-cn/articles/145050165241-canvas.md",
+        "title": "官方功能说明：画布技能支持豆包工作桌面端与网页版"
+      },
+      {
+        "url": "https://www.doubao.com/work/docs/zh-cn/articles/462191106451-access.md",
+        "title": "官方入口说明：豆包网页内工作标签是进入豆包工作的渠道，不另计为应用"
+      },
+      {
+        "url": "https://www.doubao.com/work/pricing",
+        "title": "官方定价页：团队/企业付费套餐"
+      },
+      {
+        "url": "https://www.doubao.com/work/docs/zh-cn/articles/810661422517-privacy-white-paper.md",
+        "title": "隐私白皮书：运营主体为北京春田知韵科技有限公司"
+      },
+      {
+        "url": "https://lf-flow-web-cdn.doubao.com/obj/flow-doubao/doubao/doubaowork_logo_390.png",
+        "title": "官网豆包工作品牌 PNG（doubaowork_logo_390.png），未找到可核验纯矢量 SVG"
+      }
+    ],
+    "notes": "豆包工作网页版与桌面端共用 product_id=doubao-work，与豆包聊天网页（id=doubao）分开计数。官方产品区分页将网页版列为豆包工作主入口；画布等功能文档写明支持网页版。用户面向主机名为 www.doubao.com（与豆包聊天共用，目录允许共享主机名）；https://www.doubao.com/work 为产品站/下载与介绍页，未发现独立应用子域。不把豆包 App/网页内的工作标签或飞书入口另列为记录。未据此承诺网页端具备桌面端全部本地电脑操作能力。无公开应用源码仓库。Logo 使用官网独立 PNG，不复用豆包聊天 SVG。",
+    "verified_at": "2026-12-03"
   }
 }

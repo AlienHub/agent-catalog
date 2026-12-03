@@ -5064,6 +5064,30 @@
         }
       ],
       "notes": "2026-11-30 新增已核验 Web 入口 deskfleet.yetanother.ai。营销站 www.deskfleet.org 不是应用主机。"
+    },
+    {
+      "id": "doubao-work-web",
+      "name": "豆包工作",
+      "website": "https://www.doubao.com/work",
+      "status": "verified",
+      "domains": [
+        "www.doubao.com"
+      ],
+      "sources": [
+        {
+          "url": "https://www.doubao.com/work",
+          "title": "豆包工作官网：产品站；官方将网页版列为主要入口之一"
+        },
+        {
+          "url": "https://www.doubao.com/work/docs/zh-cn/articles/562542181047-which-product.md",
+          "title": "官方区分：豆包工作主要入口包括独立客户端与网页版"
+        },
+        {
+          "url": "https://www.doubao.com/work/docs/zh-cn/articles/145050165241-canvas.md",
+          "title": "官方功能说明：画布技能支持豆包工作桌面端与网页版"
+        }
+      ],
+      "notes": "2026-12-03 新增已核验 Web 入口 www.doubao.com（与豆包聊天共用主机名）。/work 为产品站；不把豆包工作标签或飞书入口另列为应用。"
     }
   ],
   "added_web_records_20261013": 4,
@@ -5089,5 +5113,6 @@
   "added_web_records_20261119": 1,
   "added_web_records_20261120": 1,
   "added_web_records_20261124": 2,
-  "added_web_records_20261130": 3
+  "added_web_records_20261130": 3,
+  "added_web_records_20261203": 1
 }
