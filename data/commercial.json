@@ -2310,5 +2310,35 @@
         "title": "服务条款：付费使用条款"
       }
     ]
+  },
+  "doubao-work-desktop": {
+    "offer": "paid-service",
+    "verified_at": "2026-12-03",
+    "notes": "官方定价页提供团队订阅与企业订阅付费套餐，也有个人订阅入口。按已核验官方付费服务记录，不记录易变价格。此标签不表示必须付费才能打开官网或下载客户端。",
+    "sources": [
+      {
+        "url": "https://www.doubao.com/work/pricing",
+        "title": "豆包工作官方定价：团队与企业付费套餐"
+      },
+      {
+        "url": "https://www.doubao.com/work/docs/zh-cn/articles/598547584144-team-and-enterprise.md",
+        "title": "官方文档：团队订阅与企业订阅方案"
+      }
+    ]
+  },
+  "doubao-work-web": {
+    "offer": "paid-service",
+    "verified_at": "2026-12-03",
+    "notes": "官方定价页提供团队订阅与企业订阅付费套餐，也有个人订阅入口。按已核验官方付费服务记录，不记录易变价格。此标签不表示必须付费才能打开官网或下载客户端。",
+    "sources": [
+      {
+        "url": "https://www.doubao.com/work/pricing",
+        "title": "豆包工作官方定价：团队与企业付费套餐"
+      },
+      {
+        "url": "https://www.doubao.com/work/docs/zh-cn/articles/598547584144-team-and-enterprise.md",
+        "title": "官方文档：团队订阅与企业订阅方案"
+      }
+    ]
   }
 }

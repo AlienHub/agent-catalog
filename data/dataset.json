@@ -5923,8 +5923,7 @@
     "aliases": [
       "Doubao Desktop",
       "豆包客户端",
-      "豆包电脑版",
-      "豆包工作"
+      "豆包电脑版"
     ],
     "vendor": "字节跳动 ByteDance",
     "type": "通用任务 Agent",
@@ -15955,5 +15954,60 @@
     "web_domains": [],
     "web_domain_status": "not-applicable",
     "web_domain_verified_at": ""
+  },
+  {
+    "id": "doubao-work-desktop",
+    "name": "豆包工作",
+    "aliases": [
+      "Doubao Work",
+      "豆包企业版"
+    ],
+    "vendor": "字节跳动 ByteDance",
+    "type": "通用任务 Agent",
+    "website": "https://www.doubao.com/work",
+    "platforms": [
+      "macOS",
+      "Windows"
+    ],
+    "icon": "icons/doubao-work.png",
+    "vendor_id": "bytedance",
+    "product_id": "doubao-work",
+    "interfaces": [
+      "GUI"
+    ],
+    "svg_status": "未收录 SVG · 已收录 PNG 位图 · 官方素材",
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [],
+    "web_domain_status": "not-applicable",
+    "web_domain_verified_at": ""
+  },
+  {
+    "id": "doubao-work-web",
+    "name": "豆包工作",
+    "aliases": [
+      "Doubao Work",
+      "豆包企业版"
+    ],
+    "vendor": "字节跳动 ByteDance",
+    "type": "通用任务 Agent",
+    "website": "https://www.doubao.com/work",
+    "platforms": [
+      "Web"
+    ],
+    "icon": "icons/doubao-work.png",
+    "vendor_id": "bytedance",
+    "product_id": "doubao-work",
+    "interfaces": [
+      "Web"
+    ],
+    "svg_status": "未收录 SVG · 已收录 PNG 位图 · 官方素材",
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [
+      "www.doubao.com"
+    ],
+    "web_domain_status": "verified",
+    "web_domain_verified_at": "2026-12-03"
   }
 ]

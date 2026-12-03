@@ -178,7 +178,7 @@ import dataset from '@alienhub/agent-atlas/dataset.json' with { type: 'json' };
 
 ## 数据含义与限制
 
-当前导入快照为 v0.58（2026-11-30），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围及 `provider_count`。`website/` 中不维护第二份数据。
+当前导入快照为 v0.59（2026-12-03），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围及 `provider_count`。`website/` 中不维护第二份数据。
 
 - `id` 标识应用的具体条目、形态或版本；已有 ID 应保持稳定
 - `product_id` 关联同一产品的不同条目，`vendor_id` 关联供应商，不能用条目数量冒充独立产品数量
@@ -894,3 +894,13 @@ Logo：Fleetify 使用官方仓库 `public/logo-mark-dark.svg`；Granular 无纯
 未收录：Pax Web（alpha）、Hub 桌面/手机（尚未交付）、DeskFleet / Doodle 移动端、线索 DO NOT ADD 列表中的退役或范围外项目。
 
 Logo：Pax 使用 Lobe Icons `pydanticai-color.svg`；Hub 使用官方 `modules/web/favicon.svg`；星尘 Agent 使用官方 `stardust-icon-animated.svg`；Doodle 使用官网 `/icon.svg`。MyClaw / DeskFleet 无纯矢量 SVG，空 `icon`。
+
+## v0.59 增补（2026-12-03）
+
+新增 2 条应用、1 个产品，目录共 623 条应用、429 个产品。主 Schema 与已有稳定 ID 不变。相对 v0.58 / `main` @ `d7412bb`（#47 已合入）。未改 `schema.json` 与供应商分类。
+
+- 豆包工作桌面端与网页版（字节跳动 ByteDance）：官方独立生产力 Agent 产品及品牌，与已收录豆包聊天（product_id=doubao）分开计数。独立桌面客户端 macOS 12+ / Windows 10 1809+。官方更新配置 **macOS 2.39.17**（`DoubaoWork_*_2.39.17.dmg`）、**Windows 在线安装包 2.38.25**（`DoubaoWork_*_online_installer_2.38.25.exe`），不是豆包聊天桌面端 `Doubao_*` 安装包。网页版主机名 `www.doubao.com`（与豆包聊天共用）。官方定价页有团队/企业付费套餐。专有，无公开应用仓。飞书入口、豆包 App/网页内工作标签、豆包 CLI 不单列。
+
+同时从 `doubao-desktop` 别名移除误加的「豆包工作」。
+
+Logo：使用官网 `doubaowork_logo_390.png` 原样 PNG；未找到可核验纯矢量 SVG，不复用豆包聊天 SVG。
