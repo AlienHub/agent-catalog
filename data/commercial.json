@@ -2340,5 +2340,71 @@
         "title": "官方文档：团队订阅与企业订阅方案"
       }
     ]
+  },
+  "mira-desktop": {
+    "offer": "paid-service",
+    "verified_at": "2026-12-07",
+    "notes": "官方定价页提供付费 Personal Plus、Space Plus 与 Enterprise，也有使用自备密钥的 Free。按已核验官方付费服务记录，不记录易变价格。此标签不表示必须付费才能下载桌面端。",
+    "sources": [
+      {
+        "url": "https://mira.pro/pricing",
+        "title": "Mira 官方定价：Free 与付费 Personal Plus / Space Plus / Enterprise"
+      }
+    ]
+  },
+  "mira-cli": {
+    "offer": "paid-service",
+    "verified_at": "2026-12-07",
+    "notes": "官方定价覆盖同一套 Mira 服务（含 CLI 所在计算机上的 space）。按已核验官方付费服务记录，不记录易变价格。此标签不表示必须付费才能安装 CLI。",
+    "sources": [
+      {
+        "url": "https://mira.pro/pricing",
+        "title": "Mira 官方定价：Free 与付费 Personal Plus / Space Plus / Enterprise"
+      }
+    ]
+  },
+  "youju-web": {
+    "offer": "paid-service",
+    "verified_at": "2026-12-07",
+    "notes": "官方定价页提供按月订阅会员，网页工作台与 API 共用积分。按已核验官方付费服务记录，不记录易变价格。此标签不表示必须付费才能打开官网。",
+    "sources": [
+      {
+        "url": "https://ju.youdao.com/pricing/",
+        "title": "有道有据官方定价：积分与按月订阅会员"
+      }
+    ]
+  },
+  "youju-desktop": {
+    "offer": "paid-service",
+    "verified_at": "2026-12-07",
+    "notes": "官方定价页提供按月订阅会员，与网页工作台共用积分。按已核验官方付费服务记录，不记录易变价格。此标签不表示必须付费才能下载客户端。",
+    "sources": [
+      {
+        "url": "https://ju.youdao.com/pricing/",
+        "title": "有道有据官方定价：积分与按月订阅会员"
+      }
+    ]
+  },
+  "obvious-desktop": {
+    "offer": "paid-service",
+    "verified_at": "2026-12-07",
+    "notes": "官方定价页提供 Standard、Pro 与 Enterprise 付费套餐，新工作区有 7 天试用。按已核验官方付费服务记录，不记录易变价格。此标签不表示必须付费才能打开下载页。",
+    "sources": [
+      {
+        "url": "https://www.obvious.ai/pricing",
+        "title": "Obvious 官方定价：Standard / Pro / Enterprise"
+      }
+    ]
+  },
+  "obvious-web": {
+    "offer": "paid-service",
+    "verified_at": "2026-12-07",
+    "notes": "官方定价页提供 Standard、Pro 与 Enterprise 付费套餐，新工作区有 7 天试用。按已核验官方付费服务记录，不记录易变价格。此标签不表示必须付费才能打开登录页。",
+    "sources": [
+      {
+        "url": "https://www.obvious.ai/pricing",
+        "title": "Obvious 官方定价：Standard / Pro / Enterprise"
+      }
+    ]
   }
 }
