@@ -5088,6 +5088,76 @@
         }
       ],
       "notes": "2026-12-03 新增已核验 Web 入口 www.doubao.com（与豆包聊天共用主机名）。/work 为产品站；不把豆包工作标签或飞书入口另列为应用。"
+    },
+    {
+      "id": "freehand-web",
+      "name": "Freehand",
+      "website": "https://github.com/microsoft/FreeHand",
+      "status": "self-hosted",
+      "domains": [],
+      "sources": [
+        {
+          "url": "https://github.com/microsoft/FreeHand/blob/main/README.md",
+          "title": "官方 README：`freehand web` 本地浏览器工作台"
+        },
+        {
+          "url": "https://github.com/microsoft/FreeHand/releases/tag/v0.1.3",
+          "title": "v0.1.3：升级后重启 freehand web"
+        },
+        {
+          "url": "https://github.com/microsoft/FreeHand/blob/main/LICENSE",
+          "title": "官方 LICENSE：MIT"
+        }
+      ],
+      "notes": "2026-12-07 新增自托管 Web（`freehand web`）；无统一公共应用域名。"
+    },
+    {
+      "id": "youju-web",
+      "name": "有道有据",
+      "website": "https://ju.youdao.com/",
+      "status": "verified",
+      "domains": [
+        "ju.youdao.com"
+      ],
+      "sources": [
+        {
+          "url": "https://ju.youdao.com/",
+          "title": "有道有据官网与网页工作台"
+        },
+        {
+          "url": "https://ju.youdao.com/agent/",
+          "title": "已核验 Web 应用入口 ju.youdao.com/agent/"
+        },
+        {
+          "url": "https://ju.youdao.com/agent/service-agreement.html",
+          "title": "服务协议：官网 https://ju.youdao.com"
+        }
+      ],
+      "notes": "2026-12-07 新增已核验 Web 入口 ju.youdao.com。营销站与网页工作台共用该主机；不收录 scholar.youdao.com。"
+    },
+    {
+      "id": "obvious-web",
+      "name": "Obvious",
+      "website": "https://www.obvious.ai/",
+      "status": "verified",
+      "domains": [
+        "app.obvious.ai"
+      ],
+      "sources": [
+        {
+          "url": "https://app.obvious.ai/login",
+          "title": "已核验 Web 应用入口 app.obvious.ai/login"
+        },
+        {
+          "url": "https://www.obvious.ai/desktop",
+          "title": "官方桌面 FAQ：与 web app 共用工作区"
+        },
+        {
+          "url": "https://www.obvious.ai/privacy",
+          "title": "隐私政策：平台主机 app.obvious.ai"
+        }
+      ],
+      "notes": "2026-12-07 新增已核验 Web 入口 app.obvious.ai。营销站 www.obvious.ai 不是应用主机。"
     }
   ],
   "added_web_records_20261013": 4,
@@ -5114,5 +5184,6 @@
   "added_web_records_20261120": 1,
   "added_web_records_20261124": 2,
   "added_web_records_20261130": 3,
-  "added_web_records_20261203": 1
+  "added_web_records_20261203": 1,
+  "added_web_records_20261207": 3
 }

@@ -178,7 +178,7 @@ import dataset from '@alienhub/agent-atlas/dataset.json' with { type: 'json' };
 
 ## 数据含义与限制
 
-当前导入快照为 v0.59（2026-12-03），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围及 `provider_count`。`website/` 中不维护第二份数据。
+当前导入快照为 v0.60（2026-12-07），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围及 `provider_count`。`website/` 中不维护第二份数据。
 
 - `id` 标识应用的具体条目、形态或版本；已有 ID 应保持稳定
 - `product_id` 关联同一产品的不同条目，`vendor_id` 关联供应商，不能用条目数量冒充独立产品数量
@@ -904,3 +904,17 @@ Logo：Pax 使用 Lobe Icons `pydanticai-color.svg`；Hub 使用官方 `modules/
 同时从 `doubao-desktop` 别名移除误加的「豆包工作」。
 
 Logo：使用官网 `doubaowork_logo_390.png` 原样 PNG；未找到可核验纯矢量 SVG，不复用豆包聊天 SVG。
+
+## v0.60 周更（2026-12-07）
+
+新增 10 条应用、5 个产品，目录共 633 条应用、434 个产品。主 Schema 与已有稳定 ID 不变。相对 v0.59 / `main` @ `2a117b8`（#47 / #48 已合入）。未改 `schema.json` 与供应商分类。未吸收其他未合入 PR 分支。
+
+- Freehand CLI / 本地 Web / 桌面端（Microsoft）：开源 Agent harness。GitHub 预发布 **v0.1.3**（2026-12-06；PyPI freehand-ai 同步 0.1.3）。MIT。CLI 与 `freehand web` 为官方推荐入口（macOS / Linux；WSL2；原生 Windows 未发布）。桌面端官方列为已发布 beta，但安装包为 **未签名预览**（macOS ad-hoc signed，非公证），仅 macOS / Linux。
+- SoduWork 桌面端（MDiRi）：开源自托管团队 Agent 工作台。GitHub latest **v1.13.22**（2026-12-04；该 tag 正文仍写 internal testing only，但 `/releases/latest` 与完整安装包已公开）。MIT。macOS / Windows / Linux。Hub 为客户端连接的服务，不单列 Web。
+- Mira 桌面端与 CLI（Mirasim, Inc.）：Agent 工作区。官方 changelog **0.0.875**（2026-12-06）。专有；Free 可用自备密钥，另有付费 Personal Plus / Space Plus / Enterprise。桌面 macOS / Windows / Linux；官方 CLI `mirasim`。不收录移动端；未核验独立用户向 Web 应用，不单列 Web。
+- 有道有据网页版与桌面端（网易有道 NetEase Youdao）：研究/证据 Agent，与已收录有道龙虾（lobsterai）分开计数。规范站 **ju.youdao.com**（未采用 scholar.youdao.com）。桌面官方下载 **0.3.23**（macOS / Windows）。网页工作台无独立 semver。专有；官方定价页有会员/积分。
+- Obvious 桌面端与 Web（Flatfile, Inc.）：software factory。官方 macOS 桌面（`Obvious-aarch64.dmg`，changelog/文件名无独立 semver）。Web 已核验 **app.obvious.ai**。专有；官方 Standard / Pro / Enterprise。不收录 Windows / Linux 桌面。
+
+未收录：QBot（已有 Qoder 功能）、Kimi Work 拆条、OpenWorker / CubePlex 回溯、Wiro 平台、Cursor 更名为 Grok Build（见变更说明，不改现有 cursor* ID）、Mira / SoduWork 未核验的独立 Web、各产品移动端。
+
+Logo：Freehand 使用官方项目页 `favicon.svg`；Mira 使用官网 `/icon.svg`；有道有据使用官网内联产品 SVG；Obvious 使用官网 `/icon.svg`。SoduWork 使用官网 PNG，未找到可核验纯矢量 SVG。

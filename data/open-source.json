@@ -5418,5 +5418,101 @@
       }
     ],
     "classification": "application"
+  },
+  "freehand-cli": {
+    "repository_url": "https://github.com/microsoft/FreeHand",
+    "source_model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/microsoft/FreeHand/blob/main/LICENSE",
+    "maintenance": {
+      "status": "maintained",
+      "checked_at": "2026-12-07",
+      "github_archived": false,
+      "last_push_at": "2026-12-06T20:22:24Z"
+    },
+    "classification": "application",
+    "notes": "LICENSE 正文为 MIT，版权 Microsoft Corporation。结论仅限已核查的公开仓库源码。GitHub 当前发行均为 prerelease，维护状态参考持续发布与主分支活动，非仅依据 push 时间。 本条对应 CLI。",
+    "sources": [
+      {
+        "url": "https://github.com/microsoft/FreeHand/blob/main/LICENSE",
+        "title": "Official MIT license"
+      },
+      {
+        "url": "https://github.com/microsoft/FreeHand/blob/main/README.md",
+        "title": "Official README; CLI, web and desktop"
+      }
+    ]
+  },
+  "freehand-web": {
+    "repository_url": "https://github.com/microsoft/FreeHand",
+    "source_model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/microsoft/FreeHand/blob/main/LICENSE",
+    "maintenance": {
+      "status": "maintained",
+      "checked_at": "2026-12-07",
+      "github_archived": false,
+      "last_push_at": "2026-12-06T20:22:24Z"
+    },
+    "classification": "application",
+    "notes": "LICENSE 正文为 MIT，版权 Microsoft Corporation。结论仅限已核查的公开仓库源码。GitHub 当前发行均为 prerelease，维护状态参考持续发布与主分支活动，非仅依据 push 时间。 本条对应 local web workbench (`freehand web`)。",
+    "sources": [
+      {
+        "url": "https://github.com/microsoft/FreeHand/blob/main/LICENSE",
+        "title": "Official MIT license"
+      },
+      {
+        "url": "https://github.com/microsoft/FreeHand/blob/main/README.md",
+        "title": "Official README; CLI, web and desktop"
+      }
+    ]
+  },
+  "freehand-desktop": {
+    "repository_url": "https://github.com/microsoft/FreeHand",
+    "source_model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/microsoft/FreeHand/blob/main/LICENSE",
+    "maintenance": {
+      "status": "maintained",
+      "checked_at": "2026-12-07",
+      "github_archived": false,
+      "last_push_at": "2026-12-06T20:22:24Z"
+    },
+    "classification": "application",
+    "notes": "LICENSE 正文为 MIT，版权 Microsoft Corporation。结论仅限已核查的公开仓库源码。GitHub 当前发行均为 prerelease，维护状态参考持续发布与主分支活动，非仅依据 push 时间。 本条对应 desktop preview app。",
+    "sources": [
+      {
+        "url": "https://github.com/microsoft/FreeHand/blob/main/LICENSE",
+        "title": "Official MIT license"
+      },
+      {
+        "url": "https://github.com/microsoft/FreeHand/blob/main/README.md",
+        "title": "Official README; CLI, web and desktop"
+      }
+    ]
+  },
+  "soduwork-desktop": {
+    "repository_url": "https://github.com/mdiri-ai/SoduWork",
+    "source_model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/mdiri-ai/SoduWork/blob/main/LICENSE",
+    "maintenance": {
+      "status": "maintained",
+      "checked_at": "2026-12-07",
+      "github_archived": false,
+      "last_push_at": "2026-12-06T13:29:09Z"
+    },
+    "classification": "application",
+    "notes": "LICENSE 正文为 MIT，版权 2026 MDiRi。结论仅限已核查的公开仓库源码，不外推所连接的第三方 harness 或模型。维护状态参考公开 latest v1.13.22，非仅依据 push 时间。未运行或安装。",
+    "sources": [
+      {
+        "url": "https://github.com/mdiri-ai/SoduWork/blob/main/LICENSE",
+        "title": "Official MIT license"
+      },
+      {
+        "url": "https://github.com/mdiri-ai/SoduWork/blob/main/README.md",
+        "title": "Official README; desktop client + Hub"
+      }
+    ]
   }
 }

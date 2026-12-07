@@ -14700,5 +14700,305 @@
     ],
     "notes": "豆包工作网页版与桌面端共用 product_id=doubao-work，与豆包聊天网页（id=doubao）分开计数。官方产品区分页将网页版列为豆包工作主入口；画布等功能文档写明支持网页版。用户面向主机名为 www.doubao.com（与豆包聊天共用，目录允许共享主机名）；https://www.doubao.com/work 为产品站/下载与介绍页，未发现独立应用子域。不把豆包 App/网页内的工作标签或飞书入口另列为记录。未据此承诺网页端具备桌面端全部本地电脑操作能力。无公开应用源码仓库。Logo 使用官网独立 PNG，不复用豆包聊天 SVG。",
     "verified_at": "2026-12-03"
+  },
+  "freehand-cli": {
+    "sources": [
+      {
+        "url": "https://github.com/microsoft/FreeHand",
+        "title": "官方仓库：Freehand Agent harness，安装与 CLI 入口"
+      },
+      {
+        "url": "https://github.com/microsoft/FreeHand/blob/main/README.md",
+        "title": "官方 README：推荐 CLI 与 Web；macOS / Linux；原生 Windows 尚未发布"
+      },
+      {
+        "url": "https://github.com/microsoft/FreeHand/blob/main/LICENSE",
+        "title": "官方 LICENSE：MIT，版权 Microsoft Corporation"
+      },
+      {
+        "url": "https://github.com/microsoft/FreeHand/releases/tag/v0.1.3",
+        "title": "GitHub Releases · Freehand v0.1.3 (Preview)，2026-12-06，全部为预发布"
+      },
+      {
+        "url": "https://pypi.org/project/freehand-ai/",
+        "title": "PyPI freehand-ai 0.1.3，作者 Microsoft Corporation"
+      },
+      {
+        "url": "https://microsoft.github.io/FreeHand/",
+        "title": "官方项目页与论文摘要"
+      },
+      {
+        "url": "https://microsoft.github.io/FreeHand/favicon.svg",
+        "title": "官方项目页 favicon.svg 原样矢量"
+      }
+    ],
+    "notes": "Microsoft 出品的开源 Agent harness（Freehand / 仓库名 FreeHand）。LICENSE 正文为 MIT，版权 Microsoft Corporation；PyPI 作者栏同为 Microsoft Corporation，vendor 记 Microsoft，不另造研究部门名。GitHub 最新标签 **v0.1.3**（2026-12-06T12:29:37Z，标题 Freehand v0.1.3 (Preview)）；v0.1.0（2026-12-03，First public release）至 v0.1.3 全部为 GitHub prerelease，不作稳定 GA。PyPI 包 freehand-ai 同步 **0.1.3**。官方 README 推荐 CLI 与浏览器工作台（`freehand` / `freehand web`），支持 macOS 与 Linux，CLI/Web 可在 WSL2 使用；原生 Windows 尚未发布，不填写 Windows。本条仅 CLI。本地 Web 见 freehand-web；桌面预览见 freehand-desktop。官方写明无沙箱、命令以用户权限运行。官网/仓库/发布页/PyPI 资料核验，未做安装或运行测试。Logo 使用官方项目页 favicon.svg。官方品牌资产归权利人，未推定商标许可。",
+    "verified_at": "2026-12-07"
+  },
+  "freehand-web": {
+    "sources": [
+      {
+        "url": "https://github.com/microsoft/FreeHand/blob/main/README.md",
+        "title": "官方 README：`freehand web` 在浏览器中打开同一会话工作台"
+      },
+      {
+        "url": "https://github.com/microsoft/FreeHand/releases/tag/v0.1.3",
+        "title": "v0.1.3 说明：升级后须重启 `freehand web` 并刷新浏览器"
+      },
+      {
+        "url": "https://github.com/microsoft/FreeHand/blob/main/LICENSE",
+        "title": "官方 LICENSE：MIT，版权 Microsoft Corporation"
+      },
+      {
+        "url": "https://microsoft.github.io/FreeHand/favicon.svg",
+        "title": "官方项目页 favicon.svg 原样矢量"
+      }
+    ],
+    "notes": "Freehand 官方本地浏览器工作台，由 `freehand web` 启动，与 CLI 共用会话，无统一公共应用主机，web_domain_status=self-hosted。与 CLI/桌面共用 product_id=freehand。版本与预发布状态同 CLI：**v0.1.3** Preview。不是托管 SaaS。官网/仓库资料核验，未做安装或运行测试。",
+    "verified_at": "2026-12-07"
+  },
+  "freehand-desktop": {
+    "sources": [
+      {
+        "url": "https://github.com/microsoft/FreeHand/blob/main/README.md",
+        "title": "官方 README：Desktop app (beta)；未签名预览安装包见 GitHub Releases"
+      },
+      {
+        "url": "https://github.com/microsoft/FreeHand/releases/tag/v0.1.3",
+        "title": "v0.1.3 桌面安装：macOS arm64/Intel DMG 与 Linux AppImage/deb/RPM；明确为未签名预览，macOS 非 Developer ID / 未公证"
+      },
+      {
+        "url": "https://github.com/microsoft/FreeHand/releases/download/v0.1.3/Freehand-0.1.3-arm64.dmg",
+        "title": "官方 macOS Apple Silicon 预览安装包 Freehand-0.1.3-arm64.dmg"
+      },
+      {
+        "url": "https://github.com/microsoft/FreeHand/blob/main/LICENSE",
+        "title": "官方 LICENSE：MIT，版权 Microsoft Corporation"
+      },
+      {
+        "url": "https://microsoft.github.io/FreeHand/favicon.svg",
+        "title": "官方项目页 favicon.svg 原样矢量"
+      }
+    ],
+    "notes": "官方将桌面端列为已发布接口（beta / unsigned preview），故收录 GUI。GitHub 预发布 **v0.1.3** 提供 macOS（Apple Silicon / Intel）与 Linux x86-64（AppImage / deb / RPM）安装包。官方反复写明这些是 **未签名预览**：macOS 为 ad-hoc signed，不是 Apple Developer ID 签名或公证；就地自动更新不受支持，须手动替换。原生 Windows 桌面尚未发布，不填写 Windows；Linux ARM64 与 WSL2 桌面 GUI 不在发布矩阵。更新独立 CLI 不会更新桌面端或其捆绑 CLI。官网/发布页资料核验，未做安装、Gatekeeper 或公证测试。",
+    "verified_at": "2026-12-07"
+  },
+  "soduwork-desktop": {
+    "sources": [
+      {
+        "url": "https://www.soduwork.ai/",
+        "title": "官网：企业级 AI 原生引擎；现已开源，公开测试中"
+      },
+      {
+        "url": "https://github.com/mdiri-ai/SoduWork",
+        "title": "官方仓库：自托管桌面客户端 + Hub"
+      },
+      {
+        "url": "https://github.com/mdiri-ai/SoduWork/blob/main/LICENSE",
+        "title": "官方 LICENSE：MIT，版权 2026 MDiRi"
+      },
+      {
+        "url": "https://github.com/mdiri-ai/SoduWork/blob/main/README.md",
+        "title": "官方 README：桌面客户端 Windows / macOS / Linux；Hub 为客户端连接的服务"
+      },
+      {
+        "url": "https://github.com/mdiri-ai/SoduWork/releases/tag/v1.13.22",
+        "title": "GitHub Releases · latest v1.13.22（2026-12-04）；完整 Windows/macOS/Linux 与 Hub 资产"
+      },
+      {
+        "url": "https://github.com/mdiri-ai/SoduWork/releases/latest",
+        "title": "官方 README 指向的 /releases/latest，当前解析为 v1.13.22"
+      },
+      {
+        "url": "https://dev.soduwork.ai/",
+        "title": "开发者文档：产品三部分为 desktop client、Hub、runners；源码版权 MDiRi / MIT"
+      },
+      {
+        "url": "https://www.soduwork.ai/assets/logo-soduwork.png",
+        "title": "官网 logo-soduwork.png；未找到可核验官方纯矢量 SVG"
+      }
+    ],
+    "notes": "开源自托管团队 Agent 工作台（Electron 桌面客户端）。LICENSE 与开发者文档版权均为 **MDiRi**，vendor 记 MDiRi，不从 GitHub 组织 mdiri-ai 或联系邮箱推断公司全称。官网写明公开测试中。GitHub `/releases/latest` 当前为 **v1.13.22**（2026-12-04T08:45Z，prerelease=false、draft=false），资产含 Windows Setup.exe、macOS arm64/x64 DMG、Linux deb/rpm/tar.gz 与 Hub 镜像。该条 release body 仍写 “Draft for internal testing only.”，但 latest 指针与完整安装包已公开，故按 latest 记录 1.13.22，并保留该正文限制。不把 Hub 管理控制台或 service.soduwork.ai 后端单列为用户向 Web 应用：官方把 Client 定义为 chats/issues/plugins 的桌面工作区，Hub 是客户端连接的服务。不收录手机客户端。Logo 使用官网 PNG。官网/仓库/发布页资料核验，未做安装或运行测试。官方品牌资产归权利人，未推定商标许可。",
+    "verified_at": "2026-12-07"
+  },
+  "mira-desktop": {
+    "sources": [
+      {
+        "url": "https://mira.pro/",
+        "title": "Mira 官网：Agent workspace"
+      },
+      {
+        "url": "https://mira.pro/download",
+        "title": "官方下载：macOS / Windows / Linux 桌面；亦列 Android/iOS，不收录移动端"
+      },
+      {
+        "url": "https://mira.pro/changelog",
+        "title": "官方 changelog：2026-12-06 桌面/手机/CLI 稳定版 0.0.875"
+      },
+      {
+        "url": "https://mira.pro/terms-of-service",
+        "title": "服务条款：Mirasim, Inc.；产品曾用名 Mirasim；托管应用 mira.pro / mirasim.ai"
+      },
+      {
+        "url": "https://mira.pro/pricing",
+        "title": "官方定价：Free（自备密钥）与付费 Personal Plus / Space Plus / Enterprise"
+      },
+      {
+        "url": "https://mira.pro/icon.svg",
+        "title": "官网 /icon.svg 原样矢量"
+      }
+    ],
+    "notes": "Mira（条款写明 formerly Mirasim）是 Mirasim, Inc. 的 Agent 工作区桌面端。官方下载页提供 macOS、Windows、Linux；同页所列 Android/iOS 不收录。官方 changelog 称每次条目覆盖 desktop、phone 与 CLI，最新稳定版 **0.0.875**（2026-12-06）；下载页 HTML 同步出现 0.0.875。本条仅桌面 GUI。CLI 见 mira-cli。未找到独立用户向 Web 应用主机（营销站与条款中的托管应用不足以单列 Web）。无公开应用源码仓。Logo 使用官网 icon.svg。官网资料核验，未做安装或运行测试。官方品牌资产归权利人，未推定商标许可。",
+    "verified_at": "2026-12-07"
+  },
+  "mira-cli": {
+    "sources": [
+      {
+        "url": "https://mira.pro/docs/cli",
+        "title": "官方文档：mirasim CLI / TUI / ui-cli；可随桌面安装或独立用于服务器"
+      },
+      {
+        "url": "https://mira.pro/changelog",
+        "title": "官方 changelog：更新覆盖 desktop、phone 与 CLI；最新 0.0.875"
+      },
+      {
+        "url": "https://mira.pro/download",
+        "title": "官方下载页提供 Linux/macOS install.sh 与 Windows install.ps1 命令行安装"
+      },
+      {
+        "url": "https://mira.pro/terms-of-service",
+        "title": "服务条款：Mirasim, Inc."
+      },
+      {
+        "url": "https://mira.pro/icon.svg",
+        "title": "官网 /icon.svg 原样矢量"
+      }
+    ],
+    "notes": "官方发布的 `mirasim` 命令行：可启动 Claude Code / Codex、管理账号与路由、以及 `mirasim serve` 无桌面运行服务。文档写明桌面启动后位于 ~/.mirasim/bin/mirasim；下载页另提供 `curl …/install.sh`（Linux/macOS）与 `irm …/install.ps1`（Windows）服务器安装，故平台填 macOS / Windows / Linux。版本与桌面相同，changelog **0.0.875**（2026-12-06）。与桌面共用 product_id=mira。不收录手机。官网资料核验，未做安装或运行测试。",
+    "verified_at": "2026-12-07"
+  },
+  "youju-web": {
+    "sources": [
+      {
+        "url": "https://ju.youdao.com/",
+        "title": "有道有据官网与网页工作台 ju.youdao.com"
+      },
+      {
+        "url": "https://ju.youdao.com/agent/",
+        "title": "已核验网页工作台入口 ju.youdao.com/agent/"
+      },
+      {
+        "url": "https://ju.youdao.com/pricing/",
+        "title": "官方定价：一套积分，网页工作台与 API 通用；可按月订阅会员"
+      },
+      {
+        "url": "https://ju.youdao.com/agent/service-agreement.html",
+        "title": "服务协议：北京网易有道计算机系统有限公司；官网 https://ju.youdao.com"
+      },
+      {
+        "url": "https://ju.youdao.com/agent/privacy-policy.html",
+        "title": "隐私政策：北京网易有道计算机系统有限公司及其关联方"
+      }
+    ],
+    "notes": "网易有道研究/证据 Agent「有道有据」网页工作台，与已收录有道龙虾（product_id=lobsterai / lobsterai-desktop）不是同一产品，不合并。官方规范站为 **ju.youdao.com**；本轮官网与下载页未出现 scholar.youdao.com，不收录该主机。用户向应用主机名为 ju.youdao.com（工作台路径 /agent/）。服务协议与隐私政策主体为北京网易有道计算机系统有限公司；vendor 与已有龙虾条目一致记 网易有道 NetEase Youdao（vendor_id=netease-youdao）。网页工作台官方未公布独立 semver，不编造。桌面端见 youju-desktop。无公开应用源码仓。Logo 使用官网页面内联产品 SVG。官网资料核验，未做登录或运行测试。",
+    "verified_at": "2026-12-07"
+  },
+  "youju-desktop": {
+    "sources": [
+      {
+        "url": "https://ju.youdao.com/download.html",
+        "title": "官方下载桌面端：macOS arm64/x64 与 Windows x64；当前稳定版 0.3.23"
+      },
+      {
+        "url": "https://ju.youdao.com/desktop/updates/stable/Youju-0.3.23-mac-arm64.dmg",
+        "title": "官方 macOS Apple Silicon 安装包 Youju-0.3.23-mac-arm64.dmg"
+      },
+      {
+        "url": "https://ju.youdao.com/desktop/updates/stable/Youju-0.3.23-mac-x64.dmg",
+        "title": "官方 macOS Intel 安装包 Youju-0.3.23-mac-x64.dmg"
+      },
+      {
+        "url": "https://ju.youdao.com/desktop/updates/stable/Youju-0.3.23-win-x64.exe",
+        "title": "官方 Windows x64 安装包 Youju-0.3.23-win-x64.exe"
+      },
+      {
+        "url": "https://ju.youdao.com/",
+        "title": "有道有据官网"
+      },
+      {
+        "url": "https://ju.youdao.com/agent/service-agreement.html",
+        "title": "服务协议：北京网易有道计算机系统有限公司"
+      }
+    ],
+    "notes": "有道有据官方桌面客户端，安装包文件名 Youju-*，官网下载页当前稳定版 **0.3.23**，提供 macOS（Apple Silicon / Intel）与 Windows x64。未找到 Linux 官方安装包，不填写 Linux。与网页版共用 product_id=youju 及网易通行证，不因此合并为一条记录。与有道龙虾（lobsterai-desktop）分开计数。无公开应用源码仓。Logo 使用官网产品 SVG，不复用龙虾 PNG。官网资料核验，未做安装或运行测试。",
+    "verified_at": "2026-12-07"
+  },
+  "obvious-desktop": {
+    "sources": [
+      {
+        "url": "https://www.obvious.ai/",
+        "title": "Obvious 官网：software factory / agent workspace"
+      },
+      {
+        "url": "https://www.obvious.ai/desktop",
+        "title": "官方桌面页：macOS 桌面应用；Desktop use 需 macOS 15.2+"
+      },
+      {
+        "url": "https://www.obvious.ai/desktop-mac-download",
+        "title": "官方 macOS 下载：Content-Disposition filename=Obvious-aarch64.dmg"
+      },
+      {
+        "url": "https://help.obvious.ai/changelog",
+        "title": "官方 changelog：按日发布说明，无独立 semver"
+      },
+      {
+        "url": "https://www.obvious.ai/terms",
+        "title": "服务条款：Provider 为 Flatfile, Inc. d.b.a. Obvious"
+      },
+      {
+        "url": "https://www.obvious.ai/privacy",
+        "title": "隐私政策：营销站 obvious.ai；平台 app.obvious.ai"
+      },
+      {
+        "url": "https://www.obvious.ai/pricing",
+        "title": "官方定价：Standard / Pro / Enterprise 付费套餐"
+      },
+      {
+        "url": "https://www.obvious.ai/icon.svg",
+        "title": "官网 /icon.svg 原样矢量"
+      }
+    ],
+    "notes": "Flatfile, Inc. d.b.a. Obvious 的官方 macOS 桌面端。官方桌面页与下载端点仅提供 macOS（`Obvious-aarch64.dmg`）；FAQ 写 Desktop use 需要 macOS 15.2+。未找到 Windows / Linux 官方安装包，不填写。官方 changelog 与安装包文件名均未公布独立 semver，不编造版本号。独立 Web 应用见 obvious-web（app.obvious.ai）。无公开应用源码仓。Logo 使用官网 icon.svg。官网资料核验，未做安装或运行测试。官方品牌资产归权利人，未推定商标许可。",
+    "verified_at": "2026-12-07"
+  },
+  "obvious-web": {
+    "sources": [
+      {
+        "url": "https://app.obvious.ai/login",
+        "title": "已核验 Web 应用登录入口 app.obvious.ai/login"
+      },
+      {
+        "url": "https://www.obvious.ai/desktop",
+        "title": "官方桌面 FAQ：Does it work with the web app? Yes."
+      },
+      {
+        "url": "https://www.obvious.ai/privacy",
+        "title": "隐私政策区分营销站 obvious.ai 与平台 app.obvious.ai"
+      },
+      {
+        "url": "https://www.obvious.ai/terms",
+        "title": "服务条款：Flatfile, Inc. d.b.a. Obvious"
+      },
+      {
+        "url": "https://www.obvious.ai/pricing",
+        "title": "官方定价：Standard / Pro / Enterprise"
+      },
+      {
+        "url": "https://www.obvious.ai/icon.svg",
+        "title": "官网 /icon.svg 原样矢量"
+      }
+    ],
+    "notes": "Obvious 官方用户向 Web 应用，主机名 **app.obvious.ai**（登录路径 /login；隐私政策将其列为 platform）。与桌面端共用 product_id=obvious，可在桌面与 Web 间同步工作区。营销站 www.obvious.ai 不是应用主机。无独立 semver。无公开应用源码仓。官网资料核验，未做登录或运行测试。",
+    "verified_at": "2026-12-07"
   }
 }
