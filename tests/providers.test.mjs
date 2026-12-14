@@ -12,7 +12,7 @@ test('provider catalog count, unique IDs and metadata', async () => {
   const validated = await validateProviders();
   assert.equal(validated.providers.length, providers.length);
   assert.equal(metadata.provider_count, providers.length);
-  assert.equal(metadata.dataVersion, '0.62');
+  assert.equal(metadata.dataVersion, '0.63');
   assert.equal(new Set(providers.map(p => p.id)).size, providers.length);
   assert(providers.length >= 100, 'taxonomy expansion should keep a substantial operating catalog');
 });
@@ -56,4 +56,53 @@ test('related IDs resolve and evidence keys match', () => {
     assert(evidence[provider.id], provider.id);
   }
   assert.deepEqual(Object.keys(evidence).sort(), [...ids].sort());
+});
+
+test('v0.63 regroup keeps product records and shares supplier addresses', () => {
+  const byId = Object.fromEntries(providers.map(p => [p.id, p]));
+  assert.equal(byId.ai302.operator, byId['ai302-api'].operator);
+  assert.equal(byId.ai302.operator, byId['ai302-cn'].operator);
+  for (const url of ['https://api.302.ai', 'https://api.302ai.cn']) {
+    assert(byId.ai302.api_base_urls.includes(url));
+    assert(byId['ai302-api'].api_base_urls.includes(url));
+    assert(byId['ai302-cn'].api_base_urls.includes(url));
+  }
+  assert(byId['cloudflare-ai-gateway'].related_ids.includes('cloudflare-workers-ai'));
+  assert.equal(byId['cloudflare-ai-gateway'].name, 'Cloudflare AI Gateway');
+  assert.equal(byId['cloudflare-workers-ai'].name, 'Cloudflare Workers AI');
+  assert(byId['tencent-hunyuan'].api_base_urls.includes('https://tokenhub.tencentmaas.com'));
+  assert.equal(byId['tencent-tokenhub'].name, '腾讯 TokenHub');
+  assert.equal(byId.moonshot.operator, '月之暗面');
+  assert.equal(byId['kimi-coding'].operator, 'Moonshot AI');
+  assert.equal(byId.bigmodel.operator, '智谱 AI');
+  assert.notEqual(byId.zai.operator, byId.bigmodel.operator);
+  assert.equal(byId['volcengine-ark'].operator, '字节跳动 / 火山引擎');
+  assert.equal(byId['byteplus-ark'].operator, 'BytePlus');
+  assert.equal(byId['v-api'].type, 'third-party');
+  assert.equal(byId['gpt-ge'].type, 'relay');
+  assert.deepEqual(byId.yunwu.api_base_urls, ['https://yunwu.ai']);
+  assert(!byId.yunwu.api_base_urls.some(url => /wlai\.vip/i.test(url)));
+  assert(byId.yunwu.related_sites.some(url => /wlai\.vip/i.test(url)));
+  assert.equal(byId.wlai.website, 'https://api.wlai.vip');
+});
+
+test('v0.63 adds reachable operating sites keyed by domain', () => {
+  const byId = Object.fromEntries(providers.map(p => [p.id, p]));
+  assert.equal(providers.length, 221);
+  assert.equal(byId.dmapi.website, 'https://www.dmapi.ai');
+  assert(byId.dmapi.related_sites.includes('https://aiwts.com') || byId.dmapi.related_sites.includes('https://www.aiwts.com'));
+  assert.equal(byId.rightapi.website, 'https://rightapi.io');
+  assert(byId.rightapi.related_sites.includes('https://right.codes'));
+  assert.equal(byId.quanzil.website, 'https://quanzil.com');
+  assert(byId.quanzil.related_sites.includes('https://jeniya.cn'));
+  assert.equal(byId.uuapi.type, 'relay');
+  assert.equal(byId.hapiopen.type, 'relay');
+  assert.equal(byId.vveai.type, 'relay');
+  assert.equal(byId.relayai.type, 'third-party');
+  assert.equal(byId.qqqrouter.type, 'third-party');
+  assert.equal(byId.featherless.type, 'third-party');
+  assert.equal(byId.avian.type, 'third-party');
+  assert.equal(byId.avian.operator, 'Avian Data Inc.');
+  assert(!providers.some(p => p.id === 'packyapi-com' || (p.website.includes('packyapi.com'))));
+  assert(!providers.some(p => p.website.includes('9527code.com')));
 });

@@ -200,7 +200,7 @@
     "region": "unverified",
     "status": "active",
     "first_seen": "2026-10-20",
-    "last_checked": "2026-10-20",
+    "last_checked": "2026-12-14",
     "discovery_source": {
       "channel": "known",
       "url": "https://302.ai"
@@ -241,7 +241,8 @@
     "trust_level": "high",
     "website": "https://api.302.ai",
     "api_base_urls": [
-      "https://api.302.ai"
+      "https://api.302.ai",
+      "https://api.302ai.cn"
     ],
     "api_compat": [
       "openai"
@@ -260,7 +261,7 @@
     "region": "unverified",
     "status": "active",
     "first_seen": "2026-10-20",
-    "last_checked": "2026-10-20",
+    "last_checked": "2026-12-14",
     "discovery_source": {
       "channel": "known",
       "url": "https://api.302.ai"
@@ -294,7 +295,8 @@
     "trust_level": "high",
     "website": "https://api.302ai.cn",
     "api_base_urls": [
-      "https://api.302ai.cn"
+      "https://api.302ai.cn",
+      "https://api.302.ai"
     ],
     "api_compat": [
       "openai"
@@ -313,7 +315,7 @@
     "region": "CN",
     "status": "active",
     "first_seen": "2026-10-20",
-    "last_checked": "2026-10-20",
+    "last_checked": "2026-12-14",
     "discovery_source": {
       "channel": "known",
       "url": "https://api.302ai.cn"
@@ -748,6 +750,60 @@
     ]
   },
   {
+    "id": "anpin",
+    "name": "安品Ai",
+    "aliases": [],
+    "operator": "安品Ai",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://anpin.ai",
+    "api_base_urls": [
+      "https://anpin.ai"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://cardpilot.modelbridge.cc/gateways"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://anpin.ai",
+        "title": "AnPin AI - AI API Gateway",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://cardpilot.modelbridge.cc/gateways",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
     "id": "anthropic",
     "name": "Anthropic",
     "aliases": [
@@ -972,6 +1028,67 @@
     ]
   },
   {
+    "id": "apikey-fan",
+    "name": "APIKEY.FAN",
+    "aliases": [],
+    "operator": "APIKEY.FAN",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://apikey.fan",
+    "api_base_urls": [
+      "https://apikey.fan"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://apikey.fan/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://apikey.fan",
+        "title": "APIKEY.FAN - 企业级 AI API 中转站 | 一个 API Key 调用 Claude、GPT、Gemini、DeepSeek",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://apikey.fan/",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      },
+      {
+        "url": "https://apikey.fan/claude",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
     "id": "apinebula",
     "name": "APINebula",
     "aliases": [],
@@ -1017,6 +1134,170 @@
         "checked_at": "2026-11-04",
         "http": 200,
         "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "apinoma",
+    "name": "诺玛AI",
+    "aliases": [],
+    "operator": "诺玛AI",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://apinoma.com",
+    "api_base_urls": [
+      "https://apinoma.com"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://cardpilot.modelbridge.cc/gateways"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://apinoma.com",
+        "title": "抱歉，站点已暂停",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://cardpilot.modelbridge.cc/gateways",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
+    "id": "apiporter",
+    "name": "ApiPorter",
+    "aliases": [
+      "Apiporter"
+    ],
+    "operator": "ApiPorter",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://apiporter.com",
+    "api_base_urls": [
+      "https://apiporter.com"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://cardpilot.modelbridge.cc/gateways"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://apiporter.com",
+        "title": "ApiPorter",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://cardpilot.modelbridge.cc/gateways",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
+    "id": "apirove",
+    "name": "APIrove",
+    "aliases": [],
+    "operator": "APIrove",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://apirove.com",
+    "api_base_urls": [
+      "https://apirove.com"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://www.apiznz.com/site/lists/cat/3"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://apirove.com",
+        "title": "文本、图像和视频生成 API — APIrove",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://www.apiznz.com/site/lists/cat/3",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
       }
     ]
   },
@@ -1224,6 +1505,60 @@
         "checked_at": "2026-11-04",
         "http": 404,
         "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "avian",
+    "name": "Avian",
+    "aliases": [],
+    "operator": "Avian Data Inc.",
+    "type": "third-party",
+    "trust_level": "medium",
+    "website": "https://avian.io",
+    "api_base_urls": [
+      "https://api.avian.io"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "global",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "official-site",
+      "url": "https://www.apiznz.com/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
+    "evidence": [
+      {
+        "url": "https://avian.io",
+        "title": "Avian - Fast AI Inference API &amp; Dedicated GPU Nodes",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://www.apiznz.com/",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
       }
     ]
   },
@@ -1537,6 +1872,170 @@
         "checked_at": "2026-11-04",
         "http": 200,
         "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "bblabu",
+    "name": "bblabu 算力中心",
+    "aliases": [
+      "BBLABU"
+    ],
+    "operator": "bblabu 算力中心",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://api.bblabu.ai",
+    "api_base_urls": [
+      "https://api.bblabu.ai"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://www.apiznz.com/site/lists/cat/3"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://api.bblabu.ai",
+        "title": "BBLABU 算力中心 · 大语言、图像与视频模型 API",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://www.apiznz.com/site/lists/cat/3",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
+    "id": "beiluoxi",
+    "name": "北洛API",
+    "aliases": [],
+    "operator": "北洛API",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://beiluoxi.xyz",
+    "api_base_urls": [
+      "https://beiluoxi.xyz"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://www.apiznz.com/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://beiluoxi.xyz",
+        "title": "Sub2API - AI API Gateway",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://www.apiznz.com/",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
+    "id": "bianxieai",
+    "name": "便携AI聚合API",
+    "aliases": [],
+    "operator": "便携AI聚合API",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://bianxieai.com",
+    "api_base_urls": [
+      "https://bianxieai.com"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://www.apiznz.com/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://bianxieai.com",
+        "title": "便携AI - AI百科全书",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://www.apiznz.com/",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
       }
     ]
   },
@@ -2027,6 +2526,69 @@
     ]
   },
   {
+    "id": "chuanqi-98742xx",
+    "name": "传奇 AI 工厂",
+    "aliases": [
+      "98742xx"
+    ],
+    "operator": "传奇 AI 工厂",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://98742xx.online",
+    "api_base_urls": [
+      "https://98742xx.online"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://www.openprice.cc/api-compare/gpt"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://98742xx.online",
+        "title": "传奇AI工厂 · 一个 Key 调用 DeepSeek / GPT / Claude",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://www.openprice.cc/api-compare/gpt",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      },
+      {
+        "url": "https://api.98742xx.online/",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
     "id": "chutes",
     "name": "Chutes",
     "aliases": [],
@@ -2247,7 +2809,8 @@
     "models_dev_id": "cloudflare-ai-gateway",
     "website": "https://developers.cloudflare.com/ai-gateway/",
     "api_base_urls": [
-      "https://gateway.ai.cloudflare.com"
+      "https://gateway.ai.cloudflare.com",
+      "https://api.cloudflare.com"
     ],
     "api_compat": [
       "openai"
@@ -2266,13 +2829,17 @@
     "region": "US",
     "status": "active",
     "first_seen": "2026-11-04",
-    "last_checked": "2026-11-04",
+    "last_checked": "2026-12-14",
     "discovery_source": {
       "channel": "models.dev",
       "url": "https://models.dev/api.json"
     },
-    "related_ids": [],
-    "related_sites": [],
+    "related_ids": [
+      "cloudflare-workers-ai"
+    ],
+    "related_sites": [
+      "https://developers.cloudflare.com/workers-ai/"
+    ],
     "icon": "",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
@@ -2302,7 +2869,8 @@
     "models_dev_id": "cloudflare-workers-ai",
     "website": "https://developers.cloudflare.com/workers-ai/",
     "api_base_urls": [
-      "https://api.cloudflare.com"
+      "https://api.cloudflare.com",
+      "https://gateway.ai.cloudflare.com"
     ],
     "api_compat": [
       "openai"
@@ -2321,13 +2889,17 @@
     "region": "US",
     "status": "active",
     "first_seen": "2026-11-04",
-    "last_checked": "2026-11-04",
+    "last_checked": "2026-12-14",
     "discovery_source": {
       "channel": "models.dev",
       "url": "https://models.dev/api.json"
     },
-    "related_ids": [],
-    "related_sites": [],
+    "related_ids": [
+      "cloudflare-ai-gateway"
+    ],
+    "related_sites": [
+      "https://developers.cloudflare.com/ai-gateway/"
+    ],
     "icon": "",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
@@ -2351,6 +2923,60 @@
         "checked_at": "2026-11-04",
         "http": 200,
         "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "codeilab",
+    "name": "CodeI Lab",
+    "aliases": [],
+    "operator": "CodeI Lab",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://www.codeilab.com",
+    "api_base_urls": [
+      "https://www.codeilab.com"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://www.apiznz.com/site/lists/cat/3"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://www.codeilab.com",
+        "title": "CodeI Lab: Third-Party GPT API Gateway for Codex &amp; Coding Agents",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://www.apiznz.com/site/lists/cat/3",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
       }
     ]
   },
@@ -2703,7 +3329,8 @@
     "models_dev_id": "alibaba-cn",
     "website": "https://dashscope.aliyuncs.com",
     "api_base_urls": [
-      "https://dashscope.aliyuncs.com"
+      "https://dashscope.aliyuncs.com",
+      "https://dashscope-intl.aliyuncs.com"
     ],
     "api_compat": [
       "openai"
@@ -2722,7 +3349,7 @@
     "region": "CN",
     "status": "active",
     "first_seen": "2026-10-20",
-    "last_checked": "2026-10-20",
+    "last_checked": "2026-12-14",
     "discovery_source": {
       "channel": "known",
       "url": "https://dashscope.aliyuncs.com"
@@ -2730,7 +3357,9 @@
     "related_ids": [
       "dashscope-intl"
     ],
-    "related_sites": [],
+    "related_sites": [
+      "https://www.alibabacloud.com/product/modelstudio"
+    ],
     "icon": "",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
@@ -2755,7 +3384,8 @@
     "models_dev_id": "alibaba",
     "website": "https://www.alibabacloud.com/product/modelstudio",
     "api_base_urls": [
-      "https://dashscope-intl.aliyuncs.com"
+      "https://dashscope-intl.aliyuncs.com",
+      "https://dashscope.aliyuncs.com"
     ],
     "api_compat": [
       "openai"
@@ -2774,7 +3404,7 @@
     "region": "global",
     "status": "active",
     "first_seen": "2026-11-04",
-    "last_checked": "2026-11-04",
+    "last_checked": "2026-12-14",
     "discovery_source": {
       "channel": "models.dev",
       "url": "https://models.dev/api.json"
@@ -3021,6 +3651,79 @@
     ]
   },
   {
+    "id": "dmapi",
+    "name": "维塔斯 AI",
+    "aliases": [
+      "维塔斯WTS"
+    ],
+    "operator": "维塔斯 AI",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://www.dmapi.ai",
+    "api_base_urls": [
+      "https://www.dmapi.ai"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://www.aiwts.com/sign-up"
+    },
+    "related_ids": [],
+    "related_sites": [
+      "https://www.aiwts.com",
+      "https://aiwts.com"
+    ],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://www.dmapi.ai",
+        "title": "AI中转站_API中转站_多模API｜企业级·SLA 99.99%·支持发票",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://www.aiwts.com",
+        "title": "宣传域 www.aiwts.com",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://aiwts.com",
+        "title": "宣传域 aiwts.com",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://www.aiwts.com/sign-up",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
     "id": "dmxapi",
     "name": "DMXAPI",
     "aliases": [],
@@ -3247,6 +3950,67 @@
     ]
   },
   {
+    "id": "featherless",
+    "name": "Featherless AI",
+    "aliases": [],
+    "operator": "Featherless AI",
+    "type": "third-party",
+    "trust_level": "medium",
+    "website": "https://featherless.ai",
+    "api_base_urls": [
+      "https://featherless.ai"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "global",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "official-site",
+      "url": "https://featherless.ai/api"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
+    "evidence": [
+      {
+        "url": "https://featherless.ai",
+        "title": "Featherless - Serverless LLM Hosting",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://featherless.ai/api",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      },
+      {
+        "url": "https://www.apiznz.com/",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
     "id": "fennoai",
     "name": "FennoAI",
     "aliases": [],
@@ -3404,6 +4168,114 @@
         "checked_at": "2026-11-04",
         "http": 200,
         "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "fuelapi",
+    "name": "fuelapi.top",
+    "aliases": [],
+    "operator": "fuelapi.top",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://fuelapi.top",
+    "api_base_urls": [
+      "https://fuelapi.top"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://www.openprice.cc/api-compare/gpt"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://fuelapi.top",
+        "title": "New API",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://www.openprice.cc/api-compare/gpt",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
+    "id": "geniuscoder",
+    "name": "Genius Coder",
+    "aliases": [],
+    "operator": "Genius Coder",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://geniuscoder.net",
+    "api_base_urls": [
+      "https://geniuscoder.net"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://cardpilot.modelbridge.cc/gateways"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://geniuscoder.net",
+        "title": "Genius Coder | 天才程序员的选择",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://cardpilot.modelbridge.cc/gateways",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
       }
     ]
   },
@@ -4015,6 +4887,67 @@
     ]
   },
   {
+    "id": "hapiopen",
+    "name": "H API",
+    "aliases": [],
+    "operator": "H API",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://hapiopen.cc",
+    "api_base_urls": [
+      "https://hapiopen.cc"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://hapiopen.cc/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://hapiopen.cc",
+        "title": "H API 官网｜AI API 接入与创作平台",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://hapiopen.cc/",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      },
+      {
+        "url": "https://apiranking.github.io/relay-prices/recommend/",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
     "id": "helicone",
     "name": "Helicone AI Gateway",
     "aliases": [],
@@ -4073,6 +5006,67 @@
         "checked_at": "2026-11-04",
         "http": 200,
         "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "hubcodex",
+    "name": "枢码AI",
+    "aliases": [],
+    "operator": "枢码AI",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://hubcodex.fun",
+    "api_base_urls": [
+      "https://hubcodex.fun"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://apiranking.github.io/relay-prices/recommend/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://hubcodex.fun",
+        "title": "HubCodex - AI API 智能网关平台",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://apiranking.github.io/relay-prices/recommend/",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      },
+      {
+        "url": "https://apicheck.vip/site/hubcodex-fun",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
       }
     ]
   },
@@ -4198,6 +5192,74 @@
         "checked_at": "2026-11-04",
         "http": 200,
         "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "hziai",
+    "name": "HZ AI",
+    "aliases": [],
+    "operator": "HZ AI",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://hziai.cc",
+    "api_base_urls": [
+      "https://hziai.cc"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://www.openprice.cc/api-compare/gpt"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://hziai.cc",
+        "title": "HZ AI · 连接全球前沿模型 · 确定性 AI 算力底座",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://www.openprice.cc/api-compare/gpt",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      },
+      {
+        "url": "https://hziai.cc/",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      },
+      {
+        "url": "https://hziai.cc/about",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
       }
     ]
   },
@@ -4441,6 +5503,60 @@
     ]
   },
   {
+    "id": "infistar",
+    "name": "无限星河AI",
+    "aliases": [],
+    "operator": "无限星河AI",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://infistar.cc",
+    "api_base_urls": [
+      "https://infistar.cc"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://cardpilot.modelbridge.cc/gateways"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://infistar.cc",
+        "title": "无限星河AI（Infistar）— 多模型统一 API 网关",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://cardpilot.modelbridge.cc/gateways",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
     "id": "io-net",
     "name": "IO.NET Intelligence",
     "aliases": [],
@@ -4499,6 +5615,62 @@
         "checked_at": "2026-11-04",
         "http": 200,
         "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "jbbtoken",
+    "name": "金贝贝",
+    "aliases": [
+      "JBB"
+    ],
+    "operator": "金贝贝",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://jbbtoken.cn",
+    "api_base_urls": [
+      "https://jbbtoken.cn"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://cardpilot.modelbridge.cc/gateways"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://jbbtoken.cn",
+        "title": "JBBToken - OpenAI / Claude API 中转站，支持 GPT、Codex、国产模型",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://cardpilot.modelbridge.cc/gateways",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
       }
     ]
   },
@@ -4568,6 +5740,129 @@
     ]
   },
   {
+    "id": "juxingai",
+    "name": "聚星AI",
+    "aliases": [],
+    "operator": "聚星AI",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://juxingai.top",
+    "api_base_urls": [
+      "https://juxingai.top"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://cardpilot.modelbridge.cc/gateways"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://juxingai.top",
+        "title": "中转站",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://cardpilot.modelbridge.cc/gateways",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
+    "id": "khala",
+    "name": "卡拉 Khala",
+    "aliases": [],
+    "operator": "卡拉 Khala",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://khala.online",
+    "api_base_urls": [
+      "https://khala.online",
+      "https://api.khala.online"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://www.openprice.cc/api-compare/gpt"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://khala.online",
+        "title": "卡拉 Khala · 把 AI 接入做好，让你的工作不断线",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://www.openprice.cc/api-compare/gpt",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      },
+      {
+        "url": "https://www.khala.online/",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      },
+      {
+        "url": "https://khala.online/docs",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
     "id": "kimi-coding",
     "name": "Kimi For Coding",
     "aliases": [
@@ -4580,7 +5875,8 @@
     "ccswitch_preset_id": "kimi-for-coding",
     "website": "https://www.kimi.com/code",
     "api_base_urls": [
-      "https://api.kimi.com"
+      "https://api.kimi.com",
+      "https://api.moonshot.ai"
     ],
     "api_compat": [
       "openai",
@@ -4600,7 +5896,7 @@
     "region": "CN",
     "status": "active",
     "first_seen": "2026-11-04",
-    "last_checked": "2026-11-04",
+    "last_checked": "2026-12-14",
     "discovery_source": {
       "channel": "models.dev",
       "url": "https://models.dev/api.json"
@@ -4610,7 +5906,8 @@
       "moonshot-global"
     ],
     "related_sites": [
-      "https://platform.moonshot.cn"
+      "https://platform.moonshot.cn",
+      "https://platform.moonshot.ai"
     ],
     "icon": "",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
@@ -4635,6 +5932,67 @@
         "checked_at": "2026-11-04",
         "http": 200,
         "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "kunkunai",
+    "name": "困困 AI",
+    "aliases": [],
+    "operator": "困困 AI",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://kunkunai.cn",
+    "api_base_urls": [
+      "https://kunkunai.cn"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://www.openprice.cc/api-compare/gpt"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://kunkunai.cn",
+        "title": "困困 AI",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://www.openprice.cc/api-compare/gpt",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      },
+      {
+        "url": "https://kunkunai.cn/pricing/gpt-6.2-sol",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
       }
     ]
   },
@@ -4752,6 +6110,123 @@
         "checked_at": "2026-10-20",
         "http": 200,
         "api_status": "404"
+      }
+    ]
+  },
+  {
+    "id": "linkai",
+    "name": "LinkAI",
+    "aliases": [
+      "LinkAi"
+    ],
+    "operator": "LinkAI",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://linkai.shop",
+    "api_base_urls": [
+      "https://linkai.shop"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://cardpilot.modelbridge.cc/gateways"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://linkai.shop",
+        "title": "AILink",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://cardpilot.modelbridge.cc/gateways",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
+    "id": "linlongs",
+    "name": "灵珑AI",
+    "aliases": [],
+    "operator": "灵珑AI",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://linlongs.com",
+    "api_base_urls": [
+      "https://linlongs.com"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://apizhongzhuanzhan.github.io/gpt-zhongzhuanzhan/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://linlongs.com",
+        "title": "灵珑AI",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://apizhongzhuanzhan.github.io/gpt-zhongzhuanzhan/",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      },
+      {
+        "url": "https://www.linlongs.com",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
       }
     ]
   },
@@ -5001,7 +6476,8 @@
     "ccswitch_preset_id": "minimax",
     "website": "https://api.minimaxi.com",
     "api_base_urls": [
-      "https://api.minimaxi.com"
+      "https://api.minimaxi.com",
+      "https://api.minimax.io"
     ],
     "api_compat": [
       "openai"
@@ -5020,7 +6496,7 @@
     "region": "CN",
     "status": "active",
     "first_seen": "2026-10-20",
-    "last_checked": "2026-10-20",
+    "last_checked": "2026-12-14",
     "discovery_source": {
       "channel": "known",
       "url": "https://api.minimaxi.com"
@@ -5028,7 +6504,9 @@
     "related_ids": [
       "minimax-io"
     ],
-    "related_sites": [],
+    "related_sites": [
+      "https://platform.minimax.io"
+    ],
     "icon": "",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
     "evidence": [
@@ -5054,7 +6532,8 @@
     "ccswitch_preset_id": "minimax-en",
     "website": "https://platform.minimax.io",
     "api_base_urls": [
-      "https://api.minimax.io"
+      "https://api.minimax.io",
+      "https://api.minimaxi.com"
     ],
     "api_compat": [
       "openai",
@@ -5074,7 +6553,7 @@
     "region": "global",
     "status": "active",
     "first_seen": "2026-11-04",
-    "last_checked": "2026-11-04",
+    "last_checked": "2026-12-14",
     "discovery_source": {
       "channel": "models.dev",
       "url": "https://models.dev/api.json"
@@ -5460,7 +6939,8 @@
     "ccswitch_preset_id": "kimi-global",
     "website": "https://platform.moonshot.ai",
     "api_base_urls": [
-      "https://api.moonshot.ai"
+      "https://api.moonshot.ai",
+      "https://api.kimi.com"
     ],
     "api_compat": [
       "openai",
@@ -5480,7 +6960,7 @@
     "region": "global",
     "status": "active",
     "first_seen": "2026-11-04",
-    "last_checked": "2026-11-04",
+    "last_checked": "2026-12-14",
     "discovery_source": {
       "channel": "models.dev",
       "url": "https://models.dev/api.json"
@@ -5490,7 +6970,8 @@
       "moonshot"
     ],
     "related_sites": [
-      "https://platform.moonshot.cn"
+      "https://platform.moonshot.cn",
+      "https://www.kimi.com/code"
     ],
     "icon": "",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
@@ -5638,6 +7119,131 @@
     ]
   },
   {
+    "id": "nekoapi",
+    "name": "肥猫 AI",
+    "aliases": [
+      "猫肥 NekoAPI",
+      "NekoAPI"
+    ],
+    "operator": "肥猫 AI",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://999555999.com",
+    "api_base_urls": [
+      "https://999555999.com"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://www.openprice.cc/api-compare/gpt"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://999555999.com",
+        "title": "猫肥AI",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://www.openprice.cc/api-compare/gpt",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      },
+      {
+        "url": "https://999555999.com/faq",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      },
+      {
+        "url": "https://tokenprice.cc/llm-gateway/999555999-com",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
+    "id": "nexaxis",
+    "name": "Nexaxis",
+    "aliases": [],
+    "operator": "Nexaxis",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://nexaxis.ai",
+    "api_base_urls": [
+      "https://nexaxis.ai"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://cardpilot.modelbridge.cc/gateways"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://nexaxis.ai",
+        "title": "NEXAXIS API",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://cardpilot.modelbridge.cc/gateways",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
     "id": "nextapi",
     "name": "NextAPI",
     "aliases": [],
@@ -5681,6 +7287,60 @@
         "checked_at": "2026-10-20",
         "http": 404,
         "api_status": "404"
+      }
+    ]
+  },
+  {
+    "id": "niceai",
+    "name": "NiceAI",
+    "aliases": [],
+    "operator": "NiceAI",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://niceai.dev",
+    "api_base_urls": [
+      "https://niceai.dev"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://www.apiznz.com/site/lists/cat/3"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://niceai.dev",
+        "title": "NiceAI - 稳定的 AI 大模型 API 中转站 | Claude · GPT · Gemini",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://www.apiznz.com/site/lists/cat/3",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
       }
     ]
   },
@@ -5906,6 +7566,69 @@
         "checked_at": "2026-11-04",
         "http": 200,
         "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "ofox",
+    "name": "Ofox",
+    "aliases": [
+      "OfoxAI"
+    ],
+    "operator": "Ofox",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://ofox.ai",
+    "api_base_urls": [
+      "https://ofox.ai"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://www.apiznz.com/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://ofox.ai",
+        "title": "OfoxAI - One API for GPT/Claude/Gemini + 100 LLMs",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://www.apiznz.com/",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      },
+      {
+        "url": "https://ofox.ai/zh/docs/api",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
       }
     ]
   },
@@ -6315,6 +8038,67 @@
     ]
   },
   {
+    "id": "openox",
+    "name": "OpenOx",
+    "aliases": [],
+    "operator": "OpenOx",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://openox.tech",
+    "api_base_urls": [
+      "https://openox.tech"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://openox.tech/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://openox.tech",
+        "title": "OpenOx - 一站式 AI API 接入平台",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://openox.tech/",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      },
+      {
+        "url": "https://apiranking.github.io/relay-prices/recommend/",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
     "id": "openrouter",
     "name": "OpenRouter",
     "aliases": [],
@@ -6531,6 +8315,60 @@
         "checked_at": "2026-11-04",
         "http": 404,
         "api_status": "401"
+      }
+    ]
+  },
+  {
+    "id": "peroai",
+    "name": "peroai",
+    "aliases": [],
+    "operator": "peroai",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://peroai.cc",
+    "api_base_urls": [
+      "https://peroai.cc"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://www.openprice.cc/api-compare/gpt"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://peroai.cc",
+        "title": "peroai · 大模型 API 中转",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://www.openprice.cc/api-compare/gpt",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
       }
     ]
   },
@@ -6961,6 +8799,188 @@
     ]
   },
   {
+    "id": "qqqrouter",
+    "name": "QQQRouter",
+    "aliases": [],
+    "operator": "QQQRouter",
+    "type": "third-party",
+    "trust_level": "medium",
+    "website": "https://qqqrouter.ai",
+    "api_base_urls": [
+      "https://console.qqqrouter.ai"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic",
+      "gemini"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "console page title New API"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "official-site",
+      "url": "https://qqqrouter.ai/docs"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
+    "evidence": [
+      {
+        "url": "https://qqqrouter.ai",
+        "title": "QQQRouter - One API for Every AI Model | LLM Router",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://qqqrouter.ai/docs",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      },
+      {
+        "url": "https://qqqrouter.ai/docs/quickstart",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
+    "id": "quanzil",
+    "name": "全智API",
+    "aliases": [
+      "jeniya.cn"
+    ],
+    "operator": "全智API",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://quanzil.com",
+    "api_base_urls": [
+      "https://quanzil.com"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://www.apiznz.com/"
+    },
+    "related_ids": [],
+    "related_sites": [
+      "https://jeniya.cn"
+    ],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://quanzil.com",
+        "title": "首页 - 全智API,AI大模型API中转站接口平台,ChatGPT API,DeepSeek API,Claude API接口中转站,OpenAI API Key获取,AI中转站",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://jeniya.cn",
+        "title": "宣传域 jeniya.cn",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://www.apiznz.com/",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
+    "id": "relayai",
+    "name": "RelayAI",
+    "aliases": [],
+    "operator": "RelayAI",
+    "type": "third-party",
+    "trust_level": "medium",
+    "website": "https://www.relayai.com.cn",
+    "api_base_urls": [
+      "https://api.relayai.com.cn"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "official-site",
+      "url": "https://www.relayai.com.cn/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
+    "evidence": [
+      {
+        "url": "https://www.relayai.com.cn",
+        "title": "RelayAI｜企业级大模型 API 聚合与统一接入服务",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://www.relayai.com.cn/",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
     "id": "replicate",
     "name": "Replicate",
     "aliases": [],
@@ -7080,6 +9100,71 @@
         "checked_at": "2026-11-04",
         "http": 200,
         "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "rightapi",
+    "name": "Right Code",
+    "aliases": [
+      "RightAPI"
+    ],
+    "operator": "Right Code",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://rightapi.io",
+    "api_base_urls": [
+      "https://rightapi.io"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://cardpilot.modelbridge.cc/gateways"
+    },
+    "related_ids": [],
+    "related_sites": [
+      "https://right.codes"
+    ],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://rightapi.io",
+        "title": "Right Code - 企业级 AI Agent 分发平台",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://right.codes",
+        "title": "宣传域 right.codes",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://cardpilot.modelbridge.cc/gateways",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
       }
     ]
   },
@@ -7499,7 +9584,8 @@
     "ccswitch_preset_id": "siliconflow",
     "website": "https://www.siliconflow.cn",
     "api_base_urls": [
-      "https://siliconflow.cn"
+      "https://siliconflow.cn",
+      "https://api.siliconflow.com"
     ],
     "api_compat": [
       "openai"
@@ -7518,7 +9604,7 @@
     "region": "CN",
     "status": "active",
     "first_seen": "2026-10-20",
-    "last_checked": "2026-10-20",
+    "last_checked": "2026-12-14",
     "discovery_source": {
       "channel": "known",
       "url": "https://www.siliconflow.cn"
@@ -7526,7 +9612,9 @@
     "related_ids": [
       "siliconflow-global"
     ],
-    "related_sites": [],
+    "related_sites": [
+      "https://www.siliconflow.com"
+    ],
     "icon": "",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
@@ -7559,7 +9647,8 @@
     "ccswitch_preset_id": "siliconflow-en",
     "website": "https://www.siliconflow.com",
     "api_base_urls": [
-      "https://api.siliconflow.com"
+      "https://api.siliconflow.com",
+      "https://siliconflow.cn"
     ],
     "api_compat": [
       "openai"
@@ -7578,7 +9667,7 @@
     "region": "global",
     "status": "active",
     "first_seen": "2026-11-04",
-    "last_checked": "2026-11-04",
+    "last_checked": "2026-12-14",
     "discovery_source": {
       "channel": "models.dev",
       "url": "https://models.dev/api.json"
@@ -7794,7 +9883,8 @@
     "ccswitch_preset_id": "stepfun",
     "website": "https://platform.stepfun.com",
     "api_base_urls": [
-      "https://api.stepfun.com"
+      "https://api.stepfun.com",
+      "https://api.stepfun.ai"
     ],
     "api_compat": [
       "openai",
@@ -7814,7 +9904,7 @@
     "region": "CN",
     "status": "active",
     "first_seen": "2026-11-04",
-    "last_checked": "2026-11-04",
+    "last_checked": "2026-12-14",
     "discovery_source": {
       "channel": "models.dev",
       "url": "https://models.dev/api.json"
@@ -7822,7 +9912,9 @@
     "related_ids": [
       "stepfun-global"
     ],
-    "related_sites": [],
+    "related_sites": [
+      "https://platform.stepfun.ai"
+    ],
     "icon": "",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
     "evidence": [
@@ -7860,7 +9952,8 @@
     "ccswitch_preset_id": "stepfun-en",
     "website": "https://platform.stepfun.ai",
     "api_base_urls": [
-      "https://api.stepfun.ai"
+      "https://api.stepfun.ai",
+      "https://api.stepfun.com"
     ],
     "api_compat": [
       "openai",
@@ -7880,7 +9973,7 @@
     "region": "global",
     "status": "active",
     "first_seen": "2026-11-04",
-    "last_checked": "2026-11-04",
+    "last_checked": "2026-12-14",
     "discovery_source": {
       "channel": "models.dev",
       "url": "https://models.dev/api.json"
@@ -7963,6 +10056,128 @@
         "checked_at": "2026-11-04",
         "http": 200,
         "api_status": "404"
+      }
+    ]
+  },
+  {
+    "id": "subrouter",
+    "name": "SubRouter",
+    "aliases": [],
+    "operator": "SubRouter",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://subrouter.ai",
+    "api_base_urls": [
+      "https://subrouter.ai"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://cardpilot.modelbridge.cc/gateways"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://subrouter.ai",
+        "title": "AI API Gateway, Model Router &amp; Marketplace | SubRouter",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://cardpilot.modelbridge.cc/gateways",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
+    "id": "sudeng",
+    "name": "速蹬",
+    "aliases": [],
+    "operator": "速蹬",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://sudeng.cc",
+    "api_base_urls": [
+      "https://sudeng.cc"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://ztest.ai/site/sudeng"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://sudeng.cc",
+        "title": "速蹬 - AI API Gateway",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://ztest.ai/site/sudeng",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      },
+      {
+        "url": "https://www.hvoyai.com/sites/sudengcc/",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      },
+      {
+        "url": "https://apizhongzhuanzhan.github.io/gpt-zhongzhuanzhan/",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
       }
     ]
   },
@@ -8091,7 +10306,8 @@
     "website": "https://cloud.tencent.com/product/hunyuan",
     "api_base_urls": [
       "https://api.hunyuan.cloud.tencent.com",
-      "https://api.lkeap.cloud.tencent.com"
+      "https://api.lkeap.cloud.tencent.com",
+      "https://tokenhub.tencentmaas.com"
     ],
     "api_compat": [
       "openai"
@@ -8110,7 +10326,7 @@
     "region": "CN",
     "status": "active",
     "first_seen": "2026-11-04",
-    "last_checked": "2026-11-04",
+    "last_checked": "2026-12-14",
     "discovery_source": {
       "channel": "manual",
       "url": "https://cloud.tencent.com/product/hunyuan"
@@ -8118,7 +10334,9 @@
     "related_ids": [
       "tencent-tokenhub"
     ],
-    "related_sites": [],
+    "related_sites": [
+      "https://cloud.tencent.com/product/tokenhub"
+    ],
     "icon": "",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
@@ -8159,7 +10377,8 @@
     "website": "https://cloud.tencent.com/product/tokenhub",
     "api_base_urls": [
       "https://tokenhub.tencentmaas.com",
-      "https://api.lkeap.cloud.tencent.com"
+      "https://api.lkeap.cloud.tencent.com",
+      "https://api.hunyuan.cloud.tencent.com"
     ],
     "api_compat": [
       "openai",
@@ -8179,7 +10398,7 @@
     "region": "CN",
     "status": "active",
     "first_seen": "2026-11-04",
-    "last_checked": "2026-11-04",
+    "last_checked": "2026-12-14",
     "discovery_source": {
       "channel": "models.dev",
       "url": "https://models.dev/api.json"
@@ -8187,7 +10406,9 @@
     "related_ids": [
       "tencent-hunyuan"
     ],
-    "related_sites": [],
+    "related_sites": [
+      "https://cloud.tencent.com/product/hunyuan"
+    ],
     "icon": "",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
@@ -8259,6 +10480,60 @@
         "checked_at": "2026-11-04",
         "http": 200,
         "api_status": "404"
+      }
+    ]
+  },
+  {
+    "id": "timicc",
+    "name": "TiMi CC",
+    "aliases": [],
+    "operator": "TiMi CC",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://timicc.com",
+    "api_base_urls": [
+      "https://timicc.com"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://www.apiznz.com/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://timicc.com",
+        "title": "TiMi CC - AI API Gateway",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://www.apiznz.com/",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
       }
     ]
   },
@@ -8418,6 +10693,114 @@
     ]
   },
   {
+    "id": "tokenworks",
+    "name": "tokenworks.dev",
+    "aliases": [],
+    "operator": "tokenworks.dev",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://tokenworks.dev",
+    "api_base_urls": [
+      "https://tokenworks.dev"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://www.openprice.cc/api-compare/gpt"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://tokenworks.dev",
+        "title": "OpenAI-compatible API access, pay per token",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://www.openprice.cc/api-compare/gpt",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
+    "id": "toknex",
+    "name": "Toknex",
+    "aliases": [],
+    "operator": "Toknex",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://toknex.ai",
+    "api_base_urls": [
+      "https://toknex.ai"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://cardpilot.modelbridge.cc/gateways"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://toknex.ai",
+        "title": "Toknex - Unified AI Model Gateway",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://cardpilot.modelbridge.cc/gateways",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
     "id": "tu-zi",
     "name": "Tu-zi 兔子API",
     "aliases": [
@@ -8525,6 +10908,60 @@
     ]
   },
   {
+    "id": "unifiedapi",
+    "name": "Unified API",
+    "aliases": [],
+    "operator": "Unified API",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://unifiedapi.cloud",
+    "api_base_urls": [
+      "https://unifiedapi.cloud"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://www.apiznz.com/site/lists/cat/3"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://unifiedapi.cloud",
+        "title": "Unified API",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://www.apiznz.com/site/lists/cat/3",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
     "id": "upstage",
     "name": "Upstage",
     "aliases": [
@@ -8585,6 +11022,67 @@
         "checked_at": "2026-11-04",
         "http": 200,
         "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "uuapi",
+    "name": "UU API",
+    "aliases": [],
+    "operator": "UU API",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://uuapi.net",
+    "api_base_urls": [
+      "https://uuapi.net"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://uuapi.net/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://uuapi.net",
+        "title": "UU API - AI API Gateway",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://uuapi.net/",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      },
+      {
+        "url": "https://apiranking.github.io/relay-prices/recommend/",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
       }
     ]
   },
@@ -8945,6 +11443,60 @@
     ]
   },
   {
+    "id": "vveai",
+    "name": "vveai",
+    "aliases": [],
+    "operator": "vveai",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://api.vveai.com",
+    "api_base_urls": [
+      "https://api.vveai.com"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://www.apiznz.com/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://api.vveai.com",
+        "title": "V-API - 为您提供稳定可靠的Openai ChatGPT、Gemini、Claude、Deepseek、Grok、openclaw等API直连中转服务！",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://www.apiznz.com/",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
     "id": "wandb-coreweave",
     "name": "CoreWeave / W&B Inference",
     "aliases": [
@@ -9005,6 +11557,60 @@
         "checked_at": "2026-11-04",
         "http": 200,
         "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "wenming7",
+    "name": "稳明光语纪",
+    "aliases": [],
+    "operator": "稳明光语纪",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://wenming7.cn",
+    "api_base_urls": [
+      "https://wenming7.cn"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://www.apiznz.com/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://wenming7.cn",
+        "title": "稳明光语纪 - AI应用商城 | 写作·图像·电商·数据分析",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://www.apiznz.com/",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
       }
     ]
   },
@@ -9085,7 +11691,7 @@
     "region": "unverified",
     "status": "active",
     "first_seen": "2026-10-20",
-    "last_checked": "2026-10-20",
+    "last_checked": "2026-12-14",
     "discovery_source": {
       "channel": "known",
       "url": "https://api.wlai.vip"
@@ -9234,6 +11840,67 @@
     ]
   },
   {
+    "id": "xdcn",
+    "name": "小丁AI",
+    "aliases": [],
+    "operator": "小丁AI",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://xdcn.top",
+    "api_base_urls": [
+      "https://xdcn.top"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://xdcn.top/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://xdcn.top",
+        "title": "New API",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://xdcn.top/",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      },
+      {
+        "url": "https://apiranking.github.io/relay-prices/recommend/",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
     "id": "xfyun-astron",
     "name": "讯飞星辰 MaaS",
     "aliases": [
@@ -9364,6 +12031,186 @@
     ]
   },
   {
+    "id": "xingqiaoapi",
+    "name": "星桥ai",
+    "aliases": [],
+    "operator": "星桥ai",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://xingqiaoapi.xyz",
+    "api_base_urls": [
+      "https://xingqiaoapi.xyz"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://www.apiznz.com/site/lists/cat/3"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://xingqiaoapi.xyz",
+        "title": "星桥 - AI API Gateway",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://www.apiznz.com/site/lists/cat/3",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
+    "id": "xingyi888",
+    "name": "兴一 XINGYI",
+    "aliases": [
+      "XINGYI"
+    ],
+    "operator": "兴一 XINGYI",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://xingyi888.com",
+    "api_base_urls": [
+      "https://xingyi888.com"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://www.openprice.cc/api-compare/gpt"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://xingyi888.com",
+        "title": "兴一 XINGYI · 多模型 API 入口与 Claude Code、Codex 接入",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://www.openprice.cc/api-compare/gpt",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      },
+      {
+        "url": "https://xingyi888.com/",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      },
+      {
+        "url": "https://xingyi888.com/docs/",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
+    "id": "xyc-ai",
+    "name": "XycAi",
+    "aliases": [
+      "星道智能"
+    ],
+    "operator": "XycAi",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://www.xyc.ai",
+    "api_base_urls": [
+      "https://www.xyc.ai"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://cardpilot.modelbridge.cc/gateways"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://www.xyc.ai",
+        "title": "XycAi AI 中转站（星云AI海外版）- 大模型 API · 全网首创 SLA 自动赔付",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://cardpilot.modelbridge.cc/gateways",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
     "id": "yi",
     "name": "零一万物 Yi",
     "aliases": [
@@ -9421,6 +12268,60 @@
     ]
   },
   {
+    "id": "yiluapi",
+    "name": "一路API",
+    "aliases": [],
+    "operator": "一路API",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://yiluapi.top",
+    "api_base_urls": [
+      "https://yiluapi.top"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://www.apiznz.com/site/lists/cat/3"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://yiluapi.top",
+        "title": "YiluAPI",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://www.apiznz.com/site/lists/cat/3",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      }
+    ]
+  },
+  {
     "id": "yunwu",
     "name": "云雾 API",
     "aliases": [
@@ -9431,8 +12332,7 @@
     "trust_level": "low",
     "website": "https://yunwu.ai",
     "api_base_urls": [
-      "https://yunwu.ai",
-      "https://api.wlai.vip"
+      "https://yunwu.ai"
     ],
     "api_compat": [
       "openai"
@@ -9451,7 +12351,7 @@
     "region": "unverified",
     "status": "active",
     "first_seen": "2026-10-20",
-    "last_checked": "2026-10-20",
+    "last_checked": "2026-12-14",
     "discovery_source": {
       "channel": "known",
       "url": "https://yunwu.ai"
@@ -9471,6 +12371,67 @@
         "checked_at": "2026-10-20",
         "http": 200,
         "api_status": "云雾 API 20261019-114428"
+      }
+    ]
+  },
+  {
+    "id": "yyapi",
+    "name": "云影 API",
+    "aliases": [],
+    "operator": "云影 API",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://yyapi.cloud",
+    "api_base_urls": [
+      "https://yyapi.cloud"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://www.yyapi.cloud/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://yyapi.cloud",
+        "title": "New API",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://www.yyapi.cloud/",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
+      },
+      {
+        "url": "https://apiranking.github.io/relay-prices/recommend/",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
       }
     ]
   },
@@ -9598,6 +12559,60 @@
         "checked_at": "2026-11-04",
         "http": 200,
         "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "zen-ai",
+    "name": "zen-ai.top",
+    "aliases": [],
+    "operator": "zen-ai.top",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://zen-ai.top",
+    "api_base_urls": [
+      "https://zen-ai.top"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-14",
+    "last_checked": "2026-12-14",
+    "discovery_source": {
+      "channel": "public-directory",
+      "url": "https://www.apiznz.com/site/lists/cat/3"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://zen-ai.top",
+        "title": "New API",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://www.apiznz.com/site/lists/cat/3",
+        "title": "发现来源",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": ""
       }
     ]
   },
