@@ -7,8 +7,9 @@
 - 应用元数据：`data/dataset.json`
 - 来源、核验日期与限制说明：`data/evidence.json`
 - 集合成员：`data/collections.json`
+- 归组、集合口径与受控词表：`docs/catalog-conventions.md`（周更时先读此文件）
 - 快照版本、日期、来源提交与 `provider_count`：`data/metadata.json`
-- 字段约束：`data/schema.json`（不要为供应商目录改动此文件）
+- 字段约束：`data/schema.json`（不要为供应商目录改动此文件）；`type` / `svg_status` 词表由 `scripts/catalog-vocabularies.mjs` 校验
 - 模型供应商 / 中转站：`data/providers.json`、`data/providers-schema.json`、`data/provider-evidence.json`
 - SVG：`assets/icons/`
 - 原始第三方许可：`licenses/`
@@ -19,14 +20,14 @@
 ## 2. 更新记录与证据
 
 1. 先检查是否已有同一产品或形态，避免重复条目
-2. 保持现有 `id`、`product_id` 和 `vendor_id` 稳定；名称变化不应自动导致 ID 变化
-3. 更新名称、别名、产品与供应商关联、类型、官网、系统、形态及版本等适用字段
-4. 同时维护 `evidence.json` 中该 ID 的 `sources`、`notes` 和实际 `verified_at` 日期
-5. 检查 `collections.json` 的成员是否需要更新，并确保每个成员 ID 都存在
+2. 保持现有 `id`、`product_id` 和 `vendor_id` 稳定；名称变化不应自动导致 ID 变化。仅在 ID 碰撞或非法 slug 时改 `vendor_id`/`product_id`，并在变更说明写出旧值
+3. 更新名称、别名、产品与供应商关联、类型、官网、系统、形态及版本等适用字段。`type`、`svg_status`、同一 `vendor_id` 的显示名、`chinese_agents` 成员必须符合 `docs/catalog-conventions.md`
+4. 同时维护 `evidence.json` 中该 ID 的 `sources`、`notes` 和实际 `verified_at` 日期；未复核的记录不要刷新 `verified_at`
+5. 检查 `collections.json` 的成员是否需要更新，并确保每个成员 ID 都存在；命中 chinese_agents 口径时补齐同一 `product_id` 的其余形态（书面例外除外）
 6. 规范数据快照变更时同步更新 `metadata.json` 的版本、日期与来源信息，保留核验范围和版本定位的限制说明
 7. 在变更说明中列出新增、修改、移除的条目与原因，注明证据不足的部分
 
-只保留有依据的别名与支持系统。未知项应保持明确，不根据相近产品猜测。`edition` 描述产品版本定位，不代表地域访问保证。官网和资料核对不等于安装、运行、兼容性、性能或安全测试；不要将未执行的测试写入核验说明。
+只保留有依据的别名与支持系统。未知项应保持明确，不根据相近产品猜测。地区用名称中的 CN 表示，无 `edition` 字段。官网和资料核对不等于安装、运行、兼容性、性能或安全测试；不要将未执行的测试写入核验说明。
 
 停服、迁移、旧版状态及其他重要例外应保留在记录来源说明中。当前网站还保留原站的条目提示；若相关状态变化，同时检查 `website/app.js` 的展示提示，避免与证据相矛盾。
 
