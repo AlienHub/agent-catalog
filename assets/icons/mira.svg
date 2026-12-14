@@ -1,0 +1,8 @@
+<!--
+  标签页图标 = 商标本体：手写 m（10-13 换标）。Next 的 app 约定会自动接手这个文件并生成 <link rel="icon">。
+
+  用小尺寸加粗版（描边 14，标准版是 11）：16px 下标准笔画会细到糊。
+  浏览器标签底色深浅不定，所以两笔颜色跟系统深浅色走（prefers-color-scheme），
+  不再需要先前八根条那枚深色圆盘。路径与 marks.tsx 的 MirasimMark、客户端 scripts/brand-mark.mjs 同一份。
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1 4.78 102 102"><style>.i{stroke:#16181A}.a{stroke:#2A58C0}@media (prefers-color-scheme:dark){.i{stroke:#F1EFEA}.a{stroke:#7499F2}}</style><g fill="none" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"><path class="i" d="M10 84 C14 62 20 46 28 46 C36 46 38 58 38 84"/><path class="a" d="M38 84 C40 54 50 30 63 30 C76 30 78 52 78 84 C80 70 86 62 94 58"/></g></svg>

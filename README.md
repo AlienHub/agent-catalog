@@ -905,15 +905,29 @@ Logo：Pax 使用 Lobe Icons `pydanticai-color.svg`；Hub 使用官方 `modules/
 
 Logo：使用官网 `doubaowork_logo_390.png` 原样 PNG；未找到可核验纯矢量 SVG，不复用豆包聊天 SVG。
 
+## v0.60 周更（2026-12-07）
+
+新增 10 条应用、5 个产品，目录共 633 条应用、434 个产品。主 Schema 与已有稳定 ID 不变。相对 v0.59 / `main` @ `2a117b8`（#47 / #48 已合入）。未改 `schema.json` 与供应商分类。未吸收其他未合入 PR 分支。
+
+- Freehand CLI / 本地 Web / 桌面端（Microsoft）：开源 Agent harness。GitHub 预发布 **v0.1.3**（2026-12-06；PyPI freehand-ai 同步 0.1.3）。MIT。CLI 与 `freehand web` 为官方推荐入口（macOS / Linux；WSL2；原生 Windows 未发布）。桌面端官方列为已发布 beta，但安装包为 **未签名预览**（macOS ad-hoc signed，非公证），仅 macOS / Linux。
+- SoduWork 桌面端（MDiRi）：开源自托管团队 Agent 工作台。GitHub latest **v1.13.22**（2026-12-04；该 tag 正文仍写 internal testing only，但 `/releases/latest` 与完整安装包已公开）。MIT。macOS / Windows / Linux。Hub 为客户端连接的服务，不单列 Web。
+- Mira 桌面端与 CLI（Mirasim, Inc.）：Agent 工作区。官方 changelog **0.0.875**（2026-12-06）。专有；Free 可用自备密钥，另有付费 Personal Plus / Space Plus / Enterprise。桌面 macOS / Windows / Linux；官方 CLI `mirasim`。不收录移动端；未核验独立用户向 Web 应用，不单列 Web。
+- 有道有据网页版与桌面端（网易有道 NetEase Youdao）：研究/证据 Agent，与已收录有道龙虾（lobsterai）分开计数。规范站 **ju.youdao.com**（未采用 scholar.youdao.com）。桌面官方下载 **0.3.23**（macOS / Windows）。网页工作台无独立 semver。专有；官方定价页有会员/积分。
+- Obvious 桌面端与 Web（Flatfile, Inc.）：software factory。官方 macOS 桌面（`Obvious-aarch64.dmg`，changelog/文件名无独立 semver）。Web 已核验 **app.obvious.ai**。专有；官方 Standard / Pro / Enterprise。不收录 Windows / Linux 桌面。
+
+未收录：QBot（已有 Qoder 功能）、Kimi Work 拆条、OpenWorker / CubePlex 回溯、Wiro 平台、Cursor 更名为 Grok Build（见变更说明，不改现有 cursor* ID）、Mira / SoduWork 未核验的独立 Web、各产品移动端。
+
+Logo：Freehand 使用官方项目页 `favicon.svg`；Mira 使用官网 `/icon.svg`；有道有据使用官网内联产品 SVG；Obvious 使用官网 `/icon.svg`。SoduWork 使用官网 PNG，未找到可核验纯矢量 SVG。
+
 ## v0.61 周更（2026-12-14）
 
-新增 3 条应用、2 个产品，更新 Hermes Agent 证据；目录共 626 条应用、431 个产品。主 Schema 与已有稳定 ID 不变。相对 v0.59 / `main` @ `2a117b8`。dataVersion 跳至 0.61，避免与未合入草稿 PR #49（0.60）冲突。未改 `schema.json` 与供应商分类。未吸收 #49 的 Freehand、SoduWork、Mira、有道有据、Obvious。
+新增 3 条应用、2 个产品，更新 Hermes Agent 证据，并并入已合入 `main` 的 #49（v0.60）。目录共 636 条应用、436 个产品。主 Schema 与已有稳定 ID 不变。相对 v0.60 / `main` @ `2a1342f`（#49 已合入）。未改 `schema.json` 与供应商分类。
 
 - Lumo Code CLI（Proton AG）：已有产品 `lumo` 的新 CLI 形态。官方 2026-12-10 博文。仓库 ProtonLumo/lumo-code，无 GitHub Releases；官方 latest VERSION / Cargo.toml **0.6.7**。GPL-3.0-or-later，记 **open-source**（与桌面 GPL-3.0-only / source-available 不同）。macOS / Windows / Linux 终端。ACP 接入编辑器是同一二进制，不另建 IDE 插件。
 - Lumo 桌面工作台（bubugx）：与 Proton Lumo 无关。GitHub 非预发布 **v0.1.68**（2026-12-13）。Apache-2.0。macOS（Apple Silicon / Intel）与 Windows x64。不收录 Android / 移动网页。供应商仅能核实 GitHub 用户 bubugx。
 - Phasor 桌面端（emo-xiaoyu）：本地优先多 Agent 编排工作台。GitHub 非预发布 **v0.2.0**（2026-12-14T01:25:10Z）。无 LICENSE，不写入 open-source.json。Windows / macOS / Linux。供应商仅能核实 GitHub 用户 emo-xiaoyu。
 - Hermes Agent CLI 与桌面端（Nous Research）：已有记录的大版本刷新。最新非预发布 **v1.0.3**（2026-12-12）；v1.0.0 为 The Olympus Release。官网 301 至 hermesagent.com。不把 canary 当最新稳定版。不补录 Webapp（1.0 前已存在的重新设计，不是本窗口新形态）。稳定 id 不变。
 
-未收录：Bond（官方定位为会自我更新的 AI 待办清单，FAQ 写明 Claude/ChatGPT 做事、Bond 告诉它们做什么，不作为智能体/助手产品）；Hermes Web；PR #49 条目；既有跳过项 Scout、Agibot、灵光、Gemini Enterprise agent、千问Go、Buffy、Claude Duet、Kilo Desktop。
+未收录：Bond（官方定位为会自我更新的 AI 待办清单，FAQ 写明 Claude/ChatGPT 做事、Bond 告诉它们做什么，不作为智能体/助手产品）；Hermes Web；既有跳过项 Scout、Agibot、灵光、Gemini Enterprise agent、千问Go、Buffy、Claude Duet、Kilo Desktop。
 
-Logo：Lumo Code 沿用已核验 `lumo.svg`。bubugx Lumo / Phasor 无纯矢量 SVG，空 `icon`。
+Logo：Lumo Code 沿用已核验 `lumo.svg`。bubugx Lumo / Phasor 无纯矢量 SVG，空 `icon`。#49 的 Freehand / Mira / 有道有据 / Obvious SVG 与 SoduWork PNG 一并保留。
