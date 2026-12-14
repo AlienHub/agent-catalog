@@ -1,0 +1,110 @@
+# 目录归组、集合与词表约定
+
+给周更维护用。本文件记录 **v0.62 清理时从现有成员、证据和仓库文档归纳出的规则**，避免词表和归组再次自由膨胀。不要把尚未核验的 Logo、版本、URL 或供应商写进数据。
+
+校验见 `scripts/catalog-vocabularies.mjs` 与 `scripts/validate-data.mjs`。不要为锁词表去改 `data/schema.json`。
+
+## product_id 归组
+
+`product_id` 关联**同一产品**的不同形态或 CN/国际站，不是同一品牌、同一厂商或同一套餐。
+
+- 同一产品的 GUI / CLI / Web / IDE 插件 / 浏览器插件 / 小程序共用一个 `product_id`。
+- CN/国际成对（清言/Z.ai、千问/Qwen Chat、天工/Skywork、Trae/WorkBuddy、Qoder CN CLI 与 Qoder CLI 等）在去掉 `edition` 后继续共用 `product_id`。这是既定做法，不要拆开。
+- 官方定位为独立产品时另开 `product_id`，即使同厂、同品牌家族或共享登录/积分。已有先例：QwenWork ≠ 千问聊天；豆包工作 ≠ 豆包；QoderWork ≠ Qoder IDE；QoderWake ≠ Qoder。
+- 相关但不是同一产品时保留两条记录，用名称、`product_id` 和 evidence 说明关系，不要合并或删除。
+- 同一 `product_id` 下允许同形态多条：CN/国际对、或证据写明的并行产品线（Antigravity 2.0 / IDE、Reasonix 1.x / 2.x、LM Studio / Bionic、Glasp 两个商店扩展）。不要为「一形态一条」去拆已经核验的并行线。
+
+## 显示名冲突
+
+官方显示名相同时不要编造新名称。用已有别名、不同 `product_id` / `vendor_id` 和 evidence 消歧：
+
+| 显示名 | 记录 | 处理 |
+| --- | --- | --- |
+| Deep Agents Code | `deep-agents-code-cli`（dcode） | 现用名。由 deepagents-cli fork，不是 SDK 改名。 |
+| Deep Agents CLI | `deepagents-cli` | 历史 CLI；文档已重定向到 Code。保留独立 `product_id`。 |
+| Lumo | Proton `lumo-*` 与 bubugx `lumo-workbench-desktop` | 证据写明官方显示名都是 Lumo。bubugx 已有别名「Lumo 工作台」。 |
+| Mo | Apps by Mo / Momentic | 已有别名「Apps by Mo」「Momentic Mo」。 |
+| OpenBot | Nightly Labs / CopilotKit | CopilotKit 已有别名；Nightly Labs 补「Nightly Labs OpenBot」。 |
+| Craft | craft.do Agents / craftrpgs.com | 供应商显示名拆开，`vendor_id` 本来就不同。 |
+
+周更遇到同名时：先搜现有 `name` / alias（大小写不敏感），再决定是新形态还是新产品。
+
+## chinese_agents
+
+仓库此前没有书面口径。现有 102 个成员（v0.61）实际是：
+
+**收录**中国厂商或中文维护的**编程 / 办公 / 通用任务 Agent / 智能体工作流 / 研究或安全 Agent**，含 CN 与国际形态。周更已把海外注册、但按中文项目收录的条目算进来（如 jnMetaCode、Aurelian Labs LingCode、BitMiracle ClawsGO Science、bubugx、emo-xiaoyu、MDiRi）。
+
+**不收录**消费级聊天助手（豆包 Web、千问、Kimi 聊天、清言 Web、星火、元宝、文心等）、AIGC 图像/视频、以及消费级 AI 搜索（纳米、秘塔、直答）。
+
+同产品已有成员时，**补齐该 `product_id` 下其余形态**，除非属于下面的书面例外：
+
+- `qingyan`：只收桌面客户端，不收 Web 聊天（`qingyan`、`zai-chat`）
+- `doubao`：只收桌面 Agent，不收 Web 聊天（`doubao`、`dola`）
+
+不要把消费级聊天 Web 整批加进集合来「凑齐中文产品」。
+
+## svg_status
+
+不要把未核验的 Logo 标成已验证。
+
+| 值 | 何时使用 |
+| --- | --- |
+| `已验证 SVG · 官方素材` | 本轮或历史核验为官方纯矢量 SVG |
+| `已验证 SVG · 图标库` | Lobe Icons 等已核验图标库；厂商品牌套用可加括号说明 |
+| `沿用已核验官方品牌 SVG` | 复用目录里已核验的同品牌 SVG，不是新素材 |
+| `已收录 SVG` | 有 SVG 文件，但来源未在本轮重新分成「官方 / 图标库」（仅用于消化历史 `available`） |
+| `未收录 SVG · 已验证 PNG 位图 · …` | PNG；文案必须同时含 `PNG` 与 `未收录 SVG` |
+| `缺失：…` | 空 `icon`。通用句：`缺失：未找到并验证可用的纯矢量 SVG`。法律禁止、仅有 wordmark、政策排除等应写明原因 |
+
+禁止再写 `available` / `unavailable`。有 SVG 时不要用「缺失」；空 icon 时不要写「已验证」。
+
+## type
+
+只合并**明确同义**的标签。下面这些保持分开：办公助手 ≠ 办公智能体；AI 搜索 ≠ AI 搜索与研究；图像生成 / 视频生成 / 图像与视频生成。
+
+已合并：
+
+| 旧值 | 新值 |
+| --- | --- |
+| AI 智能体、通用智能体、通用 AI Agent | 通用任务 Agent |
+| AI 写作 | 写作助手 |
+| 语音音频 | 语音与音频生成 |
+| 编程与通用 Agent | AI 编程 |
+
+新记录必须使用 `scripts/catalog-vocabularies.mjs` 的 `ALLOWED_TYPES`。新类型先改词表和本文，再写入数据。
+
+## vendor / vendor_id
+
+- 同一 `vendor_id` 只用一个 `vendor` 显示名。后续周更跟已有字符串，不要另写法律全称或简称。
+- `vendor_id` 与应用 `id` 一样用 `^[a-z][a-z0-9-]*$`。
+- 不同法律主体不要共用 `vendor_id`。Grok 聊天是 xAI（`xai`）；Grok Bot 是 SpaceXSI（`spacexsi`）。
+- 同名公司用显示名消歧（Craft vs Craft RPGs），不要合并 `vendor_id`。
+- 已有 `vendor_id` 默认稳定。只有 ID 碰撞或非法 slug 才改，并在变更说明里写旧值。
+
+## platforms
+
+空数组表示**尚未核验**，不是「没有平台」。证据仍写「尚未充分核实」时不要填。
+
+按形态：
+
+- GUI / CLI：操作系统（`macOS`、`Windows`、`Linux`、`HarmonyOS PC`）
+- Web：通常 `Web`；自托管无统一公共主机时仍可以是 `Web`
+- IDE 插件：**宿主产品**（`VS Code`、`JetBrains`、`Zed` 等），不要写 `IDE`，也不要把插件名当成 OS
+- 浏览器插件：浏览器名（`Chrome`、`Edge`、`Firefox`）或已核验的 `浏览器`
+
+历史上部分 IDE 插件填了 OS 而不是宿主。没有逐条宿主证据时不要批量改写；只修正明确错误（如 `IDE`）和证据已写明宿主的空列表。
+
+## 别名
+
+同一记录内别名大小写不敏感唯一，且不要再收一条只与 `name` 大小写不同的别名。搜索已经不区分大小写。
+
+## 周更检查清单
+
+1. 是否已有同一产品或形态（搜名称、别名、官网主机、`product_id`）
+2. 新形态沿用现有 `product_id`；独立产品才新开
+3. CN/国际对共用 `product_id`
+4. `type`、`svg_status`、`vendor` 显示名用本文词表
+5. 命中 chinese_agents 规则时加入**该产品全部形态**（书面例外除外）
+6. 空 `platforms` / 空 `icon` 保持明确；不要刷新未复核记录的 `verified_at`
+7. 同步 `metadata.json`、README changelog 与计数

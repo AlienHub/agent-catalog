@@ -1,6 +1,7 @@
 import { validateCommercial } from './validate-commercial.mjs';
 import { validateOpenSource } from './validate-open-source.mjs';
 import { validateProviders } from './validate-providers.mjs';
+import { ALLOWED_TYPES, assertSvgStatus } from './catalog-vocabularies.mjs';
 import { readFile, readdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { resolve, relative } from 'node:path';
@@ -19,6 +20,17 @@ export async function validateData() {
     assert(!ids.has(app.id), `Duplicate ID: ${app.id}`); ids.add(app.id);
     for (const key of stringFields) assert.equal(typeof app[key], 'string', `${app.id}.${key}`);
     for (const key of ['name','vendor','vendor_id','product_id','type','svg_status']) assert(app[key].trim(), `${app.id}.${key} is empty`);
+    assert(/^[a-z][a-z0-9-]*$/.test(app.vendor_id), `Invalid vendor_id: ${app.id}/${app.vendor_id}`);
+    assert(/^[a-z][a-z0-9-]*$/.test(app.product_id), `Invalid product_id: ${app.id}/${app.product_id}`);
+    assert(ALLOWED_TYPES.includes(app.type), `Unknown type: ${app.id}/${app.type}`);
+    assertSvgStatus(app, assert);
+    const aliasKeys = new Set();
+    for (const alias of app.aliases) {
+      const key = alias.toLowerCase();
+      assert(key !== app.name.toLowerCase(), `Alias repeats name: ${app.id}/${alias}`);
+      assert(!aliasKeys.has(key), `Case-duplicate alias: ${app.id}/${alias}`);
+      aliasKeys.add(key);
+    }
     assert(['http:', 'https:'].includes(new URL(app.website).protocol), `Website URL: ${app.id}`);
     for (const key of ['aliases','platforms','interfaces','web_domains']) {
       assert(Array.isArray(app[key]) && app[key].every(v => typeof v === 'string' && v.length), `${app.id}.${key}`);
@@ -67,6 +79,32 @@ export async function validateData() {
     }
   }
   assert.deepEqual(Object.keys(evidence).sort(), [...ids].sort(), 'Evidence IDs must exactly match records');
+  const vendorNames = new Map();
+  for (const app of apps) {
+    const current = vendorNames.get(app.vendor_id);
+    if (current && current !== app.vendor) assert.fail(`vendor_id ${app.vendor_id} has multiple display names: ${current} vs ${app.vendor}`);
+    vendorNames.set(app.vendor_id, app.vendor);
+  }
+  const chinese = collections.chinese_agents ?? [];
+  const chineseSet = new Set(chinese);
+  const chineseFormExceptions = {
+    qingyan: new Set(['qingyan', 'zai-chat']),
+    doubao: new Set(['doubao', 'dola']),
+  };
+  const byProduct = new Map();
+  for (const app of apps) {
+    const list = byProduct.get(app.product_id) ?? [];
+    list.push(app);
+    byProduct.set(app.product_id, list);
+  }
+  for (const app of apps) {
+    if (!chineseSet.has(app.id)) continue;
+    const skip = chineseFormExceptions[app.product_id];
+    for (const sibling of byProduct.get(app.product_id)) {
+      if (skip?.has(sibling.id)) continue;
+      assert(chineseSet.has(sibling.id), `chinese_agents missing sibling form ${sibling.id} of ${app.id}`);
+    }
+  }
   for (const [name, members] of Object.entries(collections)) {
     assert(Array.isArray(members), `Invalid collection: ${name}`);
     assert.equal(new Set(members).size, members.length, `Duplicate collection IDs: ${name}`);

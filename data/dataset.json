@@ -15,7 +15,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -474,7 +474,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -500,7 +500,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -513,7 +513,6 @@
     "id": "chatgpt",
     "name": "ChatGPT",
     "aliases": [
-      "ChatGPT",
       "Chat GPT"
     ],
     "vendor": "OpenAI",
@@ -528,7 +527,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -541,7 +540,6 @@
     "id": "chatgpt-gui",
     "name": "ChatGPT",
     "aliases": [
-      "ChatGPT",
       "Chat GPT"
     ],
     "vendor": "OpenAI",
@@ -557,7 +555,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -583,7 +581,7 @@
     "interfaces": [
       "浏览器插件"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "ejcfepkfckglbgocfkanmcdngdijcgld",
     "edge_extension_id": "",
     "web_domains": [],
@@ -610,7 +608,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -620,9 +618,7 @@
   {
     "id": "claude",
     "name": "Claude",
-    "aliases": [
-      "Claude"
-    ],
+    "aliases": [],
     "vendor": "Anthropic",
     "type": "通用助手",
     "website": "https://claude.ai/",
@@ -635,7 +631,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -647,9 +643,7 @@
   {
     "id": "claude-gui",
     "name": "Claude",
-    "aliases": [
-      "Claude"
-    ],
+    "aliases": [],
     "vendor": "Anthropic",
     "type": "通用助手",
     "website": "https://claude.ai/",
@@ -665,7 +659,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -675,9 +669,7 @@
   {
     "id": "claude-browser-extension",
     "name": "Claude",
-    "aliases": [
-      "Claude"
-    ],
+    "aliases": [],
     "vendor": "Anthropic",
     "type": "通用助手",
     "website": "https://claude.ai/",
@@ -690,7 +682,7 @@
     "interfaces": [
       "浏览器插件"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "fcoeoabgfenejglbffodgkkbkcdhcgfn",
     "edge_extension_id": "",
     "web_domains": [],
@@ -918,7 +910,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -971,7 +963,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -995,7 +987,7 @@
     "interfaces": [
       "IDE 插件"
     ],
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -1168,7 +1160,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -1195,7 +1187,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -1283,7 +1275,6 @@
     "id": "deepseek",
     "name": "DeepSeek",
     "aliases": [
-      "DeepSeek",
       "深度求索"
     ],
     "vendor": "DeepSeek",
@@ -1298,7 +1289,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -1310,9 +1301,7 @@
   {
     "id": "descript",
     "name": "Descript",
-    "aliases": [
-      "Descript"
-    ],
+    "aliases": [],
     "vendor": "Descript",
     "type": "音视频编辑",
     "website": "https://www.descript.com/",
@@ -1325,7 +1314,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -1335,9 +1324,7 @@
   {
     "id": "descript-gui",
     "name": "Descript",
-    "aliases": [
-      "Descript"
-    ],
+    "aliases": [],
     "vendor": "Descript",
     "type": "音视频编辑",
     "website": "https://www.descript.com/",
@@ -1351,7 +1338,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -1431,7 +1418,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -1458,7 +1445,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已收录 PNG 位图 · 官方素材",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -1487,7 +1474,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已收录 PNG 位图 · 官方素材",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -1514,7 +1501,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -1528,7 +1515,7 @@
     "name": "ElevenLabs",
     "aliases": [],
     "vendor": "ElevenLabs",
-    "type": "语音音频",
+    "type": "语音与音频生成",
     "website": "https://elevenlabs.io/",
     "platforms": [
       "Web"
@@ -1539,7 +1526,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -1643,7 +1630,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -1671,7 +1658,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -1682,7 +1669,6 @@
     "id": "fireflies-ai",
     "name": "Fireflies.ai",
     "aliases": [
-      "Fireflies.ai",
       "Fireflies"
     ],
     "vendor": "Fireflies.ai",
@@ -1697,7 +1683,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -1710,7 +1696,6 @@
     "id": "fireflies-ai-gui",
     "name": "Fireflies.ai",
     "aliases": [
-      "Fireflies.ai",
       "Fireflies"
     ],
     "vendor": "Fireflies.ai",
@@ -1725,7 +1710,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -1751,7 +1736,7 @@
     "interfaces": [
       "浏览器插件"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "meimoidfecamngeoanhnpdjjdcefoldn",
     "edge_extension_id": "",
     "web_domains": [],
@@ -1774,7 +1759,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已收录 PNG 位图 · 官方素材",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -1802,7 +1787,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -1865,7 +1850,6 @@
     "id": "gemini-notebook",
     "name": "Gemini Notebook",
     "aliases": [
-      "Gemini Notebook",
       "NotebookLM",
       "Google NotebookLM"
     ],
@@ -1881,7 +1865,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -2016,7 +2000,7 @@
     "name": "goose CLI",
     "aliases": [],
     "vendor": "AAIF / Linux Foundation（源自 Block）",
-    "type": "AI 智能体",
+    "type": "通用任务 Agent",
     "website": "https://goose-docs.ai",
     "platforms": [
       "macOS",
@@ -2041,7 +2025,7 @@
     "name": "goose Desktop",
     "aliases": [],
     "vendor": "AAIF / Linux Foundation（源自 Block）",
-    "type": "AI 智能体",
+    "type": "通用任务 Agent",
     "website": "https://goose-docs.ai",
     "platforms": [
       "macOS",
@@ -2089,9 +2073,7 @@
   {
     "id": "grammarly",
     "name": "Grammarly",
-    "aliases": [
-      "Grammarly"
-    ],
+    "aliases": [],
     "vendor": "Superhuman",
     "type": "写作助手",
     "website": "https://www.grammarly.com/",
@@ -2104,7 +2086,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -2114,9 +2096,7 @@
   {
     "id": "grammarly-gui",
     "name": "Grammarly",
-    "aliases": [
-      "Grammarly"
-    ],
+    "aliases": [],
     "vendor": "Superhuman",
     "type": "写作助手",
     "website": "https://www.grammarly.com/",
@@ -2130,7 +2110,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -2155,7 +2135,7 @@
     "interfaces": [
       "浏览器插件"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "kbfnbcaeplbcioakkpcpgfkobkghlhen",
     "edge_extension_id": "cnlefmmeadmemmdciolhbnfeacpdfbkd",
     "web_domains": [],
@@ -2227,7 +2207,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -2252,7 +2232,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已收录 PNG 位图 · 官方素材",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -2277,7 +2257,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -2305,7 +2285,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -2380,7 +2360,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -2505,7 +2485,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -2518,7 +2498,6 @@
     "id": "kimi",
     "name": "Kimi",
     "aliases": [
-      "Kimi",
       "Kimi智能助手"
     ],
     "vendor": "月之暗面 Moonshot AI",
@@ -2533,7 +2512,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -2547,7 +2526,6 @@
     "id": "kimi-gui",
     "name": "Kimi",
     "aliases": [
-      "Kimi",
       "Kimi智能助手",
       "Kimi Work",
       "Kimi Desktop Work mode"
@@ -2565,7 +2543,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -2774,7 +2752,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "unavailable",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -2801,7 +2779,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未找到可核验SVG",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -2959,7 +2937,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -2984,7 +2962,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · Lobe Icons（MiniMax 厂商品牌）",
+    "svg_status": "已验证 SVG · 图标库（MiniMax 厂商品牌）",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -3009,7 +2987,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · Lobe Icons（MiniMax 厂商品牌）",
+    "svg_status": "已验证 SVG · 图标库（MiniMax 厂商品牌）",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -3021,9 +2999,7 @@
   {
     "id": "meta-ai",
     "name": "Meta AI",
-    "aliases": [
-      "Meta AI"
-    ],
+    "aliases": [],
     "vendor": "Meta",
     "type": "通用助手",
     "website": "https://www.meta.ai/",
@@ -3036,7 +3012,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -3062,7 +3038,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -3085,7 +3061,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -3110,7 +3086,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · Lobe Icons（MiniMax 品牌）",
+    "svg_status": "已验证 SVG · 图标库（MiniMax 厂商品牌）",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -3135,7 +3111,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · Lobe Icons（MiniMax 品牌）",
+    "svg_status": "已验证 SVG · 图标库（MiniMax 厂商品牌）",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -3179,7 +3155,7 @@
       "MiniMax Code"
     ],
     "vendor": "MiniMax",
-    "type": "编程与通用 Agent",
+    "type": "AI 编程",
     "website": "https://agent.minimax.io/download",
     "platforms": [
       "macOS",
@@ -3202,7 +3178,6 @@
     "id": "mistral-vibe",
     "name": "Mistral Vibe",
     "aliases": [
-      "Mistral Vibe",
       "Le Chat",
       "Mistral Le Chat",
       "Vibe for work",
@@ -3220,7 +3195,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -3233,7 +3208,6 @@
     "id": "mistral-vibe-cli",
     "name": "Mistral Vibe",
     "aliases": [
-      "Mistral Vibe",
       "Le Chat",
       "Mistral Le Chat",
       "Vibe for work",
@@ -3251,7 +3225,7 @@
     "interfaces": [
       "CLI"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -3262,7 +3236,6 @@
     "id": "mistral-vibe-ide-plugin",
     "name": "Mistral Vibe",
     "aliases": [
-      "Mistral Vibe",
       "Le Chat",
       "Mistral Le Chat",
       "Vibe for work",
@@ -3282,7 +3255,7 @@
     "interfaces": [
       "IDE 插件"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -3334,7 +3307,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -3347,7 +3320,6 @@
     "id": "notion-ai",
     "name": "Notion AI",
     "aliases": [
-      "Notion AI",
       "Notion AI Assistant"
     ],
     "vendor": "Notion",
@@ -3362,7 +3334,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -3375,7 +3347,6 @@
     "id": "notion-ai-gui",
     "name": "Notion AI",
     "aliases": [
-      "Notion AI",
       "Notion AI Assistant"
     ],
     "vendor": "Notion",
@@ -3390,7 +3361,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -3576,7 +3547,6 @@
     "id": "otter-ai",
     "name": "Otter.ai",
     "aliases": [
-      "Otter.ai",
       "Otter",
       "Otter Meeting Agent"
     ],
@@ -3592,7 +3562,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -3603,7 +3573,6 @@
     "id": "otter-ai-gui",
     "name": "Otter.ai",
     "aliases": [
-      "Otter.ai",
       "Otter",
       "Otter Meeting Agent"
     ],
@@ -3619,7 +3588,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -3646,7 +3615,7 @@
     "interfaces": [
       "浏览器插件"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "bnmojkbbkkonlmlfgejehefjldooiedp",
     "edge_extension_id": "",
     "web_domains": [],
@@ -3669,7 +3638,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -3683,7 +3652,7 @@
     "name": "Pieces",
     "aliases": [],
     "vendor": "Mesh Intelligent Technologies, Inc.",
-    "type": "AI 智能体",
+    "type": "通用任务 Agent",
     "website": "https://pieces.app",
     "platforms": [
       "macOS",
@@ -3719,7 +3688,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -3769,7 +3738,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -3794,7 +3763,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -3956,7 +3925,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -4007,7 +3976,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -4034,7 +4003,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -4058,7 +4027,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -4082,7 +4051,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -4158,7 +4127,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -4183,7 +4152,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -4308,7 +4277,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -4389,7 +4358,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -4416,7 +4385,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -4441,7 +4410,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -4464,7 +4433,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -4520,7 +4489,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -4549,7 +4518,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -4560,7 +4529,6 @@
     "id": "trae-work",
     "name": "TraeWork",
     "aliases": [
-      "TraeWork",
       "TRAE Work",
       "TRAE SOLO 独立版"
     ],
@@ -4576,7 +4544,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · Lobe Icons（TRAE 品牌）",
+    "svg_status": "已验证 SVG · 图标库（TRAE 品牌）",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -4589,7 +4557,6 @@
     "id": "trae-work-gui",
     "name": "TraeWork",
     "aliases": [
-      "TraeWork",
       "TRAE Work",
       "TRAE SOLO 独立版"
     ],
@@ -4606,7 +4573,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · Lobe Icons（TRAE 品牌）",
+    "svg_status": "已验证 SVG · 图标库（TRAE 品牌）",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -4617,7 +4584,6 @@
     "id": "trae-work-cn",
     "name": "TraeWork CN",
     "aliases": [
-      "TraeWork CN",
       "TRAE Work",
       "TRAE SOLO 独立版"
     ],
@@ -4633,7 +4599,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · Lobe Icons（TRAE 品牌）",
+    "svg_status": "已验证 SVG · 图标库（TRAE 品牌）",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -4646,7 +4612,6 @@
     "id": "trae-work-cn-gui",
     "name": "TraeWork CN",
     "aliases": [
-      "TraeWork CN",
       "TRAE Work",
       "TRAE SOLO 独立版"
     ],
@@ -4663,7 +4628,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · Lobe Icons（TRAE 品牌）",
+    "svg_status": "已验证 SVG · 图标库（TRAE 品牌）",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -4686,7 +4651,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -4738,7 +4703,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -4800,9 +4765,7 @@
   {
     "id": "wordtune",
     "name": "Wordtune",
-    "aliases": [
-      "Wordtune"
-    ],
+    "aliases": [],
     "vendor": "AI21 Labs",
     "type": "写作助手",
     "website": "https://www.wordtune.com/",
@@ -4815,7 +4778,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -4842,7 +4805,7 @@
     "interfaces": [
       "浏览器插件"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "nllcnknpjnininklegdoijpljgdjkijc",
     "edge_extension_id": "fgngodlaekdlibajobmkaklibdggemdd",
     "web_domains": [],
@@ -4870,7 +4833,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -4901,7 +4864,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -4927,7 +4890,7 @@
     "interfaces": [
       "小程序"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -4950,7 +4913,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未找到可核验SVG",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -4975,7 +4938,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -5002,7 +4965,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -5082,7 +5045,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未找到可核验SVG",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -5095,7 +5058,6 @@
     "id": "qianwen",
     "name": "千问",
     "aliases": [
-      "千问",
       "通义千问",
       "通义",
       "Qwen"
@@ -5112,7 +5074,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -5125,7 +5087,6 @@
     "id": "qianwen-gui",
     "name": "千问",
     "aliases": [
-      "千问",
       "通义千问",
       "通义",
       "Qwen"
@@ -5143,7 +5104,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -5154,7 +5115,6 @@
     "id": "qianwen-browser-extension",
     "name": "千问",
     "aliases": [
-      "千问",
       "通义千问",
       "通义",
       "Qwen"
@@ -5171,7 +5131,7 @@
     "interfaces": [
       "浏览器插件"
     ],
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -5201,7 +5161,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -5227,7 +5187,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -5256,7 +5216,7 @@
     "interfaces": [
       "CLI"
     ],
-    "svg_status": "已核验SVG · Lobe Icons（华为云厂商品牌）",
+    "svg_status": "已验证 SVG · 图标库（华为云厂商品牌）",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -5286,7 +5246,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · Lobe Icons（华为云厂商品牌）",
+    "svg_status": "已验证 SVG · 图标库（华为云厂商品牌）",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -5310,7 +5270,7 @@
     "interfaces": [
       "IDE 插件"
     ],
-    "svg_status": "已核验SVG · Lobe Icons（华为云厂商品牌）",
+    "svg_status": "已验证 SVG · 图标库（华为云厂商品牌）",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -5335,7 +5295,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -5362,7 +5322,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -5391,7 +5351,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已收录 PNG 位图 · 官方素材",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -5418,7 +5378,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -5446,7 +5406,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未找到可核验SVG",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -5473,7 +5433,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -5501,7 +5461,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -5515,7 +5475,6 @@
     "id": "comate",
     "name": "文心快码",
     "aliases": [
-      "文心快码",
       "Baidu Comate"
     ],
     "vendor": "百度 Baidu",
@@ -5528,7 +5487,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · Lobe Icons（文心厂商品牌）",
+    "svg_status": "已验证 SVG · 图标库（文心厂商品牌）",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -5539,22 +5498,19 @@
     "id": "comate-ide-plugin",
     "name": "文心快码",
     "aliases": [
-      "文心快码",
       "Baidu Comate"
     ],
     "vendor": "百度 Baidu",
     "type": "AI 编程",
     "website": "https://comate.baidu.com/",
-    "platforms": [
-      "IDE"
-    ],
+    "platforms": [],
     "icon": "icons/wenxin.svg",
     "vendor_id": "baidu",
     "product_id": "comate",
     "interfaces": [
       "IDE 插件"
     ],
-    "svg_status": "已核验SVG · Lobe Icons（文心厂商品牌）",
+    "svg_status": "已验证 SVG · 图标库（文心厂商品牌）",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -5580,7 +5536,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -5608,7 +5564,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -5663,7 +5619,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -5690,7 +5646,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -5717,7 +5673,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -5739,12 +5695,12 @@
       "Web"
     ],
     "icon": "icons/nami.svg",
-    "vendor_id": "360",
+    "vendor_id": "qihoo-360",
     "product_id": "nami",
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -5772,7 +5728,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -5799,7 +5755,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -5826,7 +5782,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "官方 SVG（移除文字，仅保留图标）",
+    "svg_status": "已验证 SVG · 官方素材（移除文字，仅保留图标）",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -5853,7 +5809,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未找到可核验SVG",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -5880,7 +5836,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -5908,7 +5864,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -5938,7 +5894,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -5963,7 +5919,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -6018,7 +5974,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -6045,7 +6001,7 @@
     "icon": "icons/openclaw.svg",
     "vendor_id": "openclaw",
     "product_id": "openclaw",
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "interfaces": [
       "CLI"
     ],
@@ -6071,7 +6027,7 @@
     "icon": "icons/openclaw.svg",
     "vendor_id": "openclaw",
     "product_id": "openclaw",
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "interfaces": [
       "Web"
     ],
@@ -6099,7 +6055,7 @@
     "icon": "icons/openclaw.svg",
     "vendor_id": "openclaw",
     "product_id": "openclaw",
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "interfaces": [
       "GUI"
     ],
@@ -6124,7 +6080,7 @@
     "icon": "icons/hermes-agent.svg",
     "vendor_id": "nous-research",
     "product_id": "hermes-agent",
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "interfaces": [
       "CLI"
     ],
@@ -6151,7 +6107,7 @@
     "icon": "icons/qwenpaw.svg",
     "vendor_id": "agentscope",
     "product_id": "qwenpaw",
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "interfaces": [
       "CLI"
     ],
@@ -6176,7 +6132,7 @@
     "icon": "icons/qwenpaw.svg",
     "vendor_id": "agentscope",
     "product_id": "qwenpaw",
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "interfaces": [
       "Web"
     ],
@@ -6249,7 +6205,7 @@
     "icon": "icons/agent-zero.svg",
     "vendor_id": "agent-zero",
     "product_id": "agent-zero",
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "interfaces": [
       "Web"
     ],
@@ -6621,7 +6577,7 @@
     "name": "AstrBot",
     "aliases": [],
     "vendor": "AstrBotDevs",
-    "type": "AI 智能体",
+    "type": "通用任务 Agent",
     "website": "https://astrbot.app",
     "platforms": [
       "Web"
@@ -6644,7 +6600,7 @@
     "name": "LangBot",
     "aliases": [],
     "vendor": "LangBot team",
-    "type": "AI 智能体",
+    "type": "通用任务 Agent",
     "website": "https://space.langbot.app/cloud",
     "platforms": [
       "Web"
@@ -6725,7 +6681,7 @@
     "icon": "icons/bolt-diy.svg",
     "vendor_id": "stackblitz",
     "product_id": "bolt-diy",
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "interfaces": [
       "Web"
     ],
@@ -6750,7 +6706,7 @@
     "icon": "icons/bolt-diy.svg",
     "vendor_id": "stackblitz",
     "product_id": "bolt-diy",
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "interfaces": [
       "GUI"
     ],
@@ -6776,7 +6732,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -6801,7 +6757,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -6884,7 +6840,7 @@
     "name": "Loomy",
     "aliases": [],
     "vendor": "科大讯飞 iFLYTEK",
-    "type": "通用智能体",
+    "type": "通用任务 Agent",
     "website": "https://loomy.xunfei.cn/",
     "platforms": [
       "macOS",
@@ -6896,7 +6852,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -6919,7 +6875,7 @@
     ],
     "icon": "icons/qoder.svg",
     "vendor_id": "alibaba",
-    "product_id": "qoder",
+    "product_id": "qoder-wake",
     "interfaces": [
       "CLI"
     ],
@@ -6944,7 +6900,7 @@
     ],
     "icon": "icons/qoder.svg",
     "vendor_id": "alibaba",
-    "product_id": "qoder",
+    "product_id": "qoder-wake",
     "interfaces": [
       "Web"
     ],
@@ -6965,7 +6921,9 @@
     "vendor": "字节跳动 ByteDance",
     "type": "AI 编程",
     "website": "https://www.trae.cn/plugin",
-    "platforms": [],
+    "platforms": [
+      "VS Code"
+    ],
     "icon": "icons/trae-cn.svg",
     "vendor_id": "bytedance",
     "product_id": "trae",
@@ -6989,7 +6947,9 @@
     "vendor": "字节跳动 ByteDance",
     "type": "AI 编程",
     "website": "https://www.trae.cn/plugin",
-    "platforms": [],
+    "platforms": [
+      "JetBrains"
+    ],
     "icon": "icons/trae-cn.svg",
     "vendor_id": "bytedance",
     "product_id": "trae",
@@ -7009,7 +6969,7 @@
     "aliases": [
       "Aider Desk"
     ],
-    "vendor": "HOTOVO",
+    "vendor": "Hotovo",
     "type": "AI 编程",
     "website": "https://github.com/hotovo/aider-desk",
     "platforms": [
@@ -7091,14 +7051,16 @@
     "vendor": "CodeMaker AI",
     "type": "AI 编程",
     "website": "https://docs.codemaker.ai/",
-    "platforms": [],
+    "platforms": [
+      "VS Code"
+    ],
     "icon": "",
     "vendor_id": "codemaker-ai",
     "product_id": "codemaker",
     "interfaces": [
       "IDE 插件"
     ],
-    "svg_status": "未找到可靠 SVG，待补充",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -7112,14 +7074,16 @@
     "vendor": "CodeMaker AI",
     "type": "AI 编程",
     "website": "https://docs.codemaker.ai/",
-    "platforms": [],
+    "platforms": [
+      "JetBrains"
+    ],
     "icon": "",
     "vendor_id": "codemaker-ai",
     "product_id": "codemaker",
     "interfaces": [
       "IDE 插件"
     ],
-    "svg_status": "未找到可靠 SVG，待补充",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -7140,7 +7104,7 @@
     "interfaces": [
       "CLI"
     ],
-    "svg_status": "未找到可靠 SVG，待补充",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -7176,7 +7140,7 @@
     "aliases": [
       "command-code"
     ],
-    "vendor": "CommandCodeAI",
+    "vendor": "Command Code",
     "type": "AI 编程",
     "website": "https://commandcode.ai/",
     "platforms": [
@@ -7190,7 +7154,7 @@
     "interfaces": [
       "CLI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -7248,12 +7212,11 @@
   },
   {
     "id": "deepagents-cli",
-    "name": "Deep Agents Code",
+    "name": "Deep Agents CLI",
     "aliases": [
-      "Deep Agents CLI",
       "deepagents"
     ],
-    "vendor": "LangChain",
+    "vendor": "LangChain, Inc.",
     "type": "AI 编程",
     "website": "https://github.com/langchain-ai/deepagents",
     "platforms": [],
@@ -7277,7 +7240,9 @@
     "vendor": "Firebender",
     "type": "AI 编程",
     "website": "https://plugins.jetbrains.com/plugin/25224-firebender",
-    "platforms": [],
+    "platforms": [
+      "JetBrains"
+    ],
     "icon": "icons/firebender.svg",
     "vendor_id": "firebender",
     "product_id": "firebender",
@@ -7297,7 +7262,7 @@
     "aliases": [
       "Forge"
     ],
-    "vendor": "Tailcall",
+    "vendor": "Tailcall, Inc.",
     "type": "AI 编程",
     "website": "https://github.com/tailcallhq/forgecode",
     "platforms": [],
@@ -7342,7 +7307,7 @@
     "name": "Jazz",
     "aliases": [],
     "vendor": "lvndry / Jazz 项目",
-    "type": "通用智能体",
+    "type": "通用任务 Agent",
     "website": "https://github.com/lvndry/jazz",
     "platforms": [],
     "icon": "icons/jazz.svg",
@@ -7374,7 +7339,7 @@
     "interfaces": [
       "CLI"
     ],
-    "svg_status": "未找到可靠 SVG，待补充",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -7387,7 +7352,7 @@
     "aliases": [
       "Mux"
     ],
-    "vendor": "Coder Technologies",
+    "vendor": "Coder Technologies Inc.",
     "type": "AI 编程",
     "website": "https://github.com/coder/xum",
     "platforms": [],
@@ -7445,7 +7410,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -7459,7 +7424,9 @@
     "vendor": "TabbyML",
     "type": "AI 编程",
     "website": "https://github.com/TabbyML/pochi",
-    "platforms": [],
+    "platforms": [
+      "VS Code"
+    ],
     "icon": "icons/pochi.svg",
     "vendor_id": "tabbyml",
     "product_id": "pochi",
@@ -7479,7 +7446,7 @@
     "aliases": [
       "DeepSeek-Reasonix"
     ],
-    "vendor": "esengine / Huahui Yu",
+    "vendor": "Huahui Yu / esengine and Reasonix Contributors",
     "type": "AI 编程",
     "website": "https://github.com/esengine/DeepSeek-Reasonix",
     "platforms": [],
@@ -7489,7 +7456,7 @@
     "interfaces": [
       "CLI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -7530,7 +7497,9 @@
     "vendor": "Roo Code Inc.",
     "type": "AI 编程",
     "website": "https://github.com/RooCodeInc/Roo-Code",
-    "platforms": [],
+    "platforms": [
+      "VS Code"
+    ],
     "icon": "icons/roo-code.svg",
     "vendor_id": "roo-code",
     "product_id": "roo-code",
@@ -7601,14 +7570,16 @@
     "vendor": "Zencoder",
     "type": "AI 编程",
     "website": "https://zencoder.ai/download/all",
-    "platforms": [],
+    "platforms": [
+      "VS Code"
+    ],
     "icon": "icons/zencoder.svg",
     "vendor_id": "zencoder",
     "product_id": "zencoder",
     "interfaces": [
       "IDE 插件"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -7622,14 +7593,16 @@
     "vendor": "Zencoder",
     "type": "AI 编程",
     "website": "https://zencoder.ai/download/all",
-    "platforms": [],
+    "platforms": [
+      "JetBrains"
+    ],
     "icon": "icons/zencoder.svg",
     "vendor_id": "zencoder",
     "product_id": "zencoder",
     "interfaces": [
       "IDE 插件"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -7656,7 +7629,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源（Zencoder 厂商品牌）",
+    "svg_status": "已验证 SVG · 官方素材（Zencoder 厂商品牌）",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -7667,8 +7640,7 @@
     "id": "coder-community-web",
     "name": "Coder Agents",
     "aliases": [
-      "Coder",
-      "Coder Agents"
+      "Coder"
     ],
     "vendor": "Coder Technologies Inc.",
     "type": "AI 编程",
@@ -7683,7 +7655,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -7744,8 +7716,8 @@
     "id": "monkeycode-work-desktop",
     "name": "MonkeyCode Work",
     "aliases": [],
-    "vendor": "北京长亭科技有限公司（Chaitin）",
-    "type": "编程与通用 Agent",
+    "vendor": "长亭科技 Chaitin",
+    "type": "AI 编程",
     "website": "https://monkeycode.docs.baizhi.cloud/node/019fa346-8636-7ee6-9a35-1e014d087297",
     "platforms": [
       "macOS",
@@ -7796,7 +7768,6 @@
     "id": "qingyan-desktop",
     "name": "智谱清言桌面客户端",
     "aliases": [
-      "智谱清言桌面客户端",
       "ChatGLM desktop",
       "ChatGLM Windows/MacOS 客户端"
     ],
@@ -7826,8 +7797,8 @@
     "aliases": [
       "dsh"
     ],
-    "vendor": "DeepSeek AI / 杭州深度求索人工智能基础技术研究有限公司",
-    "type": "编程与通用 Agent",
+    "vendor": "DeepSeek",
+    "type": "AI 编程",
     "website": "https://www.deepseek.com/harness/",
     "platforms": [
       "Windows",
@@ -7839,7 +7810,7 @@
     "interfaces": [
       "CLI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -7850,7 +7821,7 @@
     "id": "loomy-web",
     "name": "Loomy",
     "aliases": [],
-    "vendor": "科大讯飞 / 合肥科讯创想软件开发有限公司",
+    "vendor": "科大讯飞 iFLYTEK",
     "type": "通用任务 Agent",
     "website": "https://loomy.xunfei.cn/",
     "platforms": [
@@ -7862,7 +7833,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -7905,7 +7876,7 @@
       "Aider Desk",
       "aider-desk"
     ],
-    "vendor": "Hotovo / AiderDesk contributors",
+    "vendor": "Hotovo",
     "type": "AI 编程",
     "website": "https://aiderdesk.hotovo.com/",
     "platforms": [],
@@ -7944,7 +7915,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -8022,7 +7993,7 @@
     "interfaces": [
       "浏览器插件"
     ],
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "chrome_extension_id": "kogdciljkfifplhdainlinbppfpeenii",
     "edge_extension_id": "",
     "web_domains": [],
@@ -8059,10 +8030,9 @@
     "id": "neovate-ide",
     "name": "Neovate Assistant",
     "aliases": [
-      "Neovate Assistant",
       "neovate-assistant"
     ],
-    "vendor": "NeovateAI; ChenCheng / Ant UED (license attribution differs by distribution)",
+    "vendor": "NeovateAI",
     "type": "AI 编程",
     "website": "https://github.com/neovateai",
     "platforms": [
@@ -8085,7 +8055,7 @@
     "id": "neovate-desktop",
     "name": "Neovate Desktop",
     "aliases": [],
-    "vendor": "NeovateAI; ChenCheng / Ant UED (license attribution differs by distribution)",
+    "vendor": "NeovateAI",
     "type": "AI 编程",
     "website": "https://github.com/neovateai",
     "platforms": [
@@ -8112,7 +8082,7 @@
       "Pochi (Research Preview)",
       "@getpochi/cli"
     ],
-    "vendor": "TabbyML, Inc.",
+    "vendor": "TabbyML",
     "type": "AI 编程",
     "website": "https://docs.getpochi.com/",
     "platforms": [
@@ -8135,7 +8105,6 @@
     "id": "reasonix-studio-desktop",
     "name": "Reasonix Studio",
     "aliases": [
-      "Reasonix Studio",
       "DeepSeek-Reasonix"
     ],
     "vendor": "Huahui Yu / esengine and Reasonix Contributors",
@@ -8152,7 +8121,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -8179,7 +8148,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -8205,7 +8174,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -8230,7 +8199,7 @@
     "interfaces": [
       "IDE 插件"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -8327,7 +8296,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已收录 PNG 位图 · 官方素材",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -8385,7 +8354,7 @@
     "name": "Manus",
     "aliases": [],
     "vendor": "Manus",
-    "type": "通用 AI Agent",
+    "type": "通用任务 Agent",
     "website": "https://manus.im/",
     "platforms": [
       "Web"
@@ -8408,7 +8377,7 @@
     "name": "Genspark",
     "aliases": [],
     "vendor": "Genspark",
-    "type": "通用 AI Agent",
+    "type": "通用任务 Agent",
     "website": "https://www.genspark.ai/genspark-landing.html",
     "platforms": [
       "Web"
@@ -8442,7 +8411,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已收录 PNG 位图 · 官方素材",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -8456,7 +8425,7 @@
     "name": "Jenni",
     "aliases": [],
     "vendor": "Jenni AI",
-    "type": "AI 写作",
+    "type": "写作助手",
     "website": "https://jenni.ai/",
     "platforms": [
       "Web"
@@ -8481,7 +8450,7 @@
     "name": "JotBot",
     "aliases": [],
     "vendor": "SLAM Ventures, LLC",
-    "type": "AI 写作",
+    "type": "写作助手",
     "website": "https://myjotbot.com/",
     "platforms": [
       "Web"
@@ -8492,7 +8461,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已收录 PNG 位图 · 官方素材",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -8506,7 +8475,7 @@
     "name": "DeepL Write",
     "aliases": [],
     "vendor": "DeepL SE",
-    "type": "AI 写作",
+    "type": "写作助手",
     "website": "https://www.deepl.com/en/write",
     "platforms": [
       "Web"
@@ -8542,7 +8511,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已收录 PNG 位图 · 官方素材",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -8567,7 +8536,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已收录 PNG 位图 · 官方素材",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -8592,7 +8561,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已收录 PNG 位图 · 官方素材",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -8617,7 +8586,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已收录 PNG 位图 · 官方素材",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -8642,7 +8611,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已收录 PNG 位图 · 官方素材",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -8692,7 +8661,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已收录 PNG 位图 · 官方素材",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -8715,7 +8684,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已收录 PNG 位图 · 官方素材",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -8738,7 +8707,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已收录 PNG 位图 · 官方素材",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -8761,7 +8730,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已收录 PNG 位图 · 官方素材",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -8786,7 +8755,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已收录 PNG 位图 · 官方素材",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -8811,7 +8780,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已收录 PNG 位图 · 官方素材",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -8861,7 +8830,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已收录 PNG 位图 · 官方素材",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -8912,7 +8881,7 @@
       "Edge"
     ],
     "icon": "icons/browser-sider.png",
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "interfaces": [
       "浏览器插件"
     ],
@@ -8938,7 +8907,7 @@
       "Edge"
     ],
     "icon": "icons/browser-monica.png",
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "interfaces": [
       "浏览器插件"
     ],
@@ -8963,7 +8932,7 @@
       "Chrome"
     ],
     "icon": "icons/browser-merlin.png",
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "interfaces": [
       "浏览器插件"
     ],
@@ -8990,7 +8959,7 @@
       "Edge"
     ],
     "icon": "icons/browser-maxai.png",
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "interfaces": [
       "浏览器插件"
     ],
@@ -9015,7 +8984,7 @@
       "Chrome"
     ],
     "icon": "icons/browser-harpa.png",
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "interfaces": [
       "浏览器插件"
     ],
@@ -9044,7 +9013,7 @@
       "Safari"
     ],
     "icon": "icons/browser-immersive-translate.svg",
-    "svg_status": "已核验 SVG · 官方品牌资产",
+    "svg_status": "已验证 SVG · 官方素材",
     "interfaces": [
       "浏览器插件"
     ],
@@ -9069,7 +9038,7 @@
       "Chrome"
     ],
     "icon": "icons/browser-compose-ai.png",
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "interfaces": [
       "浏览器插件"
     ],
@@ -9094,7 +9063,7 @@
       "Chrome"
     ],
     "icon": "icons/browser-tinamind.png",
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "interfaces": [
       "浏览器插件"
     ],
@@ -9121,7 +9090,7 @@
       "Firefox"
     ],
     "icon": "icons/browser-glasp-youtube-summary.png",
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "interfaces": [
       "浏览器插件"
     ],
@@ -9149,7 +9118,7 @@
       "Safari"
     ],
     "icon": "icons/browser-glasp.png",
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "interfaces": [
       "浏览器插件"
     ],
@@ -9178,7 +9147,7 @@
       "Safari"
     ],
     "icon": "icons/browser-languagetool.png",
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "interfaces": [
       "浏览器插件"
     ],
@@ -9205,7 +9174,7 @@
       "Safari"
     ],
     "icon": "icons/browser-quillbot.png",
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "interfaces": [
       "浏览器插件"
     ],
@@ -9230,7 +9199,7 @@
       "Chrome"
     ],
     "icon": "icons/browser-aiprm.png",
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "interfaces": [
       "浏览器插件"
     ],
@@ -9260,7 +9229,7 @@
       "Vivaldi"
     ],
     "icon": "icons/browser-jetwriter.png",
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "interfaces": [
       "浏览器插件"
     ],
@@ -9285,7 +9254,7 @@
       "Chrome"
     ],
     "icon": "icons/browser-eightify.png",
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "interfaces": [
       "浏览器插件"
     ],
@@ -9314,7 +9283,7 @@
       "Brave"
     ],
     "icon": "icons/browser-textcortex.png",
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "interfaces": [
       "浏览器插件"
     ],
@@ -9339,7 +9308,7 @@
       "Chrome"
     ],
     "icon": "icons/browser-scispace.png",
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "interfaces": [
       "浏览器插件"
     ],
@@ -9363,7 +9332,7 @@
       "Windows"
     ],
     "icon": "icons/browser-comet.svg",
-    "svg_status": "已核验 SVG · 官方品牌资产",
+    "svg_status": "已验证 SVG · 官方素材",
     "interfaces": [
       "GUI"
     ],
@@ -9387,7 +9356,7 @@
       "Windows"
     ],
     "icon": "icons/browser-dia.png",
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "interfaces": [
       "GUI"
     ],
@@ -9415,7 +9384,7 @@
       "Linux"
     ],
     "icon": "icons/browser-opera.svg",
-    "svg_status": "已核验 SVG · 官方品牌资产",
+    "svg_status": "已验证 SVG · 官方素材",
     "interfaces": [
       "GUI"
     ],
@@ -9439,7 +9408,7 @@
       "Windows"
     ],
     "icon": "icons/browser-opera-neon.png",
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "interfaces": [
       "GUI"
     ],
@@ -9463,7 +9432,7 @@
       "Windows"
     ],
     "icon": "icons/browser-microsoft-edge.svg",
-    "svg_status": "已核验 SVG · 官方品牌资产",
+    "svg_status": "已验证 SVG · 官方素材",
     "interfaces": [
       "GUI"
     ],
@@ -9488,7 +9457,7 @@
       "macOS"
     ],
     "icon": "",
-    "svg_status": "未收录 SVG · 专用官方品牌素材待核验",
+    "svg_status": "缺失：专用官方品牌素材待核验",
     "interfaces": [
       "GUI"
     ],
@@ -9518,7 +9487,7 @@
     "interfaces": [
       "CLI"
     ],
-    "svg_status": "已核验SVG · Lobe Icons（StepFun 厂商品牌）",
+    "svg_status": "已验证 SVG · 图标库（StepFun 厂商品牌）",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -9543,7 +9512,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -9564,7 +9533,7 @@
     "interfaces": [
       "CLI"
     ],
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -9587,7 +9556,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -9612,7 +9581,7 @@
     "interfaces": [
       "CLI"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -9637,7 +9606,7 @@
     "interfaces": [
       "IDE 插件"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -9658,7 +9627,7 @@
     "interfaces": [
       "CLI"
     ],
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -9681,7 +9650,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -9706,7 +9675,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -9729,7 +9698,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -9756,7 +9725,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -9779,7 +9748,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -9790,7 +9759,7 @@
     "id": "craft-rpgs-web",
     "name": "Craft",
     "aliases": [],
-    "vendor": "Craft",
+    "vendor": "Craft RPGs",
     "type": "AI 游戏创作",
     "website": "https://www.craftrpgs.com/",
     "platforms": [
@@ -9802,7 +9771,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -9825,7 +9794,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · Logo 待补充",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -9850,7 +9819,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -9877,7 +9846,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -9900,7 +9869,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -9925,7 +9894,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -9948,7 +9917,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -9975,7 +9944,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -10000,7 +9969,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已核验 PNG（位图）",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -10144,7 +10113,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "PNG 位图 · 官方素材 · 未收录 SVG",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -10169,7 +10138,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "PNG 位图 · 官方素材 · 未收录 SVG",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -10248,7 +10217,7 @@
     "interfaces": [
       "CLI"
     ],
-    "svg_status": "未找到可核验SVG",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -10260,7 +10229,7 @@
       "Hermes Desktop"
     ],
     "icon": "icons/hermes-agent.svg",
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -10287,7 +10256,7 @@
       "XXL-AI 云版"
     ],
     "icon": "",
-    "svg_status": "未找到可核验SVG",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -10313,7 +10282,7 @@
       "XXL-AI 本地版"
     ],
     "icon": "",
-    "svg_status": "未找到可核验SVG",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -10342,7 +10311,7 @@
       "JiuwenSwarm"
     ],
     "icon": "",
-    "svg_status": "未找到可核验SVG",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -10443,7 +10412,7 @@
       "TeleAgent"
     ],
     "icon": "",
-    "svg_status": "未找到可核验SVG",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -10506,7 +10475,7 @@
     "id": "manus-desktop",
     "name": "Manus",
     "vendor": "Manus",
-    "type": "通用 AI Agent",
+    "type": "通用任务 Agent",
     "website": "https://manus.im/desktop",
     "platforms": [
       "macOS",
@@ -10521,7 +10490,7 @@
   {
     "aliases": [],
     "icon": "icons/xiryn.svg",
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -10544,7 +10513,7 @@
   {
     "aliases": [],
     "icon": "icons/kai.svg",
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -10569,7 +10538,7 @@
   {
     "aliases": [],
     "icon": "icons/kai.svg",
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -10592,7 +10561,7 @@
   {
     "aliases": [],
     "icon": "icons/sugabots.svg",
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -10614,11 +10583,10 @@
   },
   {
     "aliases": [
-      "ao",
-      "AO"
+      "ao"
     ],
     "icon": "icons/agency-orchestrator.svg",
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -10642,11 +10610,10 @@
   },
   {
     "aliases": [
-      "ao",
-      "AO"
+      "ao"
     ],
     "icon": "icons/agency-orchestrator.svg",
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -10668,11 +10635,10 @@
   },
   {
     "aliases": [
-      "ao",
-      "AO"
+      "ao"
     ],
     "icon": "icons/agency-orchestrator.svg",
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -10697,7 +10663,6 @@
     "id": "zhida",
     "name": "知乎直答",
     "aliases": [
-      "知乎直答",
       "Zhida"
     ],
     "vendor": "知乎",
@@ -10738,7 +10703,7 @@
     "icon": "icons/qianwen.svg",
     "vendor_id": "alibaba",
     "product_id": "tongyi-farui",
-    "svg_status": "已核验SVG · Lobe Icons（通义/千问厂商品牌）",
+    "svg_status": "已验证 SVG · 图标库（通义/千问厂商品牌）",
     "interfaces": [
       "Web"
     ],
@@ -10754,7 +10719,6 @@
     "id": "shangliang",
     "name": "商量",
     "aliases": [
-      "商量",
       "SenseChat"
     ],
     "vendor": "商汤科技 SenseTime",
@@ -10766,7 +10730,7 @@
     "icon": "",
     "vendor_id": "sensetime",
     "product_id": "shangliang",
-    "svg_status": "未找到可核验SVG",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "interfaces": [
       "Web"
     ],
@@ -10786,7 +10750,7 @@
       "笔灵AI写作"
     ],
     "vendor": "笔灵",
-    "type": "AI 写作",
+    "type": "写作助手",
     "website": "https://ibiling.cn/",
     "platforms": [
       "Web"
@@ -10810,7 +10774,6 @@
     "id": "tusi",
     "name": "吐司",
     "aliases": [
-      "吐司",
       "tusi.cn",
       "TusiArt"
     ],
@@ -10879,7 +10842,7 @@
     "interfaces": [
       "CLI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -10904,7 +10867,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -10927,7 +10890,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -10986,7 +10949,7 @@
     "id": "craft-agents-desktop",
     "name": "Craft Agents",
     "aliases": [],
-    "vendor": "Craft",
+    "vendor": "Craft (craft.do)",
     "type": "通用任务 Agent",
     "website": "https://agents.craft.do",
     "platforms": [
@@ -11000,7 +10963,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -11076,7 +11039,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -11099,7 +11062,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · Lobe Icons（CopilotKit 厂商品牌）",
+    "svg_status": "已验证 SVG · 图标库（CopilotKit 厂商品牌）",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -11124,7 +11087,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -11152,7 +11115,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -11200,7 +11163,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -11225,7 +11188,7 @@
     "interfaces": [
       "CLI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -11250,7 +11213,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -11299,7 +11262,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -11349,7 +11312,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -11378,7 +11341,7 @@
     "interfaces": [
       "CLI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -11403,7 +11366,7 @@
     "interfaces": [
       "CLI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -11428,7 +11391,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -11452,7 +11415,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -11479,7 +11442,7 @@
     "interfaces": [
       "CLI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -11583,7 +11546,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -11610,7 +11573,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -11695,7 +11658,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -11761,7 +11724,7 @@
       "百智办公 Monkey AI",
       "百智办公（MonkeyAI）"
     ],
-    "vendor": "北京长亭科技有限公司（Chaitin）",
+    "vendor": "长亭科技 Chaitin",
     "type": "办公智能体",
     "website": "https://work.baizhi.cloud/",
     "platforms": [
@@ -11791,7 +11754,7 @@
       "百智办公 Monkey AI",
       "百智办公（MonkeyAI）"
     ],
-    "vendor": "北京长亭科技有限公司（Chaitin）",
+    "vendor": "长亭科技 Chaitin",
     "type": "办公智能体",
     "website": "https://work.baizhi.cloud/",
     "platforms": [
@@ -11829,7 +11792,7 @@
     "interfaces": [
       "CLI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -11852,7 +11815,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -11890,7 +11853,6 @@
     "id": "heal-web",
     "name": "Heal",
     "aliases": [
-      "heal",
       "heal.dev"
     ],
     "vendor": "MYIA SAS",
@@ -11905,7 +11867,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -11930,7 +11892,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -11942,7 +11904,6 @@
     "name": "百度搭子",
     "aliases": [
       "DuMate",
-      "Dumate",
       "百度搭子企业版",
       "DuMate 企业版",
       "百度办公搭子"
@@ -11973,7 +11934,6 @@
     "name": "百度搭子",
     "aliases": [
       "DuMate",
-      "Dumate",
       "百度搭子企业版",
       "DuMate 企业版",
       "百度办公搭子"
@@ -12016,7 +11976,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -12026,9 +11986,7 @@
   {
     "id": "breken-web",
     "name": "breken",
-    "aliases": [
-      "Breken"
-    ],
+    "aliases": [],
     "vendor": "Breken",
     "type": "AI 安全测试",
     "website": "https://breken.ai/",
@@ -12068,7 +12026,7 @@
     "interfaces": [
       "CLI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -12093,7 +12051,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -12118,7 +12076,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -12143,7 +12101,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -12168,7 +12126,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -12193,7 +12151,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -12239,7 +12197,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -12315,7 +12273,7 @@
     "interfaces": [
       "CLI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -12338,7 +12296,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -12363,7 +12321,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -12414,7 +12372,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · Lobe Icons（CopilotKit 厂商品牌）",
+    "svg_status": "已验证 SVG · 图标库（CopilotKit 厂商品牌）",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -12439,7 +12397,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -12466,7 +12424,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -12492,7 +12450,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -12502,7 +12460,9 @@
   {
     "id": "openbot-desktop",
     "name": "OpenBot",
-    "aliases": [],
+    "aliases": [
+      "Nightly Labs OpenBot"
+    ],
     "vendor": "Nightly Labs",
     "type": "通用任务 Agent",
     "website": "https://openbot.run/",
@@ -12517,7 +12477,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -12596,7 +12556,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -12621,7 +12581,7 @@
     "interfaces": [
       "CLI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -12678,7 +12638,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -12689,8 +12649,7 @@
     "id": "herdr-cli",
     "name": "Herdr TUI",
     "aliases": [
-      "herdr",
-      "Herdr"
+      "herdr"
     ],
     "vendor": "herdrdev",
     "type": "AI 编程",
@@ -12706,7 +12665,7 @@
     "interfaces": [
       "CLI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -12734,7 +12693,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -12757,7 +12716,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -12815,9 +12774,7 @@
   {
     "id": "zest-desktop",
     "name": "Zest",
-    "aliases": [
-      "zest"
-    ],
+    "aliases": [],
     "vendor": "Dashovia",
     "type": "AI 编程",
     "website": "https://zest.dashovia.app/",
@@ -12840,9 +12797,7 @@
   {
     "id": "jimmy-desktop",
     "name": "JIMMY",
-    "aliases": [
-      "Jimmy"
-    ],
+    "aliases": [],
     "vendor": "Vedansh Danot",
     "type": "通用任务 Agent",
     "website": "https://jimmy.vedanshh.dev/",
@@ -12878,7 +12833,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -12905,7 +12860,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -13047,9 +13002,7 @@
   {
     "id": "agentmash-web",
     "name": "agentmash",
-    "aliases": [
-      "AgentMash"
-    ],
+    "aliases": [],
     "vendor": "agentmash",
     "type": "AI 编程",
     "website": "https://agentmash.dev/",
@@ -13075,7 +13028,6 @@
     "id": "agentmash-cli",
     "name": "agentmash",
     "aliases": [
-      "AgentMash",
       "agentmash-cli"
     ],
     "vendor": "agentmash",
@@ -13226,9 +13178,7 @@
   {
     "id": "fastbrowse-cli",
     "name": "fastbrowse",
-    "aliases": [
-      "Fastbrowse"
-    ],
+    "aliases": [],
     "vendor": "Agent Labs",
     "type": "AI 浏览器",
     "website": "https://fastbrowse.ai",
@@ -13254,7 +13204,6 @@
     "id": "fastbrowse-web",
     "name": "fastbrowse",
     "aliases": [
-      "Fastbrowse",
       "fastbrowse hosted"
     ],
     "vendor": "Agent Labs",
@@ -13323,7 +13272,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -13373,7 +13322,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -13399,7 +13348,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -13428,7 +13377,7 @@
     "interfaces": [
       "CLI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -13455,7 +13404,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -13478,7 +13427,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -13488,9 +13437,7 @@
   {
     "id": "nana-desktop",
     "name": "nana",
-    "aliases": [
-      "Nana"
-    ],
+    "aliases": [],
     "vendor": "Areshkew",
     "type": "AI 编程",
     "website": "https://nana.areshk.dev/",
@@ -13831,7 +13778,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -13870,9 +13817,7 @@
   {
     "id": "cxagent-cli",
     "name": "CXAgent",
-    "aliases": [
-      "cxagent"
-    ],
+    "aliases": [],
     "vendor": "Nikolaos Protopapas",
     "type": "AI 编程",
     "website": "https://github.com/nickprotop/cxagent",
@@ -13887,7 +13832,7 @@
     "interfaces": [
       "CLI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -13994,7 +13939,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -14019,7 +13964,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -14284,9 +14229,7 @@
   {
     "id": "crystl-desktop",
     "name": "crystl",
-    "aliases": [
-      "Crystl"
-    ],
+    "aliases": [],
     "vendor": "Chris Bolton",
     "type": "AI 编程",
     "website": "https://crystl.dev/",
@@ -14410,8 +14353,7 @@
     "id": "alysis-code-cli",
     "name": "Alysis Code",
     "aliases": [
-      "Alysis",
-      "alysis"
+      "Alysis"
     ],
     "vendor": "ALYSIS AI P.C.",
     "type": "AI 编程",
@@ -14553,7 +14495,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -14586,9 +14528,7 @@
   {
     "id": "byteask-cli",
     "name": "ByteAsk",
-    "aliases": [
-      "byteask"
-    ],
+    "aliases": [],
     "vendor": "ByteAsk",
     "type": "AI 编程",
     "website": "https://byteask.ai/",
@@ -14603,7 +14543,7 @@
     "interfaces": [
       "CLI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -14629,7 +14569,7 @@
     "interfaces": [
       "CLI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -14652,7 +14592,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · 官方来源",
+    "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -14894,12 +14834,12 @@
       "Linux"
     ],
     "icon": "icons/grok-bot.svg",
-    "vendor_id": "xai",
+    "vendor_id": "spacexsi",
     "product_id": "grok-bot",
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "已核验SVG · Lobe Icons",
+    "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -15267,9 +15207,7 @@
   {
     "id": "s-space-desktop",
     "name": "S.space",
-    "aliases": [
-      "S.Space"
-    ],
+    "aliases": [],
     "vendor": "AG2AI, Inc.",
     "type": "通用任务 Agent",
     "website": "https://s.space",
@@ -15292,9 +15230,7 @@
   {
     "id": "s-space-web",
     "name": "S.space",
-    "aliases": [
-      "S.Space"
-    ],
+    "aliases": [],
     "vendor": "AG2AI, Inc.",
     "type": "通用任务 Agent",
     "website": "https://s.space",
@@ -15411,7 +15347,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -15422,7 +15358,6 @@
     "id": "mistral-vibe-desktop",
     "name": "Mistral Vibe",
     "aliases": [
-      "Mistral Vibe",
       "Le Chat",
       "Mistral Le Chat",
       "Vibe for work",
@@ -15442,7 +15377,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "available",
+    "svg_status": "已收录 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -15475,9 +15410,7 @@
   {
     "id": "oovi-desktop",
     "name": "oovi",
-    "aliases": [
-      "Oovi"
-    ],
+    "aliases": [],
     "vendor": "Conuron",
     "type": "通用任务 Agent",
     "website": "https://oovi.conuron.com/",
@@ -15975,7 +15908,7 @@
     "interfaces": [
       "GUI"
     ],
-    "svg_status": "未收录 SVG · 已收录 PNG 位图 · 官方素材",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],
@@ -16001,7 +15934,7 @@
     "interfaces": [
       "Web"
     ],
-    "svg_status": "未收录 SVG · 已收录 PNG 位图 · 官方素材",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [
@@ -16092,7 +16025,6 @@
     "id": "freehand-cli",
     "name": "Freehand",
     "aliases": [
-      "FreeHand",
       "freehand-ai"
     ],
     "vendor": "Microsoft",
@@ -16119,7 +16051,6 @@
     "id": "freehand-web",
     "name": "Freehand",
     "aliases": [
-      "FreeHand",
       "freehand-ai"
     ],
     "vendor": "Microsoft",
@@ -16145,7 +16076,6 @@
     "id": "freehand-desktop",
     "name": "Freehand",
     "aliases": [
-      "FreeHand",
       "freehand-ai"
     ],
     "vendor": "Microsoft",

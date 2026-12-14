@@ -178,7 +178,7 @@ import dataset from '@alienhub/agent-atlas/dataset.json' with { type: 'json' };
 
 ## 数据含义与限制
 
-当前导入快照为 v0.61（2026-12-14），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围及 `provider_count`。`website/` 中不维护第二份数据。
+当前导入快照为 v0.62（2026-12-14），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围及 `provider_count`。`website/` 中不维护第二份数据。产品归组、`chinese_agents` 口径与 `type`/`svg_status` 词表见 [目录约定](./docs/catalog-conventions.md)。
 
 - `id` 标识应用的具体条目、形态或版本；已有 ID 应保持稳定
 - `product_id` 关联同一产品的不同条目，`vendor_id` 关联供应商，不能用条目数量冒充独立产品数量
@@ -931,3 +931,18 @@ Logo：Freehand 使用官方项目页 `favicon.svg`；Mira 使用官网 `/icon.s
 未收录：Bond（官方定位为会自我更新的 AI 待办清单，FAQ 写明 Claude/ChatGPT 做事、Bond 告诉它们做什么，不作为智能体/助手产品）；Hermes Web；既有跳过项 Scout、Agibot、灵光、Gemini Enterprise agent、千问Go、Buffy、Claude Duet、Kilo Desktop。
 
 Logo：Lumo Code 沿用已核验 `lumo.svg`。bubugx Lumo / Phasor 无纯矢量 SVG，空 `icon`。#49 的 Freehand / Mira / 有道有据 / Obvious SVG 与 SoduWork PNG 一并保留。
+
+## v0.62 归组与词表清理（2026-12-14）
+
+无新增应用记录。在 v0.61 / `main` @ `8fe8536` 上整理归组、集合与受控词表，规则写入 [docs/catalog-conventions.md](./docs/catalog-conventions.md)。目录共 **636 条应用、437 个产品**（QoderWake 独立 `product_id` 后产品 +1）。主 Schema 未改。供应商目录仍为 170。
+
+- **Deep Agents**：`deepagents-cli` 展示名改回「Deep Agents CLI」，与 `deep-agents-code-cli`（Deep Agents Code / dcode）区分。证据记载 dcode 由 CLI fork，不是严格同义，故保留两个 `product_id`。
+- **QoderWake**：`qoder-wake-cn-cli` / `qoder-wake-cn-web` 改为 `product_id=qoder-wake`。证据写明与 Qoder IDE / QoderWork 功能不同，共享积分不合并。Qoder CN/国际 CLI 仍共用 `qoder`。
+- **chinese_agents**：书面口径为中文厂商或中文维护的编程/办公/任务 Agent，不含消费级聊天、AIGC 与消费级搜索。按同产品补齐形态，并补入符合口径但此前漏收的条目（扣子 Web、LingCode Web、CodeGeeX、天工/Skywork、Agent TARS、UI-TARS、DeerFlow、Step Code）。书面例外：豆包/清言只收桌面、不收 Web 聊天。成员 102 → 114。
+- **svg_status**：约 37 种写法收到 6 类主干。历史 `available`（58，均有 SVG）标为「已收录 SVG」，**不**升格为已验证官方素材。空 icon 统一以「缺失」开头。
+- **type**：仅合并明确同义（AI 智能体 / 通用智能体 / 通用 AI Agent → 通用任务 Agent；AI 写作 → 写作助手；语音音频 → 语音与音频生成；编程与通用 Agent → AI 编程）。51 → 45 类。
+- **vendor**：同一 `vendor_id` 统一显示名；Grok Bot 的 `vendor_id` 改为 `spacexsi`（不再与 xAI Grok 共用 `xai`）；纳米 AI 的 `vendor_id` `360` 改为 `qihoo-360`；Craft RPGs 与 Craft (craft.do) 显示名拆开。
+- **platforms**：`comate-ide-plugin` 的 `IDE` 清空；空 IDE 插件在证据已写明宿主时填 VS Code / JetBrains。其余空 platforms 与 IDE 插件上的 OS 值保持原样。
+- **同名消歧**：Nightly Labs OpenBot 补别名；Proton Lumo 与 bubugx Lumo 官方显示名都是 Lumo，不编造新名。别名去掉仅大小写不同的重复。
+
+`metadata.sourceCommit` 对齐本次所基于的 main `8fe8536`。未刷新未复核记录的 `verified_at`。未改 `schema.json`；词表由校验脚本锁定。
