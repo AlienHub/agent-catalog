@@ -404,3 +404,7 @@ PNG 原样保存，未改后缀、未矢量化。官方站点素材以其来源�
 | 文件 | 来源 | SHA-256 |
 | --- | --- | --- |
 | `assets/icons/doubao-work.png` | [官网 `doubaowork_logo_390.png`](https://lf-flow-web-cdn.doubao.com/obj/flow-doubao/doubao/doubaowork_logo_390.png) | `499830ce9a68783f7be891b9db09c550ca8baf140999c272a7e1fdbf69cb2849` |
+
+## v0.61 Logo 收录（2026-12-14）
+
+本批未新增 SVG 或 PNG 文件。Lumo Code 沿用已核验官方 Lumo 产品标 `assets/icons/lumo.svg`，不另增文件。bubugx/lumo 与 emo-xiaoyu/Phasor 仓库图标为 PNG/ICNS/ICO，未找到可核验纯矢量 SVG，保持空 `icon`。官方品牌资产归权利人，未推定商标许可。

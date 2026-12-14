@@ -178,7 +178,7 @@ import dataset from '@alienhub/agent-atlas/dataset.json' with { type: 'json' };
 
 ## 数据含义与限制
 
-当前导入快照为 v0.59（2026-12-03），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围及 `provider_count`。`website/` 中不维护第二份数据。
+当前导入快照为 v0.61（2026-12-14），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围及 `provider_count`。`website/` 中不维护第二份数据。
 
 - `id` 标识应用的具体条目、形态或版本；已有 ID 应保持稳定
 - `product_id` 关联同一产品的不同条目，`vendor_id` 关联供应商，不能用条目数量冒充独立产品数量
@@ -904,3 +904,16 @@ Logo：Pax 使用 Lobe Icons `pydanticai-color.svg`；Hub 使用官方 `modules/
 同时从 `doubao-desktop` 别名移除误加的「豆包工作」。
 
 Logo：使用官网 `doubaowork_logo_390.png` 原样 PNG；未找到可核验纯矢量 SVG，不复用豆包聊天 SVG。
+
+## v0.61 周更（2026-12-14）
+
+新增 3 条应用、2 个产品，更新 Hermes Agent 证据；目录共 626 条应用、431 个产品。主 Schema 与已有稳定 ID 不变。相对 v0.59 / `main` @ `2a117b8`。dataVersion 跳至 0.61，避免与未合入草稿 PR #49（0.60）冲突。未改 `schema.json` 与供应商分类。未吸收 #49 的 Freehand、SoduWork、Mira、有道有据、Obvious。
+
+- Lumo Code CLI（Proton AG）：已有产品 `lumo` 的新 CLI 形态。官方 2026-12-10 博文。仓库 ProtonLumo/lumo-code，无 GitHub Releases；官方 latest VERSION / Cargo.toml **0.6.7**。GPL-3.0-or-later，记 **open-source**（与桌面 GPL-3.0-only / source-available 不同）。macOS / Windows / Linux 终端。ACP 接入编辑器是同一二进制，不另建 IDE 插件。
+- Lumo 桌面工作台（bubugx）：与 Proton Lumo 无关。GitHub 非预发布 **v0.1.68**（2026-12-13）。Apache-2.0。macOS（Apple Silicon / Intel）与 Windows x64。不收录 Android / 移动网页。供应商仅能核实 GitHub 用户 bubugx。
+- Phasor 桌面端（emo-xiaoyu）：本地优先多 Agent 编排工作台。GitHub 非预发布 **v0.2.0**（2026-12-14T01:25:10Z）。无 LICENSE，不写入 open-source.json。Windows / macOS / Linux。供应商仅能核实 GitHub 用户 emo-xiaoyu。
+- Hermes Agent CLI 与桌面端（Nous Research）：已有记录的大版本刷新。最新非预发布 **v1.0.3**（2026-12-12）；v1.0.0 为 The Olympus Release。官网 301 至 hermesagent.com。不把 canary 当最新稳定版。不补录 Webapp（1.0 前已存在的重新设计，不是本窗口新形态）。稳定 id 不变。
+
+未收录：Bond（官方定位为会自我更新的 AI 待办清单，FAQ 写明 Claude/ChatGPT 做事、Bond 告诉它们做什么，不作为智能体/助手产品）；Hermes Web；PR #49 条目；既有跳过项 Scout、Agibot、灵光、Gemini Enterprise agent、千问Go、Buffy、Claude Duet、Kilo Desktop。
+
+Logo：Lumo Code 沿用已核验 `lumo.svg`。bubugx Lumo / Phasor 无纯矢量 SVG，空 `icon`。

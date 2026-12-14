@@ -6115,7 +6115,7 @@
     "aliases": [],
     "vendor": "Nous Research",
     "type": "通用任务 Agent",
-    "website": "https://hermes-agent.nousresearch.com",
+    "website": "https://hermesagent.com",
     "platforms": [
       "macOS",
       "Windows",
@@ -10270,7 +10270,7 @@
     "name": "Hermes Agent",
     "vendor": "Nous Research",
     "type": "通用任务 Agent",
-    "website": "https://hermes-agent.nousresearch.com",
+    "website": "https://hermesagent.com",
     "platforms": [
       "macOS",
       "Windows",
@@ -16009,5 +16009,83 @@
     ],
     "web_domain_status": "verified",
     "web_domain_verified_at": "2026-12-03"
+  },
+  {
+    "id": "lumo-code-cli",
+    "name": "Lumo Code",
+    "aliases": [
+      "lumo"
+    ],
+    "vendor": "Proton AG",
+    "type": "AI 编程",
+    "website": "https://developer.proton.me/lumo-code",
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "icon": "icons/lumo.svg",
+    "vendor_id": "proton",
+    "product_id": "lumo",
+    "interfaces": [
+      "CLI"
+    ],
+    "svg_status": "沿用已核验官方品牌 SVG",
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [],
+    "web_domain_status": "not-applicable",
+    "web_domain_verified_at": ""
+  },
+  {
+    "id": "lumo-workbench-desktop",
+    "name": "Lumo",
+    "aliases": [
+      "Lumo 工作台"
+    ],
+    "vendor": "bubugx",
+    "type": "AI 编程",
+    "website": "https://lumo.org.cn",
+    "platforms": [
+      "macOS",
+      "Windows"
+    ],
+    "icon": "",
+    "vendor_id": "bubugx",
+    "product_id": "lumo-workbench",
+    "interfaces": [
+      "GUI"
+    ],
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [],
+    "web_domain_status": "not-applicable",
+    "web_domain_verified_at": ""
+  },
+  {
+    "id": "phasor-desktop",
+    "name": "Phasor",
+    "aliases": [],
+    "vendor": "emo-xiaoyu",
+    "type": "AI 编程",
+    "website": "https://github.com/emo-xiaoyu/Phasor",
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "icon": "",
+    "vendor_id": "emo-xiaoyu",
+    "product_id": "phasor",
+    "interfaces": [
+      "GUI"
+    ],
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [],
+    "web_domain_status": "not-applicable",
+    "web_domain_verified_at": ""
   }
 ]

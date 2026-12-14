@@ -94,9 +94,9 @@
     "license_url": "https://github.com/NousResearch/hermes-agent/blob/main/LICENSE",
     "maintenance": {
       "status": "maintained",
-      "checked_at": "2026-10-13",
+      "checked_at": "2026-12-14",
       "github_archived": false,
-      "last_push_at": "2026-10-13T14:42:45Z"
+      "last_push_at": "2026-12-14T01:33:43Z"
     },
     "notes": "官方有Hermes Desktop入口，但本轮只确证该仓库CLI/TUI与消息网关的许可；桌面发行单独核验再加。",
     "sources": [
@@ -2110,9 +2110,9 @@
     "license_url": "https://github.com/NousResearch/hermes-agent/blob/main/LICENSE",
     "maintenance": {
       "status": "maintained",
-      "checked_at": "2026-10-13",
+      "checked_at": "2026-12-14",
       "github_archived": false,
-      "last_push_at": "2026-10-13T14:42:45Z"
+      "last_push_at": "2026-12-14T01:33:43Z"
     },
     "notes": "桌面应用与 CLI 同属 NousResearch/hermes-agent MIT 仓库；Microsoft Store / MSIX 为同一 GUI 的 Windows 分发，不改变源码许可。Nous Portal 与云托管不在此开源认定内。",
     "sources": [
@@ -5415,6 +5415,58 @@
       {
         "url": "https://github.com/yet-another-ai/deskfleet/blob/main/apps/web/README.md",
         "title": "官方 apps/web Web 客户端"
+      }
+    ],
+    "classification": "application"
+  },
+  "lumo-code-cli": {
+    "repository_url": "https://github.com/ProtonLumo/lumo-code",
+    "source_model": "open-source",
+    "license": "GPL-3.0-or-later",
+    "license_url": "https://github.com/ProtonLumo/lumo-code/blob/main/LICENSE",
+    "maintenance": {
+      "status": "maintained",
+      "checked_at": "2026-12-14",
+      "github_archived": false,
+      "last_push_at": "2026-12-13T19:19:02Z"
+    },
+    "notes": "Cargo.toml workspace.package.license 写 GPL-3.0-or-later，根 LICENSE 为 GNU GPL v3，GitHub SPDX GPL-3.0。在本目录 open-source 允许的 OSI 表达式（MIT / Apache-2.0 / AGPL-3.0 / GPL-3.0-or-later）内，故记 open-source；与 lumo-desktop 的 GPL-3.0-only（source-available）不同。结论仅限已核查的 ProtonLumo/lumo-code 源码，不外推 Lumo 托管推理、Lumo API 或桌面/Web 客户端。README 写明目前无法从本仓库完整构建（内部 crates）。维护状态参考官方 latest VERSION 0.6.7，非仅依据 push 时间。未运行或安装。",
+    "sources": [
+      {
+        "url": "https://github.com/ProtonLumo/lumo-code/blob/main/LICENSE",
+        "title": "官方 LICENSE：GNU GPL v3"
+      },
+      {
+        "url": "https://github.com/ProtonLumo/lumo-code/blob/main/Cargo.toml",
+        "title": "Cargo.toml：license GPL-3.0-or-later，version 0.6.7"
+      },
+      {
+        "url": "https://github.com/ProtonLumo/lumo-code",
+        "title": "官方仓库"
+      }
+    ],
+    "classification": "application"
+  },
+  "lumo-workbench-desktop": {
+    "repository_url": "https://github.com/bubugx/lumo",
+    "source_model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/bubugx/lumo/blob/main/LICENSE",
+    "maintenance": {
+      "status": "maintained",
+      "checked_at": "2026-12-14",
+      "github_archived": false,
+      "last_push_at": "2026-12-13T14:21:58Z"
+    },
+    "notes": "README 与 LICENSE 均为 Apache-2.0（GitHub SPDX Apache-2.0）。结论仅限已核查的 bubugx/lumo 桌面应用自有代码，不外推所连接的 Codex / Claude Code / Gemini CLI / OpenCode 等第三方 Agent，也不外推官网托管插件目录或中继服务。维护状态参考公开非预发布 v0.1.68，非仅依据 push 时间。未运行或安装。",
+    "sources": [
+      {
+        "url": "https://github.com/bubugx/lumo/blob/main/LICENSE",
+        "title": "官方 LICENSE：Apache-2.0"
+      },
+      {
+        "url": "https://github.com/bubugx/lumo",
+        "title": "官方仓库与桌面发行"
       }
     ],
     "classification": "application"
