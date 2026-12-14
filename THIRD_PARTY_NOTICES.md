@@ -404,3 +404,15 @@ PNG 原样保存，未改后缀、未矢量化。官方站点素材以其来源�
 | 文件 | 来源 | SHA-256 |
 | --- | --- | --- |
 | `assets/icons/doubao-work.png` | [官网 `doubaowork_logo_390.png`](https://lf-flow-web-cdn.doubao.com/obj/flow-doubao/doubao/doubaowork_logo_390.png) | `499830ce9a68783f7be891b9db09c550ca8baf140999c272a7e1fdbf69cb2849` |
+
+## v0.60 Logo 收录（2026-12-07）
+
+本批 SVG / PNG 均原样保存，未重绘、未改后缀、未矢量化。官方网站/项目页素材以其来源与权利人规则为准，仓库软件许可证不自动授予商标或背书授权。SoduWork 官网品牌为 PNG，未找到可核验官方纯矢量 SVG。
+
+| 文件 | 来源 | SHA-256 |
+| --- | --- | --- |
+| `assets/icons/freehand.svg` | [Freehand 官方项目页 `favicon.svg`](https://microsoft.github.io/FreeHand/favicon.svg) | `d1dc05d0a29946bf085045cfd2bbff9a8d1a21503de9ae9b83263462e5611077` |
+| `assets/icons/mira.svg` | [Mira 官网 `/icon.svg`](https://mira.pro/icon.svg) | `9641444d75b11df7ff9b97d8954d1badb77b8c3544b895337930b57ab4526efd` |
+| `assets/icons/obvious.svg` | [Obvious 官网 `/icon.svg`](https://www.obvious.ai/icon.svg) | `1d306480626e4a406a4b5adf53b4bfa5a2a08d4524acb0b45e19738b9a0d5a6b` |
+| `assets/icons/youju.svg` | [有道有据官网页面内联产品 SVG](https://ju.youdao.com/) | `65729429a4ecb1e3dad5c13a8369d59803966bac56caa88ac007c146f9957833` |
+| `assets/icons/soduwork.png` | [SoduWork 官网 `logo-soduwork.png`](https://www.soduwork.ai/assets/logo-soduwork.png) | `1320ea3127c40cb16d11f0c2611053a1fb47d6be548911c244c8520cf83b6ca2` |

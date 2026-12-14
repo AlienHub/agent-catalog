@@ -16009,5 +16009,265 @@
     ],
     "web_domain_status": "verified",
     "web_domain_verified_at": "2026-12-03"
+  },
+  {
+    "id": "freehand-cli",
+    "name": "Freehand",
+    "aliases": [
+      "FreeHand",
+      "freehand-ai"
+    ],
+    "vendor": "Microsoft",
+    "type": "AI 编程",
+    "website": "https://github.com/microsoft/FreeHand",
+    "platforms": [
+      "macOS",
+      "Linux"
+    ],
+    "icon": "icons/freehand.svg",
+    "vendor_id": "microsoft",
+    "product_id": "freehand",
+    "interfaces": [
+      "CLI"
+    ],
+    "svg_status": "已验证 SVG · 官方素材",
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [],
+    "web_domain_status": "not-applicable",
+    "web_domain_verified_at": ""
+  },
+  {
+    "id": "freehand-web",
+    "name": "Freehand",
+    "aliases": [
+      "FreeHand",
+      "freehand-ai"
+    ],
+    "vendor": "Microsoft",
+    "type": "AI 编程",
+    "website": "https://github.com/microsoft/FreeHand",
+    "platforms": [
+      "Web"
+    ],
+    "icon": "icons/freehand.svg",
+    "vendor_id": "microsoft",
+    "product_id": "freehand",
+    "interfaces": [
+      "Web"
+    ],
+    "svg_status": "已验证 SVG · 官方素材",
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [],
+    "web_domain_status": "self-hosted",
+    "web_domain_verified_at": ""
+  },
+  {
+    "id": "freehand-desktop",
+    "name": "Freehand",
+    "aliases": [
+      "FreeHand",
+      "freehand-ai"
+    ],
+    "vendor": "Microsoft",
+    "type": "AI 编程",
+    "website": "https://github.com/microsoft/FreeHand",
+    "platforms": [
+      "macOS",
+      "Linux"
+    ],
+    "icon": "icons/freehand.svg",
+    "vendor_id": "microsoft",
+    "product_id": "freehand",
+    "interfaces": [
+      "GUI"
+    ],
+    "svg_status": "已验证 SVG · 官方素材",
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [],
+    "web_domain_status": "not-applicable",
+    "web_domain_verified_at": ""
+  },
+  {
+    "id": "soduwork-desktop",
+    "name": "SoduWork",
+    "aliases": [],
+    "vendor": "MDiRi",
+    "type": "通用任务 Agent",
+    "website": "https://www.soduwork.ai/",
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "icon": "icons/soduwork.png",
+    "vendor_id": "mdiri",
+    "product_id": "soduwork",
+    "interfaces": [
+      "GUI"
+    ],
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [],
+    "web_domain_status": "not-applicable",
+    "web_domain_verified_at": ""
+  },
+  {
+    "id": "mira-desktop",
+    "name": "Mira",
+    "aliases": [
+      "Mirasim"
+    ],
+    "vendor": "Mirasim, Inc.",
+    "type": "AI 编程",
+    "website": "https://mira.pro/",
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "icon": "icons/mira.svg",
+    "vendor_id": "mirasim",
+    "product_id": "mira",
+    "interfaces": [
+      "GUI"
+    ],
+    "svg_status": "已验证 SVG · 官方素材",
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [],
+    "web_domain_status": "not-applicable",
+    "web_domain_verified_at": ""
+  },
+  {
+    "id": "mira-cli",
+    "name": "Mira",
+    "aliases": [
+      "Mirasim"
+    ],
+    "vendor": "Mirasim, Inc.",
+    "type": "AI 编程",
+    "website": "https://mira.pro/",
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "icon": "icons/mira.svg",
+    "vendor_id": "mirasim",
+    "product_id": "mira",
+    "interfaces": [
+      "CLI"
+    ],
+    "svg_status": "已验证 SVG · 官方素材",
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [],
+    "web_domain_status": "not-applicable",
+    "web_domain_verified_at": ""
+  },
+  {
+    "id": "youju-web",
+    "name": "有道有据",
+    "aliases": [
+      "Youju"
+    ],
+    "vendor": "网易有道 NetEase Youdao",
+    "type": "AI 搜索与研究",
+    "website": "https://ju.youdao.com/",
+    "platforms": [
+      "Web"
+    ],
+    "icon": "icons/youju.svg",
+    "vendor_id": "netease-youdao",
+    "product_id": "youju",
+    "interfaces": [
+      "Web"
+    ],
+    "svg_status": "已验证 SVG · 官方素材",
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [
+      "ju.youdao.com"
+    ],
+    "web_domain_status": "verified",
+    "web_domain_verified_at": "2026-12-07"
+  },
+  {
+    "id": "youju-desktop",
+    "name": "有道有据",
+    "aliases": [
+      "Youju"
+    ],
+    "vendor": "网易有道 NetEase Youdao",
+    "type": "AI 搜索与研究",
+    "website": "https://ju.youdao.com/",
+    "platforms": [
+      "macOS",
+      "Windows"
+    ],
+    "icon": "icons/youju.svg",
+    "vendor_id": "netease-youdao",
+    "product_id": "youju",
+    "interfaces": [
+      "GUI"
+    ],
+    "svg_status": "已验证 SVG · 官方素材",
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [],
+    "web_domain_status": "not-applicable",
+    "web_domain_verified_at": ""
+  },
+  {
+    "id": "obvious-desktop",
+    "name": "Obvious",
+    "aliases": [],
+    "vendor": "Flatfile, Inc.",
+    "type": "AI 编程",
+    "website": "https://www.obvious.ai/",
+    "platforms": [
+      "macOS"
+    ],
+    "icon": "icons/obvious.svg",
+    "vendor_id": "flatfile",
+    "product_id": "obvious",
+    "interfaces": [
+      "GUI"
+    ],
+    "svg_status": "已验证 SVG · 官方素材",
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [],
+    "web_domain_status": "not-applicable",
+    "web_domain_verified_at": ""
+  },
+  {
+    "id": "obvious-web",
+    "name": "Obvious",
+    "aliases": [],
+    "vendor": "Flatfile, Inc.",
+    "type": "AI 编程",
+    "website": "https://www.obvious.ai/",
+    "platforms": [
+      "Web"
+    ],
+    "icon": "icons/obvious.svg",
+    "vendor_id": "flatfile",
+    "product_id": "obvious",
+    "interfaces": [
+      "Web"
+    ],
+    "svg_status": "已验证 SVG · 官方素材",
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [
+      "app.obvious.ai"
+    ],
+    "web_domain_status": "verified",
+    "web_domain_verified_at": "2026-12-07"
   }
 ]

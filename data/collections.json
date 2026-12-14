@@ -80,6 +80,7 @@
     "qwen-code-web",
     "qwenwork-desktop-cn",
     "qwenwork-web-cn",
+    "soduwork-desktop",
     "soiawork-web",
     "stardust-desktop",
     "teleagent-desktop",
@@ -96,6 +97,8 @@
     "workbuddy-cn-mini-program",
     "xxl-ai-desktop",
     "xxl-ai-web",
+    "youju-desktop",
+    "youju-web",
     "zcode-desktop"
   ]
 }
