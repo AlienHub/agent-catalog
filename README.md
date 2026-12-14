@@ -178,7 +178,7 @@ import dataset from '@alienhub/agent-atlas/dataset.json' with { type: 'json' };
 
 ## 数据含义与限制
 
-当前导入快照为 v0.62（2026-12-14），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围及 `provider_count`。`website/` 中不维护第二份数据。产品归组、`chinese_agents` 口径与 `type`/`svg_status` 词表见 [目录约定](./docs/catalog-conventions.md)。
+当前导入快照为 v0.63（2026-12-14），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围及 `provider_count`。`website/` 中不维护第二份数据。产品归组、`chinese_agents` 口径与 `type`/`svg_status` 词表见 [目录约定](./docs/catalog-conventions.md)。
 
 - `id` 标识应用的具体条目、形态或版本；已有 ID 应保持稳定
 - `product_id` 关联同一产品的不同条目，`vendor_id` 关联供应商，不能用条目数量冒充独立产品数量
@@ -946,3 +946,18 @@ Logo：Lumo Code 沿用已核验 `lumo.svg`。bubugx Lumo / Phasor 无纯矢量 
 - **同名消歧**：Nightly Labs OpenBot 补别名；Proton Lumo 与 bubugx Lumo 官方显示名都是 Lumo，不编造新名。别名去掉仅大小写不同的重复。
 
 `metadata.sourceCommit` 对齐本次所基于的 main `8fe8536`。未刷新未复核记录的 `verified_at`。未改 `schema.json`；词表由校验脚本锁定。
+
+## v0.63 供应商归组与中转站补录（2026-12-14）
+
+应用目录保持 v0.62：636 条应用 / 437 个产品。未改 `schema.json` 与应用词表。供应商目录按「模型厂商/三方供应商按供应商写地址、中转站按域名写」整理，并补录本轮可达的新运营站。共享 `dataVersion` **0.63**，相对 v0.62 / `main` @ `a54361ff`。
+
+供应商 **170 → 221**（模型厂商 29 不变；三方 85 → 89；中转 56 → 103）。
+
+- **exact operator 地址归组（保留记录）**：`website` 是单值，`related_ids` 必须指向仍存在的 id，现有 schema 无法在一条记录上表达多产品主站且不丢历史 id，故 **不合并删除**。8 组把该供应商已有 API 地址写进各条 `api_base_urls`，把其它产品页写入 `related_sites`，并用 `related_ids` 互指：302.AI（`ai302` / `ai302-api` / `ai302-cn`）、阿里云百炼（`dashscope` / `dashscope-intl`）、硅基流动、阶跃星辰、腾讯云混元与 TokenHub、Cloudflare AI Gateway 与 Workers AI、MiniMax、Moonshot AI（`kimi-coding` / `moonshot-global`）。混元/TokenHub、AI Gateway/Workers AI 保留产品名与旧 id。
+- **中转站域名**：`yunwu` 的 `api_base_urls` 去掉 `api.wlai.vip`，与 `wlai` 只保留 `related_sites` / `related_ids`。
+- **新中转站**：补录 47 个本轮 HTTP 可达、且未与现有条目撞域名的站点（按运营主域建条）。宣传域跳转（`aiwts.com`→`dmapi.ai`，`right.codes`→`rightapi.io`，`jeniya.cn`→`quanzil.com`）以跳转后运营域为键，两边写入 evidence / related_sites。
+- **新三方**：核实后收录 RelayAI、QQQRouter、Featherless AI、Avian。
+- **不收录**：DNS/请求失败或仅有站名的候选；已有条目的换域嫌疑（Packy `packyapi.com`、RunAPI `runapi.co`、9527code.com、钱多多 `ifopen.ai`）只在 evidence 记 caveat，不重复建条、不把失败域当成同运营。
+- **未删除** dead/unstable/closed 存量。歧义组（月之暗面 vs Moonshot AI、智谱 vs Z.AI、阿里云 vs ModelScope、Google vs Google Cloud、火山方舟 vs BytePlus、V-API 的 `v-api` vs `gpt-ge`）不强并。
+
+未编造 Logo、模型列表或价格。探测：HTTPS 首页（及候选公开页给出的同域 API 提示）；不注册、不付费、不用 API key。收录不等于推荐。

@@ -138,7 +138,7 @@
     ]
   },
   "ai302": {
-    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 200。 页面标题：企业级AI资源平台 - 302.AI | 按用量付费，全模型API接入，应用在线使用 2026-11-04 三分类迁移：type=third-party，trust_level=high。未重复登录探测。",
+    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 200。 页面标题：企业级AI资源平台 - 302.AI | 按用量付费，全模型API接入，应用在线使用 2026-11-04 三分类迁移：type=third-party，trust_level=high。未重复登录探测。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。",
     "checked_at": "2026-10-20",
     "sources": [
       {
@@ -180,7 +180,7 @@
     ]
   },
   "ai302-api": {
-    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 401；GET /v1/models 仅看状态码 401。 页面标题：AI302 Api 2026-11-04 三分类迁移：type=third-party，trust_level=high。未重复登录探测。",
+    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 401；GET /v1/models 仅看状态码 401。 页面标题：AI302 Api 2026-11-04 三分类迁移：type=third-party，trust_level=high。未重复登录探测。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。",
     "checked_at": "2026-10-20",
     "sources": [
       {
@@ -222,7 +222,7 @@
     ]
   },
   "ai302-cn": {
-    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 401；GET /v1/models 仅看状态码 401。 页面标题：AI302 Api 2026-11-04 三分类迁移：type=third-party，trust_level=high。未重复登录探测。",
+    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 401；GET /v1/models 仅看状态码 401。 页面标题：AI302 Api 2026-11-04 三分类迁移：type=third-party，trust_level=high。未重复登录探测。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。",
     "checked_at": "2026-10-20",
     "sources": [
       {
@@ -394,7 +394,7 @@
     ]
   },
   "aigcbest": {
-    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200 · 钱多多 API 0.7.0-rc.11；GET /v1/models 仅看状态码 401。 页面标题：钱多多 API - OpenAI 兼容的大模型中转 2026-11-04 三分类迁移：type=relay，trust_level=low。未重复登录探测。",
+    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200 · 钱多多 API 0.7.0-rc.11；GET /v1/models 仅看状态码 401。 页面标题：钱多多 API - OpenAI 兼容的大模型中转 2026-11-04 三分类迁移：type=relay，trust_level=low。未重复登录探测。 2026-12-14 导航站另列 ifopen.ai / api.ifopen.ai（本轮可达），与已收录 aigcbest.top 是否同运营未证实，不把 ifopen.ai 写入 related_sites，不另建条目。",
     "checked_at": "2026-10-20",
     "sources": [
       {
@@ -619,6 +619,32 @@
       }
     ]
   },
+  "anpin": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://cardpilot.modelbridge.cc/gateways",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://anpin.ai",
+        "title": "安品Ai 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://anpin.ai/",
+        "title": "AnPin AI - AI API Gateway",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://anpin.ai/"
+      }
+    ]
+  },
   "anthropic": {
     "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：Home \\ Anthropic。发现渠道 models.dev。",
     "checked_at": "2026-11-04",
@@ -811,6 +837,56 @@
       }
     ]
   },
+  "apikey-fan": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://apikey.fan/",
+        "title": "APIKEY.FAN 站点"
+      },
+      {
+        "url": "https://apikey.fan/claude",
+        "title": "APIKEY.FAN 站点"
+      },
+      {
+        "url": "https://apikey.fan",
+        "title": "APIKEY.FAN 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://apikey.fan/",
+        "title": "APIKEY.FAN - 企业级 AI API 中转站 | 一个 API Key 调用 Claude、GPT、Gemini、DeepSeek",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://apikey.fan/"
+      },
+      {
+        "url": "https://api.apikey.fan/",
+        "title": "APIKEY.FAN",
+        "checked_at": "2026-12-14",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.apikey.fan/"
+      },
+      {
+        "url": "https://slb.apikey.fan/",
+        "title": "APIKEY.FAN",
+        "checked_at": "2026-12-14",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://slb.apikey.fan/"
+      }
+    ]
+  },
   "apinebula": {
     "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 401。页面标题：APINebula。发现渠道 cc-switch。",
     "checked_at": "2026-11-04",
@@ -854,6 +930,88 @@
         "models_http": 401,
         "error": "",
         "final_url": "https://apinebula.ai/v1/models"
+      }
+    ]
+  },
+  "apinoma": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。 列表写 as.apinoma.com",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://cardpilot.modelbridge.cc/gateways",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://apinoma.com",
+        "title": "诺玛AI 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://apinoma.com/",
+        "title": "抱歉，站点已暂停",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://apinoma.com/"
+      }
+    ]
+  },
+  "apiporter": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://cardpilot.modelbridge.cc/gateways",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://apiranking.github.io/relay-prices/ai/",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://apiporter.com",
+        "title": "ApiPorter 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://apiporter.com/",
+        "title": "ApiPorter",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://apiporter.com/"
+      }
+    ]
+  },
+  "apirove": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.apiznz.com/site/lists/cat/3",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://apirove.com",
+        "title": "APIrove 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://apirove.com/",
+        "title": "文本、图像和视频生成 API — APIrove",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://apirove.com/"
       }
     ]
   },
@@ -1034,6 +1192,32 @@
         "models_http": 200,
         "error": "",
         "final_url": "https://api.atlascloud.ai/v1/models"
+      }
+    ]
+  },
+  "avian": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。 Avian Data Inc. 公开推理 API；官网代码示例 base_url=https://api.avian.io/v1，本轮该主机 HTTP 200。按三方供应商（推理托管）收录。 导航站标为海外/全球；是否算中转待判",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.apiznz.com/",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://avian.io",
+        "title": "Avian 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://avian.io/",
+        "title": "Avian - Fast AI Inference API &amp; Dedicated GPU Nodes",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://avian.io/"
       }
     ]
   },
@@ -1280,6 +1464,94 @@
         "models_http": 401,
         "error": "",
         "final_url": "https://inference.baseten.co/v1/models"
+      }
+    ]
+  },
+  "bblabu": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.apiznz.com/site/lists/cat/3",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://api.bblabu.ai",
+        "title": "bblabu 算力中心 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://bblabu.ai/",
+        "title": "BBLABU 算力中心 · 大语言、图像与视频模型 API",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.bblabu.ai/"
+      },
+      {
+        "url": "https://api.bblabu.ai/",
+        "title": "BBLABU 算力中心 · 大语言、图像与视频模型 API",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.bblabu.ai/"
+      }
+    ]
+  },
+  "beiluoxi": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.apiznz.com/",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://beiluoxi.xyz",
+        "title": "北洛API 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://beiluoxi.xyz/",
+        "title": "Sub2API - AI API Gateway",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://beiluoxi.xyz/"
+      }
+    ]
+  },
+  "bianxieai": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.apiznz.com/",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://bianxieai.com",
+        "title": "便携AI聚合API 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://bianxieai.com/",
+        "title": "便携AI - AI百科全书",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://bianxieai.com/"
       }
     ]
   },
@@ -1693,6 +1965,40 @@
       }
     ]
   },
+  "chuanqi-98742xx": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.openprice.cc/api-compare/gpt",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://api.98742xx.online/",
+        "title": "传奇 AI 工厂 站点"
+      },
+      {
+        "url": "https://www.openprice.cc/api-compare/sites/api-98742xx-online-b7c5d504ecaf",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://98742xx.online",
+        "title": "传奇 AI 工厂 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://98742xx.online/",
+        "title": "传奇AI工厂 · 一个 Key 调用 DeepSeek / GPT / Claude",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://98742xx.online/"
+      }
+    ]
+  },
   "chutes": {
     "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 200。页面标题：Chutes - Serverless AI Compute。发现渠道 models.dev。",
     "checked_at": "2026-11-04",
@@ -1882,7 +2188,7 @@
     ]
   },
   "cloudflare-ai-gateway": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。页面标题：Overview · Cloudflare AI Gateway docs。发现渠道 models.dev。",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。页面标题：Overview · Cloudflare AI Gateway docs。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 AI Gateway 与 Workers AI 是 Cloudflare 不同产品，名称与 id 保留。",
     "checked_at": "2026-11-04",
     "sources": [
       {
@@ -1928,7 +2234,7 @@
     ]
   },
   "cloudflare-workers-ai": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。页面标题：Overview · Cloudflare Workers AI docs。发现渠道 models.dev。",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。页面标题：Overview · Cloudflare Workers AI docs。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 AI Gateway 与 Workers AI 是 Cloudflare 不同产品，名称与 id 保留。",
     "checked_at": "2026-11-04",
     "sources": [
       {
@@ -1977,8 +2283,44 @@
       }
     ]
   },
+  "codeilab": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.apiznz.com/site/lists/cat/3",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://www.codeilab.com",
+        "title": "CodeI Lab 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://codeilab.com/",
+        "title": "CodeI Lab: Third-Party GPT API Gateway for Codex &amp; Coding Agents",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.codeilab.com/"
+      },
+      {
+        "url": "https://www.codeilab.com/",
+        "title": "CodeI Lab: Third-Party GPT API Gateway for Codex &amp; Coding Agents",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.codeilab.com/"
+      }
+    ]
+  },
   "codes9527": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 401。页面标题：9527 CODE - AI中转站 | 企业级API中转 稳定可靠。发现渠道 cc-switch。",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 401。页面标题：9527 CODE - AI中转站 | 企业级API中转 稳定可靠。发现渠道 cc-switch。 2026-12-14 目录外候选 9527code.com 跳转到 qy-ku5.pages.dev，与已收录 9527.codes 不能直接当成同一运营证明，不合并、不另建条目。",
     "checked_at": "2026-11-04",
     "sources": [
       {
@@ -2258,7 +2600,7 @@
     ]
   },
   "dashscope": {
-    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 404；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。 页面标题：阿里云百炼 DashScope 2026-11-04 三分类迁移：type=third-party，trust_level=high。未重复登录探测。",
+    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 404；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。 页面标题：阿里云百炼 DashScope 2026-11-04 三分类迁移：type=third-party，trust_level=high。未重复登录探测。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。",
     "checked_at": "2026-10-20",
     "sources": [
       {
@@ -2300,7 +2642,7 @@
     ]
   },
   "dashscope-intl": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。页面标题：Model Studio - AI Model Service - Alibaba Cloud。发现渠道 models.dev。",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。页面标题：Model Studio - AI Model Service - Alibaba Cloud。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。",
     "checked_at": "2026-11-04",
     "sources": [
       {
@@ -2533,6 +2875,54 @@
       }
     ]
   },
+  "dmapi": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。 宣传域 aiwts.com 跳转到运营域 dmapi.ai，记录以 dmapi.ai 为键，两边都写入 related_sites / evidence。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.aiwts.com/sign-up",
+        "title": "维塔斯 AI 站点"
+      },
+      {
+        "url": "https://apiranking.github.io/relay-prices/recommend/",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://www.dmapi.ai",
+        "title": "维塔斯 AI 站点"
+      },
+      {
+        "url": "https://www.aiwts.com",
+        "title": "维塔斯 AI 站点"
+      },
+      {
+        "url": "https://aiwts.com",
+        "title": "维塔斯 AI 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://aiwts.com/",
+        "title": "AI中转站_API中转站_多模API｜企业级·SLA 99.99%·支持发票",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.dmapi.ai/"
+      },
+      {
+        "url": "https://www.dmapi.ai/",
+        "title": "AI中转站_API中转站_多模API｜企业级·SLA 99.99%·支持发票",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.dmapi.ai/"
+      }
+    ]
+  },
   "dmxapi": {
     "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。 页面标题：DMXAPI - Global AI Model API Aggregation, OpenAI API Proxy with Discount 2026-11-04 三分类迁移：type=third-party，trust_level=high。未重复登录探测。",
     "checked_at": "2026-10-20",
@@ -2717,6 +3107,36 @@
       }
     ]
   },
+  "featherless": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。 公开页定位 serverless 开源模型推理托管，与 Together / Fireworks 同类，按三方供应商收录。未把未在公开页写明的 api. 子域当作 API 基址。 海外开源模型推理平台，偏三方供应商而非中转",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://featherless.ai/api",
+        "title": "Featherless AI 站点"
+      },
+      {
+        "url": "https://www.apiznz.com/",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://featherless.ai",
+        "title": "Featherless AI 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://featherless.ai/",
+        "title": "Featherless - Serverless LLM Hosting",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://featherless.ai/"
+      }
+    ]
+  },
   "fennoai": {
     "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：Fenno - AI Coding Models for Mainstream Dev Tools。发现渠道 cc-switch。",
     "checked_at": "2026-11-04",
@@ -2852,6 +3272,58 @@
         "models_http": 404,
         "error": "",
         "final_url": "https://api.friendli.ai/v1/models"
+      }
+    ]
+  },
+  "fuelapi": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.openprice.cc/api-compare/gpt",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://fuelapi.top",
+        "title": "fuelapi.top 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://fuelapi.top/",
+        "title": "New API",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://fuelapi.top/"
+      }
+    ]
+  },
+  "geniuscoder": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://cardpilot.modelbridge.cc/gateways",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://geniuscoder.net",
+        "title": "Genius Coder 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://geniuscoder.net/",
+        "title": "Genius Coder | 天才程序员的选择",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://geniuscoder.net/"
       }
     ]
   },
@@ -3357,6 +3829,36 @@
       }
     ]
   },
+  "hapiopen": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://hapiopen.cc/",
+        "title": "H API 站点"
+      },
+      {
+        "url": "https://apiranking.github.io/relay-prices/recommend/",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://hapiopen.cc",
+        "title": "H API 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://hapiopen.cc/",
+        "title": "H API 官网｜AI API 接入与创作平台",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://hapiopen.cc/"
+      }
+    ]
+  },
   "helicone": {
     "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 405；GET /v1/models 仅看状态码 200。页面标题：Helicone / AI Gateway &amp; LLM Observability。发现渠道 models.dev。",
     "checked_at": "2026-11-04",
@@ -3404,6 +3906,36 @@
         "models_http": 200,
         "error": "",
         "final_url": "https://ai-gateway.helicone.ai/v1/models"
+      }
+    ]
+  },
+  "hubcodex": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。 域名来自第三方测评站映射，非站方自述首页直链",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://apiranking.github.io/relay-prices/recommend/",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://apicheck.vip/site/hubcodex-fun",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://hubcodex.fun",
+        "title": "枢码AI 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://hubcodex.fun/",
+        "title": "HubCodex - AI API 智能网关平台",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://hubcodex.fun/"
       }
     ]
   },
@@ -3500,6 +4032,50 @@
         "models_http": 401,
         "error": "",
         "final_url": "https://api.hyperbolic.xyz/v1/models"
+      }
+    ]
+  },
+  "hziai": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.openprice.cc/api-compare/gpt",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://hziai.cc/",
+        "title": "HZ AI 站点"
+      },
+      {
+        "url": "https://hziai.cc/about",
+        "title": "HZ AI 站点"
+      },
+      {
+        "url": "https://hziai.cc",
+        "title": "HZ AI 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://hziai.cc/",
+        "title": "HZ AI · 连接全球前沿模型 · 确定性 AI 算力底座",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://hziai.cc/"
+      },
+      {
+        "url": "https://api.hzapi.vip/",
+        "title": "HZ- API - AI API Gateway",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.hzapi.vip/"
       }
     ]
   },
@@ -3699,6 +4275,32 @@
       }
     ]
   },
+  "infistar": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://cardpilot.modelbridge.cc/gateways",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://infistar.cc",
+        "title": "无限星河AI 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://infistar.cc/",
+        "title": "无限星河AI（Infistar）— 多模型统一 API 网关",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://infistar.cc/"
+      }
+    ]
+  },
   "io-net": {
     "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：The Open Source AI Infrastructure Platform - io.net - io.net。发现渠道 models.dev。",
     "checked_at": "2026-11-04",
@@ -3746,6 +4348,32 @@
         "models_http": 401,
         "error": "",
         "final_url": "https://api.intelligence.io.solutions/v1/models"
+      }
+    ]
+  },
+  "jbbtoken": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://cardpilot.modelbridge.cc/gateways",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://jbbtoken.cn",
+        "title": "金贝贝 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://jbbtoken.cn/",
+        "title": "JBBToken - OpenAI / Claude API 中转站，支持 GPT、Codex、国产模型",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://jbbtoken.cn/"
       }
     ]
   },
@@ -3803,8 +4431,78 @@
       }
     ]
   },
+  "juxingai": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://cardpilot.modelbridge.cc/gateways",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://juxingai.top",
+        "title": "聚星AI 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://juxingai.top/",
+        "title": "中转站",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://juxingai.top/"
+      }
+    ]
+  },
+  "khala": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.openprice.cc/api-compare/gpt",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://www.khala.online/",
+        "title": "卡拉 Khala 站点"
+      },
+      {
+        "url": "https://khala.online/docs",
+        "title": "卡拉 Khala 站点"
+      },
+      {
+        "url": "https://khala.online",
+        "title": "卡拉 Khala 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://khala.online/",
+        "title": "卡拉 Khala · 把 AI 接入做好，让你的工作不断线",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://khala.online/"
+      },
+      {
+        "url": "https://api.khala.online/v1/",
+        "title": "卡拉 Khala - AI API Gateway",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.khala.online/v1"
+      }
+    ]
+  },
   "kimi-coding": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。页面标题：Kimi For Coding。发现渠道 models.dev。",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。页面标题：Kimi For Coding。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 不并入 operator=月之暗面 的 moonshot。",
     "checked_at": "2026-11-04",
     "sources": [
       {
@@ -3854,6 +4552,40 @@
         "models_http": 404,
         "error": "",
         "final_url": "https://api.kimi.com/v1/models"
+      }
+    ]
+  },
+  "kunkunai": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.openprice.cc/api-compare/gpt",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://kunkunai.cn/pricing/gpt-6.2-sol",
+        "title": "困困 AI 站点"
+      },
+      {
+        "url": "https://www.openprice.cc/api-compare/sites/kunkunai-cn-9d989e3b319b",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://kunkunai.cn",
+        "title": "困困 AI 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://kunkunai.cn/",
+        "title": "困困 AI",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://kunkunai.cn/"
       }
     ]
   },
@@ -3946,6 +4678,66 @@
         "models_http": 401,
         "error": "",
         "final_url": ""
+      }
+    ]
+  },
+  "linkai": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://cardpilot.modelbridge.cc/gateways",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://apiranking.github.io/relay-prices/recommend/",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://linkai.shop",
+        "title": "LinkAI 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://linkai.shop/",
+        "title": "AILink",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://linkai.shop/"
+      }
+    ]
+  },
+  "linlongs": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://apizhongzhuanzhan.github.io/gpt-zhongzhuanzhan/",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://www.linlongs.com",
+        "title": "灵珑AI 站点"
+      },
+      {
+        "url": "https://linlongs.com",
+        "title": "灵珑AI 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://linlongs.com/",
+        "title": "灵珑AI",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://linlongs.com/"
       }
     ]
   },
@@ -4146,7 +4938,7 @@
     ]
   },
   "minimax": {
-    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 404；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。 页面标题：404 Not Found 2026-11-04 三分类迁移：type=model-vendor，trust_level=high。未重复登录探测。",
+    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 404；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。 页面标题：404 Not Found 2026-11-04 三分类迁移：type=model-vendor，trust_level=high。未重复登录探测。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。",
     "checked_at": "2026-10-20",
     "sources": [
       {
@@ -4188,7 +4980,7 @@
     ]
   },
   "minimax-io": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 307；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：MiniMax API Platform。发现渠道 models.dev。",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 307；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：MiniMax API Platform。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。",
     "checked_at": "2026-11-04",
     "sources": [
       {
@@ -4534,7 +5326,7 @@
     ]
   },
   "moonshot-global": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：Kimi API Platform。发现渠道 models.dev。",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：Kimi API Platform。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 不并入 operator=月之暗面 的 moonshot。",
     "checked_at": "2026-11-04",
     "sources": [
       {
@@ -4687,6 +5479,66 @@
       }
     ]
   },
+  "nekoapi": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。 OpenPrice 有名，官网域名本轮未解析到",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.openprice.cc/api-compare/gpt",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://999555999.com/faq",
+        "title": "肥猫 AI 站点"
+      },
+      {
+        "url": "https://tokenprice.cc/llm-gateway/999555999-com",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://999555999.com",
+        "title": "肥猫 AI 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://999555999.com/",
+        "title": "猫肥AI",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://999555999.com/"
+      }
+    ]
+  },
+  "nexaxis": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://cardpilot.modelbridge.cc/gateways",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://nexaxis.ai",
+        "title": "Nexaxis 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://nexaxis.ai/",
+        "title": "NEXAXIS API",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://nexaxis.ai/"
+      }
+    ]
+  },
   "nextapi": {
     "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 404；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。 页面标题：NextAPI 2026-11-04 三分类迁移：type=relay，trust_level=low。未重复登录探测。",
     "checked_at": "2026-10-20",
@@ -4726,6 +5578,32 @@
         "models_http": 401,
         "error": "",
         "final_url": ""
+      }
+    ]
+  },
+  "niceai": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.apiznz.com/site/lists/cat/3",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://niceai.dev",
+        "title": "NiceAI 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://niceai.dev/",
+        "title": "NiceAI - 稳定的 AI 大模型 API 中转站 | Claude · GPT · Gemini",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://niceai.dev/"
       }
     ]
   },
@@ -4914,6 +5792,40 @@
         "models_http": 404,
         "error": "",
         "final_url": "https://inference.generativeai.us-chicago-1.oci.oraclecloud.com/v1/models"
+      }
+    ]
+  },
+  "ofox": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。 社区与导航有名，域名本轮未稳",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.apiznz.com/",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://linux.do/t/topic/2118024",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://ofox.ai/zh/docs/api",
+        "title": "Ofox 站点"
+      },
+      {
+        "url": "https://ofox.ai",
+        "title": "Ofox 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://ofox.ai/",
+        "title": "OfoxAI - One API for GPT/Claude/Gemini + 100 LLMs",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://ofox.ai/"
       }
     ]
   },
@@ -5273,6 +6185,40 @@
       }
     ]
   },
+  "openox": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://openox.tech/",
+        "title": "OpenOx 站点"
+      },
+      {
+        "url": "https://apiranking.github.io/relay-prices/recommend/",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://www.apiznz.com/",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://openox.tech",
+        "title": "OpenOx 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://openox.tech/",
+        "title": "OpenOx - 一站式 AI API 接入平台",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://openox.tech/"
+      }
+    ]
+  },
   "openrouter": {
     "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。 页面标题：OpenRouter 2026-11-04 三分类迁移：type=third-party，trust_level=high。未重复登录探测。",
     "checked_at": "2026-10-20",
@@ -5366,7 +6312,7 @@
     ]
   },
   "packyapi": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 401。页面标题：PackyAPI - Global AI API Aggregation Platform | 全球领先的 AI API 聚合平台。发现渠道 cc-switch。",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 401。页面标题：PackyAPI - Global AI API Aggregation Platform | 全球领先的 AI API 聚合平台。发现渠道 cc-switch。 2026-12-14 目录外候选 packyapi.com DNS 无法解析；已有记录为 packyapi.ai。不能仅凭站名把失败域当成同一运营证明。",
     "checked_at": "2026-11-04",
     "sources": [
       {
@@ -5454,6 +6400,36 @@
         "models_http": 401,
         "error": "",
         "final_url": "https://api.pateway.ai/v1/models"
+      }
+    ]
+  },
+  "peroai": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.openprice.cc/api-compare/gpt",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://www.openprice.cc/api-compare/sites/per",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://peroai.cc",
+        "title": "peroai 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://peroai.cc/",
+        "title": "peroai · 大模型 API 中转",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://peroai.cc/"
       }
     ]
   },
@@ -5791,6 +6767,122 @@
       }
     ]
   },
+  "qqqrouter": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。 公开文档称统一 API 聚合，兼容 OpenAI / Anthropic / Gemini；文档给出 base_url https://console.qqqrouter.ai。控制台标题为 New API，backend 记为探测痕迹而非目录条目。按三方供应商收录。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://qqqrouter.ai/docs",
+        "title": "QQQRouter 站点"
+      },
+      {
+        "url": "https://qqqrouter.ai/docs/quickstart",
+        "title": "QQQRouter 站点"
+      },
+      {
+        "url": "https://qqqrouter.ai",
+        "title": "QQQRouter 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://qqqrouter.ai/",
+        "title": "QQQRouter - One API for Every AI Model | LLM Router",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://qqqrouter.ai/"
+      },
+      {
+        "url": "https://console.qqqrouter.ai/",
+        "title": "New API",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://console.qqqrouter.ai/"
+      }
+    ]
+  },
+  "quanzil": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。 jeniya.cn 跳转到运营域 quanzil.com，记录以 quanzil.com 为键，两边都写入 related_sites / evidence。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.apiznz.com/",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://quanzil.com",
+        "title": "全智API 站点"
+      },
+      {
+        "url": "https://jeniya.cn",
+        "title": "全智API 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://jeniya.cn/",
+        "title": "首页 - 全智API,AI大模型API中转站接口平台,ChatGPT API,DeepSeek API,Claude API接口中转站,OpenAI API Key获取,AI中转站",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://quanzil.com/"
+      },
+      {
+        "url": "https://quanzil.com/",
+        "title": "首页 - 全智API,AI大模型API中转站接口平台,ChatGPT API,DeepSeek API,Claude API接口中转站,OpenAI API Key获取,AI中转站",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://quanzil.com/"
+      }
+    ]
+  },
+  "relayai": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。 官网写明由理我互联网（深圳）有限公司运营的企业级大模型 API 聚合；api.relayai.com.cn/v1 本轮 HTTP 401（需密钥）。按三方供应商收录，不是中转站。 企业级聚合，自称深圳立沃互联运营；偏合规聚合而非私下中转",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.relayai.com.cn/",
+        "title": "RelayAI 站点"
+      },
+      {
+        "url": "https://www.relayai.com.cn",
+        "title": "RelayAI 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://www.relayai.com.cn/",
+        "title": "RelayAI｜企业级大模型 API 聚合与统一接入服务",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.relayai.com.cn/"
+      },
+      {
+        "url": "https://api.relayai.com.cn/v1/",
+        "title": "RelayAI",
+        "checked_at": "2026-12-14",
+        "http": 401,
+        "api_status": "401",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.relayai.com.cn/v1/"
+      }
+    ]
+  },
   "replicate": {
     "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：Replicate - Run AI with an API。发现渠道 manual。",
     "checked_at": "2026-11-04",
@@ -5887,8 +6979,48 @@
       }
     ]
   },
+  "rightapi": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。 宣传域 right.codes 跳转到运营域 rightapi.io，记录以 rightapi.io 为键，两边都写入 related_sites / evidence。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://cardpilot.modelbridge.cc/gateways",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://rightapi.io",
+        "title": "Right Code 站点"
+      },
+      {
+        "url": "https://right.codes",
+        "title": "Right Code 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://right.codes/",
+        "title": "Right Code - 企业级 AI Agent 分发平台",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://rightapi.io/"
+      },
+      {
+        "url": "https://rightapi.io/",
+        "title": "Right Code - 企业级 AI Agent 分发平台",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://rightapi.io/"
+      }
+    ]
+  },
   "runapi": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200 · new-api/one-api RunAPI homepage info (fetched 2026-01-20)\r\n\r\nURL: https://runapi.co/\r\nTitle: RunAPI\r\nMeta description: Unified API gateway for AI models. Access multiple AI providers through a single API endpoint.\r\nMeta notes:\r\n- Open Graph / Twitter Card tags exist in HTML but are commented out (\"temporarily disabled\").\r\nApp notes:\r\n- Single-page app; <noscript> says: \"You need to enable JavaScript to run this app.\"\r\n- Loads module script: /assets/index-DDmuduCv.js\r\n- Preloads chunks: /assets/react-core-BNc9pxDP.js, /assets/semi-ui-YAz6vzx9.js, /assets/tools-D1zgZm5_.js, /assets/react-components-s0FKEbJK.js, /assets/i18n-BN8uAjke.js\r\n- CSS: /assets/semi-ui-yRXI6evF.css, /assets/index-BjzrouQ2.css\r；GET /v1/models 仅看状态码 401。页面标题：RunAPI:全球领先的API聚合平台。发现渠道 cc-switch。",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200 · new-api/one-api RunAPI homepage info (fetched 2026-01-20)\r\n\r\nURL: https://runapi.co/\r\nTitle: RunAPI\r\nMeta description: Unified API gateway for AI models. Access multiple AI providers through a single API endpoint.\r\nMeta notes:\r\n- Open Graph / Twitter Card tags exist in HTML but are commented out (\"temporarily disabled\").\r\nApp notes:\r\n- Single-page app; <noscript> says: \"You need to enable JavaScript to run this app.\"\r\n- Loads module script: /assets/index-DDmuduCv.js\r\n- Preloads chunks: /assets/react-core-BNc9pxDP.js, /assets/semi-ui-YAz6vzx9.js, /assets/tools-D1zgZm5_.js, /assets/react-components-s0FKEbJK.js, /assets/i18n-BN8uAjke.js\r\n- CSS: /assets/semi-ui-yRXI6evF.css, /assets/index-BjzrouQ2.css\r；GET /v1/models 仅看状态码 401。页面标题：RunAPI:全球领先的API聚合平台。发现渠道 cc-switch。 2026-12-14 目录外候选 runapi.co 返回 502；已有记录为 runapi.host。backend 曾抓取 runapi.co，但是否持续同运营未再证实，不另建条目、不把失败域写入 related_sites。",
     "checked_at": "2026-11-04",
     "sources": [
       {
@@ -6218,7 +7350,7 @@
     ]
   },
   "siliconflow": {
-    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 200。 页面标题：硅基流动 SiliconFlow - 大模型 API 与 AI 云服务平台 2026-11-04 三分类迁移：type=third-party，trust_level=high。未重复登录探测。",
+    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 200。 页面标题：硅基流动 SiliconFlow - 大模型 API 与 AI 云服务平台 2026-11-04 三分类迁移：type=third-party，trust_level=high。未重复登录探测。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。",
     "checked_at": "2026-10-20",
     "sources": [
       {
@@ -6260,7 +7392,7 @@
     ]
   },
   "siliconflow-global": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：SiliconFlow – AI Infrastructure for LLMs &amp; Multimodal Models。发现渠道 models.dev。",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：SiliconFlow – AI Infrastructure for LLMs &amp; Multimodal Models。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。",
     "checked_at": "2026-11-04",
     "sources": [
       {
@@ -6456,7 +7588,7 @@
     ]
   },
   "stepfun": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：阶跃星辰开放平台。发现渠道 models.dev。",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：阶跃星辰开放平台。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。",
     "checked_at": "2026-11-04",
     "sources": [
       {
@@ -6510,7 +7642,7 @@
     ]
   },
   "stepfun-global": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：StepFun Open Platform。发现渠道 models.dev。",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：StepFun Open Platform。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。",
     "checked_at": "2026-11-04",
     "sources": [
       {
@@ -6609,6 +7741,70 @@
       }
     ]
   },
+  "subrouter": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://cardpilot.modelbridge.cc/gateways",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://apiranking.github.io/relay-prices/recommend/",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://subrouter.ai",
+        "title": "SubRouter 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://subrouter.ai/",
+        "title": "AI API Gateway, Model Router &amp; Marketplace | SubRouter",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://subrouter.ai/"
+      }
+    ]
+  },
+  "sudeng": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。 多家导航站写官网 sudeng.cc",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://ztest.ai/site/sudeng",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://www.hvoyai.com/sites/sudengcc/",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://apizhongzhuanzhan.github.io/gpt-zhongzhuanzhan/",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://sudeng.cc",
+        "title": "速蹬 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://sudeng.cc/",
+        "title": "速蹬 - AI API Gateway",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://sudeng.cc/"
+      }
+    ]
+  },
   "sudocode": {
     "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 403；GET /v1/models 仅看状态码 401。页面标题：SudoCode - Claude Code 与 Codex 统一 API Base。发现渠道 cc-switch。",
     "checked_at": "2026-11-04",
@@ -6702,7 +7898,7 @@
     ]
   },
   "tencent-hunyuan": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：腾讯混元大模型_大语言模型_自然语言大模型- 腾讯云。发现渠道 manual。",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：腾讯混元大模型_大语言模型_自然语言大模型- 腾讯云。发现渠道 manual。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 混元与 TokenHub 是腾讯云不同产品，名称与 id 保留。",
     "checked_at": "2026-11-04",
     "sources": [
       {
@@ -6748,7 +7944,7 @@
     ]
   },
   "tencent-tokenhub": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：TokenHub_腾讯云。发现渠道 models.dev。",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：TokenHub_腾讯云。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 混元与 TokenHub 是腾讯云不同产品，名称与 id 保留。",
     "checked_at": "2026-11-04",
     "sources": [
       {
@@ -6844,6 +8040,36 @@
         "models_http": 410,
         "error": "",
         "final_url": "https://therouter.ai/v1/models"
+      }
+    ]
+  },
+  "timicc": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.apiznz.com/",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://www.apiznz.com/site/lists/cat/3",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://timicc.com",
+        "title": "TiMi CC 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://timicc.com/",
+        "title": "TiMi CC - AI API Gateway",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://timicc.com/"
       }
     ]
   },
@@ -6981,6 +8207,58 @@
       }
     ]
   },
+  "tokenworks": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.openprice.cc/api-compare/gpt",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://tokenworks.dev",
+        "title": "tokenworks.dev 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://tokenworks.dev/",
+        "title": "OpenAI-compatible API access, pay per token",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://tokenworks.dev/"
+      }
+    ]
+  },
+  "toknex": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://cardpilot.modelbridge.cc/gateways",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://toknex.ai",
+        "title": "Toknex 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://toknex.ai/",
+        "title": "Toknex - Unified AI Model Gateway",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://toknex.ai/"
+      }
+    ]
+  },
   "tu-zi": {
     "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 401。页面标题：兔子API。发现渠道 cc-switch。",
     "checked_at": "2026-11-04",
@@ -7069,6 +8347,32 @@
       }
     ]
   },
+  "unifiedapi": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.apiznz.com/site/lists/cat/3",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://unifiedapi.cloud",
+        "title": "Unified API 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://unifiedapi.cloud/",
+        "title": "Unified API",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://unifiedapi.cloud/"
+      }
+    ]
+  },
   "upstage": {
     "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：Upstage AI - Building intelligence for the future of work。发现渠道 models.dev。",
     "checked_at": "2026-11-04",
@@ -7116,6 +8420,36 @@
         "models_http": 401,
         "error": "",
         "final_url": "https://api.upstage.ai/v1/models"
+      }
+    ]
+  },
+  "uuapi": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://uuapi.net/",
+        "title": "UU API 站点"
+      },
+      {
+        "url": "https://apiranking.github.io/relay-prices/recommend/",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://uuapi.net",
+        "title": "UU API 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://uuapi.net/",
+        "title": "UU API - AI API Gateway",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://uuapi.net/"
       }
     ]
   },
@@ -7407,6 +8741,42 @@
       }
     ]
   },
+  "vveai": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。 独立于已收录的 V-API（v-api / gpt-ge）。vveai.com 本身 DNS 失败，运营页为 api.vveai.com。 api.vveai.com",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.apiznz.com/",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://api.vveai.com",
+        "title": "vveai 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://vveai.com/",
+        "title": "vveai",
+        "checked_at": "2026-12-14",
+        "http": 0,
+        "api_status": "",
+        "models_http": null,
+        "error": "getaddrinfo ENOTFOUND vveai.com",
+        "final_url": ""
+      },
+      {
+        "url": "https://api.vveai.com/",
+        "title": "V-API - 为您提供稳定可靠的Openai ChatGPT、Gemini、Claude、Deepseek、Grok、openclaw等API直连中转服务！",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.vveai.com/"
+      }
+    ]
+  },
   "wandb-coreweave": {
     "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 401；GET /v1/models 仅看状态码 401。页面标题：Serverless Inference | CoreWeave。发现渠道 models.dev。",
     "checked_at": "2026-11-04",
@@ -7457,6 +8827,32 @@
       }
     ]
   },
+  "wenming7": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.apiznz.com/",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://wenming7.cn",
+        "title": "稳明光语纪 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://wenming7.cn/",
+        "title": "稳明光语纪 - AI应用商城 | 写作·图像·电商·数据分析",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://wenming7.cn/"
+      }
+    ]
+  },
   "whatai": {
     "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 403；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。 样本备注：站点公告关闭/退款 样本标题曾显示关闭及退款说明；本轮首页为 Cloudflare 拦截。 页面标题：Just a moment... 2026-11-04 三分类迁移：type=relay，trust_level=low。未重复登录探测。",
     "checked_at": "2026-10-20",
@@ -7500,7 +8896,7 @@
     ]
   },
   "wlai": {
-    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200 · 云雾 API 20261019-114428；GET /v1/models 仅看状态码 401。 页面标题：YUNWU.AI (云雾 API) - 高速、稳定的 AI API 中转站 2026-11-04 三分类迁移：type=relay，trust_level=low。未重复登录探测。",
+    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200 · 云雾 API 20261019-114428；GET /v1/models 仅看状态码 401。 页面标题：YUNWU.AI (云雾 API) - 高速、稳定的 AI API 中转站 2026-11-04 三分类迁移：type=relay，trust_level=low。未重复登录探测。 2026-12-14 按中转站域名规则保持 wlai.vip 独立记录；与 yunwu.ai 仅 related_sites / related_ids 关联。",
     "checked_at": "2026-10-20",
     "sources": [
       {
@@ -7637,6 +9033,40 @@
       }
     ]
   },
+  "xdcn": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://xdcn.top/",
+        "title": "小丁AI 站点"
+      },
+      {
+        "url": "https://apiranking.github.io/relay-prices/recommend/",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://www.apiznz.com/",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://xdcn.top",
+        "title": "小丁AI 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://xdcn.top/",
+        "title": "New API",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://xdcn.top/"
+      }
+    ]
+  },
   "xfyun-astron": {
     "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：讯飞星辰MaaS平台-官网。发现渠道 cc-switch。",
     "checked_at": "2026-11-04",
@@ -7741,6 +9171,112 @@
       }
     ]
   },
+  "xingqiaoapi": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.apiznz.com/site/lists/cat/3",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://xingqiaoapi.xyz",
+        "title": "星桥ai 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://xingqiaoapi.xyz/",
+        "title": "星桥 - AI API Gateway",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://xingqiaoapi.xyz/"
+      }
+    ]
+  },
+  "xingyi888": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.openprice.cc/api-compare/gpt",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://xingyi888.com/",
+        "title": "兴一 XINGYI 站点"
+      },
+      {
+        "url": "https://xingyi888.com/docs/",
+        "title": "兴一 XINGYI 站点"
+      },
+      {
+        "url": "https://xingyi888.com",
+        "title": "兴一 XINGYI 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://xingyi888.com/",
+        "title": "兴一 XINGYI · 多模型 API 入口与 Claude Code、Codex 接入",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://xingyi888.com/"
+      },
+      {
+        "url": "https://api.xingyi888.com/v1/",
+        "title": "兴一 XINGYI",
+        "checked_at": "2026-12-14",
+        "http": 502,
+        "api_status": "502",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.xingyi888.com/v1"
+      }
+    ]
+  },
+  "xyc-ai": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://cardpilot.modelbridge.cc/gateways",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://www.xyc.ai",
+        "title": "XycAi 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://xyc.ai/",
+        "title": "XycAi AI 中转站（星云AI海外版）- 大模型 API · 全网首创 SLA 自动赔付",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.xyc.ai/"
+      },
+      {
+        "url": "https://www.xyc.ai/",
+        "title": "XycAi AI 中转站（星云AI海外版）- 大模型 API · 全网首创 SLA 自动赔付",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.xyc.ai/"
+      }
+    ]
+  },
   "yi": {
     "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 410。页面标题：零一万物-大模型开放平台。发现渠道 manual。",
     "checked_at": "2026-11-04",
@@ -7783,8 +9319,38 @@
       }
     ]
   },
+  "yiluapi": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.apiznz.com/site/lists/cat/3",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://www.apiznz.com/",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://yiluapi.top",
+        "title": "一路API 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://yiluapi.top/",
+        "title": "YiluAPI",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://yiluapi.top/"
+      }
+    ]
+  },
   "yunwu": {
-    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200 · 云雾 API 20261019-114428；GET /v1/models 仅看状态码 401。 页面标题：YUNWU.AI (云雾 API) - 高速、稳定的 AI API 中转站 2026-11-04 三分类迁移：type=relay，trust_level=low。未重复登录探测。",
+    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200 · 云雾 API 20261019-114428；GET /v1/models 仅看状态码 401。 页面标题：YUNWU.AI (云雾 API) - 高速、稳定的 AI API 中转站 2026-11-04 三分类迁移：type=relay，trust_level=low。未重复登录探测。 2026-12-14 按中转站域名规则：yunwu.ai 与 wlai.vip 分列。从 api_base_urls 移除 api.wlai.vip，关联改放 related_sites / related_ids。",
     "checked_at": "2026-10-20",
     "sources": [
       {
@@ -7822,6 +9388,36 @@
         "models_http": 401,
         "error": "",
         "final_url": ""
+      }
+    ]
+  },
+  "yyapi": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.yyapi.cloud/",
+        "title": "云影 API 站点"
+      },
+      {
+        "url": "https://apiranking.github.io/relay-prices/recommend/",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://yyapi.cloud",
+        "title": "云影 API 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://yyapi.cloud/",
+        "title": "New API",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://yyapi.cloud/"
       }
     ]
   },
@@ -7922,6 +9518,32 @@
         "models_http": 404,
         "error": "",
         "final_url": "https://api.z.ai/v1/models"
+      }
+    ]
+  },
+  "zen-ai": {
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.apiznz.com/site/lists/cat/3",
+        "title": "发现来源"
+      },
+      {
+        "url": "https://zen-ai.top",
+        "title": "zen-ai.top 站点"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://zen-ai.top/",
+        "title": "New API",
+        "checked_at": "2026-12-14",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://zen-ai.top/"
       }
     ]
   },
