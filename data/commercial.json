@@ -2341,6 +2341,21 @@
       }
     ]
   },
+  "lumo-code-cli": {
+    "offer": "paid-service",
+    "verified_at": "2026-12-14",
+    "notes": "官方 2026-12-10 博文与安装说明：Lumo Code 需要 API key（自备支持提供商密钥，或 Lumo Ultra / 商业计划的 Lumo API）。Free 档含 Lumo Code（需自备 key）；新消费者档 Basic / Plus / Ultra，Ultra 含每月 API 额度。按已核验官方付费服务记录，不记录易变价格。此标签不表示 CLI 客户端必须付费。",
+    "sources": [
+      {
+        "url": "https://proton.me/blog/lumo-code-api",
+        "title": "官方博文：Lumo Code 需要 API key；Basic / Plus / Ultra 计划"
+      },
+      {
+        "url": "https://proton.me/support/how-to-install-lumo-code",
+        "title": "官方安装说明：需含 Lumo API 的 Proton 计划或自备 API key"
+      }
+    ]
+  },
   "mira-desktop": {
     "offer": "paid-service",
     "verified_at": "2026-12-07",

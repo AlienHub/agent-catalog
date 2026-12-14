@@ -4062,7 +4062,7 @@
     "verified_at": "2026-10-13"
   },
   "hermes-agent-cli": {
-    "notes": "官方有Hermes Desktop入口，但本轮只确证该仓库CLI/TUI与消息网关的许可；桌面发行单独核验再加。 平台/形态以官方资料为依据；未做安装、运行或可访问性测试。 2026-10-13 证据刷新：GitHub Releases 最新为 v0.21.7。官方文档确认原生 Windows CLI/TUI，以及独立的 Desktop GUI（含 MSIX / Microsoft Store 分发）；本条仍只表示 CLI。桌面形态见 hermes-agent-desktop。 2026-10-13 Logo 核验：收录 Lobe Icons 纯矢量 SVG，原样保存；商标仍归权利人，未推定品牌授权。",
+    "notes": "官方有Hermes Desktop入口，但本轮只确证该仓库CLI/TUI与消息网关的许可；桌面发行单独核验再加。 平台/形态以官方资料为依据；未做安装、运行或可访问性测试。 2026-10-13 证据刷新：GitHub Releases 最新为 v0.21.7。官方文档确认原生 Windows CLI/TUI，以及独立的 Desktop GUI（含 MSIX / Microsoft Store 分发）；本条仍只表示 CLI。桌面形态见 hermes-agent-desktop。 2026-10-13 Logo 核验：收录 Lobe Icons 纯矢量 SVG，原样保存；商标仍归权利人，未推定品牌授权。 2026-12-14 证据刷新：大版本 v1.0.0 “The Olympus Release”（2026-12-08T12:23:18Z）；GitHub Releases 最新非预发布为 **v1.0.3**（2026-12-12T20:35:40Z）。不把 canary/预发布当作最新稳定版。1.0 发行说明写明该标签覆盖桌面应用、Microsoft Store、CLI、Docker 与 Hermes Cloud。官网已从 hermes-agent.nousresearch.com 301 至 https://hermesagent.com。1.0 称重新设计 Desktop 与 Webapp；Webapp 在 1.0 前已存在（dashboard / hermes serve / 已保存网关），不是本窗口新出现的独立用户界面，不补录 Web。本条仍只表示 CLI。LICENSE 仍为 MIT（文件另含第三方 OAuth 凭证说明，不改变 MIT 授权）。官网/仓库资料核验，未做安装、运行或区域可用性测试。",
     "sources": [
       {
         "url": "https://github.com/NousResearch/hermes-agent/blob/main/README.md",
@@ -4071,10 +4071,6 @@
       {
         "url": "https://github.com/NousResearch/hermes-agent/blob/main/LICENSE",
         "title": "Official license"
-      },
-      {
-        "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.21.7",
-        "title": "Hermes Agent GitHub Releases · v0.21.7（2026-10-12）"
       },
       {
         "url": "https://hermes-agent.nousresearch.com/docs/user-guide/windows-native",
@@ -4087,9 +4083,25 @@
       {
         "url": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
         "title": "LobeHub Icons MIT 许可；商标归各自权利人"
+      },
+      {
+        "url": "https://hermesagent.com/",
+        "title": "Hermes Agent 官网（原 hermes-agent.nousresearch.com 301 至此）"
+      },
+      {
+        "url": "https://github.com/NousResearch/hermes-agent/releases",
+        "title": "Hermes Agent GitHub Releases"
+      },
+      {
+        "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+        "title": "Hermes Agent GitHub Releases · v1.0.0 The Olympus Release（2026-12-08）"
+      },
+      {
+        "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3",
+        "title": "Hermes Agent GitHub Releases · v1.0.3（2026-12-12，最新非预发布）"
       }
     ],
-    "verified_at": "2026-10-13"
+    "verified_at": "2026-12-14"
   },
   "qwenpaw-cli": {
     "notes": "CoPaw官方仓库现重定向QwenPaw；Console/TUI可运行应用，非仅AgentScope框架。桌面版提及但独立发行细节待核。 平台/形态以官方资料为依据；未做安装、运行或可访问性测试。 2026-10-13 Logo 核验：收录官方仓库纯矢量 SVG，原样保存；商标仍归权利人。",
@@ -8316,7 +8328,7 @@
     "verified_at": "2026-10-13"
   },
   "hermes-agent-desktop": {
-    "notes": "官方 Desktop 为独立 GUI：与 CLI/TUI/网关共用同一 Agent 核心与配置，但不是终端界面。官方文档写明运行于 macOS（Apple Silicon）、Windows、Linux；Windows 另有独立 MSIX / Microsoft Store 包，仍属同一桌面形态，不另建记录。官网提供 Desktop 下载入口。核验日 GitHub Releases 最新 CLI/源码标签为 v0.21.7，未把该标签直接当作独立桌面版本号。Logo 来自 Lobe Icons 纯矢量 SVG。官网资料核验，未做安装、运行或区域可用性测试。",
+    "notes": "官方 Desktop 为独立 GUI：与 CLI/TUI/网关共用同一 Agent 核心与配置，但不是终端界面。官方文档写明运行于 macOS（Apple Silicon）、Windows、Linux；Windows 另有独立 MSIX / Microsoft Store 包，仍属同一桌面形态，不另建记录。官网提供 Desktop 下载入口。核验日 GitHub Releases 最新 CLI/源码标签为 v0.21.7，未把该标签直接当作独立桌面版本号。Logo 来自 Lobe Icons 纯矢量 SVG。官网资料核验，未做安装、运行或区域可用性测试。 2026-12-14 证据刷新：大版本 v1.0.0 “The Olympus Release”（2026-12-08）；最新非预发布 **v1.0.3**（2026-12-12T20:35:40Z）明确覆盖 macOS .dmg/.zip、Windows 安装包、Linux AppImage、Microsoft Store 与 CLI。不把 canary/预发布当作最新稳定版。官网已 301 至 https://hermesagent.com。1.0 重新设计的 Webapp 在 1.0 前已存在，不作为本窗口新形态补录。本条仍只表示桌面 GUI。LICENSE 仍为 MIT。官网/仓库资料核验，未做安装、运行或区域可用性测试。",
     "sources": [
       {
         "url": "https://hermes-agent.nousresearch.com/",
@@ -8331,19 +8343,35 @@
         "title": "官方 Windows Native 指南：MSIX / Microsoft Store 为桌面发行，不同于源码安装脚本"
       },
       {
-        "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.21.7",
-        "title": "Hermes Agent GitHub Releases · v0.21.7（2026-10-12）"
-      },
-      {
         "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/hermesagent.svg",
         "title": "LobeHub Icons — Hermes Agent 原始 SVG"
       },
       {
         "url": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
         "title": "LobeHub Icons MIT 许可；商标归各自权利人"
+      },
+      {
+        "url": "https://hermesagent.com/",
+        "title": "Hermes Agent 官网：Desktop App 下载入口（原站 301）"
+      },
+      {
+        "url": "https://hermesagent.com/docs/user-guide/desktop",
+        "title": "官方 Hermes Desktop 文档"
+      },
+      {
+        "url": "https://github.com/NousResearch/hermes-agent/releases",
+        "title": "Hermes Agent GitHub Releases"
+      },
+      {
+        "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
+        "title": "Hermes Agent GitHub Releases · v1.0.0 The Olympus Release（2026-12-08）"
+      },
+      {
+        "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3",
+        "title": "Hermes Agent GitHub Releases · v1.0.3（2026-12-12，最新非预发布）"
       }
     ],
-    "verified_at": "2026-10-13"
+    "verified_at": "2026-12-14"
   },
   "xxl-ai-web": {
     "notes": "官方 README 明确云版为 B/S Web 应用（xxl-ai-api + xxl-ai-ui），可独立于 Desk 桌面端使用。GitHub Releases 核验日最新为 1.1.1（2026-10-08）。自托管部署，无统一公共应用域名。根 LICENSE 为 GNU GPL v3，README 写明 GPL v3 而非 GPL-3.0-or-later，故开源元数据记为 source-available。官网/仓库资料核验，未做安装、运行或区域可用性测试。未找到可核验纯矢量 SVG。",
@@ -14700,6 +14728,108 @@
     ],
     "notes": "豆包工作网页版与桌面端共用 product_id=doubao-work，与豆包聊天网页（id=doubao）分开计数。官方产品区分页将网页版列为豆包工作主入口；画布等功能文档写明支持网页版。用户面向主机名为 www.doubao.com（与豆包聊天共用，目录允许共享主机名）；https://www.doubao.com/work 为产品站/下载与介绍页，未发现独立应用子域。不把豆包 App/网页内的工作标签或飞书入口另列为记录。未据此承诺网页端具备桌面端全部本地电脑操作能力。无公开应用源码仓库。Logo 使用官网独立 PNG，不复用豆包聊天 SVG。",
     "verified_at": "2026-12-03"
+  },
+  "lumo-code-cli": {
+    "notes": "Proton AG 出品的隐私优先编程 Agent Lumo Code，是已收录 Lumo（product_id=lumo）的终端 CLI 形态，不是独立产品。官方 2026-12-10 博文宣布 Lumo Code 与 Lumo API。本条仅 CLI/TUI；ACP 接入 Zed 等编辑器是同一 lumo 二进制通过 Agent Client Protocol 工作，不另建 IDE 插件记录。会话可同步到已有 Lumo 桌面/Web，不另计形态。官方产品页 developer.proton.me/lumo-code；安装指南 proton.me/support/how-to-install-lumo-code。仓库 ProtonLumo/lumo-code 创建于 2026-12-10，无 GitHub Releases。核验日官方 latest VERSION（https://lumo.protondownload.com/code/latest/VERSION）与 Cargo.toml workspace.package.version 均为 **0.6.7**。安装脚本从 lumo.protondownload.com 拉取；平台为 macOS（Apple silicon 与 Intel）、Linux（x86_64 与 arm64）、Windows（x64；Arm 经仿真）。Cargo.toml license GPL-3.0-or-later，根 LICENSE 为 GNU GPL v3；在本目录 open-source 允许的 OSI 表达式内，记 open-source。README 写明目前无法从本仓库完整构建（依赖 Proton 内部 Rust registry 的 crates）。Logo 沿用已核验官方 Lumo 产品标 icons/lumo.svg（WebClients applications/lumo/src/favicon.svg）。官网/仓库资料核验，未做安装、登录、运行或区域可用性测试。官方品牌资产归权利人，未推定商标许可。",
+    "sources": [
+      {
+        "url": "https://proton.me/blog/lumo-code-api",
+        "title": "官方博文：Lumo Code and API（2026-12-10）"
+      },
+      {
+        "url": "https://developer.proton.me/lumo-code",
+        "title": "Lumo Code 官方产品页：隐私优先终端编程 Agent"
+      },
+      {
+        "url": "https://proton.me/support/how-to-install-lumo-code",
+        "title": "官方安装说明：macOS / Linux / Windows 终端"
+      },
+      {
+        "url": "https://github.com/ProtonLumo/lumo-code",
+        "title": "官方仓库 ProtonLumo/lumo-code（2026-12-10 创建，无 GitHub Releases）"
+      },
+      {
+        "url": "https://github.com/ProtonLumo/lumo-code/blob/main/README.md",
+        "title": "官方 README：安装、lumo 命令、ACP、构建限制"
+      },
+      {
+        "url": "https://github.com/ProtonLumo/lumo-code/blob/main/Cargo.toml",
+        "title": "Cargo.toml：version 0.6.7，license GPL-3.0-or-later"
+      },
+      {
+        "url": "https://github.com/ProtonLumo/lumo-code/blob/main/LICENSE",
+        "title": "官方 LICENSE：GNU GPL v3"
+      },
+      {
+        "url": "https://lumo.protondownload.com/code/latest/VERSION",
+        "title": "官方 latest VERSION：0.6.7"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/ProtonMail/WebClients/634a0a2ad2cc749e8ecf76d8c98442ae5b61f3d2/applications/lumo/src/favicon.svg",
+        "title": "官方 WebClients applications/lumo/src/favicon.svg 产品标（沿用已核验 SVG）"
+      }
+    ],
+    "verified_at": "2026-12-14"
+  },
+  "lumo-workbench-desktop": {
+    "notes": "与 Proton Lumo（lumo-desktop / lumo-web / lumo-code-cli）无关的独立产品：GitHub bubugx/lumo、官网 lumo.org.cn。本地优先桌面工作台，连接 Codex、Claude Code、Gemini CLI、OpenCode 等已有编程 Agent。官方显示名 Lumo；目录 id 用 lumo-workbench-desktop、product_id=lumo-workbench，以免与已收录 lumo-* 冲突。README、README.en.md 与官网未给出公司名，供应商按可核实 GitHub 所有者记 bubugx。本条仅桌面 GUI。仓库创建于 2026-12-08T13:59:03Z；最新非预发布 **v0.1.68**（2026-12-13T14:13:20Z）：macOS Apple Silicon / Intel 与 Windows x64 安装包。Android APK 与移动网页为伴随端，不收录。IM 通知渠道不是独立形态。LICENSE 为 Apache-2.0。仓库图标为 PNG/ICNS/ICO，未找到可核验纯矢量 SVG，空 icon。官网/仓库资料核验，未做安装、运行或区域可用性测试。",
+    "sources": [
+      {
+        "url": "https://lumo.org.cn",
+        "title": "官方网站 lumo.org.cn"
+      },
+      {
+        "url": "https://github.com/bubugx/lumo",
+        "title": "官方仓库 bubugx/lumo（2026-12-08 创建）"
+      },
+      {
+        "url": "https://github.com/bubugx/lumo/blob/main/README.md",
+        "title": "官方 README：本地优先 AI 工作台、桌面平台与 Agent 接入"
+      },
+      {
+        "url": "https://github.com/bubugx/lumo/blob/main/README.en.md",
+        "title": "官方英文 README：local-first desktop workbench"
+      },
+      {
+        "url": "https://github.com/bubugx/lumo/blob/main/LICENSE",
+        "title": "官方 LICENSE：Apache-2.0"
+      },
+      {
+        "url": "https://github.com/bubugx/lumo/releases",
+        "title": "GitHub Releases"
+      },
+      {
+        "url": "https://github.com/bubugx/lumo/releases/tag/v0.1.68",
+        "title": "GitHub Releases · Lumo v0.1.68（2026-12-13）"
+      }
+    ],
+    "verified_at": "2026-12-14"
+  },
+  "phasor-desktop": {
+    "notes": "GitHub emo-xiaoyu/Phasor：本地优先跨平台多 Agent 编排与交付工作台，Electron 桌面客户端，可安装 Windows / macOS / Linux 发行包。本条仅桌面 GUI。README 提供 Windows x64 NSIS、macOS Apple Silicon/Intel DMG/ZIP、Linux x64 AppImage/deb。首次公开发布 v0.1.0（2026-12-11T03:32:00Z）；核验日最新稳定版 **v0.2.0**（2026-12-14T01:25:10Z，略晚于本周窗口结束但仍为当时最新非预发布）。无独立产品站，website 用仓库地址。README 与 package.json 未给出公司名，供应商按可核实 GitHub 所有者记 emo-xiaoyu。仓库根目录无 LICENSE、GitHub license 字段为空、package.json 无 license 字段，不写入 open-source.json。Daemon+本机 WebUI 为自托管界面，不是独立公共 Web 应用；架构图中的手机端/IM Bot 不收录。Logo 为 PNG，未找到可核验纯矢量 SVG，空 icon。仓库资料核验，未做安装、运行或区域可用性测试。",
+    "sources": [
+      {
+        "url": "https://github.com/emo-xiaoyu/Phasor",
+        "title": "官方仓库 emo-xiaoyu/Phasor"
+      },
+      {
+        "url": "https://github.com/emo-xiaoyu/Phasor/blob/main/README.md",
+        "title": "官方 README：桌面安装包、多 Agent 编排工作台、平台"
+      },
+      {
+        "url": "https://github.com/emo-xiaoyu/Phasor/releases",
+        "title": "GitHub Releases"
+      },
+      {
+        "url": "https://github.com/emo-xiaoyu/Phasor/releases/tag/v0.1.0",
+        "title": "首次公开发布 v0.1.0（2026-12-11）"
+      },
+      {
+        "url": "https://github.com/emo-xiaoyu/Phasor/releases/tag/v0.2.0",
+        "title": "GitHub Releases · Phasor v0.2.0（2026-12-14T01:25:10Z）"
+      }
+    ],
+    "verified_at": "2026-12-14"
   },
   "freehand-cli": {
     "sources": [

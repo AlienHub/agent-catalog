@@ -416,3 +416,7 @@ PNG 原样保存，未改后缀、未矢量化。官方站点素材以其来源�
 | `assets/icons/obvious.svg` | [Obvious 官网 `/icon.svg`](https://www.obvious.ai/icon.svg) | `1d306480626e4a406a4b5adf53b4bfa5a2a08d4524acb0b45e19738b9a0d5a6b` |
 | `assets/icons/youju.svg` | [有道有据官网页面内联产品 SVG](https://ju.youdao.com/) | `65729429a4ecb1e3dad5c13a8369d59803966bac56caa88ac007c146f9957833` |
 | `assets/icons/soduwork.png` | [SoduWork 官网 `logo-soduwork.png`](https://www.soduwork.ai/assets/logo-soduwork.png) | `1320ea3127c40cb16d11f0c2611053a1fb47d6be548911c244c8520cf83b6ca2` |
+
+## v0.61 Logo 收录（2026-12-14）
+
+本批未新增 SVG 或 PNG 文件。Lumo Code 沿用已核验官方 Lumo 产品标 `assets/icons/lumo.svg`，不另增文件。bubugx/lumo 与 emo-xiaoyu/Phasor 仓库图标为 PNG/ICNS/ICO，未找到可核验纯矢量 SVG，保持空 `icon`。官方品牌资产归权利人，未推定商标许可。
