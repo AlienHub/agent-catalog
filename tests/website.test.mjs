@@ -287,6 +287,7 @@ test('provider page groups supplier addresses and resolves historical ids', asyn
   await t.click(row().querySelector('.appname'));
   assert(t.$('providerDetails').open);
   const detail=t.$('providerDetailContent').textContent;
+  assert(!detail.includes('历史 ID'));
   assert(detail.includes('ai302-api'));
   assert(detail.includes('AI302 API'));
   assert(detail.includes('https://api.302.ai'));

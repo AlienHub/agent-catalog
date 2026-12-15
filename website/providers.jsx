@@ -9,8 +9,7 @@ const statusLabels = { active: '运营中', unstable: '不稳定', dead: '不可
 const trustLabels = { high: '高', medium: '中', low: '低' };
 const compatLabels = { openai: 'OpenAI', anthropic: 'Anthropic', gemini: 'Gemini' };
 const fieldDefs = {
-  id: ['唯一 ID', '供应商目录内稳定的供应商标识；被合并的历史站点 id 在 former_ids 与 sites[].id'],
-  former_ids: ['历史 ID', '已并入本条的历史站点 id，查找时仍可解析'],
+  id: ['唯一 ID', '供应商目录内稳定的供应商标识；各产品站另有 sites[].id'],
   name: ['名称', '供应商对外展示名称'],
   aliases: ['别名', '确认使用过的别名；未知时为空数组'],
   operator: ['运营方', '法律或品牌运营方；一家供应商的全部地址写在 sites'],
@@ -47,12 +46,12 @@ function Modal({ id, open, onRequestClose, titleId, children }) {
   return <dialog ref={ref} id={id} aria-labelledby={titleId} onCancel={e => { e.preventDefault(); onRequestClose(); }} onClick={e => { if (e.target !== e.currentTarget) return; const r = e.currentTarget.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) onRequestClose(); }}>{children}</dialog>;
 }
 function resolveProvider(providers, id) {
-  return providers.find(provider => provider.id === id || provider.former_ids.includes(id) || provider.sites.some(site => site.id === id));
+  return providers.find(provider => provider.id === id || provider.sites.some(site => site.id === id));
 }
 function searchBlob(provider) {
   return [
     provider.name, provider.id, provider.operator, provider.website,
-    ...provider.aliases, ...provider.former_ids, ...provider.related_ids,
+    ...provider.aliases, ...provider.related_ids,
     ...provider.api_base_urls, ...provider.related_sites,
     ...provider.sites.flatMap(site => [site.id, site.name, site.website, ...(site.aliases || []), ...site.api_base_urls]),
   ].join('\n').toLowerCase();
@@ -77,7 +76,6 @@ function ProviderDetail({ provider, evidence, providers, onOpen }) {
         <div className="muted">{statusLabels[site.status]} · {site.region}</div>
       </div>)}</dd></div>
       <div><dt>API 地址</dt><dd>{provider.api_base_urls.length ? provider.api_base_urls.map(url => <div key={url}><External href={url}>{url}</External></div>) : '未单独记录'}</dd></div>
-      <div><dt>历史 ID</dt><dd>{provider.former_ids.length ? provider.former_ids.join('、') : '无'}</dd></div>
       <div><dt>关联供应商</dt><dd>{provider.related_ids.length ? provider.related_ids.map(id => {
         const target = resolveProvider(providers, id);
         return target
@@ -123,9 +121,9 @@ export function ProvidersView() {
   const active = Object.entries(filters).some(([k, v]) => v !== emptyFilters[k]);
   const openDetail = useCallback(provider => { setSelected(provider); setDetailOpen(true); }, []);
   const csv = () => {
-    const keys = ['id', 'former_ids', 'name', 'operator', 'type', 'website', 'sites', 'status', 'region', 'api_compat', 'backend'];
+    const keys = ['id', 'name', 'operator', 'type', 'website', 'sites', 'status', 'region', 'api_compat', 'backend'];
     const quote = v => '"' + (Array.isArray(v) ? v.join(' | ') : String(v)).replaceAll('"', '""') + '"';
-    const row = p => [p.id, p.former_ids.join(' | '), p.name, p.operator, p.type, p.website, p.sites.map(site => site.website).join(' | '), p.status, p.region, p.api_compat.join(' | '), [p.backend.software, p.backend.version].filter(Boolean).join(' ')].map(quote).join(',');
+    const row = p => [p.id, p.name, p.operator, p.type, p.website, p.sites.map(site => site.website).join(' | '), p.status, p.region, p.api_compat.join(' | '), [p.backend.software, p.backend.version].filter(Boolean).join(' ')].map(quote).join(',');
     download('\uFEFF' + [keys.map(quote).join(','), ...list.map(row)].join('\r\n'), 'text/csv;charset=utf-8', 'agent-atlas-providers.csv');
   };
   const counts = useMemo(() => ({
@@ -148,7 +146,7 @@ export function ProvidersView() {
       <div className="summary" aria-label="供应商目录概况"><span><strong id="providerTotal">{data ? counts.total : '—'}</strong> 供应商</span><span><strong id="providerSiteCount">{data ? counts.sites : '—'}</strong> 站点</span><span><strong id="providerActiveCount">{data ? counts.active : '—'}</strong> 运营中</span><span><strong id="providerModelVendorCount">{data ? counts.modelVendor : '—'}</strong> 模型厂商</span><span><strong id="providerThirdPartyCount">{data ? counts.thirdParty : '—'}</strong> 三方供应商</span><span><strong id="providerRelayCount">{data ? counts.relay : '—'}</strong> 中转站</span><span className="version"><strong>v{meta.version}</strong> · {meta.snapshot}</span></div>
       <section className="workspace">
         <div className="tools provider-tools">
-          <label className="search"><span aria-hidden="true">⌕</span><input id="providerSearch" type="search" value={filters.search} onChange={e => update('search', e.target.value)} placeholder="搜索名称、运营方、域名、历史 ID…" aria-label="搜索供应商"/></label>
+          <label className="search"><span aria-hidden="true">⌕</span><input id="providerSearch" type="search" value={filters.search} onChange={e => update('search', e.target.value)} placeholder="搜索名称、运营方、域名或 ID…" aria-label="搜索供应商"/></label>
           <select id="providerType" aria-label="按类型筛选" value={filters.type} onChange={e => update('type', e.target.value)}><option value="">全部类型</option>{Object.entries(typeLabels).map(([value, label]) => <option key={value} value={value}>{label}</option>)}</select>
           <select id="providerCompat" aria-label="按兼容协议筛选" value={filters.compat} onChange={e => update('compat', e.target.value)}><option value="">全部协议</option>{Object.entries(compatLabels).map(([value, label]) => <option key={value} value={value}>{label}</option>)}</select>
           <select id="providerStatus" aria-label="按状态筛选" value={filters.status} onChange={e => update('status', e.target.value)}><option value="">全部状态</option>{Object.entries(statusLabels).map(([value, label]) => <option key={value} value={value}>{label}</option>)}</select>

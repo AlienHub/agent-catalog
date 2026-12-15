@@ -178,7 +178,7 @@ import dataset from '@alienhub/agent-atlas/dataset.json' with { type: 'json' };
 
 ## 数据含义与限制
 
-当前导入快照为 v0.64（2026-12-15），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围、`provider_count`（供应商条数）与 `provider_site_count`（站点/地址数）。`website/` 中不维护第二份数据。产品归组、`chinese_agents` 口径与 `type`/`svg_status` 词表见 [目录约定](./docs/catalog-conventions.md)。
+当前导入快照为 v0.65（2026-12-15），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围、`provider_count`（供应商条数）与 `provider_site_count`（站点/地址数）。`website/` 中不维护第二份数据。产品归组、`chinese_agents` 口径与 `type`/`svg_status` 词表见 [目录约定](./docs/catalog-conventions.md)。
 
 - `id` 标识应用的具体条目、形态或版本；已有 ID 应保持稳定
 - `product_id` 关联同一产品的不同条目，`vendor_id` 关联供应商，不能用条目数量冒充独立产品数量
@@ -980,3 +980,9 @@ Logo：Lumo Code 沿用已核验 `lumo.svg`。bubugx Lumo / Phasor 无纯矢量 
 - **中转站**：仍按运营域名各一条。`yunwu` / `wlai` 不合并。
 - **保持分开**：ModelScope（魔搭社区，与百炼不是同一产品）；Google Gemini（model-vendor）与 Google Cloud Vertex AI（third-party 云 MaaS）；V-API `v-api`（third-party）与 `gpt-ge`（relay，按域名）。月之暗面与 Moonshot AI、智谱与 Z.AI、火山方舟与 BytePlus 按公开品牌关系合并。
 - **网站**：供应商页一行一家供应商，行内列出全部地址；详情展示 `sites`、`former_ids`、可跳转的 `related_ids`。搜索历史 id（如 `ai302-api`）命中合并后的供应商。
+
+## v0.65 去掉历史 ID（2026-12-15）
+
+应用目录保持 v0.62：636 条应用 / 437 个产品。未改 `data/schema.json`。从供应商目录去掉 v0.64 新增的 `former_ids`：`providers.json` 与 `providers-schema.json` 不再有该字段；网站不再展示「历史 ID」、不再把它写入搜索占位或 CSV。共享 `dataVersion` **0.65**，相对 v0.64 / `main` @ `7a389a9`。
+
+供应商视角不变：一家供应商一条记录，地址仍在 `sites[]`，各站保留自己的 `id`、名称和网站。中转站仍按运营域名各一条。`provider_count` 仍为 209，`provider_site_count` 仍为 221。按站点 id（如 `ai302-api`）查找时匹配 `sites[].id`，不再另设历史 ID 字段。

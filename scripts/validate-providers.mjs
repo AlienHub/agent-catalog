@@ -32,7 +32,7 @@ function uniqueStrings(values, label) {
 }
 
 export function resolveProvider(providers, id) {
-  return providers.find(provider => provider.id === id || provider.former_ids.includes(id) || provider.sites.some(site => site.id === id));
+  return providers.find(provider => provider.id === id || provider.sites.some(site => site.id === id));
 }
 
 export function providerIdIndex(providers) {
@@ -44,7 +44,6 @@ export function providerIdIndex(providers) {
   };
   for (const provider of providers) {
     claim(provider.id, provider, 'provider id');
-    for (const id of provider.former_ids) claim(id, provider, 'former_id');
     for (const site of provider.sites) claim(site.id, provider, 'site id');
   }
   return map;
@@ -97,8 +96,6 @@ export async function validateProviders() {
     assert(typeof provider.name === 'string' && provider.name.trim(), `Name: ${provider.id}`);
     assert(typeof provider.operator === 'string' && provider.operator.trim(), `Operator: ${provider.id}`);
     uniqueStrings(provider.aliases, `Aliases: ${provider.id}`);
-    uniqueStrings(provider.former_ids, `former_ids: ${provider.id}`);
-    assert(!provider.former_ids.includes(provider.id), `Self former_id: ${provider.id}`);
     assert(TYPES.includes(provider.type), `Type: ${provider.id}`);
     assert(TRUST_LEVELS.includes(provider.trust_level), `trust_level: ${provider.id}`);
     if (provider.models_dev_id !== undefined) {
@@ -112,13 +109,11 @@ export async function validateProviders() {
     const siteIds = provider.sites.map(site => site.id);
     assert.equal(new Set(siteIds).size, siteIds.length, `Duplicate site id on ${provider.id}`);
     assert(siteIds.includes(provider.id), `Canonical site missing for ${provider.id}`);
-    assert.deepEqual([...provider.former_ids].sort(), siteIds.filter(id => id !== provider.id).sort(), `former_ids must equal non-canonical site ids: ${provider.id}`);
     const canonicalSite = provider.sites.find(site => site.id === provider.id);
     assert.equal(canonicalSite.website, provider.website, `Canonical website mismatch: ${provider.id}`);
     for (const site of provider.sites) validateSite(provider, site);
     if (provider.type === 'relay') {
       assert.equal(provider.sites.length, 1, `Relay must have one operating domain: ${provider.id}`);
-      assert.equal(provider.former_ids.length, 0, `Relay must not collapse domains: ${provider.id}`);
     }
     uniqueStrings(provider.api_base_urls, `API URLs: ${provider.id}`);
     for (const url of provider.api_base_urls) httpsUrl(url, `API URL: ${provider.id}`);
@@ -171,7 +166,7 @@ export async function validateProviders() {
     for (const id of provider.related_ids) {
       const target = index.get(id);
       assert(target, `Unknown related_id ${id} on ${provider.id}`);
-      assert.equal(target.id, id, `related_ids must use canonical ids, not former/site ids: ${provider.id} -> ${id}`);
+      assert.equal(target.id, id, `related_ids must use canonical ids, not site ids: ${provider.id} -> ${id}`);
     }
   }
 
