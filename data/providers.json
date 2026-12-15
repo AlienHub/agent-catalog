@@ -1,7 +1,6 @@
 [
   {
     "id": "a6api",
-    "former_ids": [],
     "name": "A6API",
     "aliases": [],
     "operator": "A6API",
@@ -72,7 +71,6 @@
   },
   {
     "id": "agicto",
-    "former_ids": [],
     "name": "AGICTO",
     "aliases": [],
     "operator": "AGICTO",
@@ -133,7 +131,6 @@
   },
   {
     "id": "ai21",
-    "former_ids": [],
     "name": "AI21 Labs",
     "aliases": [
       "Jamba"
@@ -215,10 +212,6 @@
   },
   {
     "id": "ai302",
-    "former_ids": [
-      "ai302-api",
-      "ai302-cn"
-    ],
     "name": "302.AI",
     "aliases": [
       "AI302",
@@ -335,7 +328,6 @@
   },
   {
     "id": "aicodemirror",
-    "former_ids": [],
     "name": "AICodeMirror",
     "aliases": [],
     "operator": "AICodeMirror",
@@ -405,7 +397,6 @@
   },
   {
     "id": "aicore-api",
-    "former_ids": [],
     "name": "AiCore API",
     "aliases": [
       "One API",
@@ -473,7 +464,6 @@
   },
   {
     "id": "aigc369",
-    "former_ids": [],
     "name": "AIGC369",
     "aliases": [],
     "operator": "AIGC369",
@@ -532,7 +522,6 @@
   },
   {
     "id": "aigcbest",
-    "former_ids": [],
     "name": "钱多多 API",
     "aliases": [
       "aigcbest"
@@ -600,7 +589,6 @@
   },
   {
     "id": "aihubmix",
-    "former_ids": [],
     "name": "AIHubMix",
     "aliases": [],
     "operator": "AIHubMix",
@@ -665,7 +653,6 @@
   },
   {
     "id": "aiproxy",
-    "former_ids": [],
     "name": "AIProxy",
     "aliases": [],
     "operator": "AIProxy",
@@ -724,7 +711,6 @@
   },
   {
     "id": "alltokens",
-    "former_ids": [],
     "name": "AllTokens",
     "aliases": [],
     "operator": "AllTokens",
@@ -788,7 +774,6 @@
   },
   {
     "id": "amazon-bedrock",
-    "former_ids": [],
     "name": "Amazon Bedrock",
     "aliases": [
       "AWS Bedrock"
@@ -872,7 +857,6 @@
   },
   {
     "id": "anpin",
-    "former_ids": [],
     "name": "安品Ai",
     "aliases": [],
     "operator": "安品Ai",
@@ -940,7 +924,6 @@
   },
   {
     "id": "anthropic",
-    "former_ids": [],
     "name": "Anthropic",
     "aliases": [
       "Claude API"
@@ -1024,7 +1007,6 @@
   },
   {
     "id": "anyapi",
-    "former_ids": [],
     "name": "AnyAPI",
     "aliases": [],
     "operator": "AnyAPI",
@@ -1101,7 +1083,6 @@
   },
   {
     "id": "api2d",
-    "former_ids": [],
     "name": "API2D",
     "aliases": [],
     "operator": "API2D",
@@ -1160,7 +1141,6 @@
   },
   {
     "id": "api88",
-    "former_ids": [],
     "name": "88API",
     "aliases": [
       "88API-Token聚合平台"
@@ -1230,7 +1210,6 @@
   },
   {
     "id": "apikey-fan",
-    "former_ids": [],
     "name": "APIKEY.FAN",
     "aliases": [],
     "operator": "APIKEY.FAN",
@@ -1305,7 +1284,6 @@
   },
   {
     "id": "apinebula",
-    "former_ids": [],
     "name": "APINebula",
     "aliases": [],
     "operator": "APINebula",
@@ -1369,7 +1347,6 @@
   },
   {
     "id": "apinoma",
-    "former_ids": [],
     "name": "诺玛AI",
     "aliases": [],
     "operator": "诺玛AI",
@@ -1437,7 +1414,6 @@
   },
   {
     "id": "apiporter",
-    "former_ids": [],
     "name": "ApiPorter",
     "aliases": [
       "Apiporter"
@@ -1510,7 +1486,6 @@
   },
   {
     "id": "apirove",
-    "former_ids": [],
     "name": "APIrove",
     "aliases": [],
     "operator": "APIrove",
@@ -1578,7 +1553,6 @@
   },
   {
     "id": "apitiantian",
-    "former_ids": [],
     "name": "天天中转站",
     "aliases": [],
     "operator": "天天中转站",
@@ -1639,7 +1613,6 @@
   },
   {
     "id": "apito",
-    "former_ids": [],
     "name": "APITo / ClaudeAPI",
     "aliases": [
       "apito"
@@ -1714,7 +1687,6 @@
   },
   {
     "id": "apiyi",
-    "former_ids": [],
     "name": "APIYI",
     "aliases": [],
     "operator": "APIYI",
@@ -1775,7 +1747,6 @@
   },
   {
     "id": "atlascloud",
-    "former_ids": [],
     "name": "AtlasCloud",
     "aliases": [],
     "operator": "AtlasCloud",
@@ -1846,7 +1817,6 @@
   },
   {
     "id": "avian",
-    "former_ids": [],
     "name": "Avian",
     "aliases": [],
     "operator": "Avian Data Inc.",
@@ -1914,7 +1884,6 @@
   },
   {
     "id": "azure-openai",
-    "former_ids": [],
     "name": "Azure OpenAI",
     "aliases": [
       "Azure AI Foundry",
@@ -1998,7 +1967,6 @@
   },
   {
     "id": "baichuan",
-    "former_ids": [],
     "name": "百川智能 Baichuan",
     "aliases": [],
     "operator": "百川智能",
@@ -2066,7 +2034,6 @@
   },
   {
     "id": "baidu-qianfan",
-    "former_ids": [],
     "name": "百度千帆",
     "aliases": [
       "Qianfan",
@@ -2151,7 +2118,6 @@
   },
   {
     "id": "bailing",
-    "former_ids": [],
     "name": "蚂蚁百灵 Bailing",
     "aliases": [
       "Ant Ling",
@@ -2237,7 +2203,6 @@
   },
   {
     "id": "baseten",
-    "former_ids": [],
     "name": "Baseten",
     "aliases": [],
     "operator": "Baseten",
@@ -2314,7 +2279,6 @@
   },
   {
     "id": "bblabu",
-    "former_ids": [],
     "name": "bblabu 算力中心",
     "aliases": [
       "BBLABU"
@@ -2387,7 +2351,6 @@
   },
   {
     "id": "beiluoxi",
-    "former_ids": [],
     "name": "北洛API",
     "aliases": [],
     "operator": "北洛API",
@@ -2455,7 +2418,6 @@
   },
   {
     "id": "bianxieai",
-    "former_ids": [],
     "name": "便携AI聚合API",
     "aliases": [],
     "operator": "便携AI聚合API",
@@ -2523,9 +2485,6 @@
   },
   {
     "id": "bigmodel",
-    "former_ids": [
-      "zai"
-    ],
     "name": "智谱 AI",
     "aliases": [
       "Zhipu",
@@ -2641,7 +2600,6 @@
   },
   {
     "id": "bltcy",
-    "former_ids": [],
     "name": "柏拉图AI",
     "aliases": [],
     "operator": "柏拉图AI",
@@ -2702,7 +2660,6 @@
   },
   {
     "id": "bothub",
-    "former_ids": [],
     "name": "BotHub",
     "aliases": [],
     "operator": "BotHub",
@@ -2779,7 +2736,6 @@
   },
   {
     "id": "burn-hair",
-    "former_ids": [],
     "name": "头顶冒火",
     "aliases": [],
     "operator": "头顶冒火",
@@ -2840,7 +2796,6 @@
   },
   {
     "id": "cerebras",
-    "former_ids": [],
     "name": "Cerebras",
     "aliases": [],
     "operator": "Cerebras",
@@ -2917,7 +2872,6 @@
   },
   {
     "id": "chatanywhere",
-    "former_ids": [],
     "name": "ChatAnywhere",
     "aliases": [],
     "operator": "ChatAnywhere",
@@ -2985,7 +2939,6 @@
   },
   {
     "id": "chatfire",
-    "former_ids": [],
     "name": "ChatfireAPI",
     "aliases": [],
     "operator": "ChatfireAPI",
@@ -3046,7 +2999,6 @@
   },
   {
     "id": "cherryin",
-    "former_ids": [],
     "name": "CherryIN",
     "aliases": [],
     "operator": "CherryIN",
@@ -3109,7 +3061,6 @@
   },
   {
     "id": "chuanqi-98742xx",
-    "former_ids": [],
     "name": "传奇 AI 工厂",
     "aliases": [
       "98742xx"
@@ -3189,7 +3140,6 @@
   },
   {
     "id": "chutes",
-    "former_ids": [],
     "name": "Chutes",
     "aliases": [],
     "operator": "Chutes",
@@ -3259,7 +3209,6 @@
   },
   {
     "id": "claudecn",
-    "former_ids": [],
     "name": "ClaudeCN",
     "aliases": [],
     "operator": "ClaudeCN",
@@ -3322,7 +3271,6 @@
   },
   {
     "id": "clinepass",
-    "former_ids": [],
     "name": "ClinePass",
     "aliases": [],
     "operator": "Cline",
@@ -3401,7 +3349,6 @@
   },
   {
     "id": "closeai-asia",
-    "former_ids": [],
     "name": "CloseAI Asia",
     "aliases": [],
     "operator": "CloseAI Asia",
@@ -3460,9 +3407,6 @@
   },
   {
     "id": "cloudflare-ai-gateway",
-    "former_ids": [
-      "cloudflare-workers-ai"
-    ],
     "name": "Cloudflare",
     "aliases": [
       "Cloudflare AI Gateway",
@@ -3569,7 +3513,6 @@
   },
   {
     "id": "codeilab",
-    "former_ids": [],
     "name": "CodeI Lab",
     "aliases": [],
     "operator": "CodeI Lab",
@@ -3637,7 +3580,6 @@
   },
   {
     "id": "codes9527",
-    "former_ids": [],
     "name": "9527CODE",
     "aliases": [
       "9527.codes"
@@ -3706,7 +3648,6 @@
   },
   {
     "id": "cohere",
-    "former_ids": [],
     "name": "Cohere",
     "aliases": [],
     "operator": "Cohere",
@@ -3783,7 +3724,6 @@
   },
   {
     "id": "compshare",
-    "former_ids": [],
     "name": "UCloud Compshare",
     "aliases": [
       "ModelVerse"
@@ -3859,7 +3799,6 @@
   },
   {
     "id": "crazyrouter",
-    "former_ids": [],
     "name": "CrazyRouter",
     "aliases": [],
     "operator": "CrazyRouter",
@@ -3930,7 +3869,6 @@
   },
   {
     "id": "crusoe",
-    "former_ids": [],
     "name": "Crusoe Inference",
     "aliases": [],
     "operator": "Crusoe",
@@ -4007,7 +3945,6 @@
   },
   {
     "id": "cursorai-art",
-    "former_ids": [],
     "name": "CURSOR API",
     "aliases": [],
     "operator": "CURSOR API",
@@ -4068,9 +4005,6 @@
   },
   {
     "id": "dashscope",
-    "former_ids": [
-      "dashscope-intl"
-    ],
     "name": "阿里云百炼",
     "aliases": [
       "DashScope",
@@ -4180,7 +4114,6 @@
   },
   {
     "id": "databricks",
-    "former_ids": [],
     "name": "Databricks Mosaic / AI Gateway",
     "aliases": [
       "Databricks"
@@ -4244,7 +4177,6 @@
   },
   {
     "id": "deepinfra",
-    "former_ids": [],
     "name": "DeepInfra",
     "aliases": [],
     "operator": "DeepInfra",
@@ -4307,7 +4239,6 @@
   },
   {
     "id": "deepseek",
-    "former_ids": [],
     "name": "DeepSeek API",
     "aliases": [],
     "operator": "DeepSeek",
@@ -4372,7 +4303,6 @@
   },
   {
     "id": "digitalocean-inference",
-    "former_ids": [],
     "name": "DigitalOcean Gradient AI",
     "aliases": [
       "DO Inference"
@@ -4454,7 +4384,6 @@
   },
   {
     "id": "dmapi",
-    "former_ids": [],
     "name": "维塔斯 AI",
     "aliases": [
       "维塔斯WTS"
@@ -4544,7 +4473,6 @@
   },
   {
     "id": "dmxapi",
-    "former_ids": [],
     "name": "DMXAPI",
     "aliases": [],
     "operator": "DMXAPI",
@@ -4607,7 +4535,6 @@
   },
   {
     "id": "edenai",
-    "former_ids": [],
     "name": "Eden AI",
     "aliases": [],
     "operator": "Eden AI",
@@ -4684,7 +4611,6 @@
   },
   {
     "id": "ephone",
-    "former_ids": [],
     "name": "ePhone AI",
     "aliases": [],
     "operator": "ePhone AI",
@@ -4752,7 +4678,6 @@
   },
   {
     "id": "fastrouter",
-    "former_ids": [],
     "name": "FastRouter",
     "aliases": [],
     "operator": "FastRouter",
@@ -4829,7 +4754,6 @@
   },
   {
     "id": "featherless",
-    "former_ids": [],
     "name": "Featherless AI",
     "aliases": [],
     "operator": "Featherless AI",
@@ -4904,7 +4828,6 @@
   },
   {
     "id": "fennoai",
-    "former_ids": [],
     "name": "FennoAI",
     "aliases": [],
     "operator": "FennoAI",
@@ -4968,7 +4891,6 @@
   },
   {
     "id": "fireworks",
-    "former_ids": [],
     "name": "Fireworks AI",
     "aliases": [],
     "operator": "Fireworks AI",
@@ -5031,7 +4953,6 @@
   },
   {
     "id": "friendli",
-    "former_ids": [],
     "name": "FriendliAI",
     "aliases": [
       "Friendli"
@@ -5113,7 +5034,6 @@
   },
   {
     "id": "fuelapi",
-    "former_ids": [],
     "name": "fuelapi.top",
     "aliases": [],
     "operator": "fuelapi.top",
@@ -5181,7 +5101,6 @@
   },
   {
     "id": "geniuscoder",
-    "former_ids": [],
     "name": "Genius Coder",
     "aliases": [],
     "operator": "Genius Coder",
@@ -5249,7 +5168,6 @@
   },
   {
     "id": "github-copilot",
-    "former_ids": [],
     "name": "GitHub Copilot",
     "aliases": [
       "Copilot API"
@@ -5331,7 +5249,6 @@
   },
   {
     "id": "gmicloud",
-    "former_ids": [],
     "name": "GMI Cloud",
     "aliases": [],
     "operator": "GMI Cloud",
@@ -5408,7 +5325,6 @@
   },
   {
     "id": "google-gemini",
-    "former_ids": [],
     "name": "Google Gemini",
     "aliases": [
       "Gemini API",
@@ -5494,7 +5410,6 @@
   },
   {
     "id": "google-vertex",
-    "former_ids": [],
     "name": "Google Vertex AI",
     "aliases": [
       "Vertex AI"
@@ -5577,7 +5492,6 @@
   },
   {
     "id": "gpt-ai-live",
-    "former_ids": [],
     "name": "GPT AI Live",
     "aliases": [],
     "operator": "GPT AI Live",
@@ -5636,7 +5550,6 @@
   },
   {
     "id": "gpt-ge",
-    "former_ids": [],
     "name": "V-API (gpt.ge)",
     "aliases": [
       "gpt.ge"
@@ -5708,7 +5621,6 @@
   },
   {
     "id": "gptapi-us",
-    "former_ids": [],
     "name": "GPTAPI US",
     "aliases": [],
     "operator": "GPTAPI US",
@@ -5767,7 +5679,6 @@
   },
   {
     "id": "gptgod",
-    "former_ids": [],
     "name": "GPTGod",
     "aliases": [],
     "operator": "GPTGod",
@@ -5835,7 +5746,6 @@
   },
   {
     "id": "gptsapi",
-    "former_ids": [],
     "name": "GPTSAPI",
     "aliases": [],
     "operator": "GPTSAPI",
@@ -5896,7 +5806,6 @@
   },
   {
     "id": "groq",
-    "former_ids": [],
     "name": "Groq",
     "aliases": [],
     "operator": "Groq",
@@ -5959,7 +5868,6 @@
   },
   {
     "id": "hao-ai",
-    "former_ids": [],
     "name": "hao.ai",
     "aliases": [],
     "operator": "hao.ai",
@@ -6030,7 +5938,6 @@
   },
   {
     "id": "hapiopen",
-    "former_ids": [],
     "name": "H API",
     "aliases": [],
     "operator": "H API",
@@ -6105,7 +6012,6 @@
   },
   {
     "id": "helicone",
-    "former_ids": [],
     "name": "Helicone AI Gateway",
     "aliases": [],
     "operator": "Helicone",
@@ -6182,7 +6088,6 @@
   },
   {
     "id": "hubcodex",
-    "former_ids": [],
     "name": "枢码AI",
     "aliases": [],
     "operator": "枢码AI",
@@ -6257,7 +6162,6 @@
   },
   {
     "id": "huggingface",
-    "former_ids": [],
     "name": "Hugging Face Inference",
     "aliases": [
       "HF Router"
@@ -6339,7 +6243,6 @@
   },
   {
     "id": "hyperbolic",
-    "former_ids": [],
     "name": "Hyperbolic",
     "aliases": [],
     "operator": "Hyperbolic",
@@ -6414,7 +6317,6 @@
   },
   {
     "id": "hziai",
-    "former_ids": [],
     "name": "HZ AI",
     "aliases": [],
     "operator": "HZ AI",
@@ -6496,7 +6398,6 @@
   },
   {
     "id": "ibm-watsonx",
-    "former_ids": [],
     "name": "IBM watsonx.ai",
     "aliases": [
       "watsonx"
@@ -6578,7 +6479,6 @@
   },
   {
     "id": "ikuncode",
-    "former_ids": [],
     "name": "IKunCode",
     "aliases": [],
     "operator": "IKunCode",
@@ -6642,7 +6542,6 @@
   },
   {
     "id": "inception",
-    "former_ids": [],
     "name": "Inception",
     "aliases": [
       "Mercury"
@@ -6724,7 +6623,6 @@
   },
   {
     "id": "inference-net",
-    "former_ids": [],
     "name": "Inference.net",
     "aliases": [],
     "operator": "Inference.net",
@@ -6801,7 +6699,6 @@
   },
   {
     "id": "infistar",
-    "former_ids": [],
     "name": "无限星河AI",
     "aliases": [],
     "operator": "无限星河AI",
@@ -6869,7 +6766,6 @@
   },
   {
     "id": "io-net",
-    "former_ids": [],
     "name": "IO.NET Intelligence",
     "aliases": [],
     "operator": "IO.NET",
@@ -6946,7 +6842,6 @@
   },
   {
     "id": "jbbtoken",
-    "former_ids": [],
     "name": "金贝贝",
     "aliases": [
       "JBB"
@@ -7019,7 +6914,6 @@
   },
   {
     "id": "jiekou",
-    "former_ids": [],
     "name": "接口AI Jiekou",
     "aliases": [
       "JieKou AI"
@@ -7103,7 +6997,6 @@
   },
   {
     "id": "juxingai",
-    "former_ids": [],
     "name": "聚星AI",
     "aliases": [],
     "operator": "聚星AI",
@@ -7171,7 +7064,6 @@
   },
   {
     "id": "khala",
-    "former_ids": [],
     "name": "卡拉 Khala",
     "aliases": [],
     "operator": "卡拉 Khala",
@@ -7255,7 +7147,6 @@
   },
   {
     "id": "kunkunai",
-    "former_ids": [],
     "name": "困困 AI",
     "aliases": [],
     "operator": "困困 AI",
@@ -7330,7 +7221,6 @@
   },
   {
     "id": "lambda-ai",
-    "former_ids": [],
     "name": "Lambda Inference",
     "aliases": [
       "Lambda Labs"
@@ -7410,7 +7300,6 @@
   },
   {
     "id": "lingsuan",
-    "former_ids": [],
     "name": "灵算",
     "aliases": [],
     "operator": "灵算",
@@ -7478,7 +7367,6 @@
   },
   {
     "id": "linkai",
-    "former_ids": [],
     "name": "LinkAI",
     "aliases": [
       "LinkAi"
@@ -7551,7 +7439,6 @@
   },
   {
     "id": "linlongs",
-    "former_ids": [],
     "name": "灵珑AI",
     "aliases": [],
     "operator": "灵珑AI",
@@ -7626,7 +7513,6 @@
   },
   {
     "id": "llmgateway",
-    "former_ids": [],
     "name": "LLM Gateway",
     "aliases": [
       "DevPass"
@@ -7708,7 +7594,6 @@
   },
   {
     "id": "longcat",
-    "former_ids": [],
     "name": "LongCat",
     "aliases": [
       "美团 LongCat"
@@ -7792,7 +7677,6 @@
   },
   {
     "id": "meta-llama",
-    "former_ids": [],
     "name": "Meta Llama API",
     "aliases": [
       "Llama API"
@@ -7867,7 +7751,6 @@
   },
   {
     "id": "micu",
-    "former_ids": [],
     "name": "Micu",
     "aliases": [],
     "operator": "Micu",
@@ -7931,9 +7814,6 @@
   },
   {
     "id": "minimax",
-    "former_ids": [
-      "minimax-io"
-    ],
     "name": "MiniMax",
     "aliases": [
       "MiniMax API",
@@ -8041,7 +7921,6 @@
   },
   {
     "id": "mistral",
-    "former_ids": [],
     "name": "Mistral",
     "aliases": [],
     "operator": "Mistral AI",
@@ -8118,7 +7997,6 @@
   },
   {
     "id": "mjdjourney",
-    "former_ids": [],
     "name": "MJD Journey",
     "aliases": [],
     "operator": "MJD Journey",
@@ -8177,7 +8055,6 @@
   },
   {
     "id": "moark",
-    "former_ids": [],
     "name": "模力方舟 Moark",
     "aliases": [],
     "operator": "模力方舟",
@@ -8249,7 +8126,6 @@
   },
   {
     "id": "modal",
-    "former_ids": [],
     "name": "Modal",
     "aliases": [],
     "operator": "Modal",
@@ -8319,7 +8195,6 @@
   },
   {
     "id": "modelscope",
-    "former_ids": [],
     "name": "ModelScope",
     "aliases": [
       "魔搭社区"
@@ -8403,10 +8278,6 @@
   },
   {
     "id": "moonshot",
-    "former_ids": [
-      "kimi-coding",
-      "moonshot-global"
-    ],
     "name": "月之暗面",
     "aliases": [
       "Moonshot AI",
@@ -8559,7 +8430,6 @@
   },
   {
     "id": "nano-gpt",
-    "former_ids": [],
     "name": "NanoGPT",
     "aliases": [],
     "operator": "NanoGPT",
@@ -8629,7 +8499,6 @@
   },
   {
     "id": "nebius",
-    "former_ids": [],
     "name": "Nebius Token Factory",
     "aliases": [
       "Nebius AI Studio"
@@ -8711,7 +8580,6 @@
   },
   {
     "id": "nekoapi",
-    "former_ids": [],
     "name": "肥猫 AI",
     "aliases": [
       "猫肥 NekoAPI",
@@ -8800,7 +8668,6 @@
   },
   {
     "id": "nexaxis",
-    "former_ids": [],
     "name": "Nexaxis",
     "aliases": [],
     "operator": "Nexaxis",
@@ -8868,7 +8735,6 @@
   },
   {
     "id": "nextapi",
-    "former_ids": [],
     "name": "NextAPI",
     "aliases": [],
     "operator": "NextAPI",
@@ -8929,7 +8795,6 @@
   },
   {
     "id": "niceai",
-    "former_ids": [],
     "name": "NiceAI",
     "aliases": [],
     "operator": "NiceAI",
@@ -8997,7 +8862,6 @@
   },
   {
     "id": "novita",
-    "former_ids": [],
     "name": "Novita AI",
     "aliases": [],
     "operator": "Novita AI",
@@ -9062,7 +8926,6 @@
   },
   {
     "id": "nvidia-nim",
-    "former_ids": [],
     "name": "NVIDIA NIM",
     "aliases": [
       "NVIDIA API Catalog"
@@ -9146,7 +9009,6 @@
   },
   {
     "id": "oaipro",
-    "former_ids": [],
     "name": "OAIPRO",
     "aliases": [],
     "operator": "OAIPRO",
@@ -9207,7 +9069,6 @@
   },
   {
     "id": "oci-genai",
-    "former_ids": [],
     "name": "OCI Generative AI",
     "aliases": [
       "Oracle Generative AI"
@@ -9289,7 +9150,6 @@
   },
   {
     "id": "ofox",
-    "former_ids": [],
     "name": "Ofox",
     "aliases": [
       "OfoxAI"
@@ -9369,7 +9229,6 @@
   },
   {
     "id": "ohmygpt",
-    "former_ids": [],
     "name": "OhMyGPT",
     "aliases": [],
     "operator": "OhMyGPT",
@@ -9430,7 +9289,6 @@
   },
   {
     "id": "oneabc",
-    "former_ids": [],
     "name": "OneABC",
     "aliases": [],
     "operator": "OneABC",
@@ -9489,7 +9347,6 @@
   },
   {
     "id": "openai",
-    "former_ids": [],
     "name": "OpenAI",
     "aliases": [
       "ChatGPT API"
@@ -9571,7 +9428,6 @@
   },
   {
     "id": "openai-hk",
-    "former_ids": [],
     "name": "Openai-HK",
     "aliases": [],
     "operator": "Openai-HK",
@@ -9634,7 +9490,6 @@
   },
   {
     "id": "openai-proxy",
-    "former_ids": [],
     "name": "OpenAI Proxy",
     "aliases": [],
     "operator": "openai-proxy.org",
@@ -9695,7 +9550,6 @@
   },
   {
     "id": "opencode-zen",
-    "former_ids": [],
     "name": "OpenCode Zen",
     "aliases": [],
     "operator": "OpenCode",
@@ -9761,7 +9615,6 @@
   },
   {
     "id": "openkey",
-    "former_ids": [],
     "name": "OpenKey",
     "aliases": [],
     "operator": "OpenKey",
@@ -9822,7 +9675,6 @@
   },
   {
     "id": "openmodel",
-    "former_ids": [],
     "name": "OpenModel",
     "aliases": [],
     "operator": "OpenModel",
@@ -9893,7 +9745,6 @@
   },
   {
     "id": "openox",
-    "former_ids": [],
     "name": "OpenOx",
     "aliases": [],
     "operator": "OpenOx",
@@ -9968,7 +9819,6 @@
   },
   {
     "id": "openrouter",
-    "former_ids": [],
     "name": "OpenRouter",
     "aliases": [],
     "operator": "OpenRouter",
@@ -10035,7 +9885,6 @@
   },
   {
     "id": "ovhcloud-ai",
-    "former_ids": [],
     "name": "OVHcloud AI Endpoints",
     "aliases": [],
     "operator": "OVHcloud",
@@ -10112,7 +9961,6 @@
   },
   {
     "id": "packyapi",
-    "former_ids": [],
     "name": "PackyCode",
     "aliases": [
       "PackyAPI"
@@ -10181,7 +10029,6 @@
   },
   {
     "id": "pateway",
-    "former_ids": [],
     "name": "PatewayAI",
     "aliases": [],
     "operator": "PatewayAI",
@@ -10252,7 +10099,6 @@
   },
   {
     "id": "peroai",
-    "former_ids": [],
     "name": "peroai",
     "aliases": [],
     "operator": "peroai",
@@ -10320,7 +10166,6 @@
   },
   {
     "id": "perplexity",
-    "former_ids": [],
     "name": "Perplexity",
     "aliases": [
       "Sonar"
@@ -10402,7 +10247,6 @@
   },
   {
     "id": "poe",
-    "former_ids": [],
     "name": "Poe API",
     "aliases": [],
     "operator": "Quora / Poe",
@@ -10479,7 +10323,6 @@
   },
   {
     "id": "poloai",
-    "former_ids": [],
     "name": "PoloAPI",
     "aliases": [
       "PoloAI"
@@ -10545,7 +10388,6 @@
   },
   {
     "id": "poolside",
-    "former_ids": [],
     "name": "Poolside",
     "aliases": [],
     "operator": "Poolside",
@@ -10622,7 +10464,6 @@
   },
   {
     "id": "portkey",
-    "former_ids": [],
     "name": "Portkey",
     "aliases": [
       "Portkey AI Gateway"
@@ -10702,7 +10543,6 @@
   },
   {
     "id": "ppinfra",
-    "former_ids": [],
     "name": "PPIO",
     "aliases": [
       "ppinfra",
@@ -10781,7 +10621,6 @@
   },
   {
     "id": "qiniu-ai",
-    "former_ids": [],
     "name": "七牛云 AI",
     "aliases": [
       "Qiniu AI"
@@ -10866,7 +10705,6 @@
   },
   {
     "id": "qqqrouter",
-    "former_ids": [],
     "name": "QQQRouter",
     "aliases": [],
     "operator": "QQQRouter",
@@ -10943,7 +10781,6 @@
   },
   {
     "id": "quanzil",
-    "former_ids": [],
     "name": "全智API",
     "aliases": [
       "jeniya.cn"
@@ -11025,7 +10862,6 @@
   },
   {
     "id": "relayai",
-    "former_ids": [],
     "name": "RelayAI",
     "aliases": [],
     "operator": "RelayAI",
@@ -11093,7 +10929,6 @@
   },
   {
     "id": "replicate",
-    "former_ids": [],
     "name": "Replicate",
     "aliases": [],
     "operator": "Replicate",
@@ -11168,7 +11003,6 @@
   },
   {
     "id": "requesty",
-    "former_ids": [],
     "name": "Requesty",
     "aliases": [],
     "operator": "Requesty",
@@ -11245,7 +11079,6 @@
   },
   {
     "id": "rightapi",
-    "former_ids": [],
     "name": "Right Code",
     "aliases": [
       "RightAPI"
@@ -11327,7 +11160,6 @@
   },
   {
     "id": "runapi",
-    "former_ids": [],
     "name": "RunAPI",
     "aliases": [],
     "operator": "RunAPI",
@@ -11391,7 +11223,6 @@
   },
   {
     "id": "runpod",
-    "former_ids": [],
     "name": "RunPod",
     "aliases": [],
     "operator": "RunPod",
@@ -11466,7 +11297,6 @@
   },
   {
     "id": "sambanova",
-    "former_ids": [],
     "name": "SambaNova",
     "aliases": [],
     "operator": "SambaNova",
@@ -11543,7 +11373,6 @@
   },
   {
     "id": "scaleway",
-    "former_ids": [],
     "name": "Scaleway Generative APIs",
     "aliases": [],
     "operator": "Scaleway",
@@ -11620,7 +11449,6 @@
   },
   {
     "id": "sensenova",
-    "former_ids": [],
     "name": "商汤日日新 SenseNova",
     "aliases": [
       "SenseNova"
@@ -11702,7 +11530,6 @@
   },
   {
     "id": "shannonapi",
-    "former_ids": [],
     "name": "Shannon API",
     "aliases": [],
     "operator": "Shannon API",
@@ -11763,7 +11590,6 @@
   },
   {
     "id": "shengsuanyun",
-    "former_ids": [],
     "name": "硅基流动生态 / 胜算云 Shengsuanyun",
     "aliases": [
       "Shengsuanyun"
@@ -11839,9 +11665,6 @@
   },
   {
     "id": "siliconflow",
-    "former_ids": [
-      "siliconflow-global"
-    ],
     "name": "硅基流动",
     "aliases": [
       "SiliconFlow",
@@ -11959,7 +11782,6 @@
   },
   {
     "id": "snowflake-cortex",
-    "former_ids": [],
     "name": "Snowflake Cortex",
     "aliases": [],
     "operator": "Snowflake",
@@ -12036,7 +11858,6 @@
   },
   {
     "id": "soruxgpt",
-    "former_ids": [],
     "name": "SoruxGPT",
     "aliases": [],
     "operator": "SoruxGPT",
@@ -12100,7 +11921,6 @@
   },
   {
     "id": "sssaicode",
-    "former_ids": [],
     "name": "SSSAiCode",
     "aliases": [],
     "operator": "SSSAiCode",
@@ -12170,9 +11990,6 @@
   },
   {
     "id": "stepfun",
-    "former_ids": [
-      "stepfun-global"
-    ],
     "name": "阶跃星辰",
     "aliases": [
       "StepFun",
@@ -12294,7 +12111,6 @@
   },
   {
     "id": "streamlake",
-    "former_ids": [],
     "name": "StreamLake",
     "aliases": [],
     "operator": "StreamLake",
@@ -12358,7 +12174,6 @@
   },
   {
     "id": "subrouter",
-    "former_ids": [],
     "name": "SubRouter",
     "aliases": [],
     "operator": "SubRouter",
@@ -12426,7 +12241,6 @@
   },
   {
     "id": "sudeng",
-    "former_ids": [],
     "name": "速蹬",
     "aliases": [],
     "operator": "速蹬",
@@ -12508,7 +12322,6 @@
   },
   {
     "id": "sudocode",
-    "former_ids": [],
     "name": "SudoCode",
     "aliases": [],
     "operator": "SudoCode",
@@ -12579,7 +12392,6 @@
   },
   {
     "id": "teamorouter",
-    "former_ids": [],
     "name": "TeamoRouter",
     "aliases": [],
     "operator": "TeamoRouter",
@@ -12650,9 +12462,6 @@
   },
   {
     "id": "tencent-hunyuan",
-    "former_ids": [
-      "tencent-tokenhub"
-    ],
     "name": "腾讯云",
     "aliases": [
       "Hunyuan",
@@ -12779,7 +12588,6 @@
   },
   {
     "id": "therouter",
-    "former_ids": [],
     "name": "TheRouter",
     "aliases": [],
     "operator": "TheRouter",
@@ -12842,7 +12650,6 @@
   },
   {
     "id": "timicc",
-    "former_ids": [],
     "name": "TiMi CC",
     "aliases": [],
     "operator": "TiMi CC",
@@ -12910,7 +12717,6 @@
   },
   {
     "id": "together-ai",
-    "former_ids": [],
     "name": "Together AI",
     "aliases": [
       "Together"
@@ -12978,7 +12784,6 @@
   },
   {
     "id": "tokenfactory",
-    "former_ids": [],
     "name": "TokenFactory",
     "aliases": [],
     "operator": "TokenFactory",
@@ -13049,7 +12854,6 @@
   },
   {
     "id": "tokenflux",
-    "former_ids": [],
     "name": "TokenFlux",
     "aliases": [],
     "operator": "TokenFlux",
@@ -13113,7 +12917,6 @@
   },
   {
     "id": "tokenworks",
-    "former_ids": [],
     "name": "tokenworks.dev",
     "aliases": [],
     "operator": "tokenworks.dev",
@@ -13181,7 +12984,6 @@
   },
   {
     "id": "toknex",
-    "former_ids": [],
     "name": "Toknex",
     "aliases": [],
     "operator": "Toknex",
@@ -13249,7 +13051,6 @@
   },
   {
     "id": "tu-zi",
-    "former_ids": [],
     "name": "Tu-zi 兔子API",
     "aliases": [
       "tu-zi"
@@ -13318,7 +13119,6 @@
   },
   {
     "id": "uniapi",
-    "former_ids": [],
     "name": "UniAPI",
     "aliases": [],
     "operator": "UniAPI",
@@ -13388,7 +13188,6 @@
   },
   {
     "id": "unifiedapi",
-    "former_ids": [],
     "name": "Unified API",
     "aliases": [],
     "operator": "Unified API",
@@ -13456,7 +13255,6 @@
   },
   {
     "id": "upstage",
-    "former_ids": [],
     "name": "Upstage",
     "aliases": [
       "Solar"
@@ -13538,7 +13336,6 @@
   },
   {
     "id": "uuapi",
-    "former_ids": [],
     "name": "UU API",
     "aliases": [],
     "operator": "UU API",
@@ -13613,7 +13410,6 @@
   },
   {
     "id": "v-api",
-    "former_ids": [],
     "name": "V-API",
     "aliases": [],
     "operator": "V-API",
@@ -13682,7 +13478,6 @@
   },
   {
     "id": "vectrust",
-    "former_ids": [],
     "name": "Vectrust",
     "aliases": [
       "openai-next"
@@ -13748,7 +13543,6 @@
   },
   {
     "id": "venice",
-    "former_ids": [],
     "name": "Venice AI",
     "aliases": [],
     "operator": "Venice",
@@ -13825,7 +13619,6 @@
   },
   {
     "id": "vercel-ai-gateway",
-    "former_ids": [],
     "name": "Vercel AI Gateway",
     "aliases": [],
     "operator": "Vercel",
@@ -13902,9 +13695,6 @@
   },
   {
     "id": "volcengine-ark",
-    "former_ids": [
-      "byteplus-ark"
-    ],
     "name": "火山引擎",
     "aliases": [
       "火山方舟",
@@ -14033,7 +13823,6 @@
   },
   {
     "id": "vultr-inference",
-    "former_ids": [],
     "name": "Vultr Inference",
     "aliases": [],
     "operator": "Vultr",
@@ -14110,7 +13899,6 @@
   },
   {
     "id": "vveai",
-    "former_ids": [],
     "name": "vveai",
     "aliases": [],
     "operator": "vveai",
@@ -14178,7 +13966,6 @@
   },
   {
     "id": "wandb-coreweave",
-    "former_ids": [],
     "name": "CoreWeave / W&B Inference",
     "aliases": [
       "Weights & Biases Inference"
@@ -14260,7 +14047,6 @@
   },
   {
     "id": "wenming7",
-    "former_ids": [],
     "name": "稳明光语纪",
     "aliases": [],
     "operator": "稳明光语纪",
@@ -14328,7 +14114,6 @@
   },
   {
     "id": "whatai",
-    "former_ids": [],
     "name": "神马中转API",
     "aliases": [
       "WhatAI"
@@ -14392,7 +14177,6 @@
   },
   {
     "id": "wlai",
-    "former_ids": [],
     "name": "云雾 API (wlai.vip)",
     "aliases": [
       "YUNWU.AI"
@@ -14462,7 +14246,6 @@
   },
   {
     "id": "writer",
-    "former_ids": [],
     "name": "Writer",
     "aliases": [],
     "operator": "Writer",
@@ -14537,7 +14320,6 @@
   },
   {
     "id": "xai",
-    "former_ids": [],
     "name": "xAI",
     "aliases": [
       "Grok API"
@@ -14619,7 +14401,6 @@
   },
   {
     "id": "xdcn",
-    "former_ids": [],
     "name": "小丁AI",
     "aliases": [],
     "operator": "小丁AI",
@@ -14694,7 +14475,6 @@
   },
   {
     "id": "xfyun-astron",
-    "former_ids": [],
     "name": "讯飞星辰 MaaS",
     "aliases": [
       "Astron MaaS"
@@ -14777,7 +14557,6 @@
   },
   {
     "id": "xiaomi-mimo",
-    "former_ids": [],
     "name": "小米 MiMo",
     "aliases": [
       "Xiaomi MiMo"
@@ -14861,7 +14640,6 @@
   },
   {
     "id": "xingqiaoapi",
-    "former_ids": [],
     "name": "星桥ai",
     "aliases": [],
     "operator": "星桥ai",
@@ -14929,7 +14707,6 @@
   },
   {
     "id": "xingyi888",
-    "former_ids": [],
     "name": "兴一 XINGYI",
     "aliases": [
       "XINGYI"
@@ -15016,7 +14793,6 @@
   },
   {
     "id": "xyc-ai",
-    "former_ids": [],
     "name": "XycAi",
     "aliases": [
       "星道智能"
@@ -15089,7 +14865,6 @@
   },
   {
     "id": "yi",
-    "former_ids": [],
     "name": "零一万物 Yi",
     "aliases": [
       "01.AI",
@@ -15164,7 +14939,6 @@
   },
   {
     "id": "yiluapi",
-    "former_ids": [],
     "name": "一路API",
     "aliases": [],
     "operator": "一路API",
@@ -15232,7 +15006,6 @@
   },
   {
     "id": "yunwu",
-    "former_ids": [],
     "name": "云雾 API",
     "aliases": [
       "YUNWU.AI"
@@ -15302,7 +15075,6 @@
   },
   {
     "id": "yyapi",
-    "former_ids": [],
     "name": "云影 API",
     "aliases": [],
     "operator": "云影 API",
@@ -15377,7 +15149,6 @@
   },
   {
     "id": "yylx",
-    "former_ids": [],
     "name": "YYLX",
     "aliases": [],
     "operator": "YYLX",
@@ -15448,7 +15219,6 @@
   },
   {
     "id": "zen-ai",
-    "former_ids": [],
     "name": "zen-ai.top",
     "aliases": [],
     "operator": "zen-ai.top",
@@ -15516,7 +15286,6 @@
   },
   {
     "id": "zhizengzeng",
-    "former_ids": [],
     "name": "智增增",
     "aliases": [],
     "operator": "智增增",

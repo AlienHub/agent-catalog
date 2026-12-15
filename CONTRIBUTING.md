@@ -10,7 +10,7 @@
 - 归组、集合口径与受控词表：`docs/catalog-conventions.md`（周更时先读此文件）
 - 快照版本、日期、来源提交、`provider_count`（供应商条数）与 `provider_site_count`（站点/地址数）：`data/metadata.json`
 - 字段约束：`data/schema.json`（不要为供应商目录改动此文件）；`type` / `svg_status` 词表由 `scripts/catalog-vocabularies.mjs` 校验
-- 模型供应商 / 中转站：`data/providers.json`、`data/providers-schema.json`、`data/provider-evidence.json`。模型厂商与三方供应商按供应商写，一条记录的 `sites` 收录该供应商全部地址；中转站按运营域名各一条。合并时把历史 id 写入 `former_ids` 与 `sites[].id`，不要丢弃调用方可能仍在使用的标识。
+- 模型供应商 / 中转站：`data/providers.json`、`data/providers-schema.json`、`data/provider-evidence.json`。模型厂商与三方供应商按供应商写，一条记录的 `sites` 收录该供应商全部地址；中转站按运营域名各一条。各站点保留自己的 `id`、名称和网站；不要另加历史 ID 字段。
 - SVG：`assets/icons/`
 - 原始第三方许可：`licenses/`
 - 浏览界面：`website/`

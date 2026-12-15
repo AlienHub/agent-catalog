@@ -14,7 +14,7 @@ test('provider catalog count, unique IDs and metadata', async () => {
   assert.equal(validated.providers.length, providers.length);
   assert.equal(metadata.provider_count, providers.length);
   assert.equal(metadata.provider_site_count, siteCount);
-  assert.equal(metadata.dataVersion, '0.64');
+  assert.equal(metadata.dataVersion, '0.65');
   assert.equal(new Set(providers.map(p => p.id)).size, providers.length);
   assert.equal(providers.length, 209);
   assert.equal(siteCount, 221);
@@ -27,7 +27,8 @@ test('provider URLs, type and status enumerations', () => {
   const trust = schema.items.properties.trust_level.enum;
   assert.deepEqual(types, ['model-vendor', 'third-party', 'relay']);
   assert.deepEqual(trust, ['high', 'medium', 'low']);
-  assert(schema.items.required.includes('former_ids'));
+  assert(!schema.items.required.includes('former_ids'));
+  assert(!('former_ids' in schema.items.properties));
   assert(schema.items.required.includes('sites'));
   const counts = { 'model-vendor': 0, 'third-party': 0, relay: 0 };
   for (const provider of providers) {
@@ -36,6 +37,7 @@ test('provider URLs, type and status enumerations', () => {
     counts[provider.type]++;
     assert(statuses.includes(provider.status), provider.id);
     assert.equal(new URL(provider.website).protocol, 'https:');
+    assert(!('former_ids' in provider), provider.id);
     assert(provider.sites.length >= 1, provider.id);
     for (const url of provider.api_base_urls) assert.equal(new URL(url).protocol, 'https:');
     for (const url of provider.related_sites) assert.equal(new URL(url).protocol, 'https:');
@@ -85,20 +87,20 @@ test('historical ids remain resolvable after supplier collapse', () => {
   for (const id of historical) {
     const provider = resolveProvider(providers, id);
     assert(provider, id);
-    assert(provider.id === id || provider.former_ids.includes(id) || provider.sites.some(site => site.id === id), id);
+    assert(provider.id === id || provider.sites.some(site => site.id === id), id);
     assert(evidence[provider.id], provider.id);
   }
   assert.equal(resolveProvider(providers, 'ai302-api').id, 'ai302');
   assert.equal(resolveProvider(providers, 'kimi-coding').id, 'moonshot');
   assert.equal(resolveProvider(providers, 'zai').id, 'bigmodel');
   assert.equal(resolveProvider(providers, 'byteplus-ark').id, 'volcengine-ark');
-  assert.equal(new Set(providers.flatMap(p => [p.id, ...p.former_ids])).size, 221);
+  assert.equal(new Set(providers.flatMap(p => p.sites.map(site => site.id))).size, 221);
 });
 
 test('v0.64 writes model vendors and third parties as suppliers with grouped sites', () => {
   const byId = Object.fromEntries(providers.map(p => [p.id, p]));
   assert.equal(byId.ai302.name, '302.AI');
-  assert.deepEqual(byId.ai302.former_ids, ['ai302-api', 'ai302-cn']);
+  assert.deepEqual(byId.ai302.sites.map(site => site.id).sort(), ['ai302', 'ai302-api', 'ai302-cn']);
   assert.equal(byId.ai302.sites.length, 3);
   assert(byId.ai302.sites.some(site => site.website === 'https://api.302.ai'));
   assert(byId.ai302.sites.some(site => site.website === 'https://api.302ai.cn'));
@@ -114,11 +116,12 @@ test('v0.64 writes model vendors and third parties as suppliers with grouped sit
   assert.equal(byId.minimax.sites.length, 2);
   assert.equal(byId.moonshot.name, '月之暗面');
   assert.equal(byId.moonshot.operator, '月之暗面 / Moonshot AI');
-  assert.deepEqual(byId.moonshot.former_ids, ['kimi-coding', 'moonshot-global']);
+  assert(byId.moonshot.sites.some(site => site.id === 'kimi-coding'));
+  assert(byId.moonshot.sites.some(site => site.id === 'moonshot-global'));
   assert.equal(byId.bigmodel.name, '智谱 AI');
-  assert(byId.bigmodel.former_ids.includes('zai'));
+  assert(byId.bigmodel.sites.some(site => site.id === 'zai'));
   assert.equal(byId['volcengine-ark'].name, '火山引擎');
-  assert(byId['volcengine-ark'].former_ids.includes('byteplus-ark'));
+  assert(byId['volcengine-ark'].sites.some(site => site.id === 'byteplus-ark'));
 });
 
 test('ambiguous groups kept separate have documented reasons', () => {
@@ -149,7 +152,6 @@ test('relays stay one entry per operating domain', () => {
   assert.equal(relays.length, 103);
   for (const relay of relays) {
     assert.equal(relay.sites.length, 1, relay.id);
-    assert.equal(relay.former_ids.length, 0, relay.id);
     assert.equal(relay.sites[0].id, relay.id);
     assert.equal(relay.sites[0].website, relay.website);
   }

@@ -9,7 +9,6 @@
     "additionalProperties": false,
     "required": [
       "id",
-      "former_ids",
       "name",
       "aliases",
       "operator",
@@ -38,16 +37,7 @@
       "id": {
         "type": "string",
         "pattern": "^[a-z][a-z0-9-]*$",
-        "description": "Canonical supplier id. Historical site ids live in former_ids and sites[].id."
-      },
-      "former_ids": {
-        "type": "array",
-        "description": "Stable historical ids that now resolve to this supplier. Empty when the record was never merged.",
-        "items": {
-          "type": "string",
-          "pattern": "^[a-z][a-z0-9-]*$"
-        },
-        "uniqueItems": true
+        "description": "Canonical supplier id. Additional product sites of this supplier live in sites[]."
       },
       "name": {
         "type": "string",
