@@ -317,6 +317,28 @@ test('provider page groups supplier addresses and resolves historical ids', asyn
  }finally{t.dom.window.close()}
 });
 
+test('provider list shows path-level API bases instead of collapsing to hosts', async () => {
+ const t=await setup();try{
+  await t.click('catalogViewProviders');
+  for(let i=0;i<50&&!t.w.document.querySelector('.provider-row');i++)await wait(10);
+  await t.change('providerSearch','kimi-coding');
+  const row=[...t.w.document.querySelectorAll('.provider-row')].find(el=>el.dataset.providerId==='moonshot');
+  assert(row);
+  assert(row.textContent.includes('https://api.kimi.com/coding/v1'));
+  assert(row.textContent.includes('https://agent-gw.kimi.com/coding/v1'));
+  await t.click(row.querySelector('.appname'));
+  const detail=t.$('providerDetailContent').textContent;
+  assert(detail.includes('https://api.kimi.com/coding/v1'));
+  assert(detail.includes('https://agent-gw.kimi.com/coding/v1'));
+  await t.click('closeProviderDetails');
+  await t.click('providerReset');
+  await t.change('providerSearch','dashscope');
+  const dash=[...t.w.document.querySelectorAll('.provider-row')].find(el=>el.dataset.providerId==='dashscope');
+  assert(dash);
+  assert(dash.textContent.includes('https://coding.dashscope.aliyuncs.com/v1'));
+ }finally{t.dom.window.close()}
+});
+
 test('zhizengzeng lists every backup API node as a relay', async () => {
  const t=await setup();try{
   await t.click('catalogViewProviders');

@@ -14,7 +14,7 @@ test('provider catalog count, unique IDs and metadata', async () => {
   assert.equal(validated.providers.length, providers.length);
   assert.equal(metadata.provider_count, providers.length);
   assert.equal(metadata.provider_site_count, siteCount);
-  assert.equal(metadata.dataVersion, '0.66');
+  assert.equal(metadata.dataVersion, '0.67');
   assert.equal(new Set(providers.map(p => p.id)).size, providers.length);
   assert.equal(providers.length, 209);
   assert.equal(siteCount, 221);
@@ -155,6 +155,31 @@ test('relays stay one entry per operating domain', () => {
     assert.equal(relay.sites[0].id, relay.id);
     assert.equal(relay.sites[0].website, relay.website);
   }
+});
+
+test('documented path-level API bases stay on matching suppliers', () => {
+  const byId = Object.fromEntries(providers.map(p => [p.id, p]));
+  const has = (record, url) => record.api_base_urls.includes(url);
+  const siteHas = (record, siteId, url) => record.sites.find(site => site.id === siteId)?.api_base_urls.includes(url);
+  assert(has(byId.bigmodel, 'https://open.bigmodel.cn/api/coding/paas/v4'));
+  assert(siteHas(byId.bigmodel, 'zai', 'https://zcode.z.ai/api/v1/zcode-plan/anthropic'));
+  assert(has(byId.openai, 'https://chatgpt.com/backend-api/codex'));
+  assert(has(byId.openai, 'https://api.openai.com'));
+  assert(siteHas(byId.moonshot, 'kimi-coding', 'https://agent-gw.kimi.com/coding/v1'));
+  assert(siteHas(byId.moonshot, 'kimi-coding', 'https://api.kimi.com/coding/v1'));
+  assert(has(byId.minimax, 'https://api.minimaxi.com'));
+  assert(has(byId.minimax, 'https://api.minimax.cn/anthropic'));
+  assert(has(byId.dashscope, 'https://coding.dashscope.aliyuncs.com/v1'));
+  assert(has(byId.dashscope, 'https://dashscope.aliyuncs.com'));
+  assert(has(byId['xiaomi-mimo'], 'https://token-plan-cn.xiaomimimo.com/v1'));
+  assert(has(byId['tencent-hunyuan'], 'https://tokenhub.tencentmaas.com/plan/v3'));
+  assert(has(byId.siliconflow, 'https://api.siliconflow.cn/v1'));
+  assert(has(byId.stepfun, 'https://api.stepfun.com/step_plan/v1'));
+  assert(has(byId['volcengine-ark'], 'https://ark.cn-beijing.volces.com/api/coding/v3'));
+  assert(!providers.some(p => p.api_base_urls.includes('https://cloudcode-pa.googleapis.com')));
+  assert(!providers.some(p => /trial\./i.test(p.api_base_urls.join(' '))));
+  assert(schema.items.properties.api_base_urls.description.includes('path-level'));
+  assert(schema.items.properties.sites.items.properties.api_base_urls.description.includes('path-level'));
 });
 
 test('zhizengzeng is a relay with documented backup API nodes', () => {

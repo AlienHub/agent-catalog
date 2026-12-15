@@ -35,7 +35,7 @@ header .view-switch .collection{padding:7px 11px;white-space:nowrap}
 .provider-table tbody tr:hover{background:#f7f8f9}
 .provider-table .appname{max-width:260px}
 .provider-table td .pill{margin-right:4px}
-.provider-host{color:#868a92;font-size:11px;margin-top:2px}
+.provider-host{color:#868a92;font-size:11px;margin-top:2px;overflow-wrap:anywhere}
 .provider-sites{margin-top:3px}
 .provider-sites .provider-host{margin-top:0;line-height:1.45}
 .provider-site-block{padding:6px 0;border-bottom:1px solid #f0f1f3}

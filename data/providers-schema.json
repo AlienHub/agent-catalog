@@ -113,10 +113,11 @@
             },
             "api_base_urls": {
               "type": "array",
-              "description": "API hosts of this site, including backup nodes of the same service. Do not create extra relay records for backup domains.",
+              "description": "API bases of this site, including path-level endpoints, regional nodes, and backup nodes of the same service. Do not create extra records for extra API nodes of an existing supplier.",
               "items": {
                 "type": "string",
-                "format": "uri"
+                "format": "uri",
+                "description": "HTTPS URL of an API base. Host-only URLs and documented path-level bases (for example /coding/v1 or /apps/anthropic) are both allowed."
               },
               "uniqueItems": true
             },
@@ -157,10 +158,11 @@
       },
       "api_base_urls": {
         "type": "array",
-        "description": "Union of this supplier's site API hosts, including backup nodes of the same service.",
+        "description": "Union of this supplier's site API bases, including path-level endpoints, regional nodes, and backup nodes of the same service.",
         "items": {
           "type": "string",
-          "format": "uri"
+          "format": "uri",
+          "description": "HTTPS URL of an API base. Host-only URLs and documented path-level bases are both allowed."
         },
         "uniqueItems": true
       },
