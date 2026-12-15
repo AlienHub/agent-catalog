@@ -9428,12 +9428,32 @@
     ]
   },
   "zhizengzeng": {
-    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 502；GET /v1/models 仅看状态码 200。 页面标题：智增增 2026-11-04 三分类迁移：type=third-party，trust_level=medium。未重复登录探测。",
-    "checked_at": "2026-10-20",
+    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 502；GET /v1/models 仅看状态码 200。页面标题：智增增。2026-11-04 三分类迁移：type=third-party，trust_level=medium。未重复登录探测。2026-12-15 按公开文档与站点改记为中转站：type=relay，trust_level=low；主站 https://zzz-api.top，控制台 https://platform.zhizengzeng.com。文档 https://doc.zhizengzeng.com/doc-4296789 列出国内节点 https://api.zhizengzeng.com、国内备用节点 https://api.smarttrot.com、国际节点 https://api.zzz-api.top；三节点根路径均 HTTP 200 且自称 zhizengzeng api / online，GET /api/status 仍 502，故 status 保持 unstable。备用节点写入本条 api_base_urls，不另建记录。目录中无 smarttrot / zzz-api 独立条目。",
+    "checked_at": "2026-12-15",
     "sources": [
       {
+        "url": "https://zzz-api.top",
+        "title": "智增增 主站"
+      },
+      {
+        "url": "https://platform.zhizengzeng.com",
+        "title": "智增增 控制台"
+      },
+      {
+        "url": "https://doc.zhizengzeng.com/doc-4296789",
+        "title": "智增增 base_url 说明"
+      },
+      {
         "url": "https://api.zhizengzeng.com",
-        "title": "智增增 站点"
+        "title": "智增增 国内节点"
+      },
+      {
+        "url": "https://api.smarttrot.com",
+        "title": "智增增 国内备用节点"
+      },
+      {
+        "url": "https://api.zzz-api.top",
+        "title": "智增增 国际节点"
       }
     ],
     "probes": [
@@ -9464,6 +9484,66 @@
         "http": 200,
         "api_status": "",
         "models_http": 200,
+        "error": "",
+        "final_url": ""
+      },
+      {
+        "url": "https://zzz-api.top/",
+        "title": "智增增 主站",
+        "checked_at": "2026-12-15",
+        "http": 200,
+        "api_status": "",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://zzz-api.top/"
+      },
+      {
+        "url": "https://platform.zhizengzeng.com/",
+        "title": "智增增 控制台",
+        "checked_at": "2026-12-15",
+        "http": 200,
+        "api_status": "",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://platform.zhizengzeng.com/"
+      },
+      {
+        "url": "https://api.zhizengzeng.com/",
+        "title": "国内节点",
+        "checked_at": "2026-12-15",
+        "http": 200,
+        "api_status": "502",
+        "models_http": 200,
+        "error": "",
+        "final_url": "https://api.zhizengzeng.com/"
+      },
+      {
+        "url": "https://api.smarttrot.com/",
+        "title": "国内备用节点",
+        "checked_at": "2026-12-15",
+        "http": 200,
+        "api_status": "502",
+        "models_http": 200,
+        "error": "",
+        "final_url": "https://api.smarttrot.com/"
+      },
+      {
+        "url": "https://api.zzz-api.top/",
+        "title": "国际节点",
+        "checked_at": "2026-12-15",
+        "http": 200,
+        "api_status": "502",
+        "models_http": 200,
+        "error": "",
+        "final_url": "https://api.zzz-api.top/"
+      },
+      {
+        "url": "https://api.zhizengzeng.com/api/status",
+        "title": "国内节点 /api/status",
+        "checked_at": "2026-12-15",
+        "http": 502,
+        "api_status": "502",
+        "models_http": null,
         "error": "",
         "final_url": ""
       }

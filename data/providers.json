@@ -15287,26 +15287,32 @@
   {
     "id": "zhizengzeng",
     "name": "智增增",
-    "aliases": [],
+    "aliases": [
+      "zzz-api"
+    ],
     "operator": "智增增",
-    "type": "third-party",
-    "trust_level": "medium",
-    "website": "https://api.zhizengzeng.com",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://zzz-api.top",
     "sites": [
       {
         "id": "zhizengzeng",
         "name": "智增增",
-        "website": "https://api.zhizengzeng.com",
+        "website": "https://zzz-api.top",
         "api_base_urls": [
-          "https://api.zhizengzeng.com"
+          "https://api.zhizengzeng.com",
+          "https://api.smarttrot.com",
+          "https://api.zzz-api.top"
         ],
         "region": "CN",
         "status": "unstable",
-        "last_checked": "2026-10-20"
+        "last_checked": "2026-12-15"
       }
     ],
     "api_base_urls": [
-      "https://api.zhizengzeng.com"
+      "https://api.zhizengzeng.com",
+      "https://api.smarttrot.com",
+      "https://api.zzz-api.top"
     ],
     "api_compat": [
       "openai"
@@ -15325,20 +15331,51 @@
     "region": "CN",
     "status": "unstable",
     "first_seen": "2026-10-20",
-    "last_checked": "2026-10-20",
+    "last_checked": "2026-12-15",
     "discovery_source": {
       "channel": "known",
       "url": "https://api.zhizengzeng.com"
     },
     "related_ids": [],
-    "related_sites": [],
+    "related_sites": [
+      "https://platform.zhizengzeng.com",
+      "https://doc.zhizengzeng.com"
+    ],
     "icon": "",
-    "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
+        "url": "https://zzz-api.top",
+        "title": "智增增 主站",
+        "checked_at": "2026-12-15",
+        "http": 200,
+        "api_status": ""
+      },
+      {
+        "url": "https://platform.zhizengzeng.com",
+        "title": "智增增 控制台",
+        "checked_at": "2026-12-15",
+        "http": 200,
+        "api_status": ""
+      },
+      {
         "url": "https://api.zhizengzeng.com",
-        "title": "智增增",
-        "checked_at": "2026-10-20",
+        "title": "智增增 国内节点",
+        "checked_at": "2026-12-15",
+        "http": 200,
+        "api_status": "502"
+      },
+      {
+        "url": "https://api.smarttrot.com",
+        "title": "智增增 国内备用节点",
+        "checked_at": "2026-12-15",
+        "http": 200,
+        "api_status": "502"
+      },
+      {
+        "url": "https://api.zzz-api.top",
+        "title": "智增增 国际节点",
+        "checked_at": "2026-12-15",
         "http": 200,
         "api_status": "502"
       }

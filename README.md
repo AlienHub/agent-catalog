@@ -178,7 +178,7 @@ import dataset from '@alienhub/agent-atlas/dataset.json' with { type: 'json' };
 
 ## 数据含义与限制
 
-当前导入快照为 v0.65（2026-12-15），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围、`provider_count`（供应商条数）与 `provider_site_count`（站点/地址数）。`website/` 中不维护第二份数据。产品归组、`chinese_agents` 口径与 `type`/`svg_status` 词表见 [目录约定](./docs/catalog-conventions.md)。
+当前导入快照为 v0.66（2026-12-15），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围、`provider_count`（供应商条数）与 `provider_site_count`（站点/地址数）。`website/` 中不维护第二份数据。产品归组、`chinese_agents` 口径与 `type`/`svg_status` 词表见 [目录约定](./docs/catalog-conventions.md)。
 
 - `id` 标识应用的具体条目、形态或版本；已有 ID 应保持稳定
 - `product_id` 关联同一产品的不同条目，`vendor_id` 关联供应商，不能用条目数量冒充独立产品数量
@@ -986,3 +986,20 @@ Logo：Lumo Code 沿用已核验 `lumo.svg`。bubugx Lumo / Phasor 无纯矢量 
 应用目录保持 v0.62：636 条应用 / 437 个产品。未改 `data/schema.json`。从供应商目录去掉 v0.64 新增的 `former_ids`：`providers.json` 与 `providers-schema.json` 不再有该字段；网站不再展示「历史 ID」、不再把它写入搜索占位或 CSV。共享 `dataVersion` **0.65**，相对 v0.64 / `main` @ `7a389a9`。
 
 供应商视角不变：一家供应商一条记录，地址仍在 `sites[]`，各站保留自己的 `id`、名称和网站。中转站仍按运营域名各一条。`provider_count` 仍为 209，`provider_site_count` 仍为 221。按站点 id（如 `ai302-api`）查找时匹配 `sites[].id`，不再另设历史 ID 字段。
+
+## v0.66 智增增改为中转站并记录备用节点（2026-12-15）
+
+应用目录保持 v0.62：636 条应用 / 437 个产品。未改 `data/schema.json`。共享 `dataVersion` **0.66**，相对 v0.65 / `main` @ `a954958`。
+
+- **智增增**（`zhizengzeng`）：`third-party` → `relay`，`trust_level` medium → low，风险说明改为中转站口径。`status` 仍为 `unstable`（三节点 GET `/api/status` 仍 502）。
+- 主站改为公开站点 `https://zzz-api.top`；控制台 `https://platform.zhizengzeng.com` 写入 `related_sites`。
+- API 地址（供应商级与 `sites[].api_base_urls`）记录文档列出的三个节点：`https://api.zhizengzeng.com`、`https://api.smarttrot.com`、`https://api.zzz-api.top`。不为备用节点另建中转站记录。目录中无 `smarttrot` / `zzz-api` 独立条目。
+- 网站列表与详情展示全部 API 主机。`api_base_urls` 本就是数组。
+
+| 口径 | v0.65 | v0.66 |
+| --- | ---: | ---: |
+| 供应商记录 | 209 | 209 |
+| 站点 / 地址 | 221 | 221 |
+| model-vendor | 24 | 24 |
+| third-party | 82 | **81** |
+| relay | 103 | **104** |
