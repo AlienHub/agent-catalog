@@ -7,7 +7,7 @@ npm run build:website
 python3 -m http.server 4173 --directory website-dist
 ```
 
-顶部可在 **Agent 应用** 与 **模型供应商/中转站** 之间切换。
+顶部可在 **Agent 应用** 与 **模型供应商/中转站** 之间切换。供应商页按供应商展示：模型厂商与三方供应商一行对应一家供应商，地址列在该行下面；中转站按运营域名各一行。
 
 ## 免责声明
 

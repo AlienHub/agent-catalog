@@ -178,7 +178,7 @@ import dataset from '@alienhub/agent-atlas/dataset.json' with { type: 'json' };
 
 ## 数据含义与限制
 
-当前导入快照为 v0.63（2026-12-14），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围及 `provider_count`。`website/` 中不维护第二份数据。产品归组、`chinese_agents` 口径与 `type`/`svg_status` 词表见 [目录约定](./docs/catalog-conventions.md)。
+当前导入快照为 v0.64（2026-12-15），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围、`provider_count`（供应商条数）与 `provider_site_count`（站点/地址数）。`website/` 中不维护第二份数据。产品归组、`chinese_agents` 口径与 `type`/`svg_status` 词表见 [目录约定](./docs/catalog-conventions.md)。
 
 - `id` 标识应用的具体条目、形态或版本；已有 ID 应保持稳定
 - `product_id` 关联同一产品的不同条目，`vendor_id` 关联供应商，不能用条目数量冒充独立产品数量
@@ -961,3 +961,22 @@ Logo：Lumo Code 沿用已核验 `lumo.svg`。bubugx Lumo / Phasor 无纯矢量 
 - **未删除** dead/unstable/closed 存量。歧义组（月之暗面 vs Moonshot AI、智谱 vs Z.AI、阿里云 vs ModelScope、Google vs Google Cloud、火山方舟 vs BytePlus、V-API 的 `v-api` vs `gpt-ge`）不强并。
 
 未编造 Logo、模型列表或价格。探测：HTTPS 首页（及候选公开页给出的同域 API 提示）；不注册、不付费、不用 API key。收录不等于推荐。
+
+## v0.64 供应商视角（2026-12-15）
+
+应用目录保持 v0.62：636 条应用 / 437 个产品。未改 `data/schema.json`。扩展 `providers-schema.json`：每条记录增加必填 `former_ids` 与 `sites[]`。`providers.json` 从「一条记录一个站点」改为供应商视角。共享 `dataVersion` **0.64**，相对 v0.63 / `main` @ `722462dc`。
+
+这是一次有意的供应商目录迁移，不是兼容层：调用方若按站点 id 直接 `find(p => p.id === 'ai302-api')` 会找不到记录，应按 `id` / `former_ids` / `sites[].id` 解析。`provider_count` 现为供应商条数（209），新增 `provider_site_count`（221）表示地址数。
+
+| 口径 | v0.63 | v0.64 |
+| --- | ---: | ---: |
+| 供应商记录 | 221（按站点） | **209** |
+| 站点 / 地址 | 221 | **221** |
+| model-vendor | 29 | 24 |
+| third-party | 89 | 82 |
+| relay | 103 | 103 |
+
+- **已合并**（一家供应商一条记录，历史 id 进 `former_ids`，产品站进 `sites`）：302.AI（`ai302` + `ai302-api` + `ai302-cn`）、阿里云百炼、硅基流动、阶跃星辰、腾讯云（混元 + TokenHub）、Cloudflare（AI Gateway + Workers AI）、MiniMax、月之暗面（`moonshot` + `kimi-coding` + `moonshot-global`）、智谱 AI（`bigmodel` + `zai`）、火山引擎（`volcengine-ark` + `byteplus-ark`）。各站 API 主机恢复为 v0.62 的站点原值，供应商级 `api_base_urls` 为并集。
+- **中转站**：仍按运营域名各一条。`yunwu` / `wlai` 不合并。
+- **保持分开**：ModelScope（魔搭社区，与百炼不是同一产品）；Google Gemini（model-vendor）与 Google Cloud Vertex AI（third-party 云 MaaS）；V-API `v-api`（third-party）与 `gpt-ge`（relay，按域名）。月之暗面与 Moonshot AI、智谱与 Z.AI、火山方舟与 BytePlus 按公开品牌关系合并。
+- **网站**：供应商页一行一家供应商，行内列出全部地址；详情展示 `sites`、`former_ids`、可跳转的 `related_ids`。搜索历史 id（如 `ai302-api`）命中合并后的供应商。

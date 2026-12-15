@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "LLM model API providers and relay stations",
-  "description": "Operating service sites and API endpoints only, classified as model-vendor (模型厂商), third-party (三方供应商), or relay (中转站). Open-source backend projects such as one-api/new-api are attributes, not catalog entries. Listing is not endorsement.",
+  "description": "Supplier-level catalog of operating LLM API services. model-vendor and third-party records own every product site/address of that supplier. relay records are one operating domain each. Open-source backend projects such as one-api/new-api are attributes, not catalog entries. Listing is not endorsement.",
   "type": "array",
   "minItems": 1,
   "items": {
@@ -9,12 +9,14 @@
     "additionalProperties": false,
     "required": [
       "id",
+      "former_ids",
       "name",
       "aliases",
       "operator",
       "type",
       "trust_level",
       "website",
+      "sites",
       "api_base_urls",
       "api_compat",
       "models",
@@ -35,7 +37,17 @@
     "properties": {
       "id": {
         "type": "string",
-        "pattern": "^[a-z][a-z0-9-]*$"
+        "pattern": "^[a-z][a-z0-9-]*$",
+        "description": "Canonical supplier id. Historical site ids live in former_ids and sites[].id."
+      },
+      "former_ids": {
+        "type": "array",
+        "description": "Stable historical ids that now resolve to this supplier. Empty when the record was never merged.",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]*$"
+        },
+        "uniqueItems": true
       },
       "name": {
         "type": "string",
@@ -77,10 +89,84 @@
       },
       "website": {
         "type": "string",
-        "format": "uri"
+        "format": "uri",
+        "description": "Canonical public site of the supplier; equal to the site whose id matches this record id."
+      },
+      "sites": {
+        "type": "array",
+        "minItems": 1,
+        "description": "Product sites and operating addresses owned by this supplier. Relays have exactly one site, the operating domain.",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "id",
+            "name",
+            "website",
+            "api_base_urls",
+            "region",
+            "status",
+            "last_checked"
+          ],
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9-]*$"
+            },
+            "name": {
+              "type": "string",
+              "minLength": 1
+            },
+            "website": {
+              "type": "string",
+              "format": "uri"
+            },
+            "api_base_urls": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "format": "uri"
+              },
+              "uniqueItems": true
+            },
+            "region": {
+              "type": "string",
+              "minLength": 1
+            },
+            "status": {
+              "enum": [
+                "active",
+                "unstable",
+                "dead",
+                "closed"
+              ]
+            },
+            "last_checked": {
+              "type": "string",
+              "format": "date"
+            },
+            "aliases": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "uniqueItems": true
+            },
+            "models_dev_id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9._-]*$"
+            },
+            "ccswitch_preset_id": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9-]*$"
+            }
+          }
+        }
       },
       "api_base_urls": {
         "type": "array",
+        "description": "Union of this supplier's site API hosts.",
         "items": {
           "type": "string",
           "format": "uri"

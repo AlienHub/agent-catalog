@@ -10,6 +10,7 @@ const TRUST_LEVELS = ['high', 'medium', 'low'];
 const STATUSES = ['active', 'unstable', 'dead', 'closed'];
 const COMPAT = ['openai', 'anthropic', 'gemini'];
 const OPTIONAL = ['models_dev_id', 'ccswitch_preset_id'];
+const SITE_OPTIONAL = ['aliases', 'models_dev_id', 'ccswitch_preset_id'];
 const BLOCKED_PROJECTS = [
   'github.com/songquanpeng/one-api',
   'github.com/calcium-ion/new-api',
@@ -30,6 +31,46 @@ function uniqueStrings(values, label) {
   assert.equal(new Set(values).size, values.length, label);
 }
 
+export function resolveProvider(providers, id) {
+  return providers.find(provider => provider.id === id || provider.former_ids.includes(id) || provider.sites.some(site => site.id === id));
+}
+
+export function providerIdIndex(providers) {
+  const map = new Map();
+  const claim = (id, provider, label) => {
+    const existing = map.get(id);
+    assert(!existing || existing === provider, `Duplicate ${label} ${id}`);
+    map.set(id, provider);
+  };
+  for (const provider of providers) {
+    claim(provider.id, provider, 'provider id');
+    for (const id of provider.former_ids) claim(id, provider, 'former_id');
+    for (const site of provider.sites) claim(site.id, provider, 'site id');
+  }
+  return map;
+}
+
+function validateSite(provider, site) {
+  const keys = Object.keys(site);
+  const extra = keys.filter(key => !['id', 'name', 'website', 'api_base_urls', 'region', 'status', 'last_checked', ...SITE_OPTIONAL].includes(key));
+  assert.equal(extra.length, 0, `Unknown site fields ${extra.join(', ')}: ${provider.id}/${site.id}`);
+  assert(ID.test(site.id), `Invalid site ID: ${provider.id}/${site.id}`);
+  assert(typeof site.name === 'string' && site.name.trim(), `Site name: ${provider.id}/${site.id}`);
+  httpsUrl(site.website, `Site website: ${provider.id}/${site.id}`);
+  uniqueStrings(site.api_base_urls, `Site API URLs: ${provider.id}/${site.id}`);
+  for (const url of site.api_base_urls) httpsUrl(url, `Site API URL: ${provider.id}/${site.id}`);
+  assert(typeof site.region === 'string' && site.region.trim(), `Site region: ${provider.id}/${site.id}`);
+  assert(STATUSES.includes(site.status), `Site status: ${provider.id}/${site.id}`);
+  assert(DATE.test(site.last_checked) && Number.isFinite(Date.parse(site.last_checked)), `Site last_checked: ${provider.id}/${site.id}`);
+  if (site.aliases !== undefined) uniqueStrings(site.aliases, `Site aliases: ${provider.id}/${site.id}`);
+  if (site.models_dev_id !== undefined) {
+    assert(typeof site.models_dev_id === 'string' && /^[a-z0-9][a-z0-9._-]*$/.test(site.models_dev_id), `Site models_dev_id: ${provider.id}/${site.id}`);
+  }
+  if (site.ccswitch_preset_id !== undefined) {
+    assert(typeof site.ccswitch_preset_id === 'string' && /^[a-z0-9][a-z0-9-]*$/.test(site.ccswitch_preset_id), `Site ccswitch_preset_id: ${provider.id}/${site.id}`);
+  }
+}
+
 export async function validateProviders() {
   const root = new URL('../data/', import.meta.url);
   const providers = JSON.parse(await readFile(new URL('providers.json', root), 'utf8'));
@@ -39,9 +80,12 @@ export async function validateProviders() {
   const required = schema.items.required;
   assert(Array.isArray(providers) && providers.length > 0, 'providers.json must be a nonempty array');
   assert.equal(metadata.provider_count, providers.length, 'metadata.provider_count must match providers.json');
+  const siteCount = providers.reduce((n, provider) => n + provider.sites.length, 0);
+  if (metadata.provider_site_count !== undefined) {
+    assert.equal(metadata.provider_site_count, siteCount, 'metadata.provider_site_count must match sites');
+  }
 
   const ids = new Set();
-  const websites = new Set();
   for (const provider of providers) {
     const keys = Object.keys(provider);
     const extra = keys.filter(key => !required.includes(key) && !OPTIONAL.includes(key));
@@ -53,6 +97,8 @@ export async function validateProviders() {
     assert(typeof provider.name === 'string' && provider.name.trim(), `Name: ${provider.id}`);
     assert(typeof provider.operator === 'string' && provider.operator.trim(), `Operator: ${provider.id}`);
     uniqueStrings(provider.aliases, `Aliases: ${provider.id}`);
+    uniqueStrings(provider.former_ids, `former_ids: ${provider.id}`);
+    assert(!provider.former_ids.includes(provider.id), `Self former_id: ${provider.id}`);
     assert(TYPES.includes(provider.type), `Type: ${provider.id}`);
     assert(TRUST_LEVELS.includes(provider.trust_level), `trust_level: ${provider.id}`);
     if (provider.models_dev_id !== undefined) {
@@ -62,9 +108,22 @@ export async function validateProviders() {
       assert(typeof provider.ccswitch_preset_id === 'string' && /^[a-z0-9][a-z0-9-]*$/.test(provider.ccswitch_preset_id), `ccswitch_preset_id: ${provider.id}`);
     }
     httpsUrl(provider.website, `Website: ${provider.id}`);
-    websites.add(new URL(provider.website).hostname.replace(/^www\./, ''));
+    assert(Array.isArray(provider.sites) && provider.sites.length > 0, `Sites: ${provider.id}`);
+    const siteIds = provider.sites.map(site => site.id);
+    assert.equal(new Set(siteIds).size, siteIds.length, `Duplicate site id on ${provider.id}`);
+    assert(siteIds.includes(provider.id), `Canonical site missing for ${provider.id}`);
+    assert.deepEqual([...provider.former_ids].sort(), siteIds.filter(id => id !== provider.id).sort(), `former_ids must equal non-canonical site ids: ${provider.id}`);
+    const canonicalSite = provider.sites.find(site => site.id === provider.id);
+    assert.equal(canonicalSite.website, provider.website, `Canonical website mismatch: ${provider.id}`);
+    for (const site of provider.sites) validateSite(provider, site);
+    if (provider.type === 'relay') {
+      assert.equal(provider.sites.length, 1, `Relay must have one operating domain: ${provider.id}`);
+      assert.equal(provider.former_ids.length, 0, `Relay must not collapse domains: ${provider.id}`);
+    }
     uniqueStrings(provider.api_base_urls, `API URLs: ${provider.id}`);
     for (const url of provider.api_base_urls) httpsUrl(url, `API URL: ${provider.id}`);
+    const unionApis = [...new Set(provider.sites.flatMap(site => site.api_base_urls))];
+    assert.deepEqual([...provider.api_base_urls].sort(), unionApis.sort(), `api_base_urls must be the union of site APIs: ${provider.id}`);
     assert(provider.api_compat.every(value => COMPAT.includes(value)), `Compat: ${provider.id}`);
     assert.equal(new Set(provider.api_compat).size, provider.api_compat.length, `Compat dup: ${provider.id}`);
     uniqueStrings(provider.models, `Models: ${provider.id}`);
@@ -85,6 +144,10 @@ export async function validateProviders() {
     assert(!provider.related_ids.includes(provider.id), `Self related_id: ${provider.id}`);
     uniqueStrings(provider.related_sites, `related_sites: ${provider.id}`);
     for (const url of provider.related_sites) httpsUrl(url, `related_site: ${provider.id}`);
+    const ownSites = new Set(provider.sites.map(site => site.website));
+    for (const url of provider.related_sites) {
+      assert(!ownSites.has(url), `related_sites repeats a site website: ${provider.id} ${url}`);
+    }
     assert.equal(typeof provider.icon, 'string');
     if (provider.icon) assert(/^icons\/[a-z0-9-]+\.(?:svg|png)$/.test(provider.icon), `Icon: ${provider.id}`);
     assert(typeof provider.risk_notes === 'string' && provider.risk_notes.trim(), `risk_notes: ${provider.id}`);
@@ -103,11 +166,16 @@ export async function validateProviders() {
     assert(Object.hasOwn(evidence, provider.id), `Missing provider evidence: ${provider.id}`);
   }
 
+  const index = providerIdIndex(providers);
   for (const provider of providers) {
-    for (const id of provider.related_ids) assert(ids.has(id), `Unknown related_id ${id} on ${provider.id}`);
+    for (const id of provider.related_ids) {
+      const target = index.get(id);
+      assert(target, `Unknown related_id ${id} on ${provider.id}`);
+      assert.equal(target.id, id, `related_ids must use canonical ids, not former/site ids: ${provider.id} -> ${id}`);
+    }
   }
 
-  assert.deepEqual(Object.keys(evidence).sort(), [...ids].sort(), 'provider-evidence IDs must exactly match providers');
+  assert.deepEqual(Object.keys(evidence).sort(), [...ids].sort(), 'provider-evidence IDs must exactly match canonical providers');
   for (const [id, entry] of Object.entries(evidence)) {
     assert.deepEqual(Object.keys(entry).sort(), ['checked_at', 'notes', 'probes', 'sources'], `Evidence fields: ${id}`);
     assert(typeof entry.notes === 'string' && entry.notes.trim(), `Evidence notes: ${id}`);
@@ -131,10 +199,10 @@ export async function validateProviders() {
       assert.equal(typeof probe.final_url, 'string');
     }
   }
-  return { providers, evidence };
+  return { providers, evidence, index };
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const { providers } = await validateProviders();
-  console.log(`Validated ${providers.length} providers`);
+  console.log(`Validated ${providers.length} providers / ${providers.reduce((n, p) => n + p.sites.length, 0)} sites`);
 }

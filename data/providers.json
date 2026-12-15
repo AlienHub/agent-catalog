@@ -1,6 +1,7 @@
 [
   {
     "id": "a6api",
+    "former_ids": [],
     "name": "A6API",
     "aliases": [],
     "operator": "A6API",
@@ -8,6 +9,20 @@
     "trust_level": "low",
     "ccswitch_preset_id": "a6api",
     "website": "https://www.a6api.vip",
+    "sites": [
+      {
+        "id": "a6api",
+        "name": "A6API",
+        "website": "https://www.a6api.vip",
+        "api_base_urls": [
+          "https://api.a6api.vip"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "ccswitch_preset_id": "a6api"
+      }
+    ],
     "api_base_urls": [
       "https://api.a6api.vip"
     ],
@@ -57,12 +72,26 @@
   },
   {
     "id": "agicto",
+    "former_ids": [],
     "name": "AGICTO",
     "aliases": [],
     "operator": "AGICTO",
     "type": "third-party",
     "trust_level": "medium",
     "website": "https://api.agicto.cn",
+    "sites": [
+      {
+        "id": "agicto",
+        "name": "AGICTO",
+        "website": "https://api.agicto.cn",
+        "api_base_urls": [
+          "https://api.agicto.cn"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-10-20"
+      }
+    ],
     "api_base_urls": [
       "https://api.agicto.cn"
     ],
@@ -104,6 +133,7 @@
   },
   {
     "id": "ai21",
+    "former_ids": [],
     "name": "AI21 Labs",
     "aliases": [
       "Jamba"
@@ -113,6 +143,23 @@
     "trust_level": "high",
     "models_dev_id": "ai21",
     "website": "https://www.ai21.com",
+    "sites": [
+      {
+        "id": "ai21",
+        "name": "AI21 Labs",
+        "website": "https://www.ai21.com",
+        "api_base_urls": [
+          "https://api.ai21.com"
+        ],
+        "region": "IL",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "Jamba"
+        ],
+        "models_dev_id": "ai21"
+      }
+    ],
     "api_base_urls": [
       "https://api.ai21.com"
     ],
@@ -168,15 +215,61 @@
   },
   {
     "id": "ai302",
+    "former_ids": [
+      "ai302-api",
+      "ai302-cn"
+    ],
     "name": "302.AI",
     "aliases": [
-      "AI302"
+      "AI302",
+      "AI302 API",
+      "AI302 API (cn)"
     ],
     "operator": "302.AI",
     "type": "third-party",
     "trust_level": "high",
     "models_dev_id": "302ai",
     "website": "https://302.ai",
+    "sites": [
+      {
+        "id": "ai302",
+        "name": "302.AI",
+        "website": "https://302.ai",
+        "api_base_urls": [
+          "https://api.302.ai",
+          "https://api.302ai.cn"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-14",
+        "aliases": [
+          "AI302"
+        ],
+        "models_dev_id": "302ai"
+      },
+      {
+        "id": "ai302-api",
+        "name": "AI302 API",
+        "website": "https://api.302.ai",
+        "api_base_urls": [
+          "https://api.302.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      },
+      {
+        "id": "ai302-cn",
+        "name": "AI302 API (cn)",
+        "website": "https://api.302ai.cn",
+        "api_base_urls": [
+          "https://api.302ai.cn"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://api.302.ai",
       "https://api.302ai.cn"
@@ -205,14 +298,8 @@
       "channel": "known",
       "url": "https://302.ai"
     },
-    "related_ids": [
-      "ai302-api",
-      "ai302-cn"
-    ],
-    "related_sites": [
-      "https://api.302.ai",
-      "https://api.302ai.cn"
-    ],
+    "related_ids": [],
+    "related_sites": [],
     "icon": "",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
@@ -229,108 +316,14 @@
         "checked_at": "2026-10-20",
         "http": 200,
         "api_status": "200"
-      }
-    ]
-  },
-  {
-    "id": "ai302-api",
-    "name": "AI302 API",
-    "aliases": [],
-    "operator": "302.AI",
-    "type": "third-party",
-    "trust_level": "high",
-    "website": "https://api.302.ai",
-    "api_base_urls": [
-      "https://api.302.ai",
-      "https://api.302ai.cn"
-    ],
-    "api_compat": [
-      "openai"
-    ],
-    "models": [],
-    "pricing": {
-      "unit": "",
-      "ratio_note": ""
-    },
-    "payment_methods": [],
-    "backend": {
-      "software": "",
-      "version": "",
-      "detected_by": ""
-    },
-    "region": "unverified",
-    "status": "active",
-    "first_seen": "2026-10-20",
-    "last_checked": "2026-12-14",
-    "discovery_source": {
-      "channel": "known",
-      "url": "https://api.302.ai"
-    },
-    "related_ids": [
-      "ai302",
-      "ai302-cn"
-    ],
-    "related_sites": [
-      "https://302.ai",
-      "https://api.302ai.cn"
-    ],
-    "icon": "",
-    "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
-    "evidence": [
+      },
       {
         "url": "https://api.302.ai",
         "title": "AI302 Api",
         "checked_at": "2026-10-20",
         "http": 200,
         "api_status": "401"
-      }
-    ]
-  },
-  {
-    "id": "ai302-cn",
-    "name": "AI302 API (cn)",
-    "aliases": [],
-    "operator": "302.AI",
-    "type": "third-party",
-    "trust_level": "high",
-    "website": "https://api.302ai.cn",
-    "api_base_urls": [
-      "https://api.302ai.cn",
-      "https://api.302.ai"
-    ],
-    "api_compat": [
-      "openai"
-    ],
-    "models": [],
-    "pricing": {
-      "unit": "",
-      "ratio_note": ""
-    },
-    "payment_methods": [],
-    "backend": {
-      "software": "",
-      "version": "",
-      "detected_by": ""
-    },
-    "region": "CN",
-    "status": "active",
-    "first_seen": "2026-10-20",
-    "last_checked": "2026-12-14",
-    "discovery_source": {
-      "channel": "known",
-      "url": "https://api.302ai.cn"
-    },
-    "related_ids": [
-      "ai302",
-      "ai302-api"
-    ],
-    "related_sites": [
-      "https://302.ai",
-      "https://api.302.ai"
-    ],
-    "icon": "",
-    "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
-    "evidence": [
+      },
       {
         "url": "https://api.302ai.cn",
         "title": "AI302 Api",
@@ -342,6 +335,7 @@
   },
   {
     "id": "aicodemirror",
+    "former_ids": [],
     "name": "AICodeMirror",
     "aliases": [],
     "operator": "AICodeMirror",
@@ -349,6 +343,20 @@
     "trust_level": "low",
     "ccswitch_preset_id": "aicodemirror",
     "website": "https://www.aicodemirror.ai",
+    "sites": [
+      {
+        "id": "aicodemirror",
+        "name": "AICodeMirror",
+        "website": "https://www.aicodemirror.ai",
+        "api_base_urls": [
+          "https://api.aicodemirror.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "ccswitch_preset_id": "aicodemirror"
+      }
+    ],
     "api_base_urls": [
       "https://api.aicodemirror.ai"
     ],
@@ -397,6 +405,7 @@
   },
   {
     "id": "aicore-api",
+    "former_ids": [],
     "name": "AiCore API",
     "aliases": [
       "One API",
@@ -406,6 +415,23 @@
     "type": "relay",
     "trust_level": "low",
     "website": "https://api.xty.app",
+    "sites": [
+      {
+        "id": "aicore-api",
+        "name": "AiCore API",
+        "website": "https://api.xty.app",
+        "api_base_urls": [
+          "https://api.xty.app"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-10-20",
+        "aliases": [
+          "One API",
+          "xty"
+        ]
+      }
+    ],
     "api_base_urls": [
       "https://api.xty.app"
     ],
@@ -447,12 +473,26 @@
   },
   {
     "id": "aigc369",
+    "former_ids": [],
     "name": "AIGC369",
     "aliases": [],
     "operator": "AIGC369",
     "type": "relay",
     "trust_level": "low",
     "website": "https://api.aigc369.com",
+    "sites": [
+      {
+        "id": "aigc369",
+        "name": "AIGC369",
+        "website": "https://api.aigc369.com",
+        "api_base_urls": [
+          "https://api.aigc369.com"
+        ],
+        "region": "unverified",
+        "status": "dead",
+        "last_checked": "2026-10-20"
+      }
+    ],
     "api_base_urls": [
       "https://api.aigc369.com"
     ],
@@ -492,6 +532,7 @@
   },
   {
     "id": "aigcbest",
+    "former_ids": [],
     "name": "钱多多 API",
     "aliases": [
       "aigcbest"
@@ -500,6 +541,22 @@
     "type": "relay",
     "trust_level": "low",
     "website": "https://api.aigcbest.top",
+    "sites": [
+      {
+        "id": "aigcbest",
+        "name": "钱多多 API",
+        "website": "https://api.aigcbest.top",
+        "api_base_urls": [
+          "https://api.aigcbest.top"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-10-20",
+        "aliases": [
+          "aigcbest"
+        ]
+      }
+    ],
     "api_base_urls": [
       "https://api.aigcbest.top"
     ],
@@ -543,6 +600,7 @@
   },
   {
     "id": "aihubmix",
+    "former_ids": [],
     "name": "AIHubMix",
     "aliases": [],
     "operator": "AIHubMix",
@@ -551,6 +609,21 @@
     "models_dev_id": "aihubmix",
     "ccswitch_preset_id": "aihubmix",
     "website": "https://aihubmix.com",
+    "sites": [
+      {
+        "id": "aihubmix",
+        "name": "AIHubMix",
+        "website": "https://aihubmix.com",
+        "api_base_urls": [
+          "https://aihubmix.com"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-10-20",
+        "models_dev_id": "aihubmix",
+        "ccswitch_preset_id": "aihubmix"
+      }
+    ],
     "api_base_urls": [
       "https://aihubmix.com"
     ],
@@ -592,12 +665,26 @@
   },
   {
     "id": "aiproxy",
+    "former_ids": [],
     "name": "AIProxy",
     "aliases": [],
     "operator": "AIProxy",
     "type": "relay",
     "trust_level": "low",
     "website": "https://aiproxy.io",
+    "sites": [
+      {
+        "id": "aiproxy",
+        "name": "AIProxy",
+        "website": "https://aiproxy.io",
+        "api_base_urls": [
+          "https://aiproxy.io"
+        ],
+        "region": "unverified",
+        "status": "dead",
+        "last_checked": "2026-10-20"
+      }
+    ],
     "api_base_urls": [
       "https://aiproxy.io"
     ],
@@ -637,6 +724,7 @@
   },
   {
     "id": "alltokens",
+    "former_ids": [],
     "name": "AllTokens",
     "aliases": [],
     "operator": "AllTokens",
@@ -644,6 +732,20 @@
     "trust_level": "low",
     "ccswitch_preset_id": "alltokens",
     "website": "https://alltokens.cc",
+    "sites": [
+      {
+        "id": "alltokens",
+        "name": "AllTokens",
+        "website": "https://alltokens.cc",
+        "api_base_urls": [
+          "https://alltokens.cc"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "ccswitch_preset_id": "alltokens"
+      }
+    ],
     "api_base_urls": [
       "https://alltokens.cc"
     ],
@@ -686,6 +788,7 @@
   },
   {
     "id": "amazon-bedrock",
+    "former_ids": [],
     "name": "Amazon Bedrock",
     "aliases": [
       "AWS Bedrock"
@@ -696,6 +799,24 @@
     "models_dev_id": "amazon-bedrock",
     "ccswitch_preset_id": "aws-bedrock",
     "website": "https://aws.amazon.com/bedrock/",
+    "sites": [
+      {
+        "id": "amazon-bedrock",
+        "name": "Amazon Bedrock",
+        "website": "https://aws.amazon.com/bedrock/",
+        "api_base_urls": [
+          "https://bedrock-runtime.us-east-1.amazonaws.com"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "AWS Bedrock"
+        ],
+        "models_dev_id": "amazon-bedrock",
+        "ccswitch_preset_id": "aws-bedrock"
+      }
+    ],
     "api_base_urls": [
       "https://bedrock-runtime.us-east-1.amazonaws.com"
     ],
@@ -751,12 +872,26 @@
   },
   {
     "id": "anpin",
+    "former_ids": [],
     "name": "安品Ai",
     "aliases": [],
     "operator": "安品Ai",
     "type": "relay",
     "trust_level": "low",
     "website": "https://anpin.ai",
+    "sites": [
+      {
+        "id": "anpin",
+        "name": "安品Ai",
+        "website": "https://anpin.ai",
+        "api_base_urls": [
+          "https://anpin.ai"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://anpin.ai"
     ],
@@ -805,6 +940,7 @@
   },
   {
     "id": "anthropic",
+    "former_ids": [],
     "name": "Anthropic",
     "aliases": [
       "Claude API"
@@ -815,6 +951,24 @@
     "models_dev_id": "anthropic",
     "ccswitch_preset_id": "claude-official",
     "website": "https://www.anthropic.com",
+    "sites": [
+      {
+        "id": "anthropic",
+        "name": "Anthropic",
+        "website": "https://www.anthropic.com",
+        "api_base_urls": [
+          "https://api.anthropic.com"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "Claude API"
+        ],
+        "models_dev_id": "anthropic",
+        "ccswitch_preset_id": "claude-official"
+      }
+    ],
     "api_base_urls": [
       "https://api.anthropic.com"
     ],
@@ -870,6 +1024,7 @@
   },
   {
     "id": "anyapi",
+    "former_ids": [],
     "name": "AnyAPI",
     "aliases": [],
     "operator": "AnyAPI",
@@ -877,6 +1032,20 @@
     "trust_level": "medium",
     "models_dev_id": "anyapi",
     "website": "https://anyapi.ai",
+    "sites": [
+      {
+        "id": "anyapi",
+        "name": "AnyAPI",
+        "website": "https://anyapi.ai",
+        "api_base_urls": [
+          "https://api.anyapi.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "models_dev_id": "anyapi"
+      }
+    ],
     "api_base_urls": [
       "https://api.anyapi.ai"
     ],
@@ -932,12 +1101,26 @@
   },
   {
     "id": "api2d",
+    "former_ids": [],
     "name": "API2D",
     "aliases": [],
     "operator": "API2D",
     "type": "third-party",
     "trust_level": "medium",
     "website": "https://api2d.com",
+    "sites": [
+      {
+        "id": "api2d",
+        "name": "API2D",
+        "website": "https://api2d.com",
+        "api_base_urls": [
+          "https://api2d.com"
+        ],
+        "region": "unverified",
+        "status": "unstable",
+        "last_checked": "2026-10-20"
+      }
+    ],
     "api_base_urls": [
       "https://api2d.com"
     ],
@@ -977,6 +1160,7 @@
   },
   {
     "id": "api88",
+    "former_ids": [],
     "name": "88API",
     "aliases": [
       "88API-Token聚合平台"
@@ -986,6 +1170,23 @@
     "trust_level": "low",
     "ccswitch_preset_id": "88api",
     "website": "https://88api.ai",
+    "sites": [
+      {
+        "id": "api88",
+        "name": "88API",
+        "website": "https://88api.ai",
+        "api_base_urls": [
+          "https://88api.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-10-20",
+        "aliases": [
+          "88API-Token聚合平台"
+        ],
+        "ccswitch_preset_id": "88api"
+      }
+    ],
     "api_base_urls": [
       "https://88api.ai"
     ],
@@ -1029,12 +1230,26 @@
   },
   {
     "id": "apikey-fan",
+    "former_ids": [],
     "name": "APIKEY.FAN",
     "aliases": [],
     "operator": "APIKEY.FAN",
     "type": "relay",
     "trust_level": "low",
     "website": "https://apikey.fan",
+    "sites": [
+      {
+        "id": "apikey-fan",
+        "name": "APIKEY.FAN",
+        "website": "https://apikey.fan",
+        "api_base_urls": [
+          "https://apikey.fan"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://apikey.fan"
     ],
@@ -1090,6 +1305,7 @@
   },
   {
     "id": "apinebula",
+    "former_ids": [],
     "name": "APINebula",
     "aliases": [],
     "operator": "APINebula",
@@ -1097,6 +1313,20 @@
     "trust_level": "low",
     "ccswitch_preset_id": "apinebula",
     "website": "https://apinebula.ai",
+    "sites": [
+      {
+        "id": "apinebula",
+        "name": "APINebula",
+        "website": "https://apinebula.ai",
+        "api_base_urls": [
+          "https://apinebula.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "ccswitch_preset_id": "apinebula"
+      }
+    ],
     "api_base_urls": [
       "https://apinebula.ai"
     ],
@@ -1139,12 +1369,26 @@
   },
   {
     "id": "apinoma",
+    "former_ids": [],
     "name": "诺玛AI",
     "aliases": [],
     "operator": "诺玛AI",
     "type": "relay",
     "trust_level": "low",
     "website": "https://apinoma.com",
+    "sites": [
+      {
+        "id": "apinoma",
+        "name": "诺玛AI",
+        "website": "https://apinoma.com",
+        "api_base_urls": [
+          "https://apinoma.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://apinoma.com"
     ],
@@ -1193,6 +1437,7 @@
   },
   {
     "id": "apiporter",
+    "former_ids": [],
     "name": "ApiPorter",
     "aliases": [
       "Apiporter"
@@ -1201,6 +1446,22 @@
     "type": "relay",
     "trust_level": "low",
     "website": "https://apiporter.com",
+    "sites": [
+      {
+        "id": "apiporter",
+        "name": "ApiPorter",
+        "website": "https://apiporter.com",
+        "api_base_urls": [
+          "https://apiporter.com"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-14",
+        "aliases": [
+          "Apiporter"
+        ]
+      }
+    ],
     "api_base_urls": [
       "https://apiporter.com"
     ],
@@ -1249,12 +1510,26 @@
   },
   {
     "id": "apirove",
+    "former_ids": [],
     "name": "APIrove",
     "aliases": [],
     "operator": "APIrove",
     "type": "relay",
     "trust_level": "low",
     "website": "https://apirove.com",
+    "sites": [
+      {
+        "id": "apirove",
+        "name": "APIrove",
+        "website": "https://apirove.com",
+        "api_base_urls": [
+          "https://apirove.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://apirove.com"
     ],
@@ -1303,12 +1578,26 @@
   },
   {
     "id": "apitiantian",
+    "former_ids": [],
     "name": "天天中转站",
     "aliases": [],
     "operator": "天天中转站",
     "type": "relay",
     "trust_level": "low",
     "website": "https://apitiantian.com",
+    "sites": [
+      {
+        "id": "apitiantian",
+        "name": "天天中转站",
+        "website": "https://apitiantian.com",
+        "api_base_urls": [
+          "https://apitiantian.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-10-20"
+      }
+    ],
     "api_base_urls": [
       "https://apitiantian.com"
     ],
@@ -1350,6 +1639,7 @@
   },
   {
     "id": "apito",
+    "former_ids": [],
     "name": "APITo / ClaudeAPI",
     "aliases": [
       "apito"
@@ -1359,6 +1649,23 @@
     "trust_level": "low",
     "ccswitch_preset_id": "claudeapi",
     "website": "https://www.apito.ai",
+    "sites": [
+      {
+        "id": "apito",
+        "name": "APITo / ClaudeAPI",
+        "website": "https://www.apito.ai",
+        "api_base_urls": [
+          "https://gw.apito.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "apito"
+        ],
+        "ccswitch_preset_id": "claudeapi"
+      }
+    ],
     "api_base_urls": [
       "https://gw.apito.ai"
     ],
@@ -1407,12 +1714,26 @@
   },
   {
     "id": "apiyi",
+    "former_ids": [],
     "name": "APIYI",
     "aliases": [],
     "operator": "APIYI",
     "type": "third-party",
     "trust_level": "medium",
     "website": "https://api.apiyi.com",
+    "sites": [
+      {
+        "id": "apiyi",
+        "name": "APIYI",
+        "website": "https://api.apiyi.com",
+        "api_base_urls": [
+          "https://api.apiyi.com"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-10-20"
+      }
+    ],
     "api_base_urls": [
       "https://api.apiyi.com"
     ],
@@ -1454,6 +1775,7 @@
   },
   {
     "id": "atlascloud",
+    "former_ids": [],
     "name": "AtlasCloud",
     "aliases": [],
     "operator": "AtlasCloud",
@@ -1461,6 +1783,20 @@
     "trust_level": "medium",
     "ccswitch_preset_id": "atlascloud",
     "website": "https://www.atlascloud.ai",
+    "sites": [
+      {
+        "id": "atlascloud",
+        "name": "AtlasCloud",
+        "website": "https://www.atlascloud.ai",
+        "api_base_urls": [
+          "https://api.atlascloud.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "ccswitch_preset_id": "atlascloud"
+      }
+    ],
     "api_base_urls": [
       "https://api.atlascloud.ai"
     ],
@@ -1510,12 +1846,26 @@
   },
   {
     "id": "avian",
+    "former_ids": [],
     "name": "Avian",
     "aliases": [],
     "operator": "Avian Data Inc.",
     "type": "third-party",
     "trust_level": "medium",
     "website": "https://avian.io",
+    "sites": [
+      {
+        "id": "avian",
+        "name": "Avian",
+        "website": "https://avian.io",
+        "api_base_urls": [
+          "https://api.avian.io"
+        ],
+        "region": "global",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://api.avian.io"
     ],
@@ -1564,6 +1914,7 @@
   },
   {
     "id": "azure-openai",
+    "former_ids": [],
     "name": "Azure OpenAI",
     "aliases": [
       "Azure AI Foundry",
@@ -1574,6 +1925,24 @@
     "trust_level": "high",
     "models_dev_id": "azure-cognitive-services",
     "website": "https://azure.microsoft.com/products/ai-foundry",
+    "sites": [
+      {
+        "id": "azure-openai",
+        "name": "Azure OpenAI",
+        "website": "https://azure.microsoft.com/products/ai-foundry",
+        "api_base_urls": [
+          "https://eastus.api.cognitive.microsoft.com"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "Azure AI Foundry",
+          "Azure OpenAI Service"
+        ],
+        "models_dev_id": "azure-cognitive-services"
+      }
+    ],
     "api_base_urls": [
       "https://eastus.api.cognitive.microsoft.com"
     ],
@@ -1629,12 +1998,26 @@
   },
   {
     "id": "baichuan",
+    "former_ids": [],
     "name": "百川智能 Baichuan",
     "aliases": [],
     "operator": "百川智能",
     "type": "model-vendor",
     "trust_level": "high",
     "website": "https://platform.baichuan-ai.com",
+    "sites": [
+      {
+        "id": "baichuan",
+        "name": "百川智能 Baichuan",
+        "website": "https://platform.baichuan-ai.com",
+        "api_base_urls": [
+          "https://api.baichuan-ai.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-11-04"
+      }
+    ],
     "api_base_urls": [
       "https://api.baichuan-ai.com"
     ],
@@ -1683,6 +2066,7 @@
   },
   {
     "id": "baidu-qianfan",
+    "former_ids": [],
     "name": "百度千帆",
     "aliases": [
       "Qianfan",
@@ -1693,6 +2077,24 @@
     "trust_level": "high",
     "ccswitch_preset_id": "baidu-qianfan-coding-plan",
     "website": "https://cloud.baidu.com/product/wenxinworkshop",
+    "sites": [
+      {
+        "id": "baidu-qianfan",
+        "name": "百度千帆",
+        "website": "https://cloud.baidu.com/product/wenxinworkshop",
+        "api_base_urls": [
+          "https://qianfan.baidubce.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "Qianfan",
+          "文心千帆"
+        ],
+        "ccswitch_preset_id": "baidu-qianfan-coding-plan"
+      }
+    ],
     "api_base_urls": [
       "https://qianfan.baidubce.com"
     ],
@@ -1749,6 +2151,7 @@
   },
   {
     "id": "bailing",
+    "former_ids": [],
     "name": "蚂蚁百灵 Bailing",
     "aliases": [
       "Ant Ling",
@@ -1760,6 +2163,25 @@
     "models_dev_id": "bailing",
     "ccswitch_preset_id": "bailing",
     "website": "https://developer.ant-ling.com",
+    "sites": [
+      {
+        "id": "bailing",
+        "name": "蚂蚁百灵 Bailing",
+        "website": "https://developer.ant-ling.com",
+        "api_base_urls": [
+          "https://api.tbox.cn"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "Ant Ling",
+          "Tbox"
+        ],
+        "models_dev_id": "bailing",
+        "ccswitch_preset_id": "bailing"
+      }
+    ],
     "api_base_urls": [
       "https://api.tbox.cn"
     ],
@@ -1815,6 +2237,7 @@
   },
   {
     "id": "baseten",
+    "former_ids": [],
     "name": "Baseten",
     "aliases": [],
     "operator": "Baseten",
@@ -1822,6 +2245,20 @@
     "trust_level": "high",
     "models_dev_id": "baseten",
     "website": "https://www.baseten.co",
+    "sites": [
+      {
+        "id": "baseten",
+        "name": "Baseten",
+        "website": "https://www.baseten.co",
+        "api_base_urls": [
+          "https://inference.baseten.co"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "models_dev_id": "baseten"
+      }
+    ],
     "api_base_urls": [
       "https://inference.baseten.co"
     ],
@@ -1877,6 +2314,7 @@
   },
   {
     "id": "bblabu",
+    "former_ids": [],
     "name": "bblabu 算力中心",
     "aliases": [
       "BBLABU"
@@ -1885,6 +2323,22 @@
     "type": "relay",
     "trust_level": "low",
     "website": "https://api.bblabu.ai",
+    "sites": [
+      {
+        "id": "bblabu",
+        "name": "bblabu 算力中心",
+        "website": "https://api.bblabu.ai",
+        "api_base_urls": [
+          "https://api.bblabu.ai"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14",
+        "aliases": [
+          "BBLABU"
+        ]
+      }
+    ],
     "api_base_urls": [
       "https://api.bblabu.ai"
     ],
@@ -1933,12 +2387,26 @@
   },
   {
     "id": "beiluoxi",
+    "former_ids": [],
     "name": "北洛API",
     "aliases": [],
     "operator": "北洛API",
     "type": "relay",
     "trust_level": "low",
     "website": "https://beiluoxi.xyz",
+    "sites": [
+      {
+        "id": "beiluoxi",
+        "name": "北洛API",
+        "website": "https://beiluoxi.xyz",
+        "api_base_urls": [
+          "https://beiluoxi.xyz"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://beiluoxi.xyz"
     ],
@@ -1987,12 +2455,26 @@
   },
   {
     "id": "bianxieai",
+    "former_ids": [],
     "name": "便携AI聚合API",
     "aliases": [],
     "operator": "便携AI聚合API",
     "type": "relay",
     "trust_level": "low",
     "website": "https://bianxieai.com",
+    "sites": [
+      {
+        "id": "bianxieai",
+        "name": "便携AI聚合API",
+        "website": "https://bianxieai.com",
+        "api_base_urls": [
+          "https://bianxieai.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://bianxieai.com"
     ],
@@ -2041,10 +2523,17 @@
   },
   {
     "id": "bigmodel",
-    "name": "智谱 BigModel",
+    "former_ids": [
+      "zai"
+    ],
+    "name": "智谱 AI",
     "aliases": [
       "Zhipu",
-      "GLM"
+      "GLM",
+      "智谱 BigModel",
+      "Z.AI",
+      "Zhipu Global",
+      "GLM Global"
     ],
     "operator": "智谱 AI",
     "type": "model-vendor",
@@ -2052,11 +2541,49 @@
     "models_dev_id": "zhipuai",
     "ccswitch_preset_id": "zhipu-glm",
     "website": "https://open.bigmodel.cn",
+    "sites": [
+      {
+        "id": "bigmodel",
+        "name": "智谱 BigModel",
+        "website": "https://open.bigmodel.cn",
+        "api_base_urls": [
+          "https://open.bigmodel.cn"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-10-20",
+        "aliases": [
+          "Zhipu",
+          "GLM"
+        ],
+        "models_dev_id": "zhipuai",
+        "ccswitch_preset_id": "zhipu-glm"
+      },
+      {
+        "id": "zai",
+        "name": "Z.AI",
+        "website": "https://z.ai",
+        "api_base_urls": [
+          "https://api.z.ai"
+        ],
+        "region": "global",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "Zhipu Global",
+          "GLM Global"
+        ],
+        "models_dev_id": "zai",
+        "ccswitch_preset_id": "zhipu-glm-en"
+      }
+    ],
     "api_base_urls": [
-      "https://open.bigmodel.cn"
+      "https://open.bigmodel.cn",
+      "https://api.z.ai"
     ],
     "api_compat": [
-      "openai"
+      "openai",
+      "anthropic"
     ],
     "models": [],
     "pricing": {
@@ -2072,14 +2599,12 @@
     "region": "CN",
     "status": "active",
     "first_seen": "2026-10-20",
-    "last_checked": "2026-10-20",
+    "last_checked": "2026-11-04",
     "discovery_source": {
       "channel": "known",
       "url": "https://open.bigmodel.cn"
     },
-    "related_ids": [
-      "zai"
-    ],
+    "related_ids": [],
     "related_sites": [],
     "icon": "",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
@@ -2090,17 +2615,52 @@
         "checked_at": "2026-10-20",
         "http": 200,
         "api_status": "200"
+      },
+      {
+        "url": "https://z.ai",
+        "title": "Z.ai - Advanced AI Chatbot & Agent powered by GLM-5.3-Flash",
+        "checked_at": "2026-11-04",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://api.z.ai",
+        "title": "Z.AI API",
+        "checked_at": "2026-11-04",
+        "http": 200,
+        "api_status": "404"
+      },
+      {
+        "url": "https://docs.z.ai",
+        "title": "Quick Start - Overview - Z.AI DEVELOPER DOCUMENT",
+        "checked_at": "2026-11-04",
+        "http": 200,
+        "api_status": "200"
       }
     ]
   },
   {
     "id": "bltcy",
+    "former_ids": [],
     "name": "柏拉图AI",
     "aliases": [],
     "operator": "柏拉图AI",
     "type": "relay",
     "trust_level": "low",
     "website": "https://api.bltcy.ai",
+    "sites": [
+      {
+        "id": "bltcy",
+        "name": "柏拉图AI",
+        "website": "https://api.bltcy.ai",
+        "api_base_urls": [
+          "https://api.bltcy.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-10-20"
+      }
+    ],
     "api_base_urls": [
       "https://api.bltcy.ai"
     ],
@@ -2142,6 +2702,7 @@
   },
   {
     "id": "bothub",
+    "former_ids": [],
     "name": "BotHub",
     "aliases": [],
     "operator": "BotHub",
@@ -2149,6 +2710,20 @@
     "trust_level": "medium",
     "models_dev_id": "bothub",
     "website": "https://bothub.chat",
+    "sites": [
+      {
+        "id": "bothub",
+        "name": "BotHub",
+        "website": "https://bothub.chat",
+        "api_base_urls": [
+          "https://openai.bothub.ru"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "models_dev_id": "bothub"
+      }
+    ],
     "api_base_urls": [
       "https://openai.bothub.ru"
     ],
@@ -2204,12 +2779,26 @@
   },
   {
     "id": "burn-hair",
+    "former_ids": [],
     "name": "头顶冒火",
     "aliases": [],
     "operator": "头顶冒火",
     "type": "relay",
     "trust_level": "low",
     "website": "https://burn.hair",
+    "sites": [
+      {
+        "id": "burn-hair",
+        "name": "头顶冒火",
+        "website": "https://burn.hair",
+        "api_base_urls": [
+          "https://burn.hair"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-10-20"
+      }
+    ],
     "api_base_urls": [
       "https://burn.hair"
     ],
@@ -2250,72 +2839,8 @@
     ]
   },
   {
-    "id": "byteplus-ark",
-    "name": "BytePlus ModelArk",
-    "aliases": [
-      "BytePlus Ark"
-    ],
-    "operator": "BytePlus",
-    "type": "third-party",
-    "trust_level": "high",
-    "ccswitch_preset_id": "byteplus",
-    "website": "https://www.byteplus.com/en/product/modelark",
-    "api_base_urls": [
-      "https://ark.ap-southeast.bytepluses.com"
-    ],
-    "api_compat": [
-      "openai",
-      "anthropic"
-    ],
-    "models": [],
-    "pricing": {
-      "unit": "",
-      "ratio_note": ""
-    },
-    "payment_methods": [],
-    "backend": {
-      "software": "",
-      "version": "",
-      "detected_by": ""
-    },
-    "region": "global",
-    "status": "active",
-    "first_seen": "2026-11-04",
-    "last_checked": "2026-11-04",
-    "discovery_source": {
-      "channel": "cc-switch",
-      "url": "https://github.com/farion1231/cc-switch"
-    },
-    "related_ids": [],
-    "related_sites": [],
-    "icon": "",
-    "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
-    "evidence": [
-      {
-        "url": "https://www.byteplus.com/en/product/modelark",
-        "title": "BytePlus | AI-Native Cloud for Enterprise Growth",
-        "checked_at": "2026-11-04",
-        "http": 200,
-        "api_status": "401"
-      },
-      {
-        "url": "https://ark.ap-southeast.bytepluses.com",
-        "title": "BytePlus ModelArk API",
-        "checked_at": "2026-11-04",
-        "http": 401,
-        "api_status": "401"
-      },
-      {
-        "url": "https://docs.byteplus.com",
-        "title": "BytePlus",
-        "checked_at": "2026-11-04",
-        "http": 200,
-        "api_status": "200"
-      }
-    ]
-  },
-  {
     "id": "cerebras",
+    "former_ids": [],
     "name": "Cerebras",
     "aliases": [],
     "operator": "Cerebras",
@@ -2323,6 +2848,20 @@
     "trust_level": "high",
     "models_dev_id": "cerebras",
     "website": "https://www.cerebras.ai",
+    "sites": [
+      {
+        "id": "cerebras",
+        "name": "Cerebras",
+        "website": "https://www.cerebras.ai",
+        "api_base_urls": [
+          "https://api.cerebras.ai"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "models_dev_id": "cerebras"
+      }
+    ],
     "api_base_urls": [
       "https://api.cerebras.ai"
     ],
@@ -2378,12 +2917,26 @@
   },
   {
     "id": "chatanywhere",
+    "former_ids": [],
     "name": "ChatAnywhere",
     "aliases": [],
     "operator": "ChatAnywhere",
     "type": "relay",
     "trust_level": "low",
     "website": "https://chatanywhere.tech",
+    "sites": [
+      {
+        "id": "chatanywhere",
+        "name": "ChatAnywhere",
+        "website": "https://chatanywhere.tech",
+        "api_base_urls": [
+          "https://api.chatanywhere.tech"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-10-20"
+      }
+    ],
     "api_base_urls": [
       "https://api.chatanywhere.tech"
     ],
@@ -2432,12 +2985,26 @@
   },
   {
     "id": "chatfire",
+    "former_ids": [],
     "name": "ChatfireAPI",
     "aliases": [],
     "operator": "ChatfireAPI",
     "type": "relay",
     "trust_level": "low",
     "website": "https://api.chatfire.cn",
+    "sites": [
+      {
+        "id": "chatfire",
+        "name": "ChatfireAPI",
+        "website": "https://api.chatfire.cn",
+        "api_base_urls": [
+          "https://api.chatfire.cn"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-10-20"
+      }
+    ],
     "api_base_urls": [
       "https://api.chatfire.cn"
     ],
@@ -2479,6 +3046,7 @@
   },
   {
     "id": "cherryin",
+    "former_ids": [],
     "name": "CherryIN",
     "aliases": [],
     "operator": "CherryIN",
@@ -2486,6 +3054,20 @@
     "trust_level": "medium",
     "ccswitch_preset_id": "cherryin",
     "website": "https://open.cherryin.ai",
+    "sites": [
+      {
+        "id": "cherryin",
+        "name": "CherryIN",
+        "website": "https://open.cherryin.ai",
+        "api_base_urls": [
+          "https://open.cherryin.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "ccswitch_preset_id": "cherryin"
+      }
+    ],
     "api_base_urls": [
       "https://open.cherryin.ai"
     ],
@@ -2527,6 +3109,7 @@
   },
   {
     "id": "chuanqi-98742xx",
+    "former_ids": [],
     "name": "传奇 AI 工厂",
     "aliases": [
       "98742xx"
@@ -2535,6 +3118,22 @@
     "type": "relay",
     "trust_level": "low",
     "website": "https://98742xx.online",
+    "sites": [
+      {
+        "id": "chuanqi-98742xx",
+        "name": "传奇 AI 工厂",
+        "website": "https://98742xx.online",
+        "api_base_urls": [
+          "https://98742xx.online"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14",
+        "aliases": [
+          "98742xx"
+        ]
+      }
+    ],
     "api_base_urls": [
       "https://98742xx.online"
     ],
@@ -2590,6 +3189,7 @@
   },
   {
     "id": "chutes",
+    "former_ids": [],
     "name": "Chutes",
     "aliases": [],
     "operator": "Chutes",
@@ -2597,6 +3197,20 @@
     "trust_level": "medium",
     "models_dev_id": "chutes",
     "website": "https://chutes.ai",
+    "sites": [
+      {
+        "id": "chutes",
+        "name": "Chutes",
+        "website": "https://chutes.ai",
+        "api_base_urls": [
+          "https://llm.chutes.ai"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "models_dev_id": "chutes"
+      }
+    ],
     "api_base_urls": [
       "https://llm.chutes.ai"
     ],
@@ -2645,6 +3259,7 @@
   },
   {
     "id": "claudecn",
+    "former_ids": [],
     "name": "ClaudeCN",
     "aliases": [],
     "operator": "ClaudeCN",
@@ -2652,6 +3267,20 @@
     "trust_level": "low",
     "ccswitch_preset_id": "claudecn",
     "website": "https://claudecn.top",
+    "sites": [
+      {
+        "id": "claudecn",
+        "name": "ClaudeCN",
+        "website": "https://claudecn.top",
+        "api_base_urls": [
+          "https://claudecn.top"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "ccswitch_preset_id": "claudecn"
+      }
+    ],
     "api_base_urls": [
       "https://claudecn.top"
     ],
@@ -2693,6 +3322,7 @@
   },
   {
     "id": "clinepass",
+    "former_ids": [],
     "name": "ClinePass",
     "aliases": [],
     "operator": "Cline",
@@ -2701,6 +3331,21 @@
     "models_dev_id": "cline-pass",
     "ccswitch_preset_id": "clinepass",
     "website": "https://cline.bot",
+    "sites": [
+      {
+        "id": "clinepass",
+        "name": "ClinePass",
+        "website": "https://cline.bot",
+        "api_base_urls": [
+          "https://api.cline.bot"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "models_dev_id": "cline-pass",
+        "ccswitch_preset_id": "clinepass"
+      }
+    ],
     "api_base_urls": [
       "https://api.cline.bot"
     ],
@@ -2756,12 +3401,26 @@
   },
   {
     "id": "closeai-asia",
+    "former_ids": [],
     "name": "CloseAI Asia",
     "aliases": [],
     "operator": "CloseAI Asia",
     "type": "relay",
     "trust_level": "low",
     "website": "https://closeai-asia.com",
+    "sites": [
+      {
+        "id": "closeai-asia",
+        "name": "CloseAI Asia",
+        "website": "https://closeai-asia.com",
+        "api_base_urls": [
+          "https://closeai-asia.com"
+        ],
+        "region": "unverified",
+        "status": "dead",
+        "last_checked": "2026-10-20"
+      }
+    ],
     "api_base_urls": [
       "https://closeai-asia.com"
     ],
@@ -2801,13 +3460,45 @@
   },
   {
     "id": "cloudflare-ai-gateway",
-    "name": "Cloudflare AI Gateway",
-    "aliases": [],
+    "former_ids": [
+      "cloudflare-workers-ai"
+    ],
+    "name": "Cloudflare",
+    "aliases": [
+      "Cloudflare AI Gateway",
+      "Cloudflare Workers AI"
+    ],
     "operator": "Cloudflare",
     "type": "third-party",
     "trust_level": "high",
     "models_dev_id": "cloudflare-ai-gateway",
     "website": "https://developers.cloudflare.com/ai-gateway/",
+    "sites": [
+      {
+        "id": "cloudflare-ai-gateway",
+        "name": "Cloudflare AI Gateway",
+        "website": "https://developers.cloudflare.com/ai-gateway/",
+        "api_base_urls": [
+          "https://gateway.ai.cloudflare.com"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-12-14",
+        "models_dev_id": "cloudflare-ai-gateway"
+      },
+      {
+        "id": "cloudflare-workers-ai",
+        "name": "Cloudflare Workers AI",
+        "website": "https://developers.cloudflare.com/workers-ai/",
+        "api_base_urls": [
+          "https://api.cloudflare.com"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-12-14",
+        "models_dev_id": "cloudflare-workers-ai"
+      }
+    ],
     "api_base_urls": [
       "https://gateway.ai.cloudflare.com",
       "https://api.cloudflare.com"
@@ -2834,12 +3525,8 @@
       "channel": "models.dev",
       "url": "https://models.dev/api.json"
     },
-    "related_ids": [
-      "cloudflare-workers-ai"
-    ],
-    "related_sites": [
-      "https://developers.cloudflare.com/workers-ai/"
-    ],
+    "related_ids": [],
+    "related_sites": [],
     "icon": "",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
@@ -2856,53 +3543,7 @@
         "checked_at": "2026-11-04",
         "http": 404,
         "api_status": "404"
-      }
-    ]
-  },
-  {
-    "id": "cloudflare-workers-ai",
-    "name": "Cloudflare Workers AI",
-    "aliases": [],
-    "operator": "Cloudflare",
-    "type": "third-party",
-    "trust_level": "high",
-    "models_dev_id": "cloudflare-workers-ai",
-    "website": "https://developers.cloudflare.com/workers-ai/",
-    "api_base_urls": [
-      "https://api.cloudflare.com",
-      "https://gateway.ai.cloudflare.com"
-    ],
-    "api_compat": [
-      "openai"
-    ],
-    "models": [],
-    "pricing": {
-      "unit": "",
-      "ratio_note": ""
-    },
-    "payment_methods": [],
-    "backend": {
-      "software": "",
-      "version": "",
-      "detected_by": ""
-    },
-    "region": "US",
-    "status": "active",
-    "first_seen": "2026-11-04",
-    "last_checked": "2026-12-14",
-    "discovery_source": {
-      "channel": "models.dev",
-      "url": "https://models.dev/api.json"
-    },
-    "related_ids": [
-      "cloudflare-ai-gateway"
-    ],
-    "related_sites": [
-      "https://developers.cloudflare.com/ai-gateway/"
-    ],
-    "icon": "",
-    "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
-    "evidence": [
+      },
       {
         "url": "https://developers.cloudflare.com/workers-ai/",
         "title": "Overview · Cloudflare Workers AI docs",
@@ -2928,12 +3569,26 @@
   },
   {
     "id": "codeilab",
+    "former_ids": [],
     "name": "CodeI Lab",
     "aliases": [],
     "operator": "CodeI Lab",
     "type": "relay",
     "trust_level": "low",
     "website": "https://www.codeilab.com",
+    "sites": [
+      {
+        "id": "codeilab",
+        "name": "CodeI Lab",
+        "website": "https://www.codeilab.com",
+        "api_base_urls": [
+          "https://www.codeilab.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://www.codeilab.com"
     ],
@@ -2982,6 +3637,7 @@
   },
   {
     "id": "codes9527",
+    "former_ids": [],
     "name": "9527CODE",
     "aliases": [
       "9527.codes"
@@ -2991,6 +3647,23 @@
     "trust_level": "low",
     "ccswitch_preset_id": "9527code",
     "website": "https://9527.codes",
+    "sites": [
+      {
+        "id": "codes9527",
+        "name": "9527CODE",
+        "website": "https://9527.codes",
+        "api_base_urls": [
+          "https://9527.codes"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "9527.codes"
+        ],
+        "ccswitch_preset_id": "9527code"
+      }
+    ],
     "api_base_urls": [
       "https://9527.codes"
     ],
@@ -3033,6 +3706,7 @@
   },
   {
     "id": "cohere",
+    "former_ids": [],
     "name": "Cohere",
     "aliases": [],
     "operator": "Cohere",
@@ -3040,6 +3714,20 @@
     "trust_level": "high",
     "models_dev_id": "cohere",
     "website": "https://cohere.com",
+    "sites": [
+      {
+        "id": "cohere",
+        "name": "Cohere",
+        "website": "https://cohere.com",
+        "api_base_urls": [
+          "https://api.cohere.com"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "models_dev_id": "cohere"
+      }
+    ],
     "api_base_urls": [
       "https://api.cohere.com"
     ],
@@ -3095,6 +3783,7 @@
   },
   {
     "id": "compshare",
+    "former_ids": [],
     "name": "UCloud Compshare",
     "aliases": [
       "ModelVerse"
@@ -3104,6 +3793,23 @@
     "trust_level": "medium",
     "ccswitch_preset_id": "compshare",
     "website": "https://www.compshare.cn",
+    "sites": [
+      {
+        "id": "compshare",
+        "name": "UCloud Compshare",
+        "website": "https://www.compshare.cn",
+        "api_base_urls": [
+          "https://api.modelverse.cn"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "ModelVerse"
+        ],
+        "ccswitch_preset_id": "compshare"
+      }
+    ],
     "api_base_urls": [
       "https://api.modelverse.cn"
     ],
@@ -3153,6 +3859,7 @@
   },
   {
     "id": "crazyrouter",
+    "former_ids": [],
     "name": "CrazyRouter",
     "aliases": [],
     "operator": "CrazyRouter",
@@ -3160,6 +3867,20 @@
     "trust_level": "low",
     "ccswitch_preset_id": "crazyrouter",
     "website": "https://www.crazyrouter.com",
+    "sites": [
+      {
+        "id": "crazyrouter",
+        "name": "CrazyRouter",
+        "website": "https://www.crazyrouter.com",
+        "api_base_urls": [
+          "https://cn.crazyrouter.com"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "ccswitch_preset_id": "crazyrouter"
+      }
+    ],
     "api_base_urls": [
       "https://cn.crazyrouter.com"
     ],
@@ -3209,6 +3930,7 @@
   },
   {
     "id": "crusoe",
+    "former_ids": [],
     "name": "Crusoe Inference",
     "aliases": [],
     "operator": "Crusoe",
@@ -3216,6 +3938,20 @@
     "trust_level": "medium",
     "models_dev_id": "crusoe",
     "website": "https://www.crusoe.ai",
+    "sites": [
+      {
+        "id": "crusoe",
+        "name": "Crusoe Inference",
+        "website": "https://www.crusoe.ai",
+        "api_base_urls": [
+          "https://api.inference.crusoecloud.com"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "models_dev_id": "crusoe"
+      }
+    ],
     "api_base_urls": [
       "https://api.inference.crusoecloud.com"
     ],
@@ -3271,12 +4007,26 @@
   },
   {
     "id": "cursorai-art",
+    "former_ids": [],
     "name": "CURSOR API",
     "aliases": [],
     "operator": "CURSOR API",
     "type": "relay",
     "trust_level": "low",
     "website": "https://api.cursorai.art",
+    "sites": [
+      {
+        "id": "cursorai-art",
+        "name": "CURSOR API",
+        "website": "https://api.cursorai.art",
+        "api_base_urls": [
+          "https://api.cursorai.art"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-10-20"
+      }
+    ],
     "api_base_urls": [
       "https://api.cursorai.art"
     ],
@@ -3318,16 +4068,55 @@
   },
   {
     "id": "dashscope",
-    "name": "阿里云百炼 DashScope",
+    "former_ids": [
+      "dashscope-intl"
+    ],
+    "name": "阿里云百炼",
     "aliases": [
       "DashScope",
-      "Qwen API"
+      "Qwen API",
+      "阿里云百炼 DashScope",
+      "阿里云百炼 DashScope (Intl)",
+      "Alibaba Model Studio"
     ],
     "operator": "阿里云",
     "type": "third-party",
     "trust_level": "high",
     "models_dev_id": "alibaba-cn",
     "website": "https://dashscope.aliyuncs.com",
+    "sites": [
+      {
+        "id": "dashscope",
+        "name": "阿里云百炼 DashScope",
+        "website": "https://dashscope.aliyuncs.com",
+        "api_base_urls": [
+          "https://dashscope.aliyuncs.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14",
+        "aliases": [
+          "DashScope",
+          "Qwen API"
+        ],
+        "models_dev_id": "alibaba-cn"
+      },
+      {
+        "id": "dashscope-intl",
+        "name": "阿里云百炼 DashScope (Intl)",
+        "website": "https://www.alibabacloud.com/product/modelstudio",
+        "api_base_urls": [
+          "https://dashscope-intl.aliyuncs.com"
+        ],
+        "region": "global",
+        "status": "active",
+        "last_checked": "2026-12-14",
+        "aliases": [
+          "Alibaba Model Studio"
+        ],
+        "models_dev_id": "alibaba"
+      }
+    ],
     "api_base_urls": [
       "https://dashscope.aliyuncs.com",
       "https://dashscope-intl.aliyuncs.com"
@@ -3354,12 +4143,8 @@
       "channel": "known",
       "url": "https://dashscope.aliyuncs.com"
     },
-    "related_ids": [
-      "dashscope-intl"
-    ],
-    "related_sites": [
-      "https://www.alibabacloud.com/product/modelstudio"
-    ],
+    "related_ids": [],
+    "related_sites": [],
     "icon": "",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
@@ -3369,55 +4154,7 @@
         "checked_at": "2026-10-20",
         "http": 404,
         "api_status": "404"
-      }
-    ]
-  },
-  {
-    "id": "dashscope-intl",
-    "name": "阿里云百炼 DashScope (Intl)",
-    "aliases": [
-      "Alibaba Model Studio"
-    ],
-    "operator": "阿里云",
-    "type": "third-party",
-    "trust_level": "high",
-    "models_dev_id": "alibaba",
-    "website": "https://www.alibabacloud.com/product/modelstudio",
-    "api_base_urls": [
-      "https://dashscope-intl.aliyuncs.com",
-      "https://dashscope.aliyuncs.com"
-    ],
-    "api_compat": [
-      "openai"
-    ],
-    "models": [],
-    "pricing": {
-      "unit": "",
-      "ratio_note": ""
-    },
-    "payment_methods": [],
-    "backend": {
-      "software": "",
-      "version": "",
-      "detected_by": ""
-    },
-    "region": "global",
-    "status": "active",
-    "first_seen": "2026-11-04",
-    "last_checked": "2026-12-14",
-    "discovery_source": {
-      "channel": "models.dev",
-      "url": "https://models.dev/api.json"
-    },
-    "related_ids": [
-      "dashscope"
-    ],
-    "related_sites": [
-      "https://dashscope.aliyuncs.com"
-    ],
-    "icon": "",
-    "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
-    "evidence": [
+      },
       {
         "url": "https://www.alibabacloud.com/product/modelstudio",
         "title": "Model Studio - AI Model Service - Alibaba Cloud",
@@ -3443,6 +4180,7 @@
   },
   {
     "id": "databricks",
+    "former_ids": [],
     "name": "Databricks Mosaic / AI Gateway",
     "aliases": [
       "Databricks"
@@ -3452,6 +4190,21 @@
     "trust_level": "high",
     "models_dev_id": "databricks",
     "website": "https://docs.databricks.com/aws/en/machine-learning/foundation-models/",
+    "sites": [
+      {
+        "id": "databricks",
+        "name": "Databricks Mosaic / AI Gateway",
+        "website": "https://docs.databricks.com/aws/en/machine-learning/foundation-models/",
+        "api_base_urls": [],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "Databricks"
+        ],
+        "models_dev_id": "databricks"
+      }
+    ],
     "api_base_urls": [],
     "api_compat": [
       "openai"
@@ -3491,6 +4244,7 @@
   },
   {
     "id": "deepinfra",
+    "former_ids": [],
     "name": "DeepInfra",
     "aliases": [],
     "operator": "DeepInfra",
@@ -3498,6 +4252,20 @@
     "trust_level": "high",
     "models_dev_id": "deepinfra",
     "website": "https://deepinfra.com",
+    "sites": [
+      {
+        "id": "deepinfra",
+        "name": "DeepInfra",
+        "website": "https://deepinfra.com",
+        "api_base_urls": [
+          "https://deepinfra.com"
+        ],
+        "region": "global",
+        "status": "active",
+        "last_checked": "2026-10-20",
+        "models_dev_id": "deepinfra"
+      }
+    ],
     "api_base_urls": [
       "https://deepinfra.com"
     ],
@@ -3539,6 +4307,7 @@
   },
   {
     "id": "deepseek",
+    "former_ids": [],
     "name": "DeepSeek API",
     "aliases": [],
     "operator": "DeepSeek",
@@ -3547,6 +4316,21 @@
     "models_dev_id": "deepseek",
     "ccswitch_preset_id": "deepseek",
     "website": "https://api.deepseek.com",
+    "sites": [
+      {
+        "id": "deepseek",
+        "name": "DeepSeek API",
+        "website": "https://api.deepseek.com",
+        "api_base_urls": [
+          "https://api.deepseek.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-10-20",
+        "models_dev_id": "deepseek",
+        "ccswitch_preset_id": "deepseek"
+      }
+    ],
     "api_base_urls": [
       "https://api.deepseek.com"
     ],
@@ -3588,6 +4372,7 @@
   },
   {
     "id": "digitalocean-inference",
+    "former_ids": [],
     "name": "DigitalOcean Gradient AI",
     "aliases": [
       "DO Inference"
@@ -3597,6 +4382,23 @@
     "trust_level": "medium",
     "models_dev_id": "digitalocean",
     "website": "https://docs.digitalocean.com/products/gradient-ai-platform/",
+    "sites": [
+      {
+        "id": "digitalocean-inference",
+        "name": "DigitalOcean Gradient AI",
+        "website": "https://docs.digitalocean.com/products/gradient-ai-platform/",
+        "api_base_urls": [
+          "https://inference.do-ai.run"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "DO Inference"
+        ],
+        "models_dev_id": "digitalocean"
+      }
+    ],
     "api_base_urls": [
       "https://inference.do-ai.run"
     ],
@@ -3652,6 +4454,7 @@
   },
   {
     "id": "dmapi",
+    "former_ids": [],
     "name": "维塔斯 AI",
     "aliases": [
       "维塔斯WTS"
@@ -3660,6 +4463,22 @@
     "type": "relay",
     "trust_level": "low",
     "website": "https://www.dmapi.ai",
+    "sites": [
+      {
+        "id": "dmapi",
+        "name": "维塔斯 AI",
+        "website": "https://www.dmapi.ai",
+        "api_base_urls": [
+          "https://www.dmapi.ai"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14",
+        "aliases": [
+          "维塔斯WTS"
+        ]
+      }
+    ],
     "api_base_urls": [
       "https://www.dmapi.ai"
     ],
@@ -3725,6 +4544,7 @@
   },
   {
     "id": "dmxapi",
+    "former_ids": [],
     "name": "DMXAPI",
     "aliases": [],
     "operator": "DMXAPI",
@@ -3732,6 +4552,20 @@
     "trust_level": "high",
     "ccswitch_preset_id": "dmxapi",
     "website": "https://dmxapi.com",
+    "sites": [
+      {
+        "id": "dmxapi",
+        "name": "DMXAPI",
+        "website": "https://dmxapi.com",
+        "api_base_urls": [
+          "https://dmxapi.com"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-10-20",
+        "ccswitch_preset_id": "dmxapi"
+      }
+    ],
     "api_base_urls": [
       "https://dmxapi.com"
     ],
@@ -3773,6 +4607,7 @@
   },
   {
     "id": "edenai",
+    "former_ids": [],
     "name": "Eden AI",
     "aliases": [],
     "operator": "Eden AI",
@@ -3780,6 +4615,20 @@
     "trust_level": "medium",
     "models_dev_id": "edenai",
     "website": "https://www.edenai.co",
+    "sites": [
+      {
+        "id": "edenai",
+        "name": "Eden AI",
+        "website": "https://www.edenai.co",
+        "api_base_urls": [
+          "https://api.edenai.run"
+        ],
+        "region": "EU",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "models_dev_id": "edenai"
+      }
+    ],
     "api_base_urls": [
       "https://api.edenai.run"
     ],
@@ -3835,12 +4684,26 @@
   },
   {
     "id": "ephone",
+    "former_ids": [],
     "name": "ePhone AI",
     "aliases": [],
     "operator": "ePhone AI",
     "type": "relay",
     "trust_level": "low",
     "website": "https://platform.ephone.ai",
+    "sites": [
+      {
+        "id": "ephone",
+        "name": "ePhone AI",
+        "website": "https://platform.ephone.ai",
+        "api_base_urls": [
+          "https://api.ephone.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-10-20"
+      }
+    ],
     "api_base_urls": [
       "https://api.ephone.ai"
     ],
@@ -3889,6 +4752,7 @@
   },
   {
     "id": "fastrouter",
+    "former_ids": [],
     "name": "FastRouter",
     "aliases": [],
     "operator": "FastRouter",
@@ -3896,6 +4760,20 @@
     "trust_level": "medium",
     "models_dev_id": "fastrouter",
     "website": "https://fastrouter.ai",
+    "sites": [
+      {
+        "id": "fastrouter",
+        "name": "FastRouter",
+        "website": "https://fastrouter.ai",
+        "api_base_urls": [
+          "https://go.fastrouter.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "models_dev_id": "fastrouter"
+      }
+    ],
     "api_base_urls": [
       "https://go.fastrouter.ai"
     ],
@@ -3951,12 +4829,26 @@
   },
   {
     "id": "featherless",
+    "former_ids": [],
     "name": "Featherless AI",
     "aliases": [],
     "operator": "Featherless AI",
     "type": "third-party",
     "trust_level": "medium",
     "website": "https://featherless.ai",
+    "sites": [
+      {
+        "id": "featherless",
+        "name": "Featherless AI",
+        "website": "https://featherless.ai",
+        "api_base_urls": [
+          "https://featherless.ai"
+        ],
+        "region": "global",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://featherless.ai"
     ],
@@ -4012,6 +4904,7 @@
   },
   {
     "id": "fennoai",
+    "former_ids": [],
     "name": "FennoAI",
     "aliases": [],
     "operator": "FennoAI",
@@ -4019,6 +4912,20 @@
     "trust_level": "low",
     "ccswitch_preset_id": "fennoai",
     "website": "https://api.fenno.ai",
+    "sites": [
+      {
+        "id": "fennoai",
+        "name": "FennoAI",
+        "website": "https://api.fenno.ai",
+        "api_base_urls": [
+          "https://api.fenno.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "ccswitch_preset_id": "fennoai"
+      }
+    ],
     "api_base_urls": [
       "https://api.fenno.ai"
     ],
@@ -4061,6 +4968,7 @@
   },
   {
     "id": "fireworks",
+    "former_ids": [],
     "name": "Fireworks AI",
     "aliases": [],
     "operator": "Fireworks AI",
@@ -4068,6 +4976,20 @@
     "trust_level": "high",
     "models_dev_id": "fireworks-ai",
     "website": "https://fireworks.ai",
+    "sites": [
+      {
+        "id": "fireworks",
+        "name": "Fireworks AI",
+        "website": "https://fireworks.ai",
+        "api_base_urls": [
+          "https://fireworks.ai"
+        ],
+        "region": "global",
+        "status": "active",
+        "last_checked": "2026-10-20",
+        "models_dev_id": "fireworks-ai"
+      }
+    ],
     "api_base_urls": [
       "https://fireworks.ai"
     ],
@@ -4109,6 +5031,7 @@
   },
   {
     "id": "friendli",
+    "former_ids": [],
     "name": "FriendliAI",
     "aliases": [
       "Friendli"
@@ -4118,6 +5041,23 @@
     "trust_level": "high",
     "models_dev_id": "friendli",
     "website": "https://friendli.ai",
+    "sites": [
+      {
+        "id": "friendli",
+        "name": "FriendliAI",
+        "website": "https://friendli.ai",
+        "api_base_urls": [
+          "https://api.friendli.ai"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "Friendli"
+        ],
+        "models_dev_id": "friendli"
+      }
+    ],
     "api_base_urls": [
       "https://api.friendli.ai"
     ],
@@ -4173,12 +5113,26 @@
   },
   {
     "id": "fuelapi",
+    "former_ids": [],
     "name": "fuelapi.top",
     "aliases": [],
     "operator": "fuelapi.top",
     "type": "relay",
     "trust_level": "low",
     "website": "https://fuelapi.top",
+    "sites": [
+      {
+        "id": "fuelapi",
+        "name": "fuelapi.top",
+        "website": "https://fuelapi.top",
+        "api_base_urls": [
+          "https://fuelapi.top"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://fuelapi.top"
     ],
@@ -4227,12 +5181,26 @@
   },
   {
     "id": "geniuscoder",
+    "former_ids": [],
     "name": "Genius Coder",
     "aliases": [],
     "operator": "Genius Coder",
     "type": "relay",
     "trust_level": "low",
     "website": "https://geniuscoder.net",
+    "sites": [
+      {
+        "id": "geniuscoder",
+        "name": "Genius Coder",
+        "website": "https://geniuscoder.net",
+        "api_base_urls": [
+          "https://geniuscoder.net"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://geniuscoder.net"
     ],
@@ -4281,6 +5249,7 @@
   },
   {
     "id": "github-copilot",
+    "former_ids": [],
     "name": "GitHub Copilot",
     "aliases": [
       "Copilot API"
@@ -4290,6 +5259,23 @@
     "trust_level": "high",
     "models_dev_id": "github-copilot",
     "website": "https://github.com/features/copilot",
+    "sites": [
+      {
+        "id": "github-copilot",
+        "name": "GitHub Copilot",
+        "website": "https://github.com/features/copilot",
+        "api_base_urls": [
+          "https://api.githubcopilot.com"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "Copilot API"
+        ],
+        "models_dev_id": "github-copilot"
+      }
+    ],
     "api_base_urls": [
       "https://api.githubcopilot.com"
     ],
@@ -4345,6 +5331,7 @@
   },
   {
     "id": "gmicloud",
+    "former_ids": [],
     "name": "GMI Cloud",
     "aliases": [],
     "operator": "GMI Cloud",
@@ -4352,6 +5339,20 @@
     "trust_level": "medium",
     "models_dev_id": "gmicloud",
     "website": "https://www.gmicloud.ai",
+    "sites": [
+      {
+        "id": "gmicloud",
+        "name": "GMI Cloud",
+        "website": "https://www.gmicloud.ai",
+        "api_base_urls": [
+          "https://api.gmi-serving.com"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "models_dev_id": "gmicloud"
+      }
+    ],
     "api_base_urls": [
       "https://api.gmi-serving.com"
     ],
@@ -4407,6 +5408,7 @@
   },
   {
     "id": "google-gemini",
+    "former_ids": [],
     "name": "Google Gemini",
     "aliases": [
       "Gemini API",
@@ -4418,6 +5420,25 @@
     "models_dev_id": "google",
     "ccswitch_preset_id": "gemini-native",
     "website": "https://aistudio.google.com",
+    "sites": [
+      {
+        "id": "google-gemini",
+        "name": "Google Gemini",
+        "website": "https://aistudio.google.com",
+        "api_base_urls": [
+          "https://generativelanguage.googleapis.com"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "Gemini API",
+          "Google AI Studio"
+        ],
+        "models_dev_id": "google",
+        "ccswitch_preset_id": "gemini-native"
+      }
+    ],
     "api_base_urls": [
       "https://generativelanguage.googleapis.com"
     ],
@@ -4473,6 +5494,7 @@
   },
   {
     "id": "google-vertex",
+    "former_ids": [],
     "name": "Google Vertex AI",
     "aliases": [
       "Vertex AI"
@@ -4482,6 +5504,23 @@
     "trust_level": "high",
     "models_dev_id": "google-vertex",
     "website": "https://cloud.google.com/vertex-ai",
+    "sites": [
+      {
+        "id": "google-vertex",
+        "name": "Google Vertex AI",
+        "website": "https://cloud.google.com/vertex-ai",
+        "api_base_urls": [
+          "https://aiplatform.googleapis.com"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "Vertex AI"
+        ],
+        "models_dev_id": "google-vertex"
+      }
+    ],
     "api_base_urls": [
       "https://aiplatform.googleapis.com"
     ],
@@ -4538,12 +5577,26 @@
   },
   {
     "id": "gpt-ai-live",
+    "former_ids": [],
     "name": "GPT AI Live",
     "aliases": [],
     "operator": "GPT AI Live",
     "type": "relay",
     "trust_level": "low",
     "website": "https://api.gpt-ai.live",
+    "sites": [
+      {
+        "id": "gpt-ai-live",
+        "name": "GPT AI Live",
+        "website": "https://api.gpt-ai.live",
+        "api_base_urls": [
+          "https://api.gpt-ai.live"
+        ],
+        "region": "unverified",
+        "status": "dead",
+        "last_checked": "2026-10-20"
+      }
+    ],
     "api_base_urls": [
       "https://api.gpt-ai.live"
     ],
@@ -4583,6 +5636,7 @@
   },
   {
     "id": "gpt-ge",
+    "former_ids": [],
     "name": "V-API (gpt.ge)",
     "aliases": [
       "gpt.ge"
@@ -4591,6 +5645,22 @@
     "type": "relay",
     "trust_level": "low",
     "website": "https://api.gpt.ge",
+    "sites": [
+      {
+        "id": "gpt-ge",
+        "name": "V-API (gpt.ge)",
+        "website": "https://api.gpt.ge",
+        "api_base_urls": [
+          "https://api.gpt.ge"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-10-20",
+        "aliases": [
+          "gpt.ge"
+        ]
+      }
+    ],
     "api_base_urls": [
       "https://api.gpt.ge"
     ],
@@ -4638,12 +5708,26 @@
   },
   {
     "id": "gptapi-us",
+    "former_ids": [],
     "name": "GPTAPI US",
     "aliases": [],
     "operator": "GPTAPI US",
     "type": "relay",
     "trust_level": "low",
     "website": "https://api.gptapi.us",
+    "sites": [
+      {
+        "id": "gptapi-us",
+        "name": "GPTAPI US",
+        "website": "https://api.gptapi.us",
+        "api_base_urls": [
+          "https://api.gptapi.us"
+        ],
+        "region": "unverified",
+        "status": "dead",
+        "last_checked": "2026-10-20"
+      }
+    ],
     "api_base_urls": [
       "https://api.gptapi.us"
     ],
@@ -4683,12 +5767,26 @@
   },
   {
     "id": "gptgod",
+    "former_ids": [],
     "name": "GPTGod",
     "aliases": [],
     "operator": "GPTGod",
     "type": "relay",
     "trust_level": "low",
     "website": "https://gptgod.online",
+    "sites": [
+      {
+        "id": "gptgod",
+        "name": "GPTGod",
+        "website": "https://gptgod.online",
+        "api_base_urls": [
+          "https://api.gptgod.online"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-10-20"
+      }
+    ],
     "api_base_urls": [
       "https://api.gptgod.online"
     ],
@@ -4737,12 +5835,26 @@
   },
   {
     "id": "gptsapi",
+    "former_ids": [],
     "name": "GPTSAPI",
     "aliases": [],
     "operator": "GPTSAPI",
     "type": "relay",
     "trust_level": "low",
     "website": "https://api.gptsapi.net",
+    "sites": [
+      {
+        "id": "gptsapi",
+        "name": "GPTSAPI",
+        "website": "https://api.gptsapi.net",
+        "api_base_urls": [
+          "https://api.gptsapi.net"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-10-20"
+      }
+    ],
     "api_base_urls": [
       "https://api.gptsapi.net"
     ],
@@ -4784,6 +5896,7 @@
   },
   {
     "id": "groq",
+    "former_ids": [],
     "name": "Groq",
     "aliases": [],
     "operator": "Groq",
@@ -4791,6 +5904,20 @@
     "trust_level": "high",
     "models_dev_id": "groq",
     "website": "https://api.groq.com",
+    "sites": [
+      {
+        "id": "groq",
+        "name": "Groq",
+        "website": "https://api.groq.com",
+        "api_base_urls": [
+          "https://api.groq.com"
+        ],
+        "region": "global",
+        "status": "active",
+        "last_checked": "2026-10-20",
+        "models_dev_id": "groq"
+      }
+    ],
     "api_base_urls": [
       "https://api.groq.com"
     ],
@@ -4832,6 +5959,7 @@
   },
   {
     "id": "hao-ai",
+    "former_ids": [],
     "name": "hao.ai",
     "aliases": [],
     "operator": "hao.ai",
@@ -4839,6 +5967,20 @@
     "trust_level": "low",
     "ccswitch_preset_id": "hao-ai",
     "website": "https://hao.ai",
+    "sites": [
+      {
+        "id": "hao-ai",
+        "name": "hao.ai",
+        "website": "https://hao.ai",
+        "api_base_urls": [
+          "https://api.hao.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "ccswitch_preset_id": "hao-ai"
+      }
+    ],
     "api_base_urls": [
       "https://api.hao.ai"
     ],
@@ -4888,12 +6030,26 @@
   },
   {
     "id": "hapiopen",
+    "former_ids": [],
     "name": "H API",
     "aliases": [],
     "operator": "H API",
     "type": "relay",
     "trust_level": "low",
     "website": "https://hapiopen.cc",
+    "sites": [
+      {
+        "id": "hapiopen",
+        "name": "H API",
+        "website": "https://hapiopen.cc",
+        "api_base_urls": [
+          "https://hapiopen.cc"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://hapiopen.cc"
     ],
@@ -4949,6 +6105,7 @@
   },
   {
     "id": "helicone",
+    "former_ids": [],
     "name": "Helicone AI Gateway",
     "aliases": [],
     "operator": "Helicone",
@@ -4956,6 +6113,20 @@
     "trust_level": "medium",
     "models_dev_id": "helicone",
     "website": "https://www.helicone.ai",
+    "sites": [
+      {
+        "id": "helicone",
+        "name": "Helicone AI Gateway",
+        "website": "https://www.helicone.ai",
+        "api_base_urls": [
+          "https://ai-gateway.helicone.ai"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "models_dev_id": "helicone"
+      }
+    ],
     "api_base_urls": [
       "https://ai-gateway.helicone.ai"
     ],
@@ -5011,12 +6182,26 @@
   },
   {
     "id": "hubcodex",
+    "former_ids": [],
     "name": "枢码AI",
     "aliases": [],
     "operator": "枢码AI",
     "type": "relay",
     "trust_level": "low",
     "website": "https://hubcodex.fun",
+    "sites": [
+      {
+        "id": "hubcodex",
+        "name": "枢码AI",
+        "website": "https://hubcodex.fun",
+        "api_base_urls": [
+          "https://hubcodex.fun"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://hubcodex.fun"
     ],
@@ -5072,6 +6257,7 @@
   },
   {
     "id": "huggingface",
+    "former_ids": [],
     "name": "Hugging Face Inference",
     "aliases": [
       "HF Router"
@@ -5081,6 +6267,23 @@
     "trust_level": "high",
     "models_dev_id": "huggingface",
     "website": "https://huggingface.co",
+    "sites": [
+      {
+        "id": "huggingface",
+        "name": "Hugging Face Inference",
+        "website": "https://huggingface.co",
+        "api_base_urls": [
+          "https://router.huggingface.co"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "HF Router"
+        ],
+        "models_dev_id": "huggingface"
+      }
+    ],
     "api_base_urls": [
       "https://router.huggingface.co"
     ],
@@ -5136,12 +6339,26 @@
   },
   {
     "id": "hyperbolic",
+    "former_ids": [],
     "name": "Hyperbolic",
     "aliases": [],
     "operator": "Hyperbolic",
     "type": "third-party",
     "trust_level": "high",
     "website": "https://hyperbolic.ai",
+    "sites": [
+      {
+        "id": "hyperbolic",
+        "name": "Hyperbolic",
+        "website": "https://hyperbolic.ai",
+        "api_base_urls": [
+          "https://api.hyperbolic.xyz"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04"
+      }
+    ],
     "api_base_urls": [
       "https://api.hyperbolic.xyz"
     ],
@@ -5197,12 +6414,26 @@
   },
   {
     "id": "hziai",
+    "former_ids": [],
     "name": "HZ AI",
     "aliases": [],
     "operator": "HZ AI",
     "type": "relay",
     "trust_level": "low",
     "website": "https://hziai.cc",
+    "sites": [
+      {
+        "id": "hziai",
+        "name": "HZ AI",
+        "website": "https://hziai.cc",
+        "api_base_urls": [
+          "https://hziai.cc"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://hziai.cc"
     ],
@@ -5265,6 +6496,7 @@
   },
   {
     "id": "ibm-watsonx",
+    "former_ids": [],
     "name": "IBM watsonx.ai",
     "aliases": [
       "watsonx"
@@ -5274,6 +6506,23 @@
     "trust_level": "high",
     "models_dev_id": "watsonx",
     "website": "https://www.ibm.com/products/watsonx-ai",
+    "sites": [
+      {
+        "id": "ibm-watsonx",
+        "name": "IBM watsonx.ai",
+        "website": "https://www.ibm.com/products/watsonx-ai",
+        "api_base_urls": [
+          "https://us-south.ml.cloud.ibm.com"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "watsonx"
+        ],
+        "models_dev_id": "watsonx"
+      }
+    ],
     "api_base_urls": [
       "https://us-south.ml.cloud.ibm.com"
     ],
@@ -5329,6 +6578,7 @@
   },
   {
     "id": "ikuncode",
+    "former_ids": [],
     "name": "IKunCode",
     "aliases": [],
     "operator": "IKunCode",
@@ -5336,6 +6586,20 @@
     "trust_level": "low",
     "ccswitch_preset_id": "ikuncode",
     "website": "https://api.ikuncode.ai",
+    "sites": [
+      {
+        "id": "ikuncode",
+        "name": "IKunCode",
+        "website": "https://api.ikuncode.ai",
+        "api_base_urls": [
+          "https://api.ikuncode.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "ccswitch_preset_id": "ikuncode"
+      }
+    ],
     "api_base_urls": [
       "https://api.ikuncode.ai"
     ],
@@ -5378,6 +6642,7 @@
   },
   {
     "id": "inception",
+    "former_ids": [],
     "name": "Inception",
     "aliases": [
       "Mercury"
@@ -5387,6 +6652,23 @@
     "trust_level": "high",
     "models_dev_id": "inception",
     "website": "https://www.inceptionlabs.ai",
+    "sites": [
+      {
+        "id": "inception",
+        "name": "Inception",
+        "website": "https://www.inceptionlabs.ai",
+        "api_base_urls": [
+          "https://api.inceptionlabs.ai"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "Mercury"
+        ],
+        "models_dev_id": "inception"
+      }
+    ],
     "api_base_urls": [
       "https://api.inceptionlabs.ai"
     ],
@@ -5442,6 +6724,7 @@
   },
   {
     "id": "inference-net",
+    "former_ids": [],
     "name": "Inference.net",
     "aliases": [],
     "operator": "Inference.net",
@@ -5449,6 +6732,20 @@
     "trust_level": "medium",
     "models_dev_id": "inference",
     "website": "https://inference.net",
+    "sites": [
+      {
+        "id": "inference-net",
+        "name": "Inference.net",
+        "website": "https://inference.net",
+        "api_base_urls": [
+          "https://api.inference.net"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "models_dev_id": "inference"
+      }
+    ],
     "api_base_urls": [
       "https://api.inference.net"
     ],
@@ -5504,12 +6801,26 @@
   },
   {
     "id": "infistar",
+    "former_ids": [],
     "name": "无限星河AI",
     "aliases": [],
     "operator": "无限星河AI",
     "type": "relay",
     "trust_level": "low",
     "website": "https://infistar.cc",
+    "sites": [
+      {
+        "id": "infistar",
+        "name": "无限星河AI",
+        "website": "https://infistar.cc",
+        "api_base_urls": [
+          "https://infistar.cc"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://infistar.cc"
     ],
@@ -5558,6 +6869,7 @@
   },
   {
     "id": "io-net",
+    "former_ids": [],
     "name": "IO.NET Intelligence",
     "aliases": [],
     "operator": "IO.NET",
@@ -5565,6 +6877,20 @@
     "trust_level": "medium",
     "models_dev_id": "io-net",
     "website": "https://io.net",
+    "sites": [
+      {
+        "id": "io-net",
+        "name": "IO.NET Intelligence",
+        "website": "https://io.net",
+        "api_base_urls": [
+          "https://api.intelligence.io.solutions"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "models_dev_id": "io-net"
+      }
+    ],
     "api_base_urls": [
       "https://api.intelligence.io.solutions"
     ],
@@ -5620,6 +6946,7 @@
   },
   {
     "id": "jbbtoken",
+    "former_ids": [],
     "name": "金贝贝",
     "aliases": [
       "JBB"
@@ -5628,6 +6955,22 @@
     "type": "relay",
     "trust_level": "low",
     "website": "https://jbbtoken.cn",
+    "sites": [
+      {
+        "id": "jbbtoken",
+        "name": "金贝贝",
+        "website": "https://jbbtoken.cn",
+        "api_base_urls": [
+          "https://jbbtoken.cn"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14",
+        "aliases": [
+          "JBB"
+        ]
+      }
+    ],
     "api_base_urls": [
       "https://jbbtoken.cn"
     ],
@@ -5676,6 +7019,7 @@
   },
   {
     "id": "jiekou",
+    "former_ids": [],
     "name": "接口AI Jiekou",
     "aliases": [
       "JieKou AI"
@@ -5686,6 +7030,24 @@
     "models_dev_id": "jiekou",
     "ccswitch_preset_id": "jiekou-ai",
     "website": "https://jiekou.ai",
+    "sites": [
+      {
+        "id": "jiekou",
+        "name": "接口AI Jiekou",
+        "website": "https://jiekou.ai",
+        "api_base_urls": [
+          "https://api.jiekou.ai"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "JieKou AI"
+        ],
+        "models_dev_id": "jiekou",
+        "ccswitch_preset_id": "jiekou-ai"
+      }
+    ],
     "api_base_urls": [
       "https://api.jiekou.ai"
     ],
@@ -5741,12 +7103,26 @@
   },
   {
     "id": "juxingai",
+    "former_ids": [],
     "name": "聚星AI",
     "aliases": [],
     "operator": "聚星AI",
     "type": "relay",
     "trust_level": "low",
     "website": "https://juxingai.top",
+    "sites": [
+      {
+        "id": "juxingai",
+        "name": "聚星AI",
+        "website": "https://juxingai.top",
+        "api_base_urls": [
+          "https://juxingai.top"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://juxingai.top"
     ],
@@ -5795,12 +7171,27 @@
   },
   {
     "id": "khala",
+    "former_ids": [],
     "name": "卡拉 Khala",
     "aliases": [],
     "operator": "卡拉 Khala",
     "type": "relay",
     "trust_level": "low",
     "website": "https://khala.online",
+    "sites": [
+      {
+        "id": "khala",
+        "name": "卡拉 Khala",
+        "website": "https://khala.online",
+        "api_base_urls": [
+          "https://khala.online",
+          "https://api.khala.online"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://khala.online",
       "https://api.khala.online"
@@ -5863,86 +7254,27 @@
     ]
   },
   {
-    "id": "kimi-coding",
-    "name": "Kimi For Coding",
-    "aliases": [
-      "Kimi Code"
-    ],
-    "operator": "Moonshot AI",
-    "type": "model-vendor",
-    "trust_level": "high",
-    "models_dev_id": "kimi-code-plan-cn",
-    "ccswitch_preset_id": "kimi-for-coding",
-    "website": "https://www.kimi.com/code",
-    "api_base_urls": [
-      "https://api.kimi.com",
-      "https://api.moonshot.ai"
-    ],
-    "api_compat": [
-      "openai",
-      "anthropic"
-    ],
-    "models": [],
-    "pricing": {
-      "unit": "",
-      "ratio_note": ""
-    },
-    "payment_methods": [],
-    "backend": {
-      "software": "",
-      "version": "",
-      "detected_by": ""
-    },
-    "region": "CN",
-    "status": "active",
-    "first_seen": "2026-11-04",
-    "last_checked": "2026-12-14",
-    "discovery_source": {
-      "channel": "models.dev",
-      "url": "https://models.dev/api.json"
-    },
-    "related_ids": [
-      "moonshot",
-      "moonshot-global"
-    ],
-    "related_sites": [
-      "https://platform.moonshot.cn",
-      "https://platform.moonshot.ai"
-    ],
-    "icon": "",
-    "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
-    "evidence": [
-      {
-        "url": "https://www.kimi.com/code",
-        "title": "Kimi For Coding",
-        "checked_at": "2026-11-04",
-        "http": 200,
-        "api_status": "404"
-      },
-      {
-        "url": "https://api.kimi.com",
-        "title": "404 Not Found",
-        "checked_at": "2026-11-04",
-        "http": 404,
-        "api_status": "404"
-      },
-      {
-        "url": "https://www.kimi.com/code/docs",
-        "title": "Kimi For Coding docs",
-        "checked_at": "2026-11-04",
-        "http": 200,
-        "api_status": "200"
-      }
-    ]
-  },
-  {
     "id": "kunkunai",
+    "former_ids": [],
     "name": "困困 AI",
     "aliases": [],
     "operator": "困困 AI",
     "type": "relay",
     "trust_level": "low",
     "website": "https://kunkunai.cn",
+    "sites": [
+      {
+        "id": "kunkunai",
+        "name": "困困 AI",
+        "website": "https://kunkunai.cn",
+        "api_base_urls": [
+          "https://kunkunai.cn"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://kunkunai.cn"
     ],
@@ -5998,6 +7330,7 @@
   },
   {
     "id": "lambda-ai",
+    "former_ids": [],
     "name": "Lambda Inference",
     "aliases": [
       "Lambda Labs"
@@ -6006,6 +7339,22 @@
     "type": "third-party",
     "trust_level": "medium",
     "website": "https://lambda.ai",
+    "sites": [
+      {
+        "id": "lambda-ai",
+        "name": "Lambda Inference",
+        "website": "https://lambda.ai",
+        "api_base_urls": [
+          "https://api.lambdalabs.com"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "Lambda Labs"
+        ]
+      }
+    ],
     "api_base_urls": [
       "https://api.lambdalabs.com"
     ],
@@ -6061,12 +7410,26 @@
   },
   {
     "id": "lingsuan",
+    "former_ids": [],
     "name": "灵算",
     "aliases": [],
     "operator": "灵算",
     "type": "relay",
     "trust_level": "low",
     "website": "https://www.lingsuan.si",
+    "sites": [
+      {
+        "id": "lingsuan",
+        "name": "灵算",
+        "website": "https://www.lingsuan.si",
+        "api_base_urls": [
+          "https://lingsuan.si"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-10-20"
+      }
+    ],
     "api_base_urls": [
       "https://lingsuan.si"
     ],
@@ -6115,6 +7478,7 @@
   },
   {
     "id": "linkai",
+    "former_ids": [],
     "name": "LinkAI",
     "aliases": [
       "LinkAi"
@@ -6123,6 +7487,22 @@
     "type": "relay",
     "trust_level": "low",
     "website": "https://linkai.shop",
+    "sites": [
+      {
+        "id": "linkai",
+        "name": "LinkAI",
+        "website": "https://linkai.shop",
+        "api_base_urls": [
+          "https://linkai.shop"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14",
+        "aliases": [
+          "LinkAi"
+        ]
+      }
+    ],
     "api_base_urls": [
       "https://linkai.shop"
     ],
@@ -6171,12 +7551,26 @@
   },
   {
     "id": "linlongs",
+    "former_ids": [],
     "name": "灵珑AI",
     "aliases": [],
     "operator": "灵珑AI",
     "type": "relay",
     "trust_level": "low",
     "website": "https://linlongs.com",
+    "sites": [
+      {
+        "id": "linlongs",
+        "name": "灵珑AI",
+        "website": "https://linlongs.com",
+        "api_base_urls": [
+          "https://linlongs.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://linlongs.com"
     ],
@@ -6232,6 +7626,7 @@
   },
   {
     "id": "llmgateway",
+    "former_ids": [],
     "name": "LLM Gateway",
     "aliases": [
       "DevPass"
@@ -6241,6 +7636,23 @@
     "trust_level": "medium",
     "models_dev_id": "llmgateway",
     "website": "https://llmgateway.io",
+    "sites": [
+      {
+        "id": "llmgateway",
+        "name": "LLM Gateway",
+        "website": "https://llmgateway.io",
+        "api_base_urls": [
+          "https://api.llmgateway.io"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "DevPass"
+        ],
+        "models_dev_id": "llmgateway"
+      }
+    ],
     "api_base_urls": [
       "https://api.llmgateway.io"
     ],
@@ -6296,6 +7708,7 @@
   },
   {
     "id": "longcat",
+    "former_ids": [],
     "name": "LongCat",
     "aliases": [
       "美团 LongCat"
@@ -6306,6 +7719,24 @@
     "models_dev_id": "longcat",
     "ccswitch_preset_id": "longcat",
     "website": "https://longcat.chat/platform",
+    "sites": [
+      {
+        "id": "longcat",
+        "name": "LongCat",
+        "website": "https://longcat.chat/platform",
+        "api_base_urls": [
+          "https://api.longcat.chat"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "美团 LongCat"
+        ],
+        "models_dev_id": "longcat",
+        "ccswitch_preset_id": "longcat"
+      }
+    ],
     "api_base_urls": [
       "https://api.longcat.chat"
     ],
@@ -6361,6 +7792,7 @@
   },
   {
     "id": "meta-llama",
+    "former_ids": [],
     "name": "Meta Llama API",
     "aliases": [
       "Llama API"
@@ -6370,6 +7802,23 @@
     "trust_level": "high",
     "models_dev_id": "meta",
     "website": "https://llama.developer.meta.com",
+    "sites": [
+      {
+        "id": "meta-llama",
+        "name": "Meta Llama API",
+        "website": "https://llama.developer.meta.com",
+        "api_base_urls": [
+          "https://api.llama.com"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "Llama API"
+        ],
+        "models_dev_id": "meta"
+      }
+    ],
     "api_base_urls": [
       "https://api.llama.com"
     ],
@@ -6418,6 +7867,7 @@
   },
   {
     "id": "micu",
+    "former_ids": [],
     "name": "Micu",
     "aliases": [],
     "operator": "Micu",
@@ -6425,6 +7875,20 @@
     "trust_level": "low",
     "ccswitch_preset_id": "micu",
     "website": "https://www.micuapi.ai",
+    "sites": [
+      {
+        "id": "micu",
+        "name": "Micu",
+        "website": "https://www.micuapi.ai",
+        "api_base_urls": [
+          "https://www.micuapi.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "ccswitch_preset_id": "micu"
+      }
+    ],
     "api_base_urls": [
       "https://www.micuapi.ai"
     ],
@@ -6467,20 +7931,59 @@
   },
   {
     "id": "minimax",
-    "name": "MiniMax API",
-    "aliases": [],
+    "former_ids": [
+      "minimax-io"
+    ],
+    "name": "MiniMax",
+    "aliases": [
+      "MiniMax API",
+      "MiniMax (Global)",
+      "minimax.io"
+    ],
     "operator": "MiniMax",
     "type": "model-vendor",
     "trust_level": "high",
     "models_dev_id": "minimax",
     "ccswitch_preset_id": "minimax",
     "website": "https://api.minimaxi.com",
+    "sites": [
+      {
+        "id": "minimax",
+        "name": "MiniMax API",
+        "website": "https://api.minimaxi.com",
+        "api_base_urls": [
+          "https://api.minimaxi.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14",
+        "models_dev_id": "minimax",
+        "ccswitch_preset_id": "minimax"
+      },
+      {
+        "id": "minimax-io",
+        "name": "MiniMax (Global)",
+        "website": "https://platform.minimax.io",
+        "api_base_urls": [
+          "https://api.minimax.io"
+        ],
+        "region": "global",
+        "status": "active",
+        "last_checked": "2026-12-14",
+        "aliases": [
+          "minimax.io"
+        ],
+        "models_dev_id": "minimax",
+        "ccswitch_preset_id": "minimax-en"
+      }
+    ],
     "api_base_urls": [
       "https://api.minimaxi.com",
       "https://api.minimax.io"
     ],
     "api_compat": [
-      "openai"
+      "openai",
+      "anthropic"
     ],
     "models": [],
     "pricing": {
@@ -6501,12 +8004,8 @@
       "channel": "known",
       "url": "https://api.minimaxi.com"
     },
-    "related_ids": [
-      "minimax-io"
-    ],
-    "related_sites": [
-      "https://platform.minimax.io"
-    ],
+    "related_ids": [],
+    "related_sites": [],
     "icon": "",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
     "evidence": [
@@ -6516,57 +8015,7 @@
         "checked_at": "2026-10-20",
         "http": 404,
         "api_status": "404"
-      }
-    ]
-  },
-  {
-    "id": "minimax-io",
-    "name": "MiniMax (Global)",
-    "aliases": [
-      "minimax.io"
-    ],
-    "operator": "MiniMax",
-    "type": "model-vendor",
-    "trust_level": "high",
-    "models_dev_id": "minimax",
-    "ccswitch_preset_id": "minimax-en",
-    "website": "https://platform.minimax.io",
-    "api_base_urls": [
-      "https://api.minimax.io",
-      "https://api.minimaxi.com"
-    ],
-    "api_compat": [
-      "openai",
-      "anthropic"
-    ],
-    "models": [],
-    "pricing": {
-      "unit": "",
-      "ratio_note": ""
-    },
-    "payment_methods": [],
-    "backend": {
-      "software": "",
-      "version": "",
-      "detected_by": ""
-    },
-    "region": "global",
-    "status": "active",
-    "first_seen": "2026-11-04",
-    "last_checked": "2026-12-14",
-    "discovery_source": {
-      "channel": "models.dev",
-      "url": "https://models.dev/api.json"
-    },
-    "related_ids": [
-      "minimax"
-    ],
-    "related_sites": [
-      "https://api.minimaxi.com"
-    ],
-    "icon": "",
-    "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
-    "evidence": [
+      },
       {
         "url": "https://platform.minimax.io",
         "title": "MiniMax API Platform",
@@ -6592,6 +8041,7 @@
   },
   {
     "id": "mistral",
+    "former_ids": [],
     "name": "Mistral",
     "aliases": [],
     "operator": "Mistral AI",
@@ -6599,6 +8049,20 @@
     "trust_level": "high",
     "models_dev_id": "mistral",
     "website": "https://mistral.ai",
+    "sites": [
+      {
+        "id": "mistral",
+        "name": "Mistral",
+        "website": "https://mistral.ai",
+        "api_base_urls": [
+          "https://api.mistral.ai"
+        ],
+        "region": "EU",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "models_dev_id": "mistral"
+      }
+    ],
     "api_base_urls": [
       "https://api.mistral.ai"
     ],
@@ -6654,12 +8118,26 @@
   },
   {
     "id": "mjdjourney",
+    "former_ids": [],
     "name": "MJD Journey",
     "aliases": [],
     "operator": "MJD Journey",
     "type": "relay",
     "trust_level": "low",
     "website": "https://api.mjdjourney.cn",
+    "sites": [
+      {
+        "id": "mjdjourney",
+        "name": "MJD Journey",
+        "website": "https://api.mjdjourney.cn",
+        "api_base_urls": [
+          "https://api.mjdjourney.cn"
+        ],
+        "region": "CN",
+        "status": "dead",
+        "last_checked": "2026-10-20"
+      }
+    ],
     "api_base_urls": [
       "https://api.mjdjourney.cn"
     ],
@@ -6699,6 +8177,7 @@
   },
   {
     "id": "moark",
+    "former_ids": [],
     "name": "模力方舟 Moark",
     "aliases": [],
     "operator": "模力方舟",
@@ -6707,6 +8186,21 @@
     "models_dev_id": "moark",
     "ccswitch_preset_id": "moark",
     "website": "https://moark.com",
+    "sites": [
+      {
+        "id": "moark",
+        "name": "模力方舟 Moark",
+        "website": "https://moark.com",
+        "api_base_urls": [
+          "https://moark.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "models_dev_id": "moark",
+        "ccswitch_preset_id": "moark"
+      }
+    ],
     "api_base_urls": [
       "https://moark.com"
     ],
@@ -6755,6 +8249,7 @@
   },
   {
     "id": "modal",
+    "former_ids": [],
     "name": "Modal",
     "aliases": [],
     "operator": "Modal",
@@ -6762,6 +8257,20 @@
     "trust_level": "medium",
     "models_dev_id": "modal",
     "website": "https://modal.com",
+    "sites": [
+      {
+        "id": "modal",
+        "name": "Modal",
+        "website": "https://modal.com",
+        "api_base_urls": [
+          "https://modal.com"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "models_dev_id": "modal"
+      }
+    ],
     "api_base_urls": [
       "https://modal.com"
     ],
@@ -6810,6 +8319,7 @@
   },
   {
     "id": "modelscope",
+    "former_ids": [],
     "name": "ModelScope",
     "aliases": [
       "魔搭社区"
@@ -6820,6 +8330,24 @@
     "models_dev_id": "modelscope",
     "ccswitch_preset_id": "modelscope",
     "website": "https://modelscope.cn",
+    "sites": [
+      {
+        "id": "modelscope",
+        "name": "ModelScope",
+        "website": "https://modelscope.cn",
+        "api_base_urls": [
+          "https://api-inference.modelscope.cn"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "魔搭社区"
+        ],
+        "models_dev_id": "modelscope",
+        "ccswitch_preset_id": "modelscope"
+      }
+    ],
     "api_base_urls": [
       "https://api-inference.modelscope.cn"
     ],
@@ -6875,72 +8403,78 @@
   },
   {
     "id": "moonshot",
-    "name": "Moonshot API",
-    "aliases": [
-      "Kimi"
+    "former_ids": [
+      "kimi-coding",
+      "moonshot-global"
     ],
-    "operator": "月之暗面",
+    "name": "月之暗面",
+    "aliases": [
+      "Moonshot AI",
+      "Moonshot API",
+      "Kimi",
+      "Kimi For Coding",
+      "Kimi Code",
+      "Moonshot AI (Global)",
+      "Kimi Global"
+    ],
+    "operator": "月之暗面 / Moonshot AI",
     "type": "model-vendor",
     "trust_level": "high",
     "ccswitch_preset_id": "kimi",
     "website": "https://api.moonshot.cn",
-    "api_base_urls": [
-      "https://api.moonshot.cn"
-    ],
-    "api_compat": [
-      "openai"
-    ],
-    "models": [],
-    "pricing": {
-      "unit": "",
-      "ratio_note": ""
-    },
-    "payment_methods": [],
-    "backend": {
-      "software": "",
-      "version": "",
-      "detected_by": ""
-    },
-    "region": "CN",
-    "status": "active",
-    "first_seen": "2026-10-20",
-    "last_checked": "2026-10-20",
-    "discovery_source": {
-      "channel": "known",
-      "url": "https://api.moonshot.cn"
-    },
-    "related_ids": [
-      "kimi-coding",
-      "moonshot-global"
-    ],
-    "related_sites": [],
-    "icon": "",
-    "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
-    "evidence": [
+    "sites": [
       {
-        "url": "https://api.moonshot.cn",
-        "title": "Moonshot API",
-        "checked_at": "2026-10-20",
-        "http": 200,
-        "api_status": "404"
+        "id": "moonshot",
+        "name": "Moonshot API",
+        "website": "https://api.moonshot.cn",
+        "api_base_urls": [
+          "https://api.moonshot.cn"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-10-20",
+        "aliases": [
+          "Kimi"
+        ],
+        "ccswitch_preset_id": "kimi"
+      },
+      {
+        "id": "kimi-coding",
+        "name": "Kimi For Coding",
+        "website": "https://www.kimi.com/code",
+        "api_base_urls": [
+          "https://api.kimi.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14",
+        "aliases": [
+          "Kimi Code"
+        ],
+        "models_dev_id": "kimi-code-plan-cn",
+        "ccswitch_preset_id": "kimi-for-coding"
+      },
+      {
+        "id": "moonshot-global",
+        "name": "Moonshot AI (Global)",
+        "website": "https://platform.moonshot.ai",
+        "api_base_urls": [
+          "https://api.moonshot.ai"
+        ],
+        "region": "global",
+        "status": "active",
+        "last_checked": "2026-12-14",
+        "aliases": [
+          "Kimi Global"
+        ],
+        "models_dev_id": "moonshotai",
+        "ccswitch_preset_id": "kimi-global"
       }
-    ]
-  },
-  {
-    "id": "moonshot-global",
-    "name": "Moonshot AI (Global)",
-    "aliases": [
-      "Kimi Global"
     ],
-    "operator": "Moonshot AI",
-    "type": "model-vendor",
-    "trust_level": "high",
-    "models_dev_id": "moonshotai",
-    "ccswitch_preset_id": "kimi-global",
-    "website": "https://platform.moonshot.ai",
     "api_base_urls": [
-      "https://api.moonshot.ai",
-      "https://api.kimi.com"
+      "https://api.moonshot.cn",
+      "https://api.kimi.com",
+      "https://api.moonshot.ai"
     ],
     "api_compat": [
       "openai",
@@ -6957,25 +8491,49 @@
       "version": "",
       "detected_by": ""
     },
-    "region": "global",
+    "region": "CN",
     "status": "active",
-    "first_seen": "2026-11-04",
+    "first_seen": "2026-10-20",
     "last_checked": "2026-12-14",
     "discovery_source": {
-      "channel": "models.dev",
-      "url": "https://models.dev/api.json"
+      "channel": "known",
+      "url": "https://api.moonshot.cn"
     },
-    "related_ids": [
-      "kimi-coding",
-      "moonshot"
-    ],
+    "related_ids": [],
     "related_sites": [
-      "https://platform.moonshot.cn",
-      "https://www.kimi.com/code"
+      "https://platform.moonshot.cn"
     ],
     "icon": "",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
     "evidence": [
+      {
+        "url": "https://api.moonshot.cn",
+        "title": "Moonshot API",
+        "checked_at": "2026-10-20",
+        "http": 200,
+        "api_status": "404"
+      },
+      {
+        "url": "https://www.kimi.com/code",
+        "title": "Kimi For Coding",
+        "checked_at": "2026-11-04",
+        "http": 200,
+        "api_status": "404"
+      },
+      {
+        "url": "https://api.kimi.com",
+        "title": "404 Not Found",
+        "checked_at": "2026-11-04",
+        "http": 404,
+        "api_status": "404"
+      },
+      {
+        "url": "https://www.kimi.com/code/docs",
+        "title": "Kimi For Coding docs",
+        "checked_at": "2026-11-04",
+        "http": 200,
+        "api_status": "200"
+      },
       {
         "url": "https://platform.moonshot.ai",
         "title": "Kimi API Platform",
@@ -7001,6 +8559,7 @@
   },
   {
     "id": "nano-gpt",
+    "former_ids": [],
     "name": "NanoGPT",
     "aliases": [],
     "operator": "NanoGPT",
@@ -7008,6 +8567,20 @@
     "trust_level": "medium",
     "models_dev_id": "nano-gpt",
     "website": "https://nano-gpt.com",
+    "sites": [
+      {
+        "id": "nano-gpt",
+        "name": "NanoGPT",
+        "website": "https://nano-gpt.com",
+        "api_base_urls": [
+          "https://nano-gpt.com"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "models_dev_id": "nano-gpt"
+      }
+    ],
     "api_base_urls": [
       "https://nano-gpt.com"
     ],
@@ -7056,6 +8629,7 @@
   },
   {
     "id": "nebius",
+    "former_ids": [],
     "name": "Nebius Token Factory",
     "aliases": [
       "Nebius AI Studio"
@@ -7065,6 +8639,23 @@
     "trust_level": "high",
     "models_dev_id": "nebius",
     "website": "https://docs.tokenfactory.nebius.com/",
+    "sites": [
+      {
+        "id": "nebius",
+        "name": "Nebius Token Factory",
+        "website": "https://docs.tokenfactory.nebius.com/",
+        "api_base_urls": [
+          "https://api.tokenfactory.nebius.com"
+        ],
+        "region": "EU",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "Nebius AI Studio"
+        ],
+        "models_dev_id": "nebius"
+      }
+    ],
     "api_base_urls": [
       "https://api.tokenfactory.nebius.com"
     ],
@@ -7120,6 +8711,7 @@
   },
   {
     "id": "nekoapi",
+    "former_ids": [],
     "name": "肥猫 AI",
     "aliases": [
       "猫肥 NekoAPI",
@@ -7129,6 +8721,23 @@
     "type": "relay",
     "trust_level": "low",
     "website": "https://999555999.com",
+    "sites": [
+      {
+        "id": "nekoapi",
+        "name": "肥猫 AI",
+        "website": "https://999555999.com",
+        "api_base_urls": [
+          "https://999555999.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14",
+        "aliases": [
+          "猫肥 NekoAPI",
+          "NekoAPI"
+        ]
+      }
+    ],
     "api_base_urls": [
       "https://999555999.com"
     ],
@@ -7191,12 +8800,26 @@
   },
   {
     "id": "nexaxis",
+    "former_ids": [],
     "name": "Nexaxis",
     "aliases": [],
     "operator": "Nexaxis",
     "type": "relay",
     "trust_level": "low",
     "website": "https://nexaxis.ai",
+    "sites": [
+      {
+        "id": "nexaxis",
+        "name": "Nexaxis",
+        "website": "https://nexaxis.ai",
+        "api_base_urls": [
+          "https://nexaxis.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://nexaxis.ai"
     ],
@@ -7245,12 +8868,26 @@
   },
   {
     "id": "nextapi",
+    "former_ids": [],
     "name": "NextAPI",
     "aliases": [],
     "operator": "NextAPI",
     "type": "relay",
     "trust_level": "low",
     "website": "https://api.nextapi.fun",
+    "sites": [
+      {
+        "id": "nextapi",
+        "name": "NextAPI",
+        "website": "https://api.nextapi.fun",
+        "api_base_urls": [
+          "https://api.nextapi.fun"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-10-20"
+      }
+    ],
     "api_base_urls": [
       "https://api.nextapi.fun"
     ],
@@ -7292,12 +8929,26 @@
   },
   {
     "id": "niceai",
+    "former_ids": [],
     "name": "NiceAI",
     "aliases": [],
     "operator": "NiceAI",
     "type": "relay",
     "trust_level": "low",
     "website": "https://niceai.dev",
+    "sites": [
+      {
+        "id": "niceai",
+        "name": "NiceAI",
+        "website": "https://niceai.dev",
+        "api_base_urls": [
+          "https://niceai.dev"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://niceai.dev"
     ],
@@ -7346,6 +8997,7 @@
   },
   {
     "id": "novita",
+    "former_ids": [],
     "name": "Novita AI",
     "aliases": [],
     "operator": "Novita AI",
@@ -7354,6 +9006,21 @@
     "models_dev_id": "novita-ai",
     "ccswitch_preset_id": "novita-ai",
     "website": "https://novita.ai",
+    "sites": [
+      {
+        "id": "novita",
+        "name": "Novita AI",
+        "website": "https://novita.ai",
+        "api_base_urls": [
+          "https://novita.ai"
+        ],
+        "region": "global",
+        "status": "active",
+        "last_checked": "2026-10-20",
+        "models_dev_id": "novita-ai",
+        "ccswitch_preset_id": "novita-ai"
+      }
+    ],
     "api_base_urls": [
       "https://novita.ai"
     ],
@@ -7395,6 +9062,7 @@
   },
   {
     "id": "nvidia-nim",
+    "former_ids": [],
     "name": "NVIDIA NIM",
     "aliases": [
       "NVIDIA API Catalog"
@@ -7405,6 +9073,24 @@
     "models_dev_id": "nvidia",
     "ccswitch_preset_id": "nvidia",
     "website": "https://build.nvidia.com",
+    "sites": [
+      {
+        "id": "nvidia-nim",
+        "name": "NVIDIA NIM",
+        "website": "https://build.nvidia.com",
+        "api_base_urls": [
+          "https://integrate.api.nvidia.com"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "NVIDIA API Catalog"
+        ],
+        "models_dev_id": "nvidia",
+        "ccswitch_preset_id": "nvidia"
+      }
+    ],
     "api_base_urls": [
       "https://integrate.api.nvidia.com"
     ],
@@ -7460,12 +9146,26 @@
   },
   {
     "id": "oaipro",
+    "former_ids": [],
     "name": "OAIPRO",
     "aliases": [],
     "operator": "OAIPRO",
     "type": "relay",
     "trust_level": "low",
     "website": "https://api.oaipro.com",
+    "sites": [
+      {
+        "id": "oaipro",
+        "name": "OAIPRO",
+        "website": "https://api.oaipro.com",
+        "api_base_urls": [
+          "https://api.oaipro.com"
+        ],
+        "region": "unverified",
+        "status": "unstable",
+        "last_checked": "2026-10-20"
+      }
+    ],
     "api_base_urls": [
       "https://api.oaipro.com"
     ],
@@ -7507,6 +9207,7 @@
   },
   {
     "id": "oci-genai",
+    "former_ids": [],
     "name": "OCI Generative AI",
     "aliases": [
       "Oracle Generative AI"
@@ -7516,6 +9217,23 @@
     "trust_level": "high",
     "models_dev_id": "oci",
     "website": "https://www.oracle.com/artificial-intelligence/generative-ai/generative-ai-service/",
+    "sites": [
+      {
+        "id": "oci-genai",
+        "name": "OCI Generative AI",
+        "website": "https://www.oracle.com/artificial-intelligence/generative-ai/generative-ai-service/",
+        "api_base_urls": [
+          "https://inference.generativeai.us-chicago-1.oci.oraclecloud.com"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "Oracle Generative AI"
+        ],
+        "models_dev_id": "oci"
+      }
+    ],
     "api_base_urls": [
       "https://inference.generativeai.us-chicago-1.oci.oraclecloud.com"
     ],
@@ -7571,6 +9289,7 @@
   },
   {
     "id": "ofox",
+    "former_ids": [],
     "name": "Ofox",
     "aliases": [
       "OfoxAI"
@@ -7579,6 +9298,22 @@
     "type": "relay",
     "trust_level": "low",
     "website": "https://ofox.ai",
+    "sites": [
+      {
+        "id": "ofox",
+        "name": "Ofox",
+        "website": "https://ofox.ai",
+        "api_base_urls": [
+          "https://ofox.ai"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14",
+        "aliases": [
+          "OfoxAI"
+        ]
+      }
+    ],
     "api_base_urls": [
       "https://ofox.ai"
     ],
@@ -7634,12 +9369,26 @@
   },
   {
     "id": "ohmygpt",
+    "former_ids": [],
     "name": "OhMyGPT",
     "aliases": [],
     "operator": "OhMyGPT",
     "type": "third-party",
     "trust_level": "medium",
     "website": "https://ohmygpt.com",
+    "sites": [
+      {
+        "id": "ohmygpt",
+        "name": "OhMyGPT",
+        "website": "https://ohmygpt.com",
+        "api_base_urls": [
+          "https://ohmygpt.com"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-10-20"
+      }
+    ],
     "api_base_urls": [
       "https://ohmygpt.com"
     ],
@@ -7681,12 +9430,26 @@
   },
   {
     "id": "oneabc",
+    "former_ids": [],
     "name": "OneABC",
     "aliases": [],
     "operator": "OneABC",
     "type": "relay",
     "trust_level": "low",
     "website": "https://api.oneabc.org",
+    "sites": [
+      {
+        "id": "oneabc",
+        "name": "OneABC",
+        "website": "https://api.oneabc.org",
+        "api_base_urls": [
+          "https://api.oneabc.org"
+        ],
+        "region": "unverified",
+        "status": "dead",
+        "last_checked": "2026-10-20"
+      }
+    ],
     "api_base_urls": [
       "https://api.oneabc.org"
     ],
@@ -7726,6 +9489,7 @@
   },
   {
     "id": "openai",
+    "former_ids": [],
     "name": "OpenAI",
     "aliases": [
       "ChatGPT API"
@@ -7735,6 +9499,23 @@
     "trust_level": "high",
     "models_dev_id": "openai",
     "website": "https://platform.openai.com",
+    "sites": [
+      {
+        "id": "openai",
+        "name": "OpenAI",
+        "website": "https://platform.openai.com",
+        "api_base_urls": [
+          "https://api.openai.com"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "ChatGPT API"
+        ],
+        "models_dev_id": "openai"
+      }
+    ],
     "api_base_urls": [
       "https://api.openai.com"
     ],
@@ -7790,12 +9571,26 @@
   },
   {
     "id": "openai-hk",
+    "former_ids": [],
     "name": "Openai-HK",
     "aliases": [],
     "operator": "Openai-HK",
     "type": "relay",
     "trust_level": "low",
     "website": "https://openai-hk.com",
+    "sites": [
+      {
+        "id": "openai-hk",
+        "name": "Openai-HK",
+        "website": "https://openai-hk.com",
+        "api_base_urls": [
+          "https://openai-hk.com"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-10-20"
+      }
+    ],
     "api_base_urls": [
       "https://openai-hk.com"
     ],
@@ -7839,12 +9634,26 @@
   },
   {
     "id": "openai-proxy",
+    "former_ids": [],
     "name": "OpenAI Proxy",
     "aliases": [],
     "operator": "openai-proxy.org",
     "type": "relay",
     "trust_level": "low",
     "website": "https://api.openai-proxy.org",
+    "sites": [
+      {
+        "id": "openai-proxy",
+        "name": "OpenAI Proxy",
+        "website": "https://api.openai-proxy.org",
+        "api_base_urls": [
+          "https://api.openai-proxy.org"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-10-20"
+      }
+    ],
     "api_base_urls": [
       "https://api.openai-proxy.org"
     ],
@@ -7886,6 +9695,7 @@
   },
   {
     "id": "opencode-zen",
+    "former_ids": [],
     "name": "OpenCode Zen",
     "aliases": [],
     "operator": "OpenCode",
@@ -7894,6 +9704,21 @@
     "models_dev_id": "opencode-go",
     "ccswitch_preset_id": "opencode-zen",
     "website": "https://opencode.ai/zen",
+    "sites": [
+      {
+        "id": "opencode-zen",
+        "name": "OpenCode Zen",
+        "website": "https://opencode.ai/zen",
+        "api_base_urls": [
+          "https://opencode.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "models_dev_id": "opencode-go",
+        "ccswitch_preset_id": "opencode-zen"
+      }
+    ],
     "api_base_urls": [
       "https://opencode.ai"
     ],
@@ -7936,12 +9761,26 @@
   },
   {
     "id": "openkey",
+    "former_ids": [],
     "name": "OpenKey",
     "aliases": [],
     "operator": "OpenKey",
     "type": "relay",
     "trust_level": "low",
     "website": "https://openkey.cloud",
+    "sites": [
+      {
+        "id": "openkey",
+        "name": "OpenKey",
+        "website": "https://openkey.cloud",
+        "api_base_urls": [
+          "https://openkey.cloud"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-10-20"
+      }
+    ],
     "api_base_urls": [
       "https://openkey.cloud"
     ],
@@ -7983,6 +9822,7 @@
   },
   {
     "id": "openmodel",
+    "former_ids": [],
     "name": "OpenModel",
     "aliases": [],
     "operator": "OpenModel",
@@ -7990,6 +9830,20 @@
     "trust_level": "low",
     "ccswitch_preset_id": "openmodel",
     "website": "https://www.openmodel.ai",
+    "sites": [
+      {
+        "id": "openmodel",
+        "name": "OpenModel",
+        "website": "https://www.openmodel.ai",
+        "api_base_urls": [
+          "https://api.openmodel.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "ccswitch_preset_id": "openmodel"
+      }
+    ],
     "api_base_urls": [
       "https://api.openmodel.ai"
     ],
@@ -8039,12 +9893,26 @@
   },
   {
     "id": "openox",
+    "former_ids": [],
     "name": "OpenOx",
     "aliases": [],
     "operator": "OpenOx",
     "type": "relay",
     "trust_level": "low",
     "website": "https://openox.tech",
+    "sites": [
+      {
+        "id": "openox",
+        "name": "OpenOx",
+        "website": "https://openox.tech",
+        "api_base_urls": [
+          "https://openox.tech"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://openox.tech"
     ],
@@ -8100,6 +9968,7 @@
   },
   {
     "id": "openrouter",
+    "former_ids": [],
     "name": "OpenRouter",
     "aliases": [],
     "operator": "OpenRouter",
@@ -8108,6 +9977,21 @@
     "models_dev_id": "openrouter",
     "ccswitch_preset_id": "openrouter",
     "website": "https://openrouter.ai",
+    "sites": [
+      {
+        "id": "openrouter",
+        "name": "OpenRouter",
+        "website": "https://openrouter.ai",
+        "api_base_urls": [
+          "https://openrouter.ai"
+        ],
+        "region": "global",
+        "status": "active",
+        "last_checked": "2026-10-20",
+        "models_dev_id": "openrouter",
+        "ccswitch_preset_id": "openrouter"
+      }
+    ],
     "api_base_urls": [
       "https://openrouter.ai"
     ],
@@ -8151,6 +10035,7 @@
   },
   {
     "id": "ovhcloud-ai",
+    "former_ids": [],
     "name": "OVHcloud AI Endpoints",
     "aliases": [],
     "operator": "OVHcloud",
@@ -8158,6 +10043,20 @@
     "trust_level": "medium",
     "models_dev_id": "ovhcloud",
     "website": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/",
+    "sites": [
+      {
+        "id": "ovhcloud-ai",
+        "name": "OVHcloud AI Endpoints",
+        "website": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/",
+        "api_base_urls": [
+          "https://oai.endpoints.kepler.ai.cloud.ovh.net"
+        ],
+        "region": "EU",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "models_dev_id": "ovhcloud"
+      }
+    ],
     "api_base_urls": [
       "https://oai.endpoints.kepler.ai.cloud.ovh.net"
     ],
@@ -8213,6 +10112,7 @@
   },
   {
     "id": "packyapi",
+    "former_ids": [],
     "name": "PackyCode",
     "aliases": [
       "PackyAPI"
@@ -8222,6 +10122,23 @@
     "trust_level": "low",
     "ccswitch_preset_id": "packycode",
     "website": "https://www.packyapi.ai",
+    "sites": [
+      {
+        "id": "packyapi",
+        "name": "PackyCode",
+        "website": "https://www.packyapi.ai",
+        "api_base_urls": [
+          "https://www.packyapi.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "PackyAPI"
+        ],
+        "ccswitch_preset_id": "packycode"
+      }
+    ],
     "api_base_urls": [
       "https://www.packyapi.ai"
     ],
@@ -8264,6 +10181,7 @@
   },
   {
     "id": "pateway",
+    "former_ids": [],
     "name": "PatewayAI",
     "aliases": [],
     "operator": "PatewayAI",
@@ -8271,6 +10189,20 @@
     "trust_level": "low",
     "ccswitch_preset_id": "patewayai",
     "website": "https://pateway.ai",
+    "sites": [
+      {
+        "id": "pateway",
+        "name": "PatewayAI",
+        "website": "https://pateway.ai",
+        "api_base_urls": [
+          "https://api.pateway.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "ccswitch_preset_id": "patewayai"
+      }
+    ],
     "api_base_urls": [
       "https://api.pateway.ai"
     ],
@@ -8320,12 +10252,26 @@
   },
   {
     "id": "peroai",
+    "former_ids": [],
     "name": "peroai",
     "aliases": [],
     "operator": "peroai",
     "type": "relay",
     "trust_level": "low",
     "website": "https://peroai.cc",
+    "sites": [
+      {
+        "id": "peroai",
+        "name": "peroai",
+        "website": "https://peroai.cc",
+        "api_base_urls": [
+          "https://peroai.cc"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://peroai.cc"
     ],
@@ -8374,6 +10320,7 @@
   },
   {
     "id": "perplexity",
+    "former_ids": [],
     "name": "Perplexity",
     "aliases": [
       "Sonar"
@@ -8383,6 +10330,23 @@
     "trust_level": "high",
     "models_dev_id": "perplexity",
     "website": "https://www.perplexity.ai",
+    "sites": [
+      {
+        "id": "perplexity",
+        "name": "Perplexity",
+        "website": "https://www.perplexity.ai",
+        "api_base_urls": [
+          "https://api.perplexity.ai"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "Sonar"
+        ],
+        "models_dev_id": "perplexity"
+      }
+    ],
     "api_base_urls": [
       "https://api.perplexity.ai"
     ],
@@ -8438,6 +10402,7 @@
   },
   {
     "id": "poe",
+    "former_ids": [],
     "name": "Poe API",
     "aliases": [],
     "operator": "Quora / Poe",
@@ -8445,6 +10410,20 @@
     "trust_level": "medium",
     "models_dev_id": "poe",
     "website": "https://poe.com",
+    "sites": [
+      {
+        "id": "poe",
+        "name": "Poe API",
+        "website": "https://poe.com",
+        "api_base_urls": [
+          "https://api.poe.com"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "models_dev_id": "poe"
+      }
+    ],
     "api_base_urls": [
       "https://api.poe.com"
     ],
@@ -8500,6 +10479,7 @@
   },
   {
     "id": "poloai",
+    "former_ids": [],
     "name": "PoloAPI",
     "aliases": [
       "PoloAI"
@@ -8508,6 +10488,22 @@
     "type": "relay",
     "trust_level": "low",
     "website": "https://poloai.top",
+    "sites": [
+      {
+        "id": "poloai",
+        "name": "PoloAPI",
+        "website": "https://poloai.top",
+        "api_base_urls": [
+          "https://poloai.top"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-10-20",
+        "aliases": [
+          "PoloAI"
+        ]
+      }
+    ],
     "api_base_urls": [
       "https://poloai.top"
     ],
@@ -8549,6 +10545,7 @@
   },
   {
     "id": "poolside",
+    "former_ids": [],
     "name": "Poolside",
     "aliases": [],
     "operator": "Poolside",
@@ -8556,6 +10553,20 @@
     "trust_level": "high",
     "models_dev_id": "poolside",
     "website": "https://poolside.ai",
+    "sites": [
+      {
+        "id": "poolside",
+        "name": "Poolside",
+        "website": "https://poolside.ai",
+        "api_base_urls": [
+          "https://inference.poolside.ai"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "models_dev_id": "poolside"
+      }
+    ],
     "api_base_urls": [
       "https://inference.poolside.ai"
     ],
@@ -8611,6 +10622,7 @@
   },
   {
     "id": "portkey",
+    "former_ids": [],
     "name": "Portkey",
     "aliases": [
       "Portkey AI Gateway"
@@ -8619,6 +10631,22 @@
     "type": "third-party",
     "trust_level": "high",
     "website": "https://portkey.ai",
+    "sites": [
+      {
+        "id": "portkey",
+        "name": "Portkey",
+        "website": "https://portkey.ai",
+        "api_base_urls": [
+          "https://api.portkey.ai"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "Portkey AI Gateway"
+        ]
+      }
+    ],
     "api_base_urls": [
       "https://api.portkey.ai"
     ],
@@ -8674,6 +10702,7 @@
   },
   {
     "id": "ppinfra",
+    "former_ids": [],
     "name": "PPIO",
     "aliases": [
       "ppinfra",
@@ -8684,6 +10713,24 @@
     "trust_level": "high",
     "ccswitch_preset_id": "ppio",
     "website": "https://ppio.com",
+    "sites": [
+      {
+        "id": "ppinfra",
+        "name": "PPIO",
+        "website": "https://ppio.com",
+        "api_base_urls": [
+          "https://ppinfra.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-10-20",
+        "aliases": [
+          "ppinfra",
+          "PPIO Cloud"
+        ],
+        "ccswitch_preset_id": "ppio"
+      }
+    ],
     "api_base_urls": [
       "https://ppinfra.com"
     ],
@@ -8734,6 +10781,7 @@
   },
   {
     "id": "qiniu-ai",
+    "former_ids": [],
     "name": "七牛云 AI",
     "aliases": [
       "Qiniu AI"
@@ -8744,6 +10792,24 @@
     "models_dev_id": "qiniu-ai",
     "ccswitch_preset_id": "qiniu",
     "website": "https://www.qiniu.com",
+    "sites": [
+      {
+        "id": "qiniu-ai",
+        "name": "七牛云 AI",
+        "website": "https://www.qiniu.com",
+        "api_base_urls": [
+          "https://api.qnaigc.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "Qiniu AI"
+        ],
+        "models_dev_id": "qiniu-ai",
+        "ccswitch_preset_id": "qiniu"
+      }
+    ],
     "api_base_urls": [
       "https://api.qnaigc.com"
     ],
@@ -8800,12 +10866,26 @@
   },
   {
     "id": "qqqrouter",
+    "former_ids": [],
     "name": "QQQRouter",
     "aliases": [],
     "operator": "QQQRouter",
     "type": "third-party",
     "trust_level": "medium",
     "website": "https://qqqrouter.ai",
+    "sites": [
+      {
+        "id": "qqqrouter",
+        "name": "QQQRouter",
+        "website": "https://qqqrouter.ai",
+        "api_base_urls": [
+          "https://console.qqqrouter.ai"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://console.qqqrouter.ai"
     ],
@@ -8863,6 +10943,7 @@
   },
   {
     "id": "quanzil",
+    "former_ids": [],
     "name": "全智API",
     "aliases": [
       "jeniya.cn"
@@ -8871,6 +10952,22 @@
     "type": "relay",
     "trust_level": "low",
     "website": "https://quanzil.com",
+    "sites": [
+      {
+        "id": "quanzil",
+        "name": "全智API",
+        "website": "https://quanzil.com",
+        "api_base_urls": [
+          "https://quanzil.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14",
+        "aliases": [
+          "jeniya.cn"
+        ]
+      }
+    ],
     "api_base_urls": [
       "https://quanzil.com"
     ],
@@ -8928,12 +11025,26 @@
   },
   {
     "id": "relayai",
+    "former_ids": [],
     "name": "RelayAI",
     "aliases": [],
     "operator": "RelayAI",
     "type": "third-party",
     "trust_level": "medium",
     "website": "https://www.relayai.com.cn",
+    "sites": [
+      {
+        "id": "relayai",
+        "name": "RelayAI",
+        "website": "https://www.relayai.com.cn",
+        "api_base_urls": [
+          "https://api.relayai.com.cn"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://api.relayai.com.cn"
     ],
@@ -8982,12 +11093,26 @@
   },
   {
     "id": "replicate",
+    "former_ids": [],
     "name": "Replicate",
     "aliases": [],
     "operator": "Replicate",
     "type": "third-party",
     "trust_level": "high",
     "website": "https://replicate.com",
+    "sites": [
+      {
+        "id": "replicate",
+        "name": "Replicate",
+        "website": "https://replicate.com",
+        "api_base_urls": [
+          "https://api.replicate.com"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04"
+      }
+    ],
     "api_base_urls": [
       "https://api.replicate.com"
     ],
@@ -9043,6 +11168,7 @@
   },
   {
     "id": "requesty",
+    "former_ids": [],
     "name": "Requesty",
     "aliases": [],
     "operator": "Requesty",
@@ -9050,6 +11176,20 @@
     "trust_level": "high",
     "models_dev_id": "requesty",
     "website": "https://www.requesty.ai",
+    "sites": [
+      {
+        "id": "requesty",
+        "name": "Requesty",
+        "website": "https://www.requesty.ai",
+        "api_base_urls": [
+          "https://router.requesty.ai"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "models_dev_id": "requesty"
+      }
+    ],
     "api_base_urls": [
       "https://router.requesty.ai"
     ],
@@ -9105,6 +11245,7 @@
   },
   {
     "id": "rightapi",
+    "former_ids": [],
     "name": "Right Code",
     "aliases": [
       "RightAPI"
@@ -9113,6 +11254,22 @@
     "type": "relay",
     "trust_level": "low",
     "website": "https://rightapi.io",
+    "sites": [
+      {
+        "id": "rightapi",
+        "name": "Right Code",
+        "website": "https://rightapi.io",
+        "api_base_urls": [
+          "https://rightapi.io"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14",
+        "aliases": [
+          "RightAPI"
+        ]
+      }
+    ],
     "api_base_urls": [
       "https://rightapi.io"
     ],
@@ -9170,6 +11327,7 @@
   },
   {
     "id": "runapi",
+    "former_ids": [],
     "name": "RunAPI",
     "aliases": [],
     "operator": "RunAPI",
@@ -9177,6 +11335,20 @@
     "trust_level": "low",
     "ccswitch_preset_id": "runapi",
     "website": "https://runapi.host",
+    "sites": [
+      {
+        "id": "runapi",
+        "name": "RunAPI",
+        "website": "https://runapi.host",
+        "api_base_urls": [
+          "https://runapi.host"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "ccswitch_preset_id": "runapi"
+      }
+    ],
     "api_base_urls": [
       "https://runapi.host"
     ],
@@ -9219,12 +11391,26 @@
   },
   {
     "id": "runpod",
+    "former_ids": [],
     "name": "RunPod",
     "aliases": [],
     "operator": "RunPod",
     "type": "third-party",
     "trust_level": "medium",
     "website": "https://www.runpod.io",
+    "sites": [
+      {
+        "id": "runpod",
+        "name": "RunPod",
+        "website": "https://www.runpod.io",
+        "api_base_urls": [
+          "https://api.runpod.ai"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04"
+      }
+    ],
     "api_base_urls": [
       "https://api.runpod.ai"
     ],
@@ -9280,6 +11466,7 @@
   },
   {
     "id": "sambanova",
+    "former_ids": [],
     "name": "SambaNova",
     "aliases": [],
     "operator": "SambaNova",
@@ -9287,6 +11474,20 @@
     "trust_level": "high",
     "models_dev_id": "sambanova",
     "website": "https://sambanova.ai",
+    "sites": [
+      {
+        "id": "sambanova",
+        "name": "SambaNova",
+        "website": "https://sambanova.ai",
+        "api_base_urls": [
+          "https://api.sambanova.ai"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "models_dev_id": "sambanova"
+      }
+    ],
     "api_base_urls": [
       "https://api.sambanova.ai"
     ],
@@ -9342,6 +11543,7 @@
   },
   {
     "id": "scaleway",
+    "former_ids": [],
     "name": "Scaleway Generative APIs",
     "aliases": [],
     "operator": "Scaleway",
@@ -9349,6 +11551,20 @@
     "trust_level": "medium",
     "models_dev_id": "scaleway",
     "website": "https://www.scaleway.com/en/generative-apis/",
+    "sites": [
+      {
+        "id": "scaleway",
+        "name": "Scaleway Generative APIs",
+        "website": "https://www.scaleway.com/en/generative-apis/",
+        "api_base_urls": [
+          "https://api.scaleway.ai"
+        ],
+        "region": "EU",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "models_dev_id": "scaleway"
+      }
+    ],
     "api_base_urls": [
       "https://api.scaleway.ai"
     ],
@@ -9404,6 +11620,7 @@
   },
   {
     "id": "sensenova",
+    "former_ids": [],
     "name": "商汤日日新 SenseNova",
     "aliases": [
       "SenseNova"
@@ -9413,6 +11630,23 @@
     "trust_level": "high",
     "models_dev_id": "sensenova",
     "website": "https://platform.sensenova.cn",
+    "sites": [
+      {
+        "id": "sensenova",
+        "name": "商汤日日新 SenseNova",
+        "website": "https://platform.sensenova.cn",
+        "api_base_urls": [
+          "https://token.sensenova.cn"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "SenseNova"
+        ],
+        "models_dev_id": "sensenova"
+      }
+    ],
     "api_base_urls": [
       "https://token.sensenova.cn"
     ],
@@ -9468,12 +11702,26 @@
   },
   {
     "id": "shannonapi",
+    "former_ids": [],
     "name": "Shannon API",
     "aliases": [],
     "operator": "Shannon API",
     "type": "relay",
     "trust_level": "low",
     "website": "https://api.shannonapi.xyz",
+    "sites": [
+      {
+        "id": "shannonapi",
+        "name": "Shannon API",
+        "website": "https://api.shannonapi.xyz",
+        "api_base_urls": [
+          "https://api.shannonapi.xyz"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-10-20"
+      }
+    ],
     "api_base_urls": [
       "https://api.shannonapi.xyz"
     ],
@@ -9515,6 +11763,7 @@
   },
   {
     "id": "shengsuanyun",
+    "former_ids": [],
     "name": "硅基流动生态 / 胜算云 Shengsuanyun",
     "aliases": [
       "Shengsuanyun"
@@ -9524,6 +11773,23 @@
     "trust_level": "medium",
     "ccswitch_preset_id": "shengsuanyun",
     "website": "https://www.shengsuanyun.com",
+    "sites": [
+      {
+        "id": "shengsuanyun",
+        "name": "硅基流动生态 / 胜算云 Shengsuanyun",
+        "website": "https://www.shengsuanyun.com",
+        "api_base_urls": [
+          "https://router.shengsuanyun.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "Shengsuanyun"
+        ],
+        "ccswitch_preset_id": "shengsuanyun"
+      }
+    ],
     "api_base_urls": [
       "https://router.shengsuanyun.com"
     ],
@@ -9573,9 +11839,15 @@
   },
   {
     "id": "siliconflow",
-    "name": "硅基流动 SiliconFlow",
+    "former_ids": [
+      "siliconflow-global"
+    ],
+    "name": "硅基流动",
     "aliases": [
-      "SiliconFlow"
+      "SiliconFlow",
+      "硅基流动 SiliconFlow",
+      "SiliconFlow (Global)",
+      "siliconflow.com"
     ],
     "operator": "硅基流动",
     "type": "third-party",
@@ -9583,6 +11855,40 @@
     "models_dev_id": "siliconflow-cn",
     "ccswitch_preset_id": "siliconflow",
     "website": "https://www.siliconflow.cn",
+    "sites": [
+      {
+        "id": "siliconflow",
+        "name": "硅基流动 SiliconFlow",
+        "website": "https://www.siliconflow.cn",
+        "api_base_urls": [
+          "https://siliconflow.cn"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14",
+        "aliases": [
+          "SiliconFlow"
+        ],
+        "models_dev_id": "siliconflow-cn",
+        "ccswitch_preset_id": "siliconflow"
+      },
+      {
+        "id": "siliconflow-global",
+        "name": "SiliconFlow (Global)",
+        "website": "https://www.siliconflow.com",
+        "api_base_urls": [
+          "https://api.siliconflow.com"
+        ],
+        "region": "global",
+        "status": "active",
+        "last_checked": "2026-12-14",
+        "aliases": [
+          "siliconflow.com"
+        ],
+        "models_dev_id": "siliconflow",
+        "ccswitch_preset_id": "siliconflow-en"
+      }
+    ],
     "api_base_urls": [
       "https://siliconflow.cn",
       "https://api.siliconflow.com"
@@ -9609,12 +11915,8 @@
       "channel": "known",
       "url": "https://www.siliconflow.cn"
     },
-    "related_ids": [
-      "siliconflow-global"
-    ],
-    "related_sites": [
-      "https://www.siliconflow.com"
-    ],
+    "related_ids": [],
+    "related_sites": [],
     "icon": "",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
@@ -9631,56 +11933,7 @@
         "checked_at": "2026-10-20",
         "http": 200,
         "api_status": "200"
-      }
-    ]
-  },
-  {
-    "id": "siliconflow-global",
-    "name": "SiliconFlow (Global)",
-    "aliases": [
-      "siliconflow.com"
-    ],
-    "operator": "硅基流动",
-    "type": "third-party",
-    "trust_level": "high",
-    "models_dev_id": "siliconflow",
-    "ccswitch_preset_id": "siliconflow-en",
-    "website": "https://www.siliconflow.com",
-    "api_base_urls": [
-      "https://api.siliconflow.com",
-      "https://siliconflow.cn"
-    ],
-    "api_compat": [
-      "openai"
-    ],
-    "models": [],
-    "pricing": {
-      "unit": "",
-      "ratio_note": ""
-    },
-    "payment_methods": [],
-    "backend": {
-      "software": "",
-      "version": "",
-      "detected_by": ""
-    },
-    "region": "global",
-    "status": "active",
-    "first_seen": "2026-11-04",
-    "last_checked": "2026-12-14",
-    "discovery_source": {
-      "channel": "models.dev",
-      "url": "https://models.dev/api.json"
-    },
-    "related_ids": [
-      "siliconflow"
-    ],
-    "related_sites": [
-      "https://www.siliconflow.cn"
-    ],
-    "icon": "",
-    "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
-    "evidence": [
+      },
       {
         "url": "https://www.siliconflow.com",
         "title": "SiliconFlow – AI Infrastructure for LLMs &amp; Multimodal Models",
@@ -9706,6 +11959,7 @@
   },
   {
     "id": "snowflake-cortex",
+    "former_ids": [],
     "name": "Snowflake Cortex",
     "aliases": [],
     "operator": "Snowflake",
@@ -9713,6 +11967,20 @@
     "trust_level": "high",
     "models_dev_id": "snowflake-cortex",
     "website": "https://www.snowflake.com/en/product/features/cortex/",
+    "sites": [
+      {
+        "id": "snowflake-cortex",
+        "name": "Snowflake Cortex",
+        "website": "https://www.snowflake.com/en/product/features/cortex/",
+        "api_base_urls": [
+          "https://docs.snowflake.com"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "models_dev_id": "snowflake-cortex"
+      }
+    ],
     "api_base_urls": [
       "https://docs.snowflake.com"
     ],
@@ -9768,6 +12036,7 @@
   },
   {
     "id": "soruxgpt",
+    "former_ids": [],
     "name": "SoruxGPT",
     "aliases": [],
     "operator": "SoruxGPT",
@@ -9775,6 +12044,20 @@
     "trust_level": "low",
     "ccswitch_preset_id": "soruxgpt",
     "website": "https://ai.soruxgpt.com",
+    "sites": [
+      {
+        "id": "soruxgpt",
+        "name": "SoruxGPT",
+        "website": "https://ai.soruxgpt.com",
+        "api_base_urls": [
+          "https://ai.soruxgpt.com"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "ccswitch_preset_id": "soruxgpt"
+      }
+    ],
     "api_base_urls": [
       "https://ai.soruxgpt.com"
     ],
@@ -9817,6 +12100,7 @@
   },
   {
     "id": "sssaicode",
+    "former_ids": [],
     "name": "SSSAiCode",
     "aliases": [],
     "operator": "SSSAiCode",
@@ -9824,6 +12108,20 @@
     "trust_level": "low",
     "ccswitch_preset_id": "sssaicode",
     "website": "https://sssaicodeapi.com",
+    "sites": [
+      {
+        "id": "sssaicode",
+        "name": "SSSAiCode",
+        "website": "https://sssaicodeapi.com",
+        "api_base_urls": [
+          "https://node-hk.sssaicodeapi.com"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "ccswitch_preset_id": "sssaicode"
+      }
+    ],
     "api_base_urls": [
       "https://node-hk.sssaicodeapi.com"
     ],
@@ -9872,9 +12170,14 @@
   },
   {
     "id": "stepfun",
-    "name": "阶跃星辰 StepFun",
+    "former_ids": [
+      "stepfun-global"
+    ],
+    "name": "阶跃星辰",
     "aliases": [
-      "StepFun"
+      "StepFun",
+      "阶跃星辰 StepFun",
+      "StepFun Global"
     ],
     "operator": "阶跃星辰",
     "type": "model-vendor",
@@ -9882,6 +12185,37 @@
     "models_dev_id": "stepfun",
     "ccswitch_preset_id": "stepfun",
     "website": "https://platform.stepfun.com",
+    "sites": [
+      {
+        "id": "stepfun",
+        "name": "阶跃星辰 StepFun",
+        "website": "https://platform.stepfun.com",
+        "api_base_urls": [
+          "https://api.stepfun.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14",
+        "aliases": [
+          "StepFun"
+        ],
+        "models_dev_id": "stepfun",
+        "ccswitch_preset_id": "stepfun"
+      },
+      {
+        "id": "stepfun-global",
+        "name": "StepFun Global",
+        "website": "https://platform.stepfun.ai",
+        "api_base_urls": [
+          "https://api.stepfun.ai"
+        ],
+        "region": "global",
+        "status": "active",
+        "last_checked": "2026-12-14",
+        "models_dev_id": "stepfun-ai",
+        "ccswitch_preset_id": "stepfun-en"
+      }
+    ],
     "api_base_urls": [
       "https://api.stepfun.com",
       "https://api.stepfun.ai"
@@ -9909,12 +12243,8 @@
       "channel": "models.dev",
       "url": "https://models.dev/api.json"
     },
-    "related_ids": [
-      "stepfun-global"
-    ],
-    "related_sites": [
-      "https://platform.stepfun.ai"
-    ],
+    "related_ids": [],
+    "related_sites": [],
     "icon": "",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
     "evidence": [
@@ -9938,55 +12268,7 @@
         "checked_at": "2026-11-04",
         "http": 200,
         "api_status": "200"
-      }
-    ]
-  },
-  {
-    "id": "stepfun-global",
-    "name": "StepFun Global",
-    "aliases": [],
-    "operator": "阶跃星辰",
-    "type": "model-vendor",
-    "trust_level": "high",
-    "models_dev_id": "stepfun-ai",
-    "ccswitch_preset_id": "stepfun-en",
-    "website": "https://platform.stepfun.ai",
-    "api_base_urls": [
-      "https://api.stepfun.ai",
-      "https://api.stepfun.com"
-    ],
-    "api_compat": [
-      "openai",
-      "anthropic"
-    ],
-    "models": [],
-    "pricing": {
-      "unit": "",
-      "ratio_note": ""
-    },
-    "payment_methods": [],
-    "backend": {
-      "software": "",
-      "version": "",
-      "detected_by": ""
-    },
-    "region": "global",
-    "status": "active",
-    "first_seen": "2026-11-04",
-    "last_checked": "2026-12-14",
-    "discovery_source": {
-      "channel": "models.dev",
-      "url": "https://models.dev/api.json"
-    },
-    "related_ids": [
-      "stepfun"
-    ],
-    "related_sites": [
-      "https://platform.stepfun.com"
-    ],
-    "icon": "",
-    "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
-    "evidence": [
+      },
       {
         "url": "https://platform.stepfun.ai",
         "title": "StepFun Open Platform",
@@ -10012,6 +12294,7 @@
   },
   {
     "id": "streamlake",
+    "former_ids": [],
     "name": "StreamLake",
     "aliases": [],
     "operator": "StreamLake",
@@ -10019,6 +12302,20 @@
     "trust_level": "medium",
     "ccswitch_preset_id": "streamlake",
     "website": "https://www.streamlake.com",
+    "sites": [
+      {
+        "id": "streamlake",
+        "name": "StreamLake",
+        "website": "https://www.streamlake.com",
+        "api_base_urls": [
+          "https://www.streamlake.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "ccswitch_preset_id": "streamlake"
+      }
+    ],
     "api_base_urls": [
       "https://www.streamlake.com"
     ],
@@ -10061,12 +12358,26 @@
   },
   {
     "id": "subrouter",
+    "former_ids": [],
     "name": "SubRouter",
     "aliases": [],
     "operator": "SubRouter",
     "type": "relay",
     "trust_level": "low",
     "website": "https://subrouter.ai",
+    "sites": [
+      {
+        "id": "subrouter",
+        "name": "SubRouter",
+        "website": "https://subrouter.ai",
+        "api_base_urls": [
+          "https://subrouter.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://subrouter.ai"
     ],
@@ -10115,12 +12426,26 @@
   },
   {
     "id": "sudeng",
+    "former_ids": [],
     "name": "速蹬",
     "aliases": [],
     "operator": "速蹬",
     "type": "relay",
     "trust_level": "low",
     "website": "https://sudeng.cc",
+    "sites": [
+      {
+        "id": "sudeng",
+        "name": "速蹬",
+        "website": "https://sudeng.cc",
+        "api_base_urls": [
+          "https://sudeng.cc"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://sudeng.cc"
     ],
@@ -10183,6 +12508,7 @@
   },
   {
     "id": "sudocode",
+    "former_ids": [],
     "name": "SudoCode",
     "aliases": [],
     "operator": "SudoCode",
@@ -10190,6 +12516,20 @@
     "trust_level": "low",
     "ccswitch_preset_id": "sudocode-chat",
     "website": "https://sudocode.chat",
+    "sites": [
+      {
+        "id": "sudocode",
+        "name": "SudoCode",
+        "website": "https://sudocode.chat",
+        "api_base_urls": [
+          "https://api.sudocode.chat"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "ccswitch_preset_id": "sudocode-chat"
+      }
+    ],
     "api_base_urls": [
       "https://api.sudocode.chat"
     ],
@@ -10239,6 +12579,7 @@
   },
   {
     "id": "teamorouter",
+    "former_ids": [],
     "name": "TeamoRouter",
     "aliases": [],
     "operator": "TeamoRouter",
@@ -10246,6 +12587,20 @@
     "trust_level": "low",
     "ccswitch_preset_id": "teamorouter",
     "website": "https://teamorouter.cn",
+    "sites": [
+      {
+        "id": "teamorouter",
+        "name": "TeamoRouter",
+        "website": "https://teamorouter.cn",
+        "api_base_urls": [
+          "https://api.teamorouter.cn"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "ccswitch_preset_id": "teamorouter"
+      }
+    ],
     "api_base_urls": [
       "https://api.teamorouter.cn"
     ],
@@ -10295,22 +12650,64 @@
   },
   {
     "id": "tencent-hunyuan",
-    "name": "腾讯混元",
+    "former_ids": [
+      "tencent-tokenhub"
+    ],
+    "name": "腾讯云",
     "aliases": [
       "Hunyuan",
-      "LKEAP"
+      "LKEAP",
+      "腾讯混元",
+      "腾讯 TokenHub",
+      "Tencent Token Plan"
     ],
     "operator": "腾讯云",
     "type": "third-party",
     "trust_level": "high",
     "website": "https://cloud.tencent.com/product/hunyuan",
+    "sites": [
+      {
+        "id": "tencent-hunyuan",
+        "name": "腾讯混元",
+        "website": "https://cloud.tencent.com/product/hunyuan",
+        "api_base_urls": [
+          "https://api.hunyuan.cloud.tencent.com",
+          "https://api.lkeap.cloud.tencent.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14",
+        "aliases": [
+          "Hunyuan",
+          "LKEAP"
+        ]
+      },
+      {
+        "id": "tencent-tokenhub",
+        "name": "腾讯 TokenHub",
+        "website": "https://cloud.tencent.com/product/tokenhub",
+        "api_base_urls": [
+          "https://tokenhub.tencentmaas.com",
+          "https://api.lkeap.cloud.tencent.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14",
+        "aliases": [
+          "Tencent Token Plan"
+        ],
+        "models_dev_id": "tencent-tokenhub",
+        "ccswitch_preset_id": "tencent-token-plan"
+      }
+    ],
     "api_base_urls": [
       "https://api.hunyuan.cloud.tencent.com",
       "https://api.lkeap.cloud.tencent.com",
       "https://tokenhub.tencentmaas.com"
     ],
     "api_compat": [
-      "openai"
+      "openai",
+      "anthropic"
     ],
     "models": [],
     "pricing": {
@@ -10331,12 +12728,8 @@
       "channel": "manual",
       "url": "https://cloud.tencent.com/product/hunyuan"
     },
-    "related_ids": [
-      "tencent-tokenhub"
-    ],
-    "related_sites": [
-      "https://cloud.tencent.com/product/tokenhub"
-    ],
+    "related_ids": [],
+    "related_sites": [],
     "icon": "",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
@@ -10360,58 +12753,7 @@
         "checked_at": "2026-11-04",
         "http": 200,
         "api_status": "200"
-      }
-    ]
-  },
-  {
-    "id": "tencent-tokenhub",
-    "name": "腾讯 TokenHub",
-    "aliases": [
-      "Tencent Token Plan"
-    ],
-    "operator": "腾讯云",
-    "type": "third-party",
-    "trust_level": "high",
-    "models_dev_id": "tencent-tokenhub",
-    "ccswitch_preset_id": "tencent-token-plan",
-    "website": "https://cloud.tencent.com/product/tokenhub",
-    "api_base_urls": [
-      "https://tokenhub.tencentmaas.com",
-      "https://api.lkeap.cloud.tencent.com",
-      "https://api.hunyuan.cloud.tencent.com"
-    ],
-    "api_compat": [
-      "openai",
-      "anthropic"
-    ],
-    "models": [],
-    "pricing": {
-      "unit": "",
-      "ratio_note": ""
-    },
-    "payment_methods": [],
-    "backend": {
-      "software": "",
-      "version": "",
-      "detected_by": ""
-    },
-    "region": "CN",
-    "status": "active",
-    "first_seen": "2026-11-04",
-    "last_checked": "2026-12-14",
-    "discovery_source": {
-      "channel": "models.dev",
-      "url": "https://models.dev/api.json"
-    },
-    "related_ids": [
-      "tencent-hunyuan"
-    ],
-    "related_sites": [
-      "https://cloud.tencent.com/product/hunyuan"
-    ],
-    "icon": "",
-    "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
-    "evidence": [
+      },
       {
         "url": "https://cloud.tencent.com/product/tokenhub",
         "title": "TokenHub_腾讯云",
@@ -10437,6 +12779,7 @@
   },
   {
     "id": "therouter",
+    "former_ids": [],
     "name": "TheRouter",
     "aliases": [],
     "operator": "TheRouter",
@@ -10444,6 +12787,20 @@
     "trust_level": "medium",
     "ccswitch_preset_id": "therouter",
     "website": "https://therouter.ai",
+    "sites": [
+      {
+        "id": "therouter",
+        "name": "TheRouter",
+        "website": "https://therouter.ai",
+        "api_base_urls": [
+          "https://therouter.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "ccswitch_preset_id": "therouter"
+      }
+    ],
     "api_base_urls": [
       "https://therouter.ai"
     ],
@@ -10485,12 +12842,26 @@
   },
   {
     "id": "timicc",
+    "former_ids": [],
     "name": "TiMi CC",
     "aliases": [],
     "operator": "TiMi CC",
     "type": "relay",
     "trust_level": "low",
     "website": "https://timicc.com",
+    "sites": [
+      {
+        "id": "timicc",
+        "name": "TiMi CC",
+        "website": "https://timicc.com",
+        "api_base_urls": [
+          "https://timicc.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://timicc.com"
     ],
@@ -10539,6 +12910,7 @@
   },
   {
     "id": "together-ai",
+    "former_ids": [],
     "name": "Together AI",
     "aliases": [
       "Together"
@@ -10548,6 +12920,23 @@
     "trust_level": "high",
     "models_dev_id": "togetherai",
     "website": "https://api.together.ai",
+    "sites": [
+      {
+        "id": "together-ai",
+        "name": "Together AI",
+        "website": "https://api.together.ai",
+        "api_base_urls": [
+          "https://api.together.ai"
+        ],
+        "region": "global",
+        "status": "active",
+        "last_checked": "2026-10-20",
+        "aliases": [
+          "Together"
+        ],
+        "models_dev_id": "togetherai"
+      }
+    ],
     "api_base_urls": [
       "https://api.together.ai"
     ],
@@ -10589,6 +12978,7 @@
   },
   {
     "id": "tokenfactory",
+    "former_ids": [],
     "name": "TokenFactory",
     "aliases": [],
     "operator": "TokenFactory",
@@ -10596,6 +12986,20 @@
     "trust_level": "low",
     "ccswitch_preset_id": "tokenfactory",
     "website": "https://tokenfactory.cn",
+    "sites": [
+      {
+        "id": "tokenfactory",
+        "name": "TokenFactory",
+        "website": "https://tokenfactory.cn",
+        "api_base_urls": [
+          "https://api.tokenfactory.cn"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "ccswitch_preset_id": "tokenfactory"
+      }
+    ],
     "api_base_urls": [
       "https://api.tokenfactory.cn"
     ],
@@ -10645,6 +13049,7 @@
   },
   {
     "id": "tokenflux",
+    "former_ids": [],
     "name": "TokenFlux",
     "aliases": [],
     "operator": "TokenFlux",
@@ -10652,6 +13057,20 @@
     "trust_level": "low",
     "ccswitch_preset_id": "tokenflux",
     "website": "https://tokenflux.com",
+    "sites": [
+      {
+        "id": "tokenflux",
+        "name": "TokenFlux",
+        "website": "https://tokenflux.com",
+        "api_base_urls": [
+          "https://tokenflux.com"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "ccswitch_preset_id": "tokenflux"
+      }
+    ],
     "api_base_urls": [
       "https://tokenflux.com"
     ],
@@ -10694,12 +13113,26 @@
   },
   {
     "id": "tokenworks",
+    "former_ids": [],
     "name": "tokenworks.dev",
     "aliases": [],
     "operator": "tokenworks.dev",
     "type": "relay",
     "trust_level": "low",
     "website": "https://tokenworks.dev",
+    "sites": [
+      {
+        "id": "tokenworks",
+        "name": "tokenworks.dev",
+        "website": "https://tokenworks.dev",
+        "api_base_urls": [
+          "https://tokenworks.dev"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://tokenworks.dev"
     ],
@@ -10748,12 +13181,26 @@
   },
   {
     "id": "toknex",
+    "former_ids": [],
     "name": "Toknex",
     "aliases": [],
     "operator": "Toknex",
     "type": "relay",
     "trust_level": "low",
     "website": "https://toknex.ai",
+    "sites": [
+      {
+        "id": "toknex",
+        "name": "Toknex",
+        "website": "https://toknex.ai",
+        "api_base_urls": [
+          "https://toknex.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://toknex.ai"
     ],
@@ -10802,6 +13249,7 @@
   },
   {
     "id": "tu-zi",
+    "former_ids": [],
     "name": "Tu-zi 兔子API",
     "aliases": [
       "tu-zi"
@@ -10811,6 +13259,23 @@
     "trust_level": "low",
     "ccswitch_preset_id": "tu-zi",
     "website": "https://api.tu-zi.com",
+    "sites": [
+      {
+        "id": "tu-zi",
+        "name": "Tu-zi 兔子API",
+        "website": "https://api.tu-zi.com",
+        "api_base_urls": [
+          "https://api.tu-zi.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "tu-zi"
+        ],
+        "ccswitch_preset_id": "tu-zi"
+      }
+    ],
     "api_base_urls": [
       "https://api.tu-zi.com"
     ],
@@ -10853,12 +13318,26 @@
   },
   {
     "id": "uniapi",
+    "former_ids": [],
     "name": "UniAPI",
     "aliases": [],
     "operator": "UniAPI",
     "type": "third-party",
     "trust_level": "medium",
     "website": "https://uniapi.ai",
+    "sites": [
+      {
+        "id": "uniapi",
+        "name": "UniAPI",
+        "website": "https://uniapi.ai",
+        "api_base_urls": [
+          "https://uniapi.io"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-10-20"
+      }
+    ],
     "api_base_urls": [
       "https://uniapi.io"
     ],
@@ -10909,12 +13388,26 @@
   },
   {
     "id": "unifiedapi",
+    "former_ids": [],
     "name": "Unified API",
     "aliases": [],
     "operator": "Unified API",
     "type": "relay",
     "trust_level": "low",
     "website": "https://unifiedapi.cloud",
+    "sites": [
+      {
+        "id": "unifiedapi",
+        "name": "Unified API",
+        "website": "https://unifiedapi.cloud",
+        "api_base_urls": [
+          "https://unifiedapi.cloud"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://unifiedapi.cloud"
     ],
@@ -10963,6 +13456,7 @@
   },
   {
     "id": "upstage",
+    "former_ids": [],
     "name": "Upstage",
     "aliases": [
       "Solar"
@@ -10972,6 +13466,23 @@
     "trust_level": "high",
     "models_dev_id": "upstage",
     "website": "https://www.upstage.ai",
+    "sites": [
+      {
+        "id": "upstage",
+        "name": "Upstage",
+        "website": "https://www.upstage.ai",
+        "api_base_urls": [
+          "https://api.upstage.ai"
+        ],
+        "region": "KR",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "Solar"
+        ],
+        "models_dev_id": "upstage"
+      }
+    ],
     "api_base_urls": [
       "https://api.upstage.ai"
     ],
@@ -11027,12 +13538,26 @@
   },
   {
     "id": "uuapi",
+    "former_ids": [],
     "name": "UU API",
     "aliases": [],
     "operator": "UU API",
     "type": "relay",
     "trust_level": "low",
     "website": "https://uuapi.net",
+    "sites": [
+      {
+        "id": "uuapi",
+        "name": "UU API",
+        "website": "https://uuapi.net",
+        "api_base_urls": [
+          "https://uuapi.net"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://uuapi.net"
     ],
@@ -11088,6 +13613,7 @@
   },
   {
     "id": "v-api",
+    "former_ids": [],
     "name": "V-API",
     "aliases": [],
     "operator": "V-API",
@@ -11095,6 +13621,20 @@
     "trust_level": "medium",
     "ccswitch_preset_id": "v-api",
     "website": "https://api.v3.cm",
+    "sites": [
+      {
+        "id": "v-api",
+        "name": "V-API",
+        "website": "https://api.v3.cm",
+        "api_base_urls": [
+          "https://api.v3.cm"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-10-20",
+        "ccswitch_preset_id": "v-api"
+      }
+    ],
     "api_base_urls": [
       "https://api.v3.cm"
     ],
@@ -11142,6 +13682,7 @@
   },
   {
     "id": "vectrust",
+    "former_ids": [],
     "name": "Vectrust",
     "aliases": [
       "openai-next"
@@ -11150,6 +13691,22 @@
     "type": "relay",
     "trust_level": "low",
     "website": "https://api.openai-next.com",
+    "sites": [
+      {
+        "id": "vectrust",
+        "name": "Vectrust",
+        "website": "https://api.openai-next.com",
+        "api_base_urls": [
+          "https://api.openai-next.com"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-10-20",
+        "aliases": [
+          "openai-next"
+        ]
+      }
+    ],
     "api_base_urls": [
       "https://api.openai-next.com"
     ],
@@ -11191,6 +13748,7 @@
   },
   {
     "id": "venice",
+    "former_ids": [],
     "name": "Venice AI",
     "aliases": [],
     "operator": "Venice",
@@ -11198,6 +13756,20 @@
     "trust_level": "medium",
     "models_dev_id": "venice",
     "website": "https://venice.ai",
+    "sites": [
+      {
+        "id": "venice",
+        "name": "Venice AI",
+        "website": "https://venice.ai",
+        "api_base_urls": [
+          "https://api.venice.ai"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "models_dev_id": "venice"
+      }
+    ],
     "api_base_urls": [
       "https://api.venice.ai"
     ],
@@ -11253,6 +13825,7 @@
   },
   {
     "id": "vercel-ai-gateway",
+    "former_ids": [],
     "name": "Vercel AI Gateway",
     "aliases": [],
     "operator": "Vercel",
@@ -11260,6 +13833,20 @@
     "trust_level": "high",
     "models_dev_id": "vercel",
     "website": "https://vercel.com/ai-gateway",
+    "sites": [
+      {
+        "id": "vercel-ai-gateway",
+        "name": "Vercel AI Gateway",
+        "website": "https://vercel.com/ai-gateway",
+        "api_base_urls": [
+          "https://ai-gateway.vercel.sh"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "models_dev_id": "vercel"
+      }
+    ],
     "api_base_urls": [
       "https://ai-gateway.vercel.sh"
     ],
@@ -11315,10 +13902,18 @@
   },
   {
     "id": "volcengine-ark",
-    "name": "火山方舟 Volcengine Ark",
+    "former_ids": [
+      "byteplus-ark"
+    ],
+    "name": "火山引擎",
     "aliases": [
+      "火山方舟",
+      "火山方舟 Volcengine Ark",
       "豆包 API",
-      "Ark"
+      "Ark",
+      "BytePlus",
+      "BytePlus ModelArk",
+      "BytePlus Ark"
     ],
     "operator": "字节跳动 / 火山引擎",
     "type": "third-party",
@@ -11326,8 +13921,43 @@
     "models_dev_id": "volcengine",
     "ccswitch_preset_id": "volcengine-doubao",
     "website": "https://www.volcengine.com/product/ark",
+    "sites": [
+      {
+        "id": "volcengine-ark",
+        "name": "火山方舟 Volcengine Ark",
+        "website": "https://www.volcengine.com/product/ark",
+        "api_base_urls": [
+          "https://ark.cn-beijing.volces.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "豆包 API",
+          "Ark"
+        ],
+        "models_dev_id": "volcengine",
+        "ccswitch_preset_id": "volcengine-doubao"
+      },
+      {
+        "id": "byteplus-ark",
+        "name": "BytePlus ModelArk",
+        "website": "https://www.byteplus.com/en/product/modelark",
+        "api_base_urls": [
+          "https://ark.ap-southeast.bytepluses.com"
+        ],
+        "region": "global",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "BytePlus Ark"
+        ],
+        "ccswitch_preset_id": "byteplus"
+      }
+    ],
     "api_base_urls": [
-      "https://ark.cn-beijing.volces.com"
+      "https://ark.cn-beijing.volces.com",
+      "https://ark.ap-southeast.bytepluses.com"
     ],
     "api_compat": [
       "openai",
@@ -11377,11 +14007,33 @@
         "checked_at": "2026-11-04",
         "http": 200,
         "api_status": "200"
+      },
+      {
+        "url": "https://www.byteplus.com/en/product/modelark",
+        "title": "BytePlus | AI-Native Cloud for Enterprise Growth",
+        "checked_at": "2026-11-04",
+        "http": 200,
+        "api_status": "401"
+      },
+      {
+        "url": "https://ark.ap-southeast.bytepluses.com",
+        "title": "BytePlus ModelArk API",
+        "checked_at": "2026-11-04",
+        "http": 401,
+        "api_status": "401"
+      },
+      {
+        "url": "https://docs.byteplus.com",
+        "title": "BytePlus",
+        "checked_at": "2026-11-04",
+        "http": 200,
+        "api_status": "200"
       }
     ]
   },
   {
     "id": "vultr-inference",
+    "former_ids": [],
     "name": "Vultr Inference",
     "aliases": [],
     "operator": "Vultr",
@@ -11389,6 +14041,20 @@
     "trust_level": "medium",
     "models_dev_id": "vultr",
     "website": "https://www.vultr.com/products/cloud-inference/",
+    "sites": [
+      {
+        "id": "vultr-inference",
+        "name": "Vultr Inference",
+        "website": "https://www.vultr.com/products/cloud-inference/",
+        "api_base_urls": [
+          "https://api.vultrinference.com"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "models_dev_id": "vultr"
+      }
+    ],
     "api_base_urls": [
       "https://api.vultrinference.com"
     ],
@@ -11444,12 +14110,26 @@
   },
   {
     "id": "vveai",
+    "former_ids": [],
     "name": "vveai",
     "aliases": [],
     "operator": "vveai",
     "type": "relay",
     "trust_level": "low",
     "website": "https://api.vveai.com",
+    "sites": [
+      {
+        "id": "vveai",
+        "name": "vveai",
+        "website": "https://api.vveai.com",
+        "api_base_urls": [
+          "https://api.vveai.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://api.vveai.com"
     ],
@@ -11498,6 +14178,7 @@
   },
   {
     "id": "wandb-coreweave",
+    "former_ids": [],
     "name": "CoreWeave / W&B Inference",
     "aliases": [
       "Weights & Biases Inference"
@@ -11507,6 +14188,23 @@
     "trust_level": "medium",
     "models_dev_id": "wandb",
     "website": "https://wandb.ai/site/inference",
+    "sites": [
+      {
+        "id": "wandb-coreweave",
+        "name": "CoreWeave / W&B Inference",
+        "website": "https://wandb.ai/site/inference",
+        "api_base_urls": [
+          "https://api.inference.wandb.ai"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "Weights & Biases Inference"
+        ],
+        "models_dev_id": "wandb"
+      }
+    ],
     "api_base_urls": [
       "https://api.inference.wandb.ai"
     ],
@@ -11562,12 +14260,26 @@
   },
   {
     "id": "wenming7",
+    "former_ids": [],
     "name": "稳明光语纪",
     "aliases": [],
     "operator": "稳明光语纪",
     "type": "relay",
     "trust_level": "low",
     "website": "https://wenming7.cn",
+    "sites": [
+      {
+        "id": "wenming7",
+        "name": "稳明光语纪",
+        "website": "https://wenming7.cn",
+        "api_base_urls": [
+          "https://wenming7.cn"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://wenming7.cn"
     ],
@@ -11616,6 +14328,7 @@
   },
   {
     "id": "whatai",
+    "former_ids": [],
     "name": "神马中转API",
     "aliases": [
       "WhatAI"
@@ -11624,6 +14337,22 @@
     "type": "relay",
     "trust_level": "low",
     "website": "https://api.whatai.cc",
+    "sites": [
+      {
+        "id": "whatai",
+        "name": "神马中转API",
+        "website": "https://api.whatai.cc",
+        "api_base_urls": [
+          "https://api.whatai.cc"
+        ],
+        "region": "unverified",
+        "status": "closed",
+        "last_checked": "2026-10-20",
+        "aliases": [
+          "WhatAI"
+        ]
+      }
+    ],
     "api_base_urls": [
       "https://api.whatai.cc"
     ],
@@ -11663,6 +14392,7 @@
   },
   {
     "id": "wlai",
+    "former_ids": [],
     "name": "云雾 API (wlai.vip)",
     "aliases": [
       "YUNWU.AI"
@@ -11671,6 +14401,22 @@
     "type": "relay",
     "trust_level": "low",
     "website": "https://api.wlai.vip",
+    "sites": [
+      {
+        "id": "wlai",
+        "name": "云雾 API (wlai.vip)",
+        "website": "https://api.wlai.vip",
+        "api_base_urls": [
+          "https://api.wlai.vip"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-14",
+        "aliases": [
+          "YUNWU.AI"
+        ]
+      }
+    ],
     "api_base_urls": [
       "https://api.wlai.vip"
     ],
@@ -11716,12 +14462,26 @@
   },
   {
     "id": "writer",
+    "former_ids": [],
     "name": "Writer",
     "aliases": [],
     "operator": "Writer",
     "type": "model-vendor",
     "trust_level": "high",
     "website": "https://writer.com",
+    "sites": [
+      {
+        "id": "writer",
+        "name": "Writer",
+        "website": "https://writer.com",
+        "api_base_urls": [
+          "https://api.writer.com"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04"
+      }
+    ],
     "api_base_urls": [
       "https://api.writer.com"
     ],
@@ -11777,6 +14537,7 @@
   },
   {
     "id": "xai",
+    "former_ids": [],
     "name": "xAI",
     "aliases": [
       "Grok API"
@@ -11786,6 +14547,23 @@
     "trust_level": "high",
     "models_dev_id": "xai",
     "website": "https://x.ai",
+    "sites": [
+      {
+        "id": "xai",
+        "name": "xAI",
+        "website": "https://x.ai",
+        "api_base_urls": [
+          "https://api.x.ai"
+        ],
+        "region": "US",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "Grok API"
+        ],
+        "models_dev_id": "xai"
+      }
+    ],
     "api_base_urls": [
       "https://api.x.ai"
     ],
@@ -11841,12 +14619,26 @@
   },
   {
     "id": "xdcn",
+    "former_ids": [],
     "name": "小丁AI",
     "aliases": [],
     "operator": "小丁AI",
     "type": "relay",
     "trust_level": "low",
     "website": "https://xdcn.top",
+    "sites": [
+      {
+        "id": "xdcn",
+        "name": "小丁AI",
+        "website": "https://xdcn.top",
+        "api_base_urls": [
+          "https://xdcn.top"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://xdcn.top"
     ],
@@ -11902,6 +14694,7 @@
   },
   {
     "id": "xfyun-astron",
+    "former_ids": [],
     "name": "讯飞星辰 MaaS",
     "aliases": [
       "Astron MaaS"
@@ -11911,6 +14704,23 @@
     "trust_level": "high",
     "ccswitch_preset_id": "astron-maas",
     "website": "https://maas.xfyun.cn",
+    "sites": [
+      {
+        "id": "xfyun-astron",
+        "name": "讯飞星辰 MaaS",
+        "website": "https://maas.xfyun.cn",
+        "api_base_urls": [
+          "https://maas-api.cn-huabei-1.xf-yun.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "Astron MaaS"
+        ],
+        "ccswitch_preset_id": "astron-maas"
+      }
+    ],
     "api_base_urls": [
       "https://maas-api.cn-huabei-1.xf-yun.com"
     ],
@@ -11967,6 +14777,7 @@
   },
   {
     "id": "xiaomi-mimo",
+    "former_ids": [],
     "name": "小米 MiMo",
     "aliases": [
       "Xiaomi MiMo"
@@ -11977,6 +14788,24 @@
     "models_dev_id": "xiaomi",
     "ccswitch_preset_id": "xiaomi-mimo",
     "website": "https://platform.xiaomimimo.com",
+    "sites": [
+      {
+        "id": "xiaomi-mimo",
+        "name": "小米 MiMo",
+        "website": "https://platform.xiaomimimo.com",
+        "api_base_urls": [
+          "https://api.xiaomimimo.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "Xiaomi MiMo"
+        ],
+        "models_dev_id": "xiaomi",
+        "ccswitch_preset_id": "xiaomi-mimo"
+      }
+    ],
     "api_base_urls": [
       "https://api.xiaomimimo.com"
     ],
@@ -12032,12 +14861,26 @@
   },
   {
     "id": "xingqiaoapi",
+    "former_ids": [],
     "name": "星桥ai",
     "aliases": [],
     "operator": "星桥ai",
     "type": "relay",
     "trust_level": "low",
     "website": "https://xingqiaoapi.xyz",
+    "sites": [
+      {
+        "id": "xingqiaoapi",
+        "name": "星桥ai",
+        "website": "https://xingqiaoapi.xyz",
+        "api_base_urls": [
+          "https://xingqiaoapi.xyz"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://xingqiaoapi.xyz"
     ],
@@ -12086,6 +14929,7 @@
   },
   {
     "id": "xingyi888",
+    "former_ids": [],
     "name": "兴一 XINGYI",
     "aliases": [
       "XINGYI"
@@ -12094,6 +14938,22 @@
     "type": "relay",
     "trust_level": "low",
     "website": "https://xingyi888.com",
+    "sites": [
+      {
+        "id": "xingyi888",
+        "name": "兴一 XINGYI",
+        "website": "https://xingyi888.com",
+        "api_base_urls": [
+          "https://xingyi888.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14",
+        "aliases": [
+          "XINGYI"
+        ]
+      }
+    ],
     "api_base_urls": [
       "https://xingyi888.com"
     ],
@@ -12156,6 +15016,7 @@
   },
   {
     "id": "xyc-ai",
+    "former_ids": [],
     "name": "XycAi",
     "aliases": [
       "星道智能"
@@ -12164,6 +15025,22 @@
     "type": "relay",
     "trust_level": "low",
     "website": "https://www.xyc.ai",
+    "sites": [
+      {
+        "id": "xyc-ai",
+        "name": "XycAi",
+        "website": "https://www.xyc.ai",
+        "api_base_urls": [
+          "https://www.xyc.ai"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14",
+        "aliases": [
+          "星道智能"
+        ]
+      }
+    ],
     "api_base_urls": [
       "https://www.xyc.ai"
     ],
@@ -12212,6 +15089,7 @@
   },
   {
     "id": "yi",
+    "former_ids": [],
     "name": "零一万物 Yi",
     "aliases": [
       "01.AI",
@@ -12221,6 +15099,23 @@
     "type": "model-vendor",
     "trust_level": "high",
     "website": "https://platform.lingyiwanwu.com",
+    "sites": [
+      {
+        "id": "yi",
+        "name": "零一万物 Yi",
+        "website": "https://platform.lingyiwanwu.com",
+        "api_base_urls": [
+          "https://api.lingyiwanwu.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "aliases": [
+          "01.AI",
+          "Lingyiwanwu"
+        ]
+      }
+    ],
     "api_base_urls": [
       "https://api.lingyiwanwu.com"
     ],
@@ -12269,12 +15164,26 @@
   },
   {
     "id": "yiluapi",
+    "former_ids": [],
     "name": "一路API",
     "aliases": [],
     "operator": "一路API",
     "type": "relay",
     "trust_level": "low",
     "website": "https://yiluapi.top",
+    "sites": [
+      {
+        "id": "yiluapi",
+        "name": "一路API",
+        "website": "https://yiluapi.top",
+        "api_base_urls": [
+          "https://yiluapi.top"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://yiluapi.top"
     ],
@@ -12323,6 +15232,7 @@
   },
   {
     "id": "yunwu",
+    "former_ids": [],
     "name": "云雾 API",
     "aliases": [
       "YUNWU.AI"
@@ -12331,6 +15241,22 @@
     "type": "relay",
     "trust_level": "low",
     "website": "https://yunwu.ai",
+    "sites": [
+      {
+        "id": "yunwu",
+        "name": "云雾 API",
+        "website": "https://yunwu.ai",
+        "api_base_urls": [
+          "https://yunwu.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-14",
+        "aliases": [
+          "YUNWU.AI"
+        ]
+      }
+    ],
     "api_base_urls": [
       "https://yunwu.ai"
     ],
@@ -12376,12 +15302,26 @@
   },
   {
     "id": "yyapi",
+    "former_ids": [],
     "name": "云影 API",
     "aliases": [],
     "operator": "云影 API",
     "type": "relay",
     "trust_level": "low",
     "website": "https://yyapi.cloud",
+    "sites": [
+      {
+        "id": "yyapi",
+        "name": "云影 API",
+        "website": "https://yyapi.cloud",
+        "api_base_urls": [
+          "https://yyapi.cloud"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://yyapi.cloud"
     ],
@@ -12437,6 +15377,7 @@
   },
   {
     "id": "yylx",
+    "former_ids": [],
     "name": "YYLX",
     "aliases": [],
     "operator": "YYLX",
@@ -12444,6 +15385,20 @@
     "trust_level": "low",
     "ccswitch_preset_id": "yylx",
     "website": "https://yylx.io",
+    "sites": [
+      {
+        "id": "yylx",
+        "name": "YYLX",
+        "website": "https://yylx.io",
+        "api_base_urls": [
+          "https://app.yylx.io"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-11-04",
+        "ccswitch_preset_id": "yylx"
+      }
+    ],
     "api_base_urls": [
       "https://app.yylx.io"
     ],
@@ -12492,84 +15447,27 @@
     ]
   },
   {
-    "id": "zai",
-    "name": "Z.AI",
-    "aliases": [
-      "Zhipu Global",
-      "GLM Global"
-    ],
-    "operator": "Z.AI / 智谱",
-    "type": "model-vendor",
-    "trust_level": "high",
-    "models_dev_id": "zai",
-    "ccswitch_preset_id": "zhipu-glm-en",
-    "website": "https://z.ai",
-    "api_base_urls": [
-      "https://api.z.ai"
-    ],
-    "api_compat": [
-      "openai",
-      "anthropic"
-    ],
-    "models": [],
-    "pricing": {
-      "unit": "",
-      "ratio_note": ""
-    },
-    "payment_methods": [],
-    "backend": {
-      "software": "",
-      "version": "",
-      "detected_by": ""
-    },
-    "region": "global",
-    "status": "active",
-    "first_seen": "2026-11-04",
-    "last_checked": "2026-11-04",
-    "discovery_source": {
-      "channel": "models.dev",
-      "url": "https://models.dev/api.json"
-    },
-    "related_ids": [
-      "bigmodel"
-    ],
-    "related_sites": [
-      "https://open.bigmodel.cn"
-    ],
-    "icon": "",
-    "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
-    "evidence": [
-      {
-        "url": "https://z.ai",
-        "title": "Z.ai - Advanced AI Chatbot & Agent powered by GLM-5.3-Flash",
-        "checked_at": "2026-11-04",
-        "http": 200,
-        "api_status": "200"
-      },
-      {
-        "url": "https://api.z.ai",
-        "title": "Z.AI API",
-        "checked_at": "2026-11-04",
-        "http": 200,
-        "api_status": "404"
-      },
-      {
-        "url": "https://docs.z.ai",
-        "title": "Quick Start - Overview - Z.AI DEVELOPER DOCUMENT",
-        "checked_at": "2026-11-04",
-        "http": 200,
-        "api_status": "200"
-      }
-    ]
-  },
-  {
     "id": "zen-ai",
+    "former_ids": [],
     "name": "zen-ai.top",
     "aliases": [],
     "operator": "zen-ai.top",
     "type": "relay",
     "trust_level": "low",
     "website": "https://zen-ai.top",
+    "sites": [
+      {
+        "id": "zen-ai",
+        "name": "zen-ai.top",
+        "website": "https://zen-ai.top",
+        "api_base_urls": [
+          "https://zen-ai.top"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-14"
+      }
+    ],
     "api_base_urls": [
       "https://zen-ai.top"
     ],
@@ -12618,12 +15516,26 @@
   },
   {
     "id": "zhizengzeng",
+    "former_ids": [],
     "name": "智增增",
     "aliases": [],
     "operator": "智增增",
     "type": "third-party",
     "trust_level": "medium",
     "website": "https://api.zhizengzeng.com",
+    "sites": [
+      {
+        "id": "zhizengzeng",
+        "name": "智增增",
+        "website": "https://api.zhizengzeng.com",
+        "api_base_urls": [
+          "https://api.zhizengzeng.com"
+        ],
+        "region": "CN",
+        "status": "unstable",
+        "last_checked": "2026-10-20"
+      }
+    ],
     "api_base_urls": [
       "https://api.zhizengzeng.com"
     ],
