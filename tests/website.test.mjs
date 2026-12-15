@@ -316,3 +316,28 @@ test('provider page groups supplier addresses and resolves historical ids', asyn
   assert(t.$('providerDetailContent').textContent.includes('gpt-ge') || t.$('providerDetailTitle').textContent.includes('V-API'));
  }finally{t.dom.window.close()}
 });
+
+test('zhizengzeng lists every backup API node as a relay', async () => {
+ const t=await setup();try{
+  await t.click('catalogViewProviders');
+  for(let i=0;i<50&&!t.w.document.querySelector('.provider-row');i++)await wait(10);
+  await t.change('providerSearch','zhizengzeng');
+  const row=[...t.w.document.querySelectorAll('.provider-row')].find(el=>el.dataset.providerId==='zhizengzeng');
+  assert(row);
+  assert(row.textContent.includes('中转站'));
+  assert(row.textContent.includes('zzz-api.top'));
+  assert(row.textContent.includes('api.zhizengzeng.com'));
+  assert(row.textContent.includes('api.smarttrot.com'));
+  assert(row.textContent.includes('api.zzz-api.top'));
+  await t.click(row.querySelector('.appname'));
+  const detail=t.$('providerDetailContent').textContent;
+  assert(detail.includes('中转站'));
+  assert(detail.includes('https://api.zhizengzeng.com'));
+  assert(detail.includes('https://api.smarttrot.com'));
+  assert(detail.includes('https://api.zzz-api.top'));
+  await t.click('closeProviderDetails');
+  await t.click('providerReset');
+  await t.change('providerSearch','smarttrot');
+  assert.equal(t.w.document.querySelector('.provider-row').dataset.providerId, 'zhizengzeng');
+ }finally{t.dom.window.close()}
+});

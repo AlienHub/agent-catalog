@@ -17,7 +17,7 @@ const fieldDefs = {
   trust_level: ['信任度', 'high 高 / medium 中 / low 低；中转站默认低。收录不等于推荐'],
   website: ['主站', '该供应商的规范公开站点，等于 id 与本条相同的那个 site.website'],
   sites: ['地址', '该供应商名下的产品站与运营地址；中转站有且仅有一个运营域'],
-  api_base_urls: ['API 地址', '各站点 API 主机的并集；不代表已鉴权可用'],
+  api_base_urls: ['API 地址', '各站点 API 主机的并集，可含同一服务的备用节点；不代表已鉴权可用'],
   api_compat: ['兼容协议', 'openai / anthropic / gemini；空数组表示尚未核验'],
   models: ['模型', '未登录列举，未知时为空数组'],
   region: ['地区', '根据公开站点信息标注；unverified 表示未核验'],
@@ -158,7 +158,14 @@ export function ProvidersView() {
           <table className="provider-table"><thead><tr><th>供应商</th><th>类型</th><th>状态</th><th>协议</th><th>后端</th><th>地区</th></tr></thead>
             <tbody>{list.map(provider => <tr key={provider.id} className="provider-row" data-provider-id={provider.id} onClick={() => openDetail(provider)}>
               <td><button type="button" className="appname" aria-label={`查看 ${provider.name} 详情`} onClick={e => { e.stopPropagation(); openDetail(provider); }}>{provider.name}</button>
-                <div className="provider-sites">{provider.sites.map(site => <div key={site.id} className="provider-host">{hostOf(site.website)}{site.name !== provider.name ? ` · ${site.name}` : ''}{provider.sites.length > 1 ? ` · ${site.id}` : ''}</div>)}</div>
+                <div className="provider-sites">{provider.sites.map(site => {
+                  const siteHost = hostOf(site.website);
+                  const extraHosts = [...new Set(site.api_base_urls.map(hostOf).filter(host => host && host !== siteHost))];
+                  return <div key={site.id}>
+                    <div className="provider-host">{siteHost}{site.name !== provider.name ? ` · ${site.name}` : ''}{provider.sites.length > 1 ? ` · ${site.id}` : ''}</div>
+                    {extraHosts.map(host => <div key={host} className="provider-host">{host}</div>)}
+                  </div>;
+                })}</div>
               </td>
               <td><span className="pill">{typeLabels[provider.type]}</span></td>
               <td><span className={`pill status-pill status-${provider.status}`}>{statusLabels[provider.status]}</span></td>

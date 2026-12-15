@@ -14,7 +14,7 @@ test('provider catalog count, unique IDs and metadata', async () => {
   assert.equal(validated.providers.length, providers.length);
   assert.equal(metadata.provider_count, providers.length);
   assert.equal(metadata.provider_site_count, siteCount);
-  assert.equal(metadata.dataVersion, '0.65');
+  assert.equal(metadata.dataVersion, '0.66');
   assert.equal(new Set(providers.map(p => p.id)).size, providers.length);
   assert.equal(providers.length, 209);
   assert.equal(siteCount, 221);
@@ -49,8 +49,8 @@ test('provider URLs, type and status enumerations', () => {
   }
   assert.equal(Object.values(counts).reduce((a, b) => a + b, 0), providers.length);
   assert.equal(counts['model-vendor'], 24);
-  assert.equal(counts['third-party'], 82);
-  assert.equal(counts.relay, 103);
+  assert.equal(counts['third-party'], 81);
+  assert.equal(counts.relay, 104);
   assert(!providers.some(p => ['official', 'aggregator', 'third-party-proxy', 'community-relay'].includes(p.type)));
 });
 
@@ -149,12 +149,31 @@ test('ambiguous groups kept separate have documented reasons', () => {
 
 test('relays stay one entry per operating domain', () => {
   const relays = providers.filter(p => p.type === 'relay');
-  assert.equal(relays.length, 103);
+  assert.equal(relays.length, 104);
   for (const relay of relays) {
     assert.equal(relay.sites.length, 1, relay.id);
     assert.equal(relay.sites[0].id, relay.id);
     assert.equal(relay.sites[0].website, relay.website);
   }
+});
+
+test('zhizengzeng is a relay with documented backup API nodes', () => {
+  const record = providers.find(p => p.id === 'zhizengzeng');
+  assert.equal(record.type, 'relay');
+  assert.equal(record.trust_level, 'low');
+  assert.equal(record.status, 'unstable');
+  assert.equal(record.website, 'https://zzz-api.top');
+  assert.equal(record.sites.length, 1);
+  assert.deepEqual(record.api_base_urls, [
+    'https://api.zhizengzeng.com',
+    'https://api.smarttrot.com',
+    'https://api.zzz-api.top',
+  ]);
+  assert.deepEqual(record.sites[0].api_base_urls, record.api_base_urls);
+  assert(record.related_sites.includes('https://platform.zhizengzeng.com'));
+  assert(!providers.some(p => p.id !== 'zhizengzeng' && (
+    /smarttrot/i.test(p.website) || p.api_base_urls.some(url => /smarttrot|zzz-api\.top/i.test(url))
+  )));
 });
 
 test('v0.63 reachable operating sites remain keyed by domain', () => {
