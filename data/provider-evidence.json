@@ -138,12 +138,20 @@
     ]
   },
   "ai302": {
-    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 200。 页面标题：企业级AI资源平台 - 302.AI | 按用量付费，全模型API接入，应用在线使用 2026-11-04 三分类迁移：type=third-party，trust_level=high。未重复登录探测。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。",
+    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 200。 页面标题：企业级AI资源平台 - 302.AI | 按用量付费，全模型API接入，应用在线使用 2026-11-04 三分类迁移：type=third-party，trust_level=high。未重复登录探测。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 401；GET /v1/models 仅看状态码 401。 页面标题：AI302 Api 2026-11-04 三分类迁移：type=third-party，trust_level=high。未重复登录探测。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 2026-12-15 供应商视角：同一供应商压成一条记录，历史 id 写入 former_ids，各产品站写入 sites；中转站仍按运营域名各一条。",
     "checked_at": "2026-10-20",
     "sources": [
       {
         "url": "https://302.ai",
         "title": "302.AI 站点"
+      },
+      {
+        "url": "https://api.302.ai",
+        "title": "AI302 API 站点"
+      },
+      {
+        "url": "https://api.302ai.cn",
+        "title": "AI302 API (cn) 站点"
       }
     ],
     "probes": [
@@ -176,19 +184,7 @@
         "models_http": 200,
         "error": "",
         "final_url": ""
-      }
-    ]
-  },
-  "ai302-api": {
-    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 401；GET /v1/models 仅看状态码 401。 页面标题：AI302 Api 2026-11-04 三分类迁移：type=third-party，trust_level=high。未重复登录探测。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。",
-    "checked_at": "2026-10-20",
-    "sources": [
-      {
-        "url": "https://api.302.ai",
-        "title": "AI302 API 站点"
-      }
-    ],
-    "probes": [
+      },
       {
         "url": "https://api.302.ai/",
         "title": "AI302 Api",
@@ -218,19 +214,7 @@
         "models_http": 401,
         "error": "",
         "final_url": ""
-      }
-    ]
-  },
-  "ai302-cn": {
-    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 401；GET /v1/models 仅看状态码 401。 页面标题：AI302 Api 2026-11-04 三分类迁移：type=third-party，trust_level=high。未重复登录探测。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。",
-    "checked_at": "2026-10-20",
-    "sources": [
-      {
-        "url": "https://api.302ai.cn",
-        "title": "AI302 API (cn) 站点"
-      }
-    ],
-    "probes": [
+      },
       {
         "url": "https://api.302ai.cn/",
         "title": "AI302 Api",
@@ -1556,12 +1540,28 @@
     ]
   },
   "bigmodel": {
-    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 200。 页面标题：智谱丨BigModel 平台 2026-11-04 三分类迁移：type=model-vendor，trust_level=high。未重复登录探测。",
-    "checked_at": "2026-10-20",
+    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 200。 页面标题：智谱丨BigModel 平台 2026-11-04 三分类迁移：type=model-vendor，trust_level=high。未重复登录探测。 2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 404。页面标题：Z.ai - Advanced AI Chatbot & Agent powered by GLM-5.3-Flash。发现渠道 models.dev。 2026-12-15 供应商视角：同一供应商压成一条记录，历史 id 写入 former_ids，各产品站写入 sites；中转站仍按运营域名各一条。",
+    "checked_at": "2026-11-04",
     "sources": [
       {
         "url": "https://open.bigmodel.cn",
         "title": "智谱 BigModel 站点"
+      },
+      {
+        "url": "https://z.ai",
+        "title": "Z.AI 站点"
+      },
+      {
+        "url": "https://docs.z.ai",
+        "title": "Z.AI 文档"
+      },
+      {
+        "url": "https://models.dev/api.json",
+        "title": "models.dev:zai"
+      },
+      {
+        "url": "https://github.com/farion1231/cc-switch",
+        "title": "cc-switch:zhipu-glm-en"
       }
     ],
     "probes": [
@@ -1594,6 +1594,36 @@
         "models_http": 200,
         "error": "",
         "final_url": ""
+      },
+      {
+        "url": "https://z.ai/",
+        "title": "Z.ai - Advanced AI Chatbot & Agent powered by GLM-5.3-Flash",
+        "checked_at": "2026-11-04",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 404,
+        "error": "",
+        "final_url": "https://chat.z.ai/"
+      },
+      {
+        "url": "https://api.z.ai/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-11-04",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.z.ai/api/status"
+      },
+      {
+        "url": "https://api.z.ai/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-11-04",
+        "http": 404,
+        "api_status": "",
+        "models_http": 404,
+        "error": "",
+        "final_url": "https://api.z.ai/v1/models"
       }
     ]
   },
@@ -1728,56 +1758,6 @@
         "models_http": 401,
         "error": "",
         "final_url": ""
-      }
-    ]
-  },
-  "byteplus-ark": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 401；GET /v1/models 仅看状态码 401。页面标题：BytePlus | AI-Native Cloud for Enterprise Growth。发现渠道 cc-switch。",
-    "checked_at": "2026-11-04",
-    "sources": [
-      {
-        "url": "https://www.byteplus.com/en/product/modelark",
-        "title": "BytePlus ModelArk 站点"
-      },
-      {
-        "url": "https://docs.byteplus.com",
-        "title": "BytePlus ModelArk 文档"
-      },
-      {
-        "url": "https://github.com/farion1231/cc-switch",
-        "title": "cc-switch:byteplus"
-      }
-    ],
-    "probes": [
-      {
-        "url": "https://www.byteplus.com/en/product/modelark/",
-        "title": "BytePlus | AI-Native Cloud for Enterprise Growth",
-        "checked_at": "2026-11-04",
-        "http": 200,
-        "api_status": "401",
-        "models_http": 401,
-        "error": "",
-        "final_url": "https://www.byteplus.com/en/product/modelark"
-      },
-      {
-        "url": "https://ark.ap-southeast.bytepluses.com/api/status",
-        "title": "/api/status",
-        "checked_at": "2026-11-04",
-        "http": 401,
-        "api_status": "401",
-        "models_http": null,
-        "error": "",
-        "final_url": "https://ark.ap-southeast.bytepluses.com/api/status"
-      },
-      {
-        "url": "https://ark.ap-southeast.bytepluses.com/v1/models",
-        "title": "/v1/models 状态码",
-        "checked_at": "2026-11-04",
-        "http": 401,
-        "api_status": "",
-        "models_http": 401,
-        "error": "",
-        "final_url": "https://ark.ap-southeast.bytepluses.com/v1/models"
       }
     ]
   },
@@ -2188,7 +2168,7 @@
     ]
   },
   "cloudflare-ai-gateway": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。页面标题：Overview · Cloudflare AI Gateway docs。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 AI Gateway 与 Workers AI 是 Cloudflare 不同产品，名称与 id 保留。",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。页面标题：Overview · Cloudflare AI Gateway docs。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 AI Gateway 与 Workers AI 是 Cloudflare 不同产品，名称与 id 保留。 2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。页面标题：Overview · Cloudflare Workers AI docs。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 AI Gateway 与 Workers AI 是 Cloudflare 不同产品，名称与 id 保留。 2026-12-15 供应商视角：同一供应商压成一条记录，历史 id 写入 former_ids，各产品站写入 sites；中转站仍按运营域名各一条。",
     "checked_at": "2026-11-04",
     "sources": [
       {
@@ -2198,6 +2178,14 @@
       {
         "url": "https://models.dev/api.json",
         "title": "models.dev:cloudflare-ai-gateway"
+      },
+      {
+        "url": "https://developers.cloudflare.com/workers-ai/",
+        "title": "Cloudflare Workers AI 站点"
+      },
+      {
+        "url": "https://developers.cloudflare.com/workers-ai/models/",
+        "title": "Cloudflare Workers AI 文档"
       }
     ],
     "probes": [
@@ -2230,27 +2218,7 @@
         "models_http": 404,
         "error": "",
         "final_url": "https://gateway.ai.cloudflare.com/v1/models"
-      }
-    ]
-  },
-  "cloudflare-workers-ai": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。页面标题：Overview · Cloudflare Workers AI docs。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 AI Gateway 与 Workers AI 是 Cloudflare 不同产品，名称与 id 保留。",
-    "checked_at": "2026-11-04",
-    "sources": [
-      {
-        "url": "https://developers.cloudflare.com/workers-ai/",
-        "title": "Cloudflare Workers AI 站点"
       },
-      {
-        "url": "https://developers.cloudflare.com/workers-ai/models/",
-        "title": "Cloudflare Workers AI 文档"
-      },
-      {
-        "url": "https://models.dev/api.json",
-        "title": "models.dev:cloudflare-workers-ai"
-      }
-    ],
-    "probes": [
       {
         "url": "https://developers.cloudflare.com/workers-ai/",
         "title": "Overview · Cloudflare Workers AI docs",
@@ -2600,12 +2568,24 @@
     ]
   },
   "dashscope": {
-    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 404；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。 页面标题：阿里云百炼 DashScope 2026-11-04 三分类迁移：type=third-party，trust_level=high。未重复登录探测。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。",
-    "checked_at": "2026-10-20",
+    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 404；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。 页面标题：阿里云百炼 DashScope 2026-11-04 三分类迁移：type=third-party，trust_level=high。未重复登录探测。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。页面标题：Model Studio - AI Model Service - Alibaba Cloud。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 2026-12-15 供应商视角：同一供应商压成一条记录，历史 id 写入 former_ids，各产品站写入 sites；中转站仍按运营域名各一条。",
+    "checked_at": "2026-11-04",
     "sources": [
       {
         "url": "https://dashscope.aliyuncs.com",
         "title": "阿里云百炼 DashScope 站点"
+      },
+      {
+        "url": "https://www.alibabacloud.com/product/modelstudio",
+        "title": "阿里云百炼 DashScope (Intl) 站点"
+      },
+      {
+        "url": "https://www.alibabacloud.com/help/en/model-studio/models",
+        "title": "阿里云百炼 DashScope (Intl) 文档"
+      },
+      {
+        "url": "https://models.dev/api.json",
+        "title": "models.dev:alibaba"
       }
     ],
     "probes": [
@@ -2638,27 +2618,7 @@
         "models_http": 404,
         "error": "",
         "final_url": ""
-      }
-    ]
-  },
-  "dashscope-intl": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。页面标题：Model Studio - AI Model Service - Alibaba Cloud。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。",
-    "checked_at": "2026-11-04",
-    "sources": [
-      {
-        "url": "https://www.alibabacloud.com/product/modelstudio",
-        "title": "阿里云百炼 DashScope (Intl) 站点"
       },
-      {
-        "url": "https://www.alibabacloud.com/help/en/model-studio/models",
-        "title": "阿里云百炼 DashScope (Intl) 文档"
-      },
-      {
-        "url": "https://models.dev/api.json",
-        "title": "models.dev:alibaba"
-      }
-    ],
-    "probes": [
       {
         "url": "https://www.alibabacloud.com/product/modelstudio/",
         "title": "Model Studio - AI Model Service - Alibaba Cloud",
@@ -4501,60 +4461,6 @@
       }
     ]
   },
-  "kimi-coding": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。页面标题：Kimi For Coding。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 不并入 operator=月之暗面 的 moonshot。",
-    "checked_at": "2026-11-04",
-    "sources": [
-      {
-        "url": "https://www.kimi.com/code",
-        "title": "Kimi For Coding 站点"
-      },
-      {
-        "url": "https://www.kimi.com/code/docs",
-        "title": "Kimi For Coding 文档"
-      },
-      {
-        "url": "https://models.dev/api.json",
-        "title": "models.dev:kimi-code-plan-cn"
-      },
-      {
-        "url": "https://github.com/farion1231/cc-switch",
-        "title": "cc-switch:kimi-for-coding"
-      }
-    ],
-    "probes": [
-      {
-        "url": "https://www.kimi.com/code/",
-        "title": "Kimi For Coding",
-        "checked_at": "2026-11-04",
-        "http": 200,
-        "api_status": "404",
-        "models_http": 404,
-        "error": "",
-        "final_url": "https://www.kimi.com/code"
-      },
-      {
-        "url": "https://api.kimi.com/api/status",
-        "title": "/api/status",
-        "checked_at": "2026-11-04",
-        "http": 404,
-        "api_status": "404",
-        "models_http": null,
-        "error": "",
-        "final_url": "https://api.kimi.com/api/status"
-      },
-      {
-        "url": "https://api.kimi.com/v1/models",
-        "title": "/v1/models 状态码",
-        "checked_at": "2026-11-04",
-        "http": 404,
-        "api_status": "",
-        "models_http": 404,
-        "error": "",
-        "final_url": "https://api.kimi.com/v1/models"
-      }
-    ]
-  },
   "kunkunai": {
     "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
     "checked_at": "2026-12-14",
@@ -4938,12 +4844,28 @@
     ]
   },
   "minimax": {
-    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 404；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。 页面标题：404 Not Found 2026-11-04 三分类迁移：type=model-vendor，trust_level=high。未重复登录探测。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。",
-    "checked_at": "2026-10-20",
+    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 404；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。 页面标题：404 Not Found 2026-11-04 三分类迁移：type=model-vendor，trust_level=high。未重复登录探测。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 307；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：MiniMax API Platform。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 2026-12-15 供应商视角：同一供应商压成一条记录，历史 id 写入 former_ids，各产品站写入 sites；中转站仍按运营域名各一条。",
+    "checked_at": "2026-11-04",
     "sources": [
       {
         "url": "https://api.minimaxi.com",
         "title": "MiniMax API 站点"
+      },
+      {
+        "url": "https://platform.minimax.io",
+        "title": "MiniMax (Global) 站点"
+      },
+      {
+        "url": "https://platform.minimax.io/docs",
+        "title": "MiniMax (Global) 文档"
+      },
+      {
+        "url": "https://models.dev/api.json",
+        "title": "models.dev:minimax"
+      },
+      {
+        "url": "https://github.com/farion1231/cc-switch",
+        "title": "cc-switch:minimax-en"
       }
     ],
     "probes": [
@@ -4976,31 +4898,7 @@
         "models_http": 401,
         "error": "",
         "final_url": ""
-      }
-    ]
-  },
-  "minimax-io": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 307；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：MiniMax API Platform。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。",
-    "checked_at": "2026-11-04",
-    "sources": [
-      {
-        "url": "https://platform.minimax.io",
-        "title": "MiniMax (Global) 站点"
       },
-      {
-        "url": "https://platform.minimax.io/docs",
-        "title": "MiniMax (Global) 文档"
-      },
-      {
-        "url": "https://models.dev/api.json",
-        "title": "models.dev:minimax"
-      },
-      {
-        "url": "https://github.com/farion1231/cc-switch",
-        "title": "cc-switch:minimax-en"
-      }
-    ],
-    "probes": [
       {
         "url": "https://platform.minimax.io/",
         "title": "MiniMax API Platform",
@@ -5284,12 +5182,36 @@
     ]
   },
   "moonshot": {
-    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。 页面标题：Moonshot API 2026-11-04 三分类迁移：type=model-vendor，trust_level=high。未重复登录探测。",
-    "checked_at": "2026-10-20",
+    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。 页面标题：Moonshot API 2026-11-04 三分类迁移：type=model-vendor，trust_level=high。未重复登录探测。 2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。页面标题：Kimi For Coding。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 不并入 operator=月之暗面 的 moonshot。 2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：Kimi API Platform。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 不并入 operator=月之暗面 的 moonshot。 2026-12-15 供应商视角：同一供应商压成一条记录，历史 id 写入 former_ids，各产品站写入 sites；中转站仍按运营域名各一条。",
+    "checked_at": "2026-11-04",
     "sources": [
       {
         "url": "https://api.moonshot.cn",
         "title": "Moonshot API 站点"
+      },
+      {
+        "url": "https://www.kimi.com/code",
+        "title": "Kimi For Coding 站点"
+      },
+      {
+        "url": "https://www.kimi.com/code/docs",
+        "title": "Kimi For Coding 文档"
+      },
+      {
+        "url": "https://models.dev/api.json",
+        "title": "models.dev:kimi-code-plan-cn"
+      },
+      {
+        "url": "https://github.com/farion1231/cc-switch",
+        "title": "cc-switch:kimi-for-coding"
+      },
+      {
+        "url": "https://platform.moonshot.ai",
+        "title": "Moonshot AI (Global) 站点"
+      },
+      {
+        "url": "https://platform.moonshot.ai/docs",
+        "title": "Moonshot AI (Global) 文档"
       }
     ],
     "probes": [
@@ -5322,31 +5244,37 @@
         "models_http": 401,
         "error": "",
         "final_url": ""
-      }
-    ]
-  },
-  "moonshot-global": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：Kimi API Platform。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 不并入 operator=月之暗面 的 moonshot。",
-    "checked_at": "2026-11-04",
-    "sources": [
-      {
-        "url": "https://platform.moonshot.ai",
-        "title": "Moonshot AI (Global) 站点"
       },
       {
-        "url": "https://platform.moonshot.ai/docs",
-        "title": "Moonshot AI (Global) 文档"
+        "url": "https://www.kimi.com/code/",
+        "title": "Kimi For Coding",
+        "checked_at": "2026-11-04",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 404,
+        "error": "",
+        "final_url": "https://www.kimi.com/code"
       },
       {
-        "url": "https://models.dev/api.json",
-        "title": "models.dev:moonshotai"
+        "url": "https://api.kimi.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-11-04",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.kimi.com/api/status"
       },
       {
-        "url": "https://github.com/farion1231/cc-switch",
-        "title": "cc-switch:kimi-global"
-      }
-    ],
-    "probes": [
+        "url": "https://api.kimi.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-11-04",
+        "http": 404,
+        "api_status": "",
+        "models_http": 404,
+        "error": "",
+        "final_url": "https://api.kimi.com/v1/models"
+      },
       {
         "url": "https://platform.moonshot.ai/",
         "title": "Kimi API Platform",
@@ -7350,12 +7278,28 @@
     ]
   },
   "siliconflow": {
-    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 200。 页面标题：硅基流动 SiliconFlow - 大模型 API 与 AI 云服务平台 2026-11-04 三分类迁移：type=third-party，trust_level=high。未重复登录探测。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。",
-    "checked_at": "2026-10-20",
+    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 200。 页面标题：硅基流动 SiliconFlow - 大模型 API 与 AI 云服务平台 2026-11-04 三分类迁移：type=third-party，trust_level=high。未重复登录探测。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：SiliconFlow – AI Infrastructure for LLMs &amp; Multimodal Models。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 2026-12-15 供应商视角：同一供应商压成一条记录，历史 id 写入 former_ids，各产品站写入 sites；中转站仍按运营域名各一条。",
+    "checked_at": "2026-11-04",
     "sources": [
       {
         "url": "https://www.siliconflow.cn",
         "title": "硅基流动 SiliconFlow 站点"
+      },
+      {
+        "url": "https://www.siliconflow.com",
+        "title": "SiliconFlow (Global) 站点"
+      },
+      {
+        "url": "https://docs.siliconflow.com",
+        "title": "SiliconFlow (Global) 文档"
+      },
+      {
+        "url": "https://models.dev/api.json",
+        "title": "models.dev:siliconflow"
+      },
+      {
+        "url": "https://github.com/farion1231/cc-switch",
+        "title": "cc-switch:siliconflow-en"
       }
     ],
     "probes": [
@@ -7388,31 +7332,7 @@
         "models_http": 200,
         "error": "",
         "final_url": ""
-      }
-    ]
-  },
-  "siliconflow-global": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：SiliconFlow – AI Infrastructure for LLMs &amp; Multimodal Models。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。",
-    "checked_at": "2026-11-04",
-    "sources": [
-      {
-        "url": "https://www.siliconflow.com",
-        "title": "SiliconFlow (Global) 站点"
       },
-      {
-        "url": "https://docs.siliconflow.com",
-        "title": "SiliconFlow (Global) 文档"
-      },
-      {
-        "url": "https://models.dev/api.json",
-        "title": "models.dev:siliconflow"
-      },
-      {
-        "url": "https://github.com/farion1231/cc-switch",
-        "title": "cc-switch:siliconflow-en"
-      }
-    ],
-    "probes": [
       {
         "url": "https://www.siliconflow.com/",
         "title": "SiliconFlow – AI Infrastructure for LLMs &amp; Multimodal Models",
@@ -7588,7 +7508,7 @@
     ]
   },
   "stepfun": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：阶跃星辰开放平台。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：阶跃星辰开放平台。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：StepFun Open Platform。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 2026-12-15 供应商视角：同一供应商压成一条记录，历史 id 写入 former_ids，各产品站写入 sites；中转站仍按运营域名各一条。",
     "checked_at": "2026-11-04",
     "sources": [
       {
@@ -7606,6 +7526,14 @@
       {
         "url": "https://github.com/farion1231/cc-switch",
         "title": "cc-switch:stepfun"
+      },
+      {
+        "url": "https://platform.stepfun.ai",
+        "title": "StepFun Global 站点"
+      },
+      {
+        "url": "https://platform.stepfun.ai/docs",
+        "title": "StepFun Global 文档"
       }
     ],
     "probes": [
@@ -7638,31 +7566,7 @@
         "models_http": 401,
         "error": "",
         "final_url": "https://api.stepfun.com/v1/models"
-      }
-    ]
-  },
-  "stepfun-global": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：StepFun Open Platform。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。",
-    "checked_at": "2026-11-04",
-    "sources": [
-      {
-        "url": "https://platform.stepfun.ai",
-        "title": "StepFun Global 站点"
       },
-      {
-        "url": "https://platform.stepfun.ai/docs",
-        "title": "StepFun Global 文档"
-      },
-      {
-        "url": "https://models.dev/api.json",
-        "title": "models.dev:stepfun-ai"
-      },
-      {
-        "url": "https://github.com/farion1231/cc-switch",
-        "title": "cc-switch:stepfun-en"
-      }
-    ],
-    "probes": [
       {
         "url": "https://platform.stepfun.ai/",
         "title": "StepFun Open Platform",
@@ -7898,7 +7802,7 @@
     ]
   },
   "tencent-hunyuan": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：腾讯混元大模型_大语言模型_自然语言大模型- 腾讯云。发现渠道 manual。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 混元与 TokenHub 是腾讯云不同产品，名称与 id 保留。",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：腾讯混元大模型_大语言模型_自然语言大模型- 腾讯云。发现渠道 manual。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 混元与 TokenHub 是腾讯云不同产品，名称与 id 保留。 2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：TokenHub_腾讯云。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 混元与 TokenHub 是腾讯云不同产品，名称与 id 保留。 2026-12-15 供应商视角：同一供应商压成一条记录，历史 id 写入 former_ids，各产品站写入 sites；中转站仍按运营域名各一条。",
     "checked_at": "2026-11-04",
     "sources": [
       {
@@ -7908,6 +7812,22 @@
       {
         "url": "https://cloud.tencent.com/document/product/1729",
         "title": "腾讯混元 文档"
+      },
+      {
+        "url": "https://cloud.tencent.com/product/tokenhub",
+        "title": "腾讯 TokenHub 站点"
+      },
+      {
+        "url": "https://cloud.tencent.com/document/product/1823/130050",
+        "title": "腾讯 TokenHub 文档"
+      },
+      {
+        "url": "https://models.dev/api.json",
+        "title": "models.dev:tencent-tokenhub"
+      },
+      {
+        "url": "https://github.com/farion1231/cc-switch",
+        "title": "cc-switch:tencent-token-plan"
       }
     ],
     "probes": [
@@ -7940,31 +7860,7 @@
         "models_http": 401,
         "error": "",
         "final_url": "https://api.hunyuan.cloud.tencent.com/v1/models"
-      }
-    ]
-  },
-  "tencent-tokenhub": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：TokenHub_腾讯云。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 混元与 TokenHub 是腾讯云不同产品，名称与 id 保留。",
-    "checked_at": "2026-11-04",
-    "sources": [
-      {
-        "url": "https://cloud.tencent.com/product/tokenhub",
-        "title": "腾讯 TokenHub 站点"
       },
-      {
-        "url": "https://cloud.tencent.com/document/product/1823/130050",
-        "title": "腾讯 TokenHub 文档"
-      },
-      {
-        "url": "https://models.dev/api.json",
-        "title": "models.dev:tencent-tokenhub"
-      },
-      {
-        "url": "https://github.com/farion1231/cc-switch",
-        "title": "cc-switch:tencent-token-plan"
-      }
-    ],
-    "probes": [
       {
         "url": "https://cloud.tencent.com/product/tokenhub/",
         "title": "TokenHub_腾讯云",
@@ -8638,7 +8534,7 @@
     ]
   },
   "volcengine-ark": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 401；GET /v1/models 仅看状态码 401。页面标题：火山方舟 Volcengine Ark。发现渠道 models.dev。",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 401；GET /v1/models 仅看状态码 401。页面标题：火山方舟 Volcengine Ark。发现渠道 models.dev。 2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 401；GET /v1/models 仅看状态码 401。页面标题：BytePlus | AI-Native Cloud for Enterprise Growth。发现渠道 cc-switch。 2026-12-15 供应商视角：同一供应商压成一条记录，历史 id 写入 former_ids，各产品站写入 sites；中转站仍按运营域名各一条。",
     "checked_at": "2026-11-04",
     "sources": [
       {
@@ -8656,6 +8552,14 @@
       {
         "url": "https://github.com/farion1231/cc-switch",
         "title": "cc-switch:volcengine-doubao"
+      },
+      {
+        "url": "https://www.byteplus.com/en/product/modelark",
+        "title": "BytePlus ModelArk 站点"
+      },
+      {
+        "url": "https://docs.byteplus.com",
+        "title": "BytePlus ModelArk 文档"
       }
     ],
     "probes": [
@@ -8688,6 +8592,36 @@
         "models_http": 401,
         "error": "",
         "final_url": "https://ark.cn-beijing.volces.com/v1/models"
+      },
+      {
+        "url": "https://www.byteplus.com/en/product/modelark/",
+        "title": "BytePlus | AI-Native Cloud for Enterprise Growth",
+        "checked_at": "2026-11-04",
+        "http": 200,
+        "api_status": "401",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://www.byteplus.com/en/product/modelark"
+      },
+      {
+        "url": "https://ark.ap-southeast.bytepluses.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-11-04",
+        "http": 401,
+        "api_status": "401",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://ark.ap-southeast.bytepluses.com/api/status"
+      },
+      {
+        "url": "https://ark.ap-southeast.bytepluses.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-11-04",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://ark.ap-southeast.bytepluses.com/v1/models"
       }
     ]
   },
@@ -9464,60 +9398,6 @@
         "models_http": 401,
         "error": "",
         "final_url": "https://app.yylx.io/v1/models"
-      }
-    ]
-  },
-  "zai": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 404。页面标题：Z.ai - Advanced AI Chatbot & Agent powered by GLM-5.3-Flash。发现渠道 models.dev。",
-    "checked_at": "2026-11-04",
-    "sources": [
-      {
-        "url": "https://z.ai",
-        "title": "Z.AI 站点"
-      },
-      {
-        "url": "https://docs.z.ai",
-        "title": "Z.AI 文档"
-      },
-      {
-        "url": "https://models.dev/api.json",
-        "title": "models.dev:zai"
-      },
-      {
-        "url": "https://github.com/farion1231/cc-switch",
-        "title": "cc-switch:zhipu-glm-en"
-      }
-    ],
-    "probes": [
-      {
-        "url": "https://z.ai/",
-        "title": "Z.ai - Advanced AI Chatbot & Agent powered by GLM-5.3-Flash",
-        "checked_at": "2026-11-04",
-        "http": 200,
-        "api_status": "200",
-        "models_http": 404,
-        "error": "",
-        "final_url": "https://chat.z.ai/"
-      },
-      {
-        "url": "https://api.z.ai/api/status",
-        "title": "/api/status",
-        "checked_at": "2026-11-04",
-        "http": 200,
-        "api_status": "200",
-        "models_http": null,
-        "error": "",
-        "final_url": "https://api.z.ai/api/status"
-      },
-      {
-        "url": "https://api.z.ai/v1/models",
-        "title": "/v1/models 状态码",
-        "checked_at": "2026-11-04",
-        "http": 404,
-        "api_status": "",
-        "models_http": 404,
-        "error": "",
-        "final_url": "https://api.z.ai/v1/models"
       }
     ]
   },

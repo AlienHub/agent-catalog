@@ -239,13 +239,15 @@ test('provider catalog toggle lists seed records, filters, disclaimer and return
   await t.click('catalogViewProviders');
   for(let i=0;i<50&&!t.w.document.querySelector('.provider-row');i++)await wait(10);
   const records=files['providers.json'];
+  const siteCount=records.reduce((n,p)=>n+p.sites.length,0);
   assert.equal(t.w.document.querySelectorAll('.provider-row').length, records.length);
   assert.equal(t.count(), 0);
   assert(!t.w.document.body.textContent.includes('hvoyai'));
   assert(t.$('providerDisclaimer').textContent.includes('不等于推荐'));
   assert.equal(Number(t.$('providerTotal').textContent), records.length);
+  assert.equal(Number(t.$('providerSiteCount').textContent), siteCount);
   await t.change('providerStatus','closed');
-  assert.equal(t.w.document.querySelectorAll('.provider-row').length, records.filter(p=>p.status==='closed').length);
+  assert.equal(t.w.document.querySelectorAll('.provider-row').length, records.filter(p=>p.status==='closed'||p.sites.some(s=>s.status==='closed')).length);
   assert(t.w.document.body.textContent.includes('神马中转API'));
   await t.click('providerReset');
   assert.equal(t.w.document.querySelectorAll('.provider-row').length, records.length);
@@ -269,5 +271,47 @@ test('provider catalog toggle lists seed records, filters, disclaimer and return
   await t.click('catalogViewApps');
   for(let i=0;i<50&&!t.w.document.querySelector('.app-card');i++)await wait(10);
   assert.equal(t.count(), apps.length);
+ }finally{t.dom.window.close()}
+});
+
+test('provider page groups supplier addresses and resolves historical ids', async () => {
+ const t=await setup();try{
+  await t.click('catalogViewProviders');
+  for(let i=0;i<50&&!t.w.document.querySelector('.provider-row');i++)await wait(10);
+  const row=()=>t.w.document.querySelector('.provider-row');
+  await t.change('providerSearch','ai302-api');
+  assert.equal(t.w.document.querySelectorAll('.provider-row').length, 1);
+  assert.equal(row().dataset.providerId, 'ai302');
+  assert(row().textContent.includes('api.302.ai'));
+  assert(row().textContent.includes('api.302ai.cn'));
+  await t.click(row().querySelector('.appname'));
+  assert(t.$('providerDetails').open);
+  const detail=t.$('providerDetailContent').textContent;
+  assert(detail.includes('ai302-api'));
+  assert(detail.includes('AI302 API'));
+  assert(detail.includes('https://api.302.ai'));
+  await t.click('closeProviderDetails');
+  await t.click('providerReset');
+  await t.change('providerSearch','kimi-coding');
+  assert.equal(row().dataset.providerId, 'moonshot');
+  await t.click('providerReset');
+  await t.change('providerSearch','yunwu');
+  const yunwuRows=[...t.w.document.querySelectorAll('.provider-row')];
+  const yunwuRow=yunwuRows.find(el=>el.dataset.providerId==='yunwu');
+  const wlaiRow=yunwuRows.find(el=>el.dataset.providerId==='wlai');
+  assert(yunwuRow);
+  assert(wlaiRow, 'related relay remains a separate domain row');
+  assert(!yunwuRow.textContent.includes('wlai.vip'));
+  await t.click('providerReset');
+  await t.change('providerSearch','v-api');
+  const vapi=[...t.w.document.querySelectorAll('.provider-row')].find(el=>el.dataset.providerId==='v-api');
+  assert(vapi);
+  await t.click(vapi.querySelector('.appname'));
+  const related=t.$('providerDetailContent').querySelector('.related-id');
+  assert(related);
+  assert(related.textContent.includes('gpt-ge'));
+  await t.click(related);
+  assert(t.$('providerDetailTitle').textContent.includes('gpt.ge') || t.$('providerDetailContent').textContent.includes('gpt.ge'));
+  assert(t.$('providerDetailContent').textContent.includes('gpt-ge') || t.$('providerDetailTitle').textContent.includes('V-API'));
  }finally{t.dom.window.close()}
 });

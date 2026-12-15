@@ -36,6 +36,12 @@ header .view-switch .collection{padding:7px 11px;white-space:nowrap}
 .provider-table .appname{max-width:260px}
 .provider-table td .pill{margin-right:4px}
 .provider-host{color:#868a92;font-size:11px;margin-top:2px}
+.provider-sites{margin-top:3px}
+.provider-sites .provider-host{margin-top:0;line-height:1.45}
+.provider-site-block{padding:6px 0;border-bottom:1px solid #f0f1f3}
+.provider-site-block:last-child{border-bottom:0}
+.related-id{display:block;border:0;background:none;padding:0;margin:2px 0;color:#555a63;text-align:left;font-size:12px;border-radius:3px}
+.related-id:hover{background:none;text-decoration:underline}
 .provider-backend{color:#5f6670;max-width:180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .status-pill{font-size:10px}
 .status-active{background:#e7f3ea;color:#3d7a4a}
