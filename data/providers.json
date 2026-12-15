@@ -2506,11 +2506,14 @@
         "name": "智谱 BigModel",
         "website": "https://open.bigmodel.cn",
         "api_base_urls": [
-          "https://open.bigmodel.cn"
+          "https://open.bigmodel.cn",
+          "https://open.bigmodel.cn/api/coding/paas/v4",
+          "https://open.bigmodel.cn/api/anthropic",
+          "https://open.bigmodel.cn/api/paas/v4"
         ],
         "region": "CN",
         "status": "active",
-        "last_checked": "2026-10-20",
+        "last_checked": "2026-12-15",
         "aliases": [
           "Zhipu",
           "GLM"
@@ -2523,11 +2526,18 @@
         "name": "Z.AI",
         "website": "https://z.ai",
         "api_base_urls": [
-          "https://api.z.ai"
+          "https://api.z.ai",
+          "https://api.z.ai/api/coding/paas/v4",
+          "https://api.z.ai/api/anthropic",
+          "https://api.z.ai/api/v1",
+          "https://api.z.ai/api/paas/v4",
+          "https://zcode.z.ai/api/v1/zcode-plan/anthropic",
+          "https://zcode.z.ai/api/v1/off-peak/anthropic",
+          "https://zcode.z.ai/api/v1/highspeed/anthropic"
         ],
         "region": "global",
         "status": "active",
-        "last_checked": "2026-11-04",
+        "last_checked": "2026-12-15",
         "aliases": [
           "Zhipu Global",
           "GLM Global"
@@ -2538,7 +2548,17 @@
     ],
     "api_base_urls": [
       "https://open.bigmodel.cn",
-      "https://api.z.ai"
+      "https://open.bigmodel.cn/api/coding/paas/v4",
+      "https://open.bigmodel.cn/api/anthropic",
+      "https://open.bigmodel.cn/api/paas/v4",
+      "https://api.z.ai",
+      "https://api.z.ai/api/coding/paas/v4",
+      "https://api.z.ai/api/anthropic",
+      "https://api.z.ai/api/v1",
+      "https://api.z.ai/api/paas/v4",
+      "https://zcode.z.ai/api/v1/zcode-plan/anthropic",
+      "https://zcode.z.ai/api/v1/off-peak/anthropic",
+      "https://zcode.z.ai/api/v1/highspeed/anthropic"
     ],
     "api_compat": [
       "openai",
@@ -2558,7 +2578,7 @@
     "region": "CN",
     "status": "active",
     "first_seen": "2026-10-20",
-    "last_checked": "2026-11-04",
+    "last_checked": "2026-12-15",
     "discovery_source": {
       "channel": "known",
       "url": "https://open.bigmodel.cn"
@@ -4024,11 +4044,19 @@
         "name": "阿里云百炼 DashScope",
         "website": "https://dashscope.aliyuncs.com",
         "api_base_urls": [
-          "https://dashscope.aliyuncs.com"
+          "https://dashscope.aliyuncs.com",
+          "https://coding.dashscope.aliyuncs.com/v1",
+          "https://coding.dashscope.aliyuncs.com/apps/anthropic",
+          "https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+          "https://token-plan.cn-beijing.maas.aliyuncs.com/apps/anthropic",
+          "https://dashscope.aliyuncs.com/compatible-mode/v1",
+          "https://dashscope.aliyuncs.com/apps/anthropic",
+          "https://cn-hongkong.dashscope.aliyuncs.com/compatible-mode/v1",
+          "https://cn-hongkong.dashscope.aliyuncs.com/apps/anthropic"
         ],
         "region": "CN",
         "status": "active",
-        "last_checked": "2026-12-14",
+        "last_checked": "2026-12-15",
         "aliases": [
           "DashScope",
           "Qwen API"
@@ -4040,11 +4068,19 @@
         "name": "阿里云百炼 DashScope (Intl)",
         "website": "https://www.alibabacloud.com/product/modelstudio",
         "api_base_urls": [
-          "https://dashscope-intl.aliyuncs.com"
+          "https://dashscope-intl.aliyuncs.com",
+          "https://coding-intl.dashscope.aliyuncs.com/v1",
+          "https://coding-intl.dashscope.aliyuncs.com/apps/anthropic",
+          "https://token-plan.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1",
+          "https://token-plan.ap-southeast-1.maas.aliyuncs.com/apps/anthropic",
+          "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+          "https://dashscope-intl.aliyuncs.com/apps/anthropic",
+          "https://dashscope-us.aliyuncs.com/compatible-mode/v1",
+          "https://dashscope-us.aliyuncs.com/apps/anthropic"
         ],
         "region": "global",
         "status": "active",
-        "last_checked": "2026-12-14",
+        "last_checked": "2026-12-15",
         "aliases": [
           "Alibaba Model Studio"
         ],
@@ -4053,10 +4089,27 @@
     ],
     "api_base_urls": [
       "https://dashscope.aliyuncs.com",
-      "https://dashscope-intl.aliyuncs.com"
+      "https://coding.dashscope.aliyuncs.com/v1",
+      "https://coding.dashscope.aliyuncs.com/apps/anthropic",
+      "https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+      "https://token-plan.cn-beijing.maas.aliyuncs.com/apps/anthropic",
+      "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "https://dashscope.aliyuncs.com/apps/anthropic",
+      "https://cn-hongkong.dashscope.aliyuncs.com/compatible-mode/v1",
+      "https://cn-hongkong.dashscope.aliyuncs.com/apps/anthropic",
+      "https://dashscope-intl.aliyuncs.com",
+      "https://coding-intl.dashscope.aliyuncs.com/v1",
+      "https://coding-intl.dashscope.aliyuncs.com/apps/anthropic",
+      "https://token-plan.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1",
+      "https://token-plan.ap-southeast-1.maas.aliyuncs.com/apps/anthropic",
+      "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+      "https://dashscope-intl.aliyuncs.com/apps/anthropic",
+      "https://dashscope-us.aliyuncs.com/compatible-mode/v1",
+      "https://dashscope-us.aliyuncs.com/apps/anthropic"
     ],
     "api_compat": [
-      "openai"
+      "openai",
+      "anthropic"
     ],
     "models": [],
     "pricing": {
@@ -4072,7 +4125,7 @@
     "region": "CN",
     "status": "active",
     "first_seen": "2026-10-20",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "discovery_source": {
       "channel": "known",
       "url": "https://dashscope.aliyuncs.com"
@@ -7832,11 +7885,13 @@
         "name": "MiniMax API",
         "website": "https://api.minimaxi.com",
         "api_base_urls": [
-          "https://api.minimaxi.com"
+          "https://api.minimaxi.com",
+          "https://api.minimax.cn/anthropic",
+          "https://api.minimax.cn/v1"
         ],
         "region": "CN",
         "status": "active",
-        "last_checked": "2026-12-14",
+        "last_checked": "2026-12-15",
         "models_dev_id": "minimax",
         "ccswitch_preset_id": "minimax"
       },
@@ -7859,6 +7914,8 @@
     ],
     "api_base_urls": [
       "https://api.minimaxi.com",
+      "https://api.minimax.cn/anthropic",
+      "https://api.minimax.cn/v1",
       "https://api.minimax.io"
     ],
     "api_compat": [
@@ -7879,7 +7936,7 @@
     "region": "CN",
     "status": "active",
     "first_seen": "2026-10-20",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "discovery_source": {
       "channel": "known",
       "url": "https://api.minimaxi.com"
@@ -8299,11 +8356,12 @@
         "name": "Moonshot API",
         "website": "https://api.moonshot.cn",
         "api_base_urls": [
-          "https://api.moonshot.cn"
+          "https://api.moonshot.cn",
+          "https://api.moonshot.cn/v1"
         ],
         "region": "CN",
         "status": "active",
-        "last_checked": "2026-10-20",
+        "last_checked": "2026-12-15",
         "aliases": [
           "Kimi"
         ],
@@ -8314,11 +8372,16 @@
         "name": "Kimi For Coding",
         "website": "https://www.kimi.com/code",
         "api_base_urls": [
-          "https://api.kimi.com"
+          "https://api.kimi.com",
+          "https://agent-gw.kimi.com/coding/v1",
+          "https://api.kimi.com/coding/v1",
+          "https://api.kimi.com/coding/",
+          "https://api.kimi.ai/coding/v1",
+          "https://api.kimi.ai/coding/"
         ],
         "region": "CN",
         "status": "active",
-        "last_checked": "2026-12-14",
+        "last_checked": "2026-12-15",
         "aliases": [
           "Kimi Code"
         ],
@@ -8330,11 +8393,12 @@
         "name": "Moonshot AI (Global)",
         "website": "https://platform.moonshot.ai",
         "api_base_urls": [
-          "https://api.moonshot.ai"
+          "https://api.moonshot.ai",
+          "https://api.moonshot.ai/v1"
         ],
         "region": "global",
         "status": "active",
-        "last_checked": "2026-12-14",
+        "last_checked": "2026-12-15",
         "aliases": [
           "Kimi Global"
         ],
@@ -8344,8 +8408,15 @@
     ],
     "api_base_urls": [
       "https://api.moonshot.cn",
+      "https://api.moonshot.cn/v1",
       "https://api.kimi.com",
-      "https://api.moonshot.ai"
+      "https://agent-gw.kimi.com/coding/v1",
+      "https://api.kimi.com/coding/v1",
+      "https://api.kimi.com/coding/",
+      "https://api.kimi.ai/coding/v1",
+      "https://api.kimi.ai/coding/",
+      "https://api.moonshot.ai",
+      "https://api.moonshot.ai/v1"
     ],
     "api_compat": [
       "openai",
@@ -8365,7 +8436,7 @@
     "region": "CN",
     "status": "active",
     "first_seen": "2026-10-20",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "discovery_source": {
       "channel": "known",
       "url": "https://api.moonshot.cn"
@@ -9362,11 +9433,15 @@
         "name": "OpenAI",
         "website": "https://platform.openai.com",
         "api_base_urls": [
-          "https://api.openai.com"
+          "https://api.openai.com",
+          "https://api.openai.com/v1",
+          "https://chatgpt.com/backend-api/codex",
+          "https://chatgpt.com/backend-api/",
+          "https://gov.chatgpt.com/backend-api/"
         ],
         "region": "US",
         "status": "active",
-        "last_checked": "2026-11-04",
+        "last_checked": "2026-12-15",
         "aliases": [
           "ChatGPT API"
         ],
@@ -9374,7 +9449,11 @@
       }
     ],
     "api_base_urls": [
-      "https://api.openai.com"
+      "https://api.openai.com",
+      "https://api.openai.com/v1",
+      "https://chatgpt.com/backend-api/codex",
+      "https://chatgpt.com/backend-api/",
+      "https://gov.chatgpt.com/backend-api/"
     ],
     "api_compat": [
       "openai"
@@ -9393,7 +9472,7 @@
     "region": "US",
     "status": "active",
     "first_seen": "2026-11-04",
-    "last_checked": "2026-11-04",
+    "last_checked": "2026-12-15",
     "discovery_source": {
       "channel": "models.dev",
       "url": "https://models.dev/api.json"
@@ -11684,11 +11763,13 @@
         "name": "硅基流动 SiliconFlow",
         "website": "https://www.siliconflow.cn",
         "api_base_urls": [
-          "https://siliconflow.cn"
+          "https://siliconflow.cn",
+          "https://api.siliconflow.cn",
+          "https://api.siliconflow.cn/v1"
         ],
         "region": "CN",
         "status": "active",
-        "last_checked": "2026-12-14",
+        "last_checked": "2026-12-15",
         "aliases": [
           "SiliconFlow"
         ],
@@ -11700,11 +11781,12 @@
         "name": "SiliconFlow (Global)",
         "website": "https://www.siliconflow.com",
         "api_base_urls": [
-          "https://api.siliconflow.com"
+          "https://api.siliconflow.com",
+          "https://api.siliconflow.com/v1"
         ],
         "region": "global",
         "status": "active",
-        "last_checked": "2026-12-14",
+        "last_checked": "2026-12-15",
         "aliases": [
           "siliconflow.com"
         ],
@@ -11714,7 +11796,10 @@
     ],
     "api_base_urls": [
       "https://siliconflow.cn",
-      "https://api.siliconflow.com"
+      "https://api.siliconflow.cn",
+      "https://api.siliconflow.cn/v1",
+      "https://api.siliconflow.com",
+      "https://api.siliconflow.com/v1"
     ],
     "api_compat": [
       "openai"
@@ -11733,7 +11818,7 @@
     "region": "CN",
     "status": "active",
     "first_seen": "2026-10-20",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "discovery_source": {
       "channel": "known",
       "url": "https://www.siliconflow.cn"
@@ -12008,11 +12093,13 @@
         "name": "阶跃星辰 StepFun",
         "website": "https://platform.stepfun.com",
         "api_base_urls": [
-          "https://api.stepfun.com"
+          "https://api.stepfun.com",
+          "https://api.stepfun.com/step_plan",
+          "https://api.stepfun.com/step_plan/v1"
         ],
         "region": "CN",
         "status": "active",
-        "last_checked": "2026-12-14",
+        "last_checked": "2026-12-15",
         "aliases": [
           "StepFun"
         ],
@@ -12024,18 +12111,24 @@
         "name": "StepFun Global",
         "website": "https://platform.stepfun.ai",
         "api_base_urls": [
-          "https://api.stepfun.ai"
+          "https://api.stepfun.ai",
+          "https://api.stepfun.ai/step_plan",
+          "https://api.stepfun.ai/step_plan/v1"
         ],
         "region": "global",
         "status": "active",
-        "last_checked": "2026-12-14",
+        "last_checked": "2026-12-15",
         "models_dev_id": "stepfun-ai",
         "ccswitch_preset_id": "stepfun-en"
       }
     ],
     "api_base_urls": [
       "https://api.stepfun.com",
-      "https://api.stepfun.ai"
+      "https://api.stepfun.com/step_plan",
+      "https://api.stepfun.com/step_plan/v1",
+      "https://api.stepfun.ai",
+      "https://api.stepfun.ai/step_plan",
+      "https://api.stepfun.ai/step_plan/v1"
     ],
     "api_compat": [
       "openai",
@@ -12055,7 +12148,7 @@
     "region": "CN",
     "status": "active",
     "first_seen": "2026-11-04",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "discovery_source": {
       "channel": "models.dev",
       "url": "https://models.dev/api.json"
@@ -12497,11 +12590,19 @@
         "website": "https://cloud.tencent.com/product/tokenhub",
         "api_base_urls": [
           "https://tokenhub.tencentmaas.com",
-          "https://api.lkeap.cloud.tencent.com"
+          "https://api.lkeap.cloud.tencent.com",
+          "https://tokenhub-intl.tencentmaas.com",
+          "https://tokenhub.tencentmaas.cn",
+          "https://tokenhub-intl.tencentmaas.cn",
+          "https://tokenhub.tencentmaas.com/plan/v3",
+          "https://tokenhub.tencentmaas.com/plan/anthropic",
+          "https://tokenhub-intl.tencentmaas.com/plan/v3",
+          "https://tokenhub-intl.tencentmaas.com/plan/anthropic",
+          "https://tokenhub-intl.tencentcloudmaas.com/plan/v3"
         ],
         "region": "CN",
         "status": "active",
-        "last_checked": "2026-12-14",
+        "last_checked": "2026-12-15",
         "aliases": [
           "Tencent Token Plan"
         ],
@@ -12512,7 +12613,15 @@
     "api_base_urls": [
       "https://api.hunyuan.cloud.tencent.com",
       "https://api.lkeap.cloud.tencent.com",
-      "https://tokenhub.tencentmaas.com"
+      "https://tokenhub.tencentmaas.com",
+      "https://tokenhub-intl.tencentmaas.com",
+      "https://tokenhub.tencentmaas.cn",
+      "https://tokenhub-intl.tencentmaas.cn",
+      "https://tokenhub.tencentmaas.com/plan/v3",
+      "https://tokenhub.tencentmaas.com/plan/anthropic",
+      "https://tokenhub-intl.tencentmaas.com/plan/v3",
+      "https://tokenhub-intl.tencentmaas.com/plan/anthropic",
+      "https://tokenhub-intl.tencentcloudmaas.com/plan/v3"
     ],
     "api_compat": [
       "openai",
@@ -12532,7 +12641,7 @@
     "region": "CN",
     "status": "active",
     "first_seen": "2026-11-04",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "discovery_source": {
       "channel": "manual",
       "url": "https://cloud.tencent.com/product/hunyuan"
@@ -13717,11 +13826,15 @@
         "name": "火山方舟 Volcengine Ark",
         "website": "https://www.volcengine.com/product/ark",
         "api_base_urls": [
-          "https://ark.cn-beijing.volces.com"
+          "https://ark.cn-beijing.volces.com",
+          "https://ark.cn-beijing.volces.com/api/coding",
+          "https://ark.cn-beijing.volces.com/api/coding/v3",
+          "https://ark.cn-beijing.volces.com/api/plan",
+          "https://ark.cn-beijing.volces.com/api/plan/v3"
         ],
         "region": "CN",
         "status": "active",
-        "last_checked": "2026-11-04",
+        "last_checked": "2026-12-15",
         "aliases": [
           "豆包 API",
           "Ark"
@@ -13734,11 +13847,13 @@
         "name": "BytePlus ModelArk",
         "website": "https://www.byteplus.com/en/product/modelark",
         "api_base_urls": [
-          "https://ark.ap-southeast.bytepluses.com"
+          "https://ark.ap-southeast.bytepluses.com",
+          "https://ark.ap-southeast.bytepluses.com/api/coding",
+          "https://ark.ap-southeast.bytepluses.com/api/coding/v3"
         ],
         "region": "global",
         "status": "active",
-        "last_checked": "2026-11-04",
+        "last_checked": "2026-12-15",
         "aliases": [
           "BytePlus Ark"
         ],
@@ -13747,7 +13862,13 @@
     ],
     "api_base_urls": [
       "https://ark.cn-beijing.volces.com",
-      "https://ark.ap-southeast.bytepluses.com"
+      "https://ark.cn-beijing.volces.com/api/coding",
+      "https://ark.cn-beijing.volces.com/api/coding/v3",
+      "https://ark.cn-beijing.volces.com/api/plan",
+      "https://ark.cn-beijing.volces.com/api/plan/v3",
+      "https://ark.ap-southeast.bytepluses.com",
+      "https://ark.ap-southeast.bytepluses.com/api/coding",
+      "https://ark.ap-southeast.bytepluses.com/api/coding/v3"
     ],
     "api_compat": [
       "openai",
@@ -13767,7 +13888,7 @@
     "region": "CN",
     "status": "active",
     "first_seen": "2026-11-04",
-    "last_checked": "2026-11-04",
+    "last_checked": "2026-12-15",
     "discovery_source": {
       "channel": "models.dev",
       "url": "https://models.dev/api.json"
@@ -14573,11 +14694,18 @@
         "name": "小米 MiMo",
         "website": "https://platform.xiaomimimo.com",
         "api_base_urls": [
-          "https://api.xiaomimimo.com"
+          "https://api.xiaomimimo.com",
+          "https://api.xiaomimimo.com/v1",
+          "https://token-plan-cn.xiaomimimo.com/v1",
+          "https://token-plan-cn.xiaomimimo.com/anthropic",
+          "https://token-plan-sgp.xiaomimimo.com/v1",
+          "https://token-plan-sgp.xiaomimimo.com/anthropic",
+          "https://token-plan-ams.xiaomimimo.com/v1",
+          "https://token-plan-ams.xiaomimimo.com/anthropic"
         ],
         "region": "CN",
         "status": "active",
-        "last_checked": "2026-11-04",
+        "last_checked": "2026-12-15",
         "aliases": [
           "Xiaomi MiMo"
         ],
@@ -14586,10 +14714,18 @@
       }
     ],
     "api_base_urls": [
-      "https://api.xiaomimimo.com"
+      "https://api.xiaomimimo.com",
+      "https://api.xiaomimimo.com/v1",
+      "https://token-plan-cn.xiaomimimo.com/v1",
+      "https://token-plan-cn.xiaomimimo.com/anthropic",
+      "https://token-plan-sgp.xiaomimimo.com/v1",
+      "https://token-plan-sgp.xiaomimimo.com/anthropic",
+      "https://token-plan-ams.xiaomimimo.com/v1",
+      "https://token-plan-ams.xiaomimimo.com/anthropic"
     ],
     "api_compat": [
-      "openai"
+      "openai",
+      "anthropic"
     ],
     "models": [],
     "pricing": {
@@ -14605,7 +14741,7 @@
     "region": "CN",
     "status": "active",
     "first_seen": "2026-11-04",
-    "last_checked": "2026-11-04",
+    "last_checked": "2026-12-15",
     "discovery_source": {
       "channel": "models.dev",
       "url": "https://models.dev/api.json"

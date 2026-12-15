@@ -178,7 +178,7 @@ import dataset from '@alienhub/agent-atlas/dataset.json' with { type: 'json' };
 
 ## 数据含义与限制
 
-当前导入快照为 v0.66（2026-12-15），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围、`provider_count`（供应商条数）与 `provider_site_count`（站点/地址数）。`website/` 中不维护第二份数据。产品归组、`chinese_agents` 口径与 `type`/`svg_status` 词表见 [目录约定](./docs/catalog-conventions.md)。
+当前导入快照为 v0.67（2026-12-15），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围、`provider_count`（供应商条数）与 `provider_site_count`（站点/地址数）。`website/` 中不维护第二份数据。产品归组、`chinese_agents` 口径与 `type`/`svg_status` 词表见 [目录约定](./docs/catalog-conventions.md)。
 
 - `id` 标识应用的具体条目、形态或版本；已有 ID 应保持稳定
 - `product_id` 关联同一产品的不同条目，`vendor_id` 关联供应商，不能用条目数量冒充独立产品数量
@@ -1003,3 +1003,20 @@ Logo：Lumo Code 沿用已核验 `lumo.svg`。bubugx Lumo / Phasor 无纯矢量 
 | model-vendor | 24 | 24 |
 | third-party | 82 | **81** |
 | relay | 103 | **104** |
+
+## v0.67 补录文档给出的 API 地址（2026-12-15）
+
+应用目录保持 v0.62：636 条应用 / 437 个产品。未改 `data/schema.json`。共享 `dataVersion` **0.67**，相对 v0.66 / `main` @ `eb34673`。
+
+在既有供应商记录上补录官方文档给出的 API 基址：路径级 endpoint、区域节点与备用节点。不为额外 API 节点另建供应商记录；不写入应用目录。保留既有主机（含 `api.minimaxi.com`）。`providers-schema.json` 将 `api_base_urls` 说明从「仅主机」改为允许路径级 HTTPS 基址。网站列表不再把路径折叠成主机名。
+
+- **智谱 AI**（`bigmodel` / `zai`）：GLM Coding Plan、ZCode 套餐路径与 Anthropic/OpenAI 基址
+- **OpenAI**：ChatGPT Codex / FedRAMP `backend-api` 与 `api.openai.com/v1`
+- **月之暗面**（`kimi-coding`）：Kimi Code 国内/海外 coding 路径，以及库主点名的 `https://agent-gw.kimi.com/coding/v1`
+- **MiniMax**：`api.minimax.cn` Anthropic / OpenAI 基址
+- **阿里云百炼**：Coding Plan、Token Plan、香港/美东共享域及其 Anthropic 对应路径；跳过 trial 与 WorkspaceId 专属域
+- **小米 MiMo**：Token Plan CN/SGP/AMS `/v1` 与 `/anthropic`，以及按量付费 `/v1`
+- **腾讯云 TokenHub**：国际节点、`.cn` 备用域、`/plan/v3` 与 `/plan/anthropic`；国际站文档中的 `tokenhub-intl.tencentcloudmaas.com/plan/v3`
+- **硅基流动 / 阶跃星辰 / 火山引擎**：官方 `/v1`、`/step_plan`、`/api/coding` 与 `/api/plan` 路径
+
+未收录：WorkBuddy；`https://cloudcode-pa.googleapis.com`；trial 域；WorkspaceId 占位域；当前公开文档未列出的 `api.lkeap.cloud.tencent.com/plan/v3`。
