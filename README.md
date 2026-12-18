@@ -178,7 +178,7 @@ import dataset from '@alienhub/agent-atlas/dataset.json' with { type: 'json' };
 
 ## 数据含义与限制
 
-当前导入快照为 v0.68（2026-12-18），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围、`provider_count`（供应商条数）与 `provider_site_count`（站点/地址数）。`website/` 中不维护第二份数据。产品归组、`chinese_agents` 口径与 `type`/`svg_status` 词表见 [目录约定](./docs/catalog-conventions.md)。
+当前导入快照为 v0.69（2026-12-18），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围、`provider_count`（供应商条数）与 `provider_site_count`（站点/地址数）。`website/` 中不维护第二份数据。产品归组、`chinese_agents` 口径与 `type`/`svg_status` 词表见 [目录约定](./docs/catalog-conventions.md)。
 
 - `id` 标识应用的具体条目、形态或版本；已有 ID 应保持稳定
 - `product_id` 关联同一产品的不同条目，`vendor_id` 关联供应商，不能用条目数量冒充独立产品数量
@@ -1043,3 +1043,20 @@ Logo：Lumo Code 沿用已核验 `lumo.svg`。bubugx Lumo / Phasor 无纯矢量 
 | model-vendor | 24 | 24 |
 | third-party | 81 | 81 |
 | relay | 104 | **109** |
+
+## v0.69 补齐供应商规范名称与图标（2026-12-18）
+
+应用目录保持 v0.62：636 条应用 / 437 个产品。未改 `data/schema.json`。未恢复 `former_ids`。共享 `dataVersion` **0.69**，相对 v0.68 / `main` @ `585b316`。
+
+为全部 214 条供应商记录补齐规范运营方名称（`operator`）、`svg_status`，并在能干净对应应用目录时填写可选 `vendor_id`。网站列表与详情在有核验 SVG 时渲染 `icon`，缺失时用首字回退；`operator` 与 `name` 不同时并排显示。
+
+- **`operator`**：模型厂商 / 三方供应商写核验过的公司或云品牌（如 Google Gemini → Google，Azure OpenAI → Microsoft，阿里云百炼 → 阿里云，讯飞星辰 MaaS → 科大讯飞，火山方舟记录 → 火山引擎）。中转站有公开品牌则写品牌（兔子API）；匿名或仅有域名则写运营域名（`ai.ctm.qzz.io`、`trtyr.top`），不编造公司名
+- **`vendor_id`**：29 条与 `dataset.json` 同一法律主体的供应商可链接（如 `openai`、`zhipu`、`alibaba`、`iflytek`）；其余省略
+- **图标**：20 条沿用 `assets/icons/` 已核验同品牌 SVG；55 个新文件来自 Lobe Icons（MIT）或 Simple Icons（CC0）。Writer / AI21 官方或图标库仅有 wordmark，保持空 `icon`
+- **校验**：`npm run verify` 检查 provider `icon` 文件存在、`svg_status` 词表与 `operator` 格式
+
+| 口径 | 有 SVG | 总数 |
+| --- | ---: | ---: |
+| model-vendor | **22** | 24 |
+| third-party | **53** | 81 |
+| relay | 0 | 109 |

@@ -51,6 +51,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -118,6 +119,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -136,6 +138,7 @@
       "Jamba"
     ],
     "operator": "AI21 Labs",
+    "vendor_id": "ai21",
     "type": "model-vendor",
     "trust_level": "high",
     "models_dev_id": "ai21",
@@ -185,6 +188,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：图标库仅有 wordmark，未找到并验证可用的纯矢量图标 SVG",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
     "evidence": [
       {
@@ -293,7 +297,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/ai302.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -377,6 +382,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -451,6 +457,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -509,6 +516,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -576,6 +584,7 @@
       "https://api2.aigcbest.top"
     ],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -639,7 +648,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/aihubmix.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -698,6 +708,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -761,6 +772,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -779,6 +791,7 @@
       "AWS Bedrock"
     ],
     "operator": "Amazon Web Services",
+    "vendor_id": "amazon",
     "type": "third-party",
     "trust_level": "high",
     "models_dev_id": "amazon-bedrock",
@@ -829,7 +842,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/amazon-bedrock.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -904,6 +918,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -929,6 +944,7 @@
       "Claude API"
     ],
     "operator": "Anthropic",
+    "vendor_id": "anthropic",
     "type": "model-vendor",
     "trust_level": "high",
     "models_dev_id": "anthropic",
@@ -979,7 +995,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/claude.svg",
+    "svg_status": "沿用已核验官方品牌 SVG",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
     "evidence": [
       {
@@ -1056,6 +1073,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -1128,6 +1146,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -1197,6 +1216,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -1257,6 +1277,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -1334,6 +1355,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -1394,6 +1416,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -1466,6 +1489,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -1533,6 +1557,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -1600,6 +1625,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -1667,6 +1693,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -1734,6 +1761,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -1796,7 +1824,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/atlascloud.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -1864,6 +1893,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -1890,6 +1920,7 @@
       "Azure OpenAI Service"
     ],
     "operator": "Microsoft",
+    "vendor_id": "microsoft",
     "type": "third-party",
     "trust_level": "high",
     "models_dev_id": "azure-cognitive-services",
@@ -1939,7 +1970,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/azure-openai.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -1970,6 +2002,7 @@
     "name": "百川智能 Baichuan",
     "aliases": [],
     "operator": "百川智能",
+    "vendor_id": "baichuan",
     "type": "model-vendor",
     "trust_level": "high",
     "website": "https://platform.baichuan-ai.com",
@@ -2013,7 +2046,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/baichuan.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
     "evidence": [
       {
@@ -2040,6 +2074,7 @@
       "文心千帆"
     ],
     "operator": "百度智能云",
+    "vendor_id": "baidu",
     "type": "third-party",
     "trust_level": "high",
     "ccswitch_preset_id": "baidu-qianfan-coding-plan",
@@ -2090,7 +2125,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/wenxin.svg",
+    "svg_status": "沿用已核验官方品牌 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -2175,7 +2211,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/bailing.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
     "evidence": [
       {
@@ -2257,6 +2294,7 @@
       "https://www.baomiao.cn"
     ],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -2325,7 +2363,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/baseten.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -2405,6 +2444,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -2472,6 +2512,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -2539,6 +2580,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -2569,6 +2611,7 @@
       "GLM Global"
     ],
     "operator": "智谱 AI",
+    "vendor_id": "zhipu",
     "type": "model-vendor",
     "trust_level": "high",
     "models_dev_id": "zhipuai",
@@ -2659,7 +2702,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/qingyan.svg",
+    "svg_status": "沿用已核验官方品牌 SVG",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
     "evidence": [
       {
@@ -2741,6 +2785,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -2803,6 +2848,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -2877,6 +2923,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -2945,6 +2992,7 @@
       "https://doc.cctq.ai"
     ],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -3020,7 +3068,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/cerebras.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -3095,6 +3144,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -3162,6 +3212,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -3224,6 +3275,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -3289,6 +3341,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -3364,7 +3417,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/chutes.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -3434,6 +3488,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -3450,6 +3505,7 @@
     "name": "ClinePass",
     "aliases": [],
     "operator": "Cline",
+    "vendor_id": "cline",
     "type": "third-party",
     "trust_level": "medium",
     "models_dev_id": "cline-pass",
@@ -3497,7 +3553,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/cline.svg",
+    "svg_status": "沿用已核验官方品牌 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -3570,6 +3627,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -3647,7 +3705,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/cloudflare-ai-gateway.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -3736,6 +3795,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -3811,6 +3871,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -3872,7 +3933,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/cohere.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
     "evidence": [
       {
@@ -3955,6 +4017,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -4025,6 +4088,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -4093,7 +4157,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/crusoe.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -4175,6 +4240,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -4242,6 +4308,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -4264,6 +4331,7 @@
       "Alibaba Model Studio"
     ],
     "operator": "阿里云",
+    "vendor_id": "alibaba",
     "type": "third-party",
     "trust_level": "high",
     "models_dev_id": "alibaba-cn",
@@ -4364,7 +4432,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/qianwen.svg",
+    "svg_status": "沿用已核验官方品牌 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -4462,7 +4531,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/databricks.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -4524,7 +4594,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/deepinfra.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -4541,6 +4612,7 @@
     "name": "DeepSeek API",
     "aliases": [],
     "operator": "DeepSeek",
+    "vendor_id": "deepseek",
     "type": "model-vendor",
     "trust_level": "high",
     "models_dev_id": "deepseek",
@@ -4588,7 +4660,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/deepseek.svg",
+    "svg_status": "沿用已核验官方品牌 SVG",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
     "evidence": [
       {
@@ -4655,7 +4728,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/digitalocean-inference.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -4738,6 +4812,7 @@
       "https://aiwts.com"
     ],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -4821,6 +4896,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -4883,6 +4959,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -4957,6 +5034,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -5026,6 +5104,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -5099,7 +5178,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/featherless.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -5177,6 +5257,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -5238,7 +5319,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/fireworks.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -5305,7 +5387,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/friendli.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -5380,6 +5463,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -5447,6 +5531,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -5520,7 +5605,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/github-copilot.svg",
+    "svg_status": "沿用已核验官方品牌 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -5596,7 +5682,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/gmicloud.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -5630,6 +5717,7 @@
       "Google AI Studio"
     ],
     "operator": "Google",
+    "vendor_id": "google",
     "type": "model-vendor",
     "trust_level": "high",
     "models_dev_id": "google",
@@ -5681,7 +5769,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/gemini.svg",
+    "svg_status": "沿用已核验官方品牌 SVG",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
     "evidence": [
       {
@@ -5714,6 +5803,7 @@
       "Vertex AI"
     ],
     "operator": "Google Cloud",
+    "vendor_id": "google",
     "type": "third-party",
     "trust_level": "high",
     "models_dev_id": "google-vertex",
@@ -5763,7 +5853,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/google-vertex.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -5836,6 +5927,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -5907,6 +5999,7 @@
       "https://api.v3.cm"
     ],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -5965,6 +6058,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -6025,6 +6119,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -6092,6 +6187,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -6153,7 +6249,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/groq.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -6217,6 +6314,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -6284,6 +6382,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -6360,6 +6459,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -6434,6 +6534,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -6514,7 +6615,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/huggingface.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -6588,7 +6690,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/hyperbolic.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -6663,6 +6766,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -6702,6 +6806,7 @@
       "watsonx"
     ],
     "operator": "IBM",
+    "vendor_id": "ibm",
     "type": "third-party",
     "trust_level": "high",
     "models_dev_id": "watsonx",
@@ -6750,7 +6855,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/ibm-watsonx.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -6828,6 +6934,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -6894,7 +7001,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/inception.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
     "evidence": [
       {
@@ -6971,6 +7079,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -7045,6 +7154,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -7113,7 +7223,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/io-net.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -7193,6 +7304,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -7269,6 +7381,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -7343,6 +7456,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -7412,6 +7526,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -7493,6 +7608,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -7571,7 +7687,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/lambda-ai.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -7646,6 +7763,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -7718,6 +7836,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -7785,6 +7904,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -7865,7 +7985,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/llmgateway.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -7897,7 +8018,7 @@
     "aliases": [
       "美团 LongCat"
     ],
-    "operator": "美团 LongCat",
+    "operator": "美团",
     "type": "model-vendor",
     "trust_level": "high",
     "models_dev_id": "longcat",
@@ -7948,7 +8069,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/longcat.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
     "evidence": [
       {
@@ -7981,6 +8103,7 @@
       "Llama API"
     ],
     "operator": "Meta",
+    "vendor_id": "meta",
     "type": "model-vendor",
     "trust_level": "high",
     "models_dev_id": "meta",
@@ -8029,7 +8152,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/meta-ai.svg",
+    "svg_status": "沿用已核验官方品牌 SVG",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
     "evidence": [
       {
@@ -8100,6 +8224,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -8120,6 +8245,7 @@
       "minimax.io"
     ],
     "operator": "MiniMax",
+    "vendor_id": "minimax",
     "type": "model-vendor",
     "trust_level": "high",
     "models_dev_id": "minimax",
@@ -8189,7 +8315,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/minimax.svg",
+    "svg_status": "沿用已核验官方品牌 SVG",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
     "evidence": [
       {
@@ -8227,6 +8354,7 @@
     "name": "Mistral",
     "aliases": [],
     "operator": "Mistral AI",
+    "vendor_id": "mistral-ai",
     "type": "model-vendor",
     "trust_level": "high",
     "models_dev_id": "mistral",
@@ -8272,7 +8400,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/mistral-vibe.svg",
+    "svg_status": "沿用已核验官方品牌 SVG",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
     "evidence": [
       {
@@ -8345,6 +8474,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -8409,6 +8539,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -8477,7 +8608,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/modal.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -8503,6 +8635,7 @@
       "魔搭社区"
     ],
     "operator": "阿里云 / ModelScope",
+    "vendor_id": "alibaba",
     "type": "third-party",
     "trust_level": "medium",
     "models_dev_id": "modelscope",
@@ -8553,7 +8686,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/modelscope.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -8592,6 +8726,7 @@
       "Kimi Global"
     ],
     "operator": "月之暗面 / Moonshot AI",
+    "vendor_id": "moonshot",
     "type": "model-vendor",
     "trust_level": "high",
     "ccswitch_preset_id": "kimi",
@@ -8691,7 +8826,8 @@
     "related_sites": [
       "https://platform.moonshot.cn"
     ],
-    "icon": "",
+    "icon": "icons/kimi.svg",
+    "svg_status": "沿用已核验官方品牌 SVG",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
     "evidence": [
       {
@@ -8796,6 +8932,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -8869,7 +9006,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/nebius.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -8951,6 +9089,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -9032,6 +9171,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -9099,6 +9239,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -9159,6 +9300,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -9229,7 +9371,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/novita.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -9298,7 +9441,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/nvidia-nim.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -9373,6 +9517,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -9440,6 +9585,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -9519,6 +9665,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -9593,6 +9740,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -9651,6 +9799,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -9669,6 +9818,7 @@
       "ChatGPT API"
     ],
     "operator": "OpenAI",
+    "vendor_id": "openai",
     "type": "model-vendor",
     "trust_level": "high",
     "models_dev_id": "openai",
@@ -9725,7 +9875,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/chatgpt.svg",
+    "svg_status": "沿用已核验官方品牌 SVG",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
     "evidence": [
       {
@@ -9802,6 +9953,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -9862,6 +10014,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -9926,7 +10079,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/opencode.svg",
+    "svg_status": "沿用已核验官方品牌 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -9987,6 +10141,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -10050,6 +10205,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -10117,6 +10273,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -10196,7 +10353,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/openrouter.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -10258,7 +10416,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/ovhcloud-ai.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -10341,6 +10500,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -10404,6 +10564,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -10471,6 +10632,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -10496,6 +10658,7 @@
       "Sonar"
     ],
     "operator": "Perplexity",
+    "vendor_id": "perplexity-ai",
     "type": "model-vendor",
     "trust_level": "high",
     "models_dev_id": "perplexity",
@@ -10544,7 +10707,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/perplexity.svg",
+    "svg_status": "沿用已核验官方品牌 SVG",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
     "evidence": [
       {
@@ -10574,7 +10738,8 @@
     "id": "poe",
     "name": "Poe API",
     "aliases": [],
-    "operator": "Quora / Poe",
+    "operator": "Quora",
+    "vendor_id": "quora",
     "type": "third-party",
     "trust_level": "medium",
     "models_dev_id": "poe",
@@ -10620,7 +10785,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/poe.svg",
+    "svg_status": "沿用已核验官方品牌 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -10700,6 +10866,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -10761,7 +10928,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/poolside.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
     "evidence": [
       {
@@ -10841,6 +11009,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -10925,7 +11094,8 @@
     "related_sites": [
       "https://ppinfra.com"
     ],
-    "icon": "",
+    "icon": "icons/ppinfra.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -11002,7 +11172,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/qiniu-ai.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -11079,6 +11250,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -11160,6 +11332,7 @@
       "https://jeniya.cn"
     ],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -11234,6 +11407,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -11300,7 +11474,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/replicate.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -11377,6 +11552,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -11458,6 +11634,7 @@
       "https://right.codes"
     ],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -11535,6 +11712,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -11595,6 +11773,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -11670,7 +11849,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/sambanova.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -11746,7 +11926,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/scaleway.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -11779,6 +11960,7 @@
       "SenseNova"
     ],
     "operator": "商汤科技",
+    "vendor_id": "sensetime",
     "type": "model-vendor",
     "trust_level": "high",
     "models_dev_id": "sensenova",
@@ -11827,7 +12009,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/sensenova.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
     "evidence": [
       {
@@ -11902,6 +12085,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -11970,6 +12154,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -12071,7 +12256,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/siliconflow.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -12116,6 +12302,7 @@
     "name": "Snowflake Cortex",
     "aliases": [],
     "operator": "Snowflake",
+    "vendor_id": "snowflake",
     "type": "third-party",
     "trust_level": "high",
     "models_dev_id": "snowflake-cortex",
@@ -12161,7 +12348,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/snowflake-cortex-code.svg",
+    "svg_status": "沿用已核验官方品牌 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -12239,6 +12427,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -12301,6 +12490,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -12328,6 +12518,7 @@
       "StepFun Global"
     ],
     "operator": "阶跃星辰",
+    "vendor_id": "stepfun",
     "type": "model-vendor",
     "trust_level": "high",
     "models_dev_id": "stepfun",
@@ -12401,7 +12592,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/stepfun.svg",
+    "svg_status": "沿用已核验官方品牌 SVG",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
     "evidence": [
       {
@@ -12499,7 +12691,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/streamlake.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -12560,6 +12753,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -12627,6 +12821,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -12711,6 +12906,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -12781,6 +12977,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -12810,6 +13007,7 @@
       "Tencent Token Plan"
     ],
     "operator": "腾讯云",
+    "vendor_id": "tencent-cloud",
     "type": "third-party",
     "trust_level": "high",
     "website": "https://cloud.tencent.com/product/hunyuan",
@@ -12894,7 +13092,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/tencent-hunyuan.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -12992,6 +13191,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -13065,6 +13265,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -13146,6 +13347,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -13219,7 +13421,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/together-ai.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -13283,6 +13486,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -13353,6 +13557,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -13413,6 +13618,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -13480,6 +13686,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -13550,6 +13757,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -13574,7 +13782,7 @@
     "aliases": [
       "tu-zi"
     ],
-    "operator": "Tu-zi",
+    "operator": "兔子API",
     "type": "relay",
     "trust_level": "low",
     "ccswitch_preset_id": "tu-zi",
@@ -13629,6 +13837,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -13705,6 +13914,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -13772,6 +13982,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -13845,7 +14056,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/upstage.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
     "evidence": [
       {
@@ -13920,6 +14132,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -14002,6 +14215,7 @@
       "https://api.gpt.ge"
     ],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -14067,6 +14281,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -14128,7 +14343,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/venice.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -14159,6 +14375,7 @@
     "name": "Vercel AI Gateway",
     "aliases": [],
     "operator": "Vercel",
+    "vendor_id": "vercel",
     "type": "third-party",
     "trust_level": "high",
     "models_dev_id": "vercel",
@@ -14204,7 +14421,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/vercel-ai-gateway.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -14242,7 +14460,8 @@
       "BytePlus ModelArk",
       "BytePlus Ark"
     ],
-    "operator": "字节跳动 / 火山引擎",
+    "operator": "火山引擎",
+    "vendor_id": "bytedance",
     "type": "third-party",
     "trust_level": "high",
     "models_dev_id": "volcengine",
@@ -14323,7 +14542,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/volcengine-ark.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -14420,7 +14640,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/vultr-inference.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -14495,6 +14716,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -14569,6 +14791,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -14643,6 +14866,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -14713,6 +14937,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -14782,6 +15007,7 @@
       "https://yunwu.ai"
     ],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -14842,6 +15068,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：官方新闻室仅提供 wordmark，未找到并验证可用的纯矢量图标 SVG",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
     "evidence": [
       {
@@ -14874,6 +15101,7 @@
       "Grok API"
     ],
     "operator": "xAI",
+    "vendor_id": "xai",
     "type": "model-vendor",
     "trust_level": "high",
     "models_dev_id": "xai",
@@ -14922,7 +15150,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/grok.svg",
+    "svg_status": "沿用已核验官方品牌 SVG",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
     "evidence": [
       {
@@ -14997,6 +15226,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -15029,6 +15259,7 @@
       "Astron MaaS"
     ],
     "operator": "科大讯飞",
+    "vendor_id": "iflytek",
     "type": "third-party",
     "trust_level": "high",
     "ccswitch_preset_id": "astron-maas",
@@ -15086,7 +15317,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/spark.svg",
+    "svg_status": "沿用已核验官方品牌 SVG",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {
@@ -15198,7 +15430,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/xiaomi-mimo.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
     "evidence": [
       {
@@ -15273,6 +15506,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -15345,6 +15579,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -15431,6 +15666,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -15504,7 +15740,8 @@
     },
     "related_ids": [],
     "related_sites": [],
-    "icon": "",
+    "icon": "icons/yi.svg",
+    "svg_status": "已验证 SVG · 图标库",
     "risk_notes": "官方模型厂商第一方 API（含该厂商官方 Coding / Token Plan）。目录收录不等于背书。",
     "evidence": [
       {
@@ -15572,6 +15809,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -15648,6 +15886,7 @@
       "https://api.wlai.vip"
     ],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -15708,6 +15947,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -15785,6 +16025,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -15852,6 +16093,7 @@
     "related_ids": [],
     "related_sites": [],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {
@@ -15928,6 +16170,7 @@
       "https://doc.zhizengzeng.com"
     ],
     "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
     "evidence": [
       {

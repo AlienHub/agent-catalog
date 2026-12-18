@@ -12,7 +12,8 @@ const fieldDefs = {
   id: ['唯一 ID', '供应商目录内稳定的供应商标识；各产品站另有 sites[].id'],
   name: ['名称', '供应商对外展示名称'],
   aliases: ['别名', '确认使用过的别名；未知时为空数组'],
-  operator: ['运营方', '法律或品牌运营方；一家供应商的全部地址写在 sites'],
+  operator: ['运营方', '规范供应商/公司名；与产品展示名不同时单独显示。中转站匿名时写运营域名，不编造公司'],
+  vendor_id: ['应用目录供应商 ID', '可选；仅在与 dataset.json 同一法律主体时填写'],
   type: ['类型', '模型厂商 / 三方供应商 / 中转站。中转站按运营域名各一条'],
   trust_level: ['信任度', 'high 高 / medium 中 / low 低；中转站默认低。收录不等于推荐'],
   website: ['主站', '该供应商的规范公开站点，等于 id 与本条相同的那个 site.website'],
@@ -23,6 +24,8 @@ const fieldDefs = {
   region: ['地区', '根据公开站点信息标注；unverified 表示未核验'],
   status: ['状态', 'active 运营中 / unstable 不稳定 / dead 不可达 / closed 已关闭'],
   related_ids: ['关联供应商', '仍独立的相关供应商规范 id，可跳转到对应记录'],
+  icon: ['图标', '已核验矢量 SVG 的相对路径；空表示无可靠 Logo'],
+  svg_status: ['SVG 状态', '与应用目录相同词表；空 icon 为缺失'],
   backend: ['后端软件', '由 GET /api/status 探测到的属性，不是独立目录条目'],
   risk_notes: ['风险说明', '收录不等于背书'],
 };
@@ -63,21 +66,28 @@ function resolveProvider(providers, id) {
 }
 function searchBlob(provider) {
   return [
-    provider.name, provider.id, provider.operator, provider.website,
+    provider.name, provider.id, provider.operator, provider.vendor_id, provider.website,
     ...provider.aliases, ...provider.related_ids,
     ...provider.api_base_urls, ...provider.related_sites,
     ...provider.sites.flatMap(site => [site.id, site.name, site.website, ...(site.aliases || []), ...site.api_base_urls]),
-  ].join('\n').toLowerCase();
+  ].filter(Boolean).join('\n').toLowerCase();
+}
+function ProviderIcon({ provider }) {
+  const [broken, setBroken] = useState(false);
+  return provider.icon && !broken
+    ? <img className="appicon" src={provider.icon} alt={`${provider.name} 图标`} loading="lazy" onError={() => setBroken(true)} />
+    : <span className="appicon iconfallback" aria-label="缺少 Logo">{provider.name.slice(0, 1)}</span>;
 }
 function ProviderDetail({ provider, evidence, providers, onOpen }) {
   if (!provider) return null;
   const ev = evidence[provider.id];
   const backend = [provider.backend.software, provider.backend.version].filter(Boolean).join(' ') || '未探测到 new-api/one-api 指纹';
   return <>
-    <div className="detailhead"><span className="appicon iconfallback" aria-hidden="true">{provider.name.slice(0, 1)}</span><div><h2 id="providerDetailTitle">{provider.name}</h2><div className="app-id">{provider.id} · {provider.operator}</div></div></div>
+    <div className="detailhead"><ProviderIcon key={provider.id} provider={provider} /><div><h2 id="providerDetailTitle">{provider.name}</h2><div className="app-id">{provider.id}{provider.operator !== provider.name ? ` · ${provider.operator}` : ''}</div></div></div>
     <p className="lifecycle">{provider.risk_notes}</p>
     <div className="detailactions"><External href={provider.website}>访问主站</External></div>
     <dl>
+      {provider.operator !== provider.name ? <div><dt>运营方</dt><dd>{provider.operator}</dd></div> : null}
       <div><dt>类型</dt><dd>{typeLabels[provider.type]}</dd></div>
       <div><dt>信任度</dt><dd>{trustLabels[provider.trust_level] || provider.trust_level}</dd></div>
       <div><dt>状态</dt><dd>{statusLabels[provider.status]}</dd></div>
@@ -170,7 +180,9 @@ export function ProvidersView() {
         <div className="provider-table-wrap" id="providerRows" aria-label="供应商列表">
           <table className="provider-table"><thead><tr><th>供应商</th><th>类型</th><th>状态</th><th>协议</th><th>后端</th><th>地区</th></tr></thead>
             <tbody>{list.map(provider => <tr key={provider.id} className="provider-row" data-provider-id={provider.id} onClick={() => openDetail(provider)}>
-              <td><button type="button" className="appname" aria-label={`查看 ${provider.name} 详情`} onClick={e => { e.stopPropagation(); openDetail(provider); }}>{provider.name}</button>
+              <td><div className="provider-identity"><ProviderIcon provider={provider} /><div>
+                <button type="button" className="appname" aria-label={`查看 ${provider.name} 详情`} onClick={e => { e.stopPropagation(); openDetail(provider); }}>{provider.name}</button>
+                {provider.operator !== provider.name ? <div className="provider-operator">{provider.operator}</div> : null}
                 <div className="provider-sites">{provider.sites.map(site => {
                   const siteHost = hostOf(site.website);
                   return <div key={site.id}>
@@ -178,7 +190,7 @@ export function ProvidersView() {
                     {extraApiUrls(site).map(url => <div key={url} className="provider-host">{url}</div>)}
                   </div>;
                 })}</div>
-              </td>
+              </div></div></td>
               <td><span className="pill">{typeLabels[provider.type]}</span></td>
               <td><span className={`pill status-pill status-${provider.status}`}>{statusLabels[provider.status]}</span></td>
               <td>{provider.api_compat.length ? provider.api_compat.map(value => <span key={value} className="pill">{compatLabels[value]}</span>) : <span className="muted">未核验</span>}</td>

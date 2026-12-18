@@ -52,6 +52,11 @@ for (const app of data['dataset.json']) {
     throw new Error(`Missing Logo for ${app.id}: ${app.icon}`);
   }
 }
+for (const provider of data['providers.json']) {
+  if (provider.icon && !availableIcons.has(provider.icon)) {
+    throw new Error(`Missing provider Logo for ${provider.id}: ${provider.icon}`);
+  }
+}
 
 await rm(output, { recursive: true, force: true });
 await mkdir(path.join(output, 'icons'), { recursive: true });
