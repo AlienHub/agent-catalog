@@ -1401,6 +1401,62 @@
       }
     ]
   },
+  "baomiao": {
+    "notes": "2026-12-18 无登录、无付费、无 API key 探测。运营域 https://open-ai.baomiao.cn，证书 SAN *.baomiao.cn / baomiao.cn。根路径 nginx 默认页 HTTP 200；GET /api/status HTTP 404；GET /v1/models HTTP 401，body type=one_api_error（「未提供令牌」）。品牌站 https://www.baomiao.cn 标题「暴喵官网｜修复匠、变声器与 AI 管家」，写入 related_sites，不另建记录。backend 记为 new-api/one-api 属性。",
+    "checked_at": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://open-ai.baomiao.cn/v1",
+        "title": "暴喵 API"
+      },
+      {
+        "url": "https://www.baomiao.cn",
+        "title": "暴喵官网"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://open-ai.baomiao.cn/",
+        "title": "Welcome to nginx!",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://open-ai.baomiao.cn/"
+      },
+      {
+        "url": "https://open-ai.baomiao.cn/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-18",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://open-ai.baomiao.cn/api/status"
+      },
+      {
+        "url": "https://open-ai.baomiao.cn/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-18",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://open-ai.baomiao.cn/v1/models"
+      },
+      {
+        "url": "https://www.baomiao.cn/",
+        "title": "暴喵官网｜修复匠、变声器与 AI 管家",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.baomiao.cn/"
+      }
+    ]
+  },
   "baseten": {
     "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 405；GET /v1/models 仅看状态码 401。页面标题：The platform for inference, training, and execution | Baseten。发现渠道 models.dev。",
     "checked_at": "2026-11-04",
@@ -1774,6 +1830,76 @@
         "models_http": 401,
         "error": "",
         "final_url": ""
+      }
+    ]
+  },
+  "cctq": {
+    "notes": "2026-12-18 无登录、无付费、无 API key 探测。公开商业 New API 中转，主站 https://www.cctq.ai，文档 https://doc.cctq.ai。GET /api/status system_name=CCTQ，version=v1.0.0-rc.52-363-ge7c68e608，响应头 x-new-api-version 同值（用户口径 v1.0.0-rc.52）。API 基址 https://www.cctq.ai/v1；GET /v1/models HTTP 401 new_api_error。文档标题 CCTQ-Doc（Claude Code / Codex 配置教程）。证书 cctq.ai / *.cctq.ai。不为 api_info 中的 https://cn.cctq.ai 另建记录。",
+    "checked_at": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://www.cctq.ai",
+        "title": "CCTQ 主站"
+      },
+      {
+        "url": "https://doc.cctq.ai",
+        "title": "CCTQ 文档"
+      },
+      {
+        "url": "https://www.cctq.ai/v1",
+        "title": "CCTQ API"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://www.cctq.ai/",
+        "title": "New API",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://www.cctq.ai/"
+      },
+      {
+        "url": "https://www.cctq.ai/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.cctq.ai/api/status"
+      },
+      {
+        "url": "https://www.cctq.ai/v1",
+        "title": "/v1",
+        "checked_at": "2026-12-18",
+        "http": 404,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://www.cctq.ai/v1"
+      },
+      {
+        "url": "https://www.cctq.ai/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-18",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://www.cctq.ai/v1/models"
+      },
+      {
+        "url": "https://doc.cctq.ai/",
+        "title": "CCTQ-Doc",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://doc.cctq.ai/"
       }
     ]
   },
@@ -2541,6 +2667,52 @@
       }
     ]
   },
+  "ctm-qzz-io": {
+    "notes": "2026-12-18 无登录、无付费、无 API key 探测。免费 qzz.io 子域自建 Codex Proxy RS 网关，非标准端口 :58317 必须保留。证书 SAN *.ctm.qzz.io / ctm.qzz.io。默认 443 不可达；https://ai.ctm.qzz.io:58317/health HTTP 200 标题 Codex Proxy RS；GET /v1 HTTP 404 unknown_endpoint；GET /v1/models HTTP 401 invalid_api_key。一条中转记录对应该运营主机。",
+    "checked_at": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://ai.ctm.qzz.io:58317/health",
+        "title": "Codex Proxy RS"
+      },
+      {
+        "url": "https://ai.ctm.qzz.io:58317/v1",
+        "title": "Codex Proxy RS API"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://ai.ctm.qzz.io:58317/health",
+        "title": "Codex Proxy RS",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://ai.ctm.qzz.io:58317/health"
+      },
+      {
+        "url": "https://ai.ctm.qzz.io:58317/v1",
+        "title": "/v1",
+        "checked_at": "2026-12-18",
+        "http": 404,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://ai.ctm.qzz.io:58317/v1"
+      },
+      {
+        "url": "https://ai.ctm.qzz.io:58317/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-18",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://ai.ctm.qzz.io:58317/v1/models"
+      }
+    ]
+  },
   "cursorai-art": {
     "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200 · CURSOR API 20261019-114428；GET /v1/models 仅看状态码 401。 页面标题：首页 - CURSOR API 2026-11-04 三分类迁移：type=relay，trust_level=low。未重复登录探测。",
     "checked_at": "2026-10-20",
@@ -2584,8 +2756,8 @@
     ]
   },
   "dashscope": {
-    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 404；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。 页面标题：阿里云百炼 DashScope 2026-11-04 三分类迁移：type=third-party，trust_level=high。未重复登录探测。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。页面标题：Model Studio - AI Model Service - Alibaba Cloud。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 2026-12-15 供应商视角：同一供应商压成一条记录，各产品站写入 sites；中转站仍按运营域名各一条。 2026-12-15 按阿里云百炼 Base URL 文档补录 Coding Plan、Token Plan、区域共享域与 Anthropic 路径。跳过 trial.* 与带 WorkspaceId 的专属域。未登录、无 API key。",
-    "checked_at": "2026-12-15",
+    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 404；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。 页面标题：阿里云百炼 DashScope 2026-11-04 三分类迁移：type=third-party，trust_level=high。未重复登录探测。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。页面标题：Model Studio - AI Model Service - Alibaba Cloud。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 2026-12-15 供应商视角：同一供应商压成一条记录，各产品站写入 sites；中转站仍按运营域名各一条。 2026-12-15 按阿里云百炼 Base URL 文档补录 Coding Plan、Token Plan、区域共享域与 Anthropic 路径。跳过 trial.* 与带 WorkspaceId 的专属域。未登录、无 API key。 2026-12-18 补录 Qwen OAuth API https://portal.qwen.ai/v1（证书组织「阿里巴巴（中国）网络技术有限公司」，CN=qwen.ai / SAN *.qwen.ai）。免费 OAuth 档已于 2026-04-15 停用（QwenLM/qwen-code#17505、#3203），但端点仍对鉴权请求响应：GET /v1 与 /v1/models 为 404；POST/GET /v1/chat/completions 返回 401 invalid_api_key。未登录、无 API key。",
+    "checked_at": "2026-12-18",
     "sources": [
       {
         "url": "https://dashscope.aliyuncs.com",
@@ -2614,6 +2786,14 @@
       {
         "url": "https://www.alibabacloud.com/help/en/model-studio/coding-plan.md",
         "title": "Alibaba Coding Plan intl"
+      },
+      {
+        "url": "https://portal.qwen.ai/v1",
+        "title": "Qwen OAuth API endpoint"
+      },
+      {
+        "url": "https://github.com/QwenLM/qwen-code/issues/17505",
+        "title": "Qwen OAuth free tier discontinued 2026-04-15"
       }
     ],
     "probes": [
@@ -2676,6 +2856,36 @@
         "models_http": 404,
         "error": "",
         "final_url": "https://dashscope-intl.aliyuncs.com/v1/models"
+      },
+      {
+        "url": "https://portal.qwen.ai/v1",
+        "title": "Qwen OAuth /v1",
+        "checked_at": "2026-12-18",
+        "http": 404,
+        "api_status": "404",
+        "models_http": 404,
+        "error": "",
+        "final_url": "https://portal.qwen.ai/v1"
+      },
+      {
+        "url": "https://portal.qwen.ai/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-18",
+        "http": 404,
+        "api_status": "",
+        "models_http": 404,
+        "error": "",
+        "final_url": "https://portal.qwen.ai/v1/models"
+      },
+      {
+        "url": "https://portal.qwen.ai/v1/chat/completions",
+        "title": "/v1/chat/completions 鉴权响应",
+        "checked_at": "2026-12-18",
+        "http": 401,
+        "api_status": "401",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://portal.qwen.ai/v1/chat/completions"
       }
     ]
   },
@@ -8023,6 +8233,82 @@
       }
     ]
   },
+  "this52": {
+    "notes": "2026-12-18 无登录、无付费、无 API key 探测。邀请码注册的 Sub2API 实例（GET /api/v1/settings/public：site_name=Sub2API，version=0.2.30，invitation_code_enabled=true）。运营站 https://sub2api.this52.cn HTTP 200。public settings 列出线路：直连 https://sub2api.this52.cn、CF https://api-cf.this52.cn、移动联通优化 https://api-ppf.this52.cn、三网优化 https://api-zg.this52.cn，全部写入本条 api_base_urls。GET /v1/models HTTP 401 API_KEY_REQUIRED。api-cf 经 Cloudflare 质询 HTTP 403；api-ppf / api-zg 首页 HTTP 200 同标题。证书 CN=sub2api.this52.cn。backend 记为 sub2api 属性，不把开源项目本身编成目录条目。",
+    "checked_at": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://sub2api.this52.cn",
+        "title": "Sub2API 站点"
+      },
+      {
+        "url": "https://sub2api.this52.cn/api/v1/settings/public",
+        "title": "Sub2API public settings"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://sub2api.this52.cn/",
+        "title": "Sub2API - AI API Gateway",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://sub2api.this52.cn/"
+      },
+      {
+        "url": "https://sub2api.this52.cn/api/v1/settings/public",
+        "title": "/api/v1/settings/public",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://sub2api.this52.cn/api/v1/settings/public"
+      },
+      {
+        "url": "https://sub2api.this52.cn/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-18",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://sub2api.this52.cn/v1/models"
+      },
+      {
+        "url": "https://api-cf.this52.cn/",
+        "title": "CF线路",
+        "checked_at": "2026-12-18",
+        "http": 403,
+        "api_status": "403",
+        "models_http": 403,
+        "error": "",
+        "final_url": "https://api-cf.this52.cn/"
+      },
+      {
+        "url": "https://api-ppf.this52.cn/",
+        "title": "移动联通优化",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api-ppf.this52.cn/"
+      },
+      {
+        "url": "https://api-zg.this52.cn/",
+        "title": "三网优化",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api-zg.this52.cn/"
+      }
+    ]
+  },
   "timicc": {
     "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
     "checked_at": "2026-12-14",
@@ -8239,9 +8525,51 @@
       }
     ]
   },
+  "trtyr": {
+    "notes": "2026-12-18 无登录、无付费、无 API key 探测。用户点名记录 https://newapi.trtyr.top/v1 为中转站。2026-12-18 DNS：newapi.trtyr.top CNAME 到 newapi.trtyr.top.eo.dnse2.com 且无 A/AAAA，getaddrinfo ENOTFOUND（客户端表现为 NXDOMAIN / 不可达，疑已下线）。status=dead，trust_level=low。不编造模型、价格或 Logo。",
+    "checked_at": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://newapi.trtyr.top/v1",
+        "title": "newapi.trtyr.top API（用户点名）"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://newapi.trtyr.top/",
+        "title": "newapi.trtyr.top",
+        "checked_at": "2026-12-18",
+        "http": 0,
+        "api_status": "ENOTFOUND",
+        "models_http": 0,
+        "error": "ENOTFOUND",
+        "final_url": ""
+      },
+      {
+        "url": "https://newapi.trtyr.top/v1",
+        "title": "/v1",
+        "checked_at": "2026-12-18",
+        "http": 0,
+        "api_status": "ENOTFOUND",
+        "models_http": 0,
+        "error": "ENOTFOUND",
+        "final_url": ""
+      },
+      {
+        "url": "https://newapi.trtyr.top/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-18",
+        "http": 0,
+        "api_status": "",
+        "models_http": 0,
+        "error": "ENOTFOUND",
+        "final_url": ""
+      }
+    ]
+  },
   "tu-zi": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 401。页面标题：兔子API。发现渠道 cc-switch。",
-    "checked_at": "2026-11-04",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 401。页面标题：兔子API。发现渠道 cc-switch。 2026-12-18 无登录、无付费、无 API key 探测。主站 GET /api/status 自称 system_name=兔子API，api_info 列出广州无前端 https://api.ourzhishi.top、深圳无前端 https://apisz.ourzhishi.top（同 system_name / x-new-api-version=dev-20261217-522441efb7c8，server_address 仍为 https://api.tu-zi.com）。两节点根路径 HTTP 200（无前端页「API 转发服务」），GET /v1/models 均 401 new_api_error。按同一服务备用节点写入本条 api_base_urls，不另建记录。未收录 api_info 中其余未点名节点。",
+    "checked_at": "2026-12-18",
     "sources": [
       {
         "url": "https://api.tu-zi.com",
@@ -8250,6 +8578,14 @@
       {
         "url": "https://github.com/farion1231/cc-switch",
         "title": "cc-switch:tu-zi"
+      },
+      {
+        "url": "https://api.ourzhishi.top",
+        "title": "兔子API 广州无前端节点"
+      },
+      {
+        "url": "https://apisz.ourzhishi.top",
+        "title": "兔子API 深圳无前端节点"
       }
     ],
     "probes": [
@@ -8282,6 +8618,66 @@
         "models_http": 401,
         "error": "",
         "final_url": "https://api.tu-zi.com/v1/models"
+      },
+      {
+        "url": "https://api.ourzhishi.top/",
+        "title": "API 转发服务",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.ourzhishi.top/"
+      },
+      {
+        "url": "https://api.ourzhishi.top/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.ourzhishi.top/api/status"
+      },
+      {
+        "url": "https://api.ourzhishi.top/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-18",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.ourzhishi.top/v1/models"
+      },
+      {
+        "url": "https://apisz.ourzhishi.top/",
+        "title": "API 转发服务",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://apisz.ourzhishi.top/"
+      },
+      {
+        "url": "https://apisz.ourzhishi.top/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://apisz.ourzhishi.top/api/status"
+      },
+      {
+        "url": "https://apisz.ourzhishi.top/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-18",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://apisz.ourzhishi.top/v1/models"
       }
     ]
   },
@@ -9098,8 +9494,8 @@
     ]
   },
   "xfyun-astron": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：讯飞星辰MaaS平台-官网。发现渠道 cc-switch。",
-    "checked_at": "2026-11-04",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：讯飞星辰MaaS平台-官网。发现渠道 cc-switch。 2026-12-18 按讯飞开放平台 Astron Coding Plan 文档 https://www.xfyun.cn/doc/spark/CodingPlan.html 补录独立 Coding Plan 基址：OpenAI /v2、Anthropic /anthropic、Responses /v1/responses、Codex base_url /v1。保留既有 https://maas-api.cn-huabei-1.xf-yun.com。证书属于科大讯飞 *.cn-huabei-1.xf-yun.com。未登录、无 API key。GET /v2 与 /v1/responses 返回 401 Unauthorized；/anthropic 与 /v1 无密钥时 Kong 报 no Route matched。跳过 https://loomyad.xunfei.cn/api/v1。",
+    "checked_at": "2026-12-18",
     "sources": [
       {
         "url": "https://maas.xfyun.cn",
@@ -9112,6 +9508,10 @@
       {
         "url": "https://github.com/farion1231/cc-switch",
         "title": "cc-switch:astron-maas"
+      },
+      {
+        "url": "https://www.xfyun.cn/doc/spark/CodingPlan.html",
+        "title": "讯飞星辰 Astron Coding Plan 文档"
       }
     ],
     "probes": [
@@ -9144,6 +9544,56 @@
         "models_http": 401,
         "error": "",
         "final_url": "https://maas-api.cn-huabei-1.xf-yun.com/v1/models"
+      },
+      {
+        "url": "https://www.xfyun.cn/doc/spark/CodingPlan.html",
+        "title": "Astron Coding Plan 文档",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.xfyun.cn/doc/spark/CodingPlan.html"
+      },
+      {
+        "url": "https://maas-coding-api.cn-huabei-1.xf-yun.com/v2",
+        "title": "OpenAI 协议 /v2",
+        "checked_at": "2026-12-18",
+        "http": 401,
+        "api_status": "401",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://maas-coding-api.cn-huabei-1.xf-yun.com/v2"
+      },
+      {
+        "url": "https://maas-coding-api.cn-huabei-1.xf-yun.com/anthropic",
+        "title": "Anthropic 协议 /anthropic",
+        "checked_at": "2026-12-18",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://maas-coding-api.cn-huabei-1.xf-yun.com/anthropic"
+      },
+      {
+        "url": "https://maas-coding-api.cn-huabei-1.xf-yun.com/v1/responses",
+        "title": "Responses 协议 /v1/responses",
+        "checked_at": "2026-12-18",
+        "http": 401,
+        "api_status": "401",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://maas-coding-api.cn-huabei-1.xf-yun.com/v1/responses"
+      },
+      {
+        "url": "https://maas-coding-api.cn-huabei-1.xf-yun.com/v1",
+        "title": "Codex base_url /v1",
+        "checked_at": "2026-12-18",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://maas-coding-api.cn-huabei-1.xf-yun.com/v1"
       }
     ]
   },
