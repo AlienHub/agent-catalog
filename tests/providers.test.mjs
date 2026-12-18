@@ -14,10 +14,10 @@ test('provider catalog count, unique IDs and metadata', async () => {
   assert.equal(validated.providers.length, providers.length);
   assert.equal(metadata.provider_count, providers.length);
   assert.equal(metadata.provider_site_count, siteCount);
-  assert.equal(metadata.dataVersion, '0.67');
+  assert.equal(metadata.dataVersion, '0.68');
   assert.equal(new Set(providers.map(p => p.id)).size, providers.length);
-  assert.equal(providers.length, 209);
-  assert.equal(siteCount, 221);
+  assert.equal(providers.length, 214);
+  assert.equal(siteCount, 226);
   assert(providers.length >= 100, 'taxonomy expansion should keep a substantial operating catalog');
 });
 
@@ -50,7 +50,7 @@ test('provider URLs, type and status enumerations', () => {
   assert.equal(Object.values(counts).reduce((a, b) => a + b, 0), providers.length);
   assert.equal(counts['model-vendor'], 24);
   assert.equal(counts['third-party'], 81);
-  assert.equal(counts.relay, 104);
+  assert.equal(counts.relay, 109);
   assert(!providers.some(p => ['official', 'aggregator', 'third-party-proxy', 'community-relay'].includes(p.type)));
 });
 
@@ -94,7 +94,7 @@ test('historical ids remain resolvable after supplier collapse', () => {
   assert.equal(resolveProvider(providers, 'kimi-coding').id, 'moonshot');
   assert.equal(resolveProvider(providers, 'zai').id, 'bigmodel');
   assert.equal(resolveProvider(providers, 'byteplus-ark').id, 'volcengine-ark');
-  assert.equal(new Set(providers.flatMap(p => p.sites.map(site => site.id))).size, 221);
+  assert.equal(new Set(providers.flatMap(p => p.sites.map(site => site.id))).size, 226);
 });
 
 test('v0.64 writes model vendors and third parties as suppliers with grouped sites', () => {
@@ -149,7 +149,7 @@ test('ambiguous groups kept separate have documented reasons', () => {
 
 test('relays stay one entry per operating domain', () => {
   const relays = providers.filter(p => p.type === 'relay');
-  assert.equal(relays.length, 104);
+  assert.equal(relays.length, 109);
   for (const relay of relays) {
     assert.equal(relay.sites.length, 1, relay.id);
     assert.equal(relay.sites[0].id, relay.id);
@@ -219,4 +219,52 @@ test('v0.63 reachable operating sites remain keyed by domain', () => {
   assert.equal(byId.avian.operator, 'Avian Data Inc.');
   assert(!providers.some(p => p.id === 'packyapi-com' || (p.website.includes('packyapi.com'))));
   assert(!providers.some(p => p.website.includes('9527code.com')));
+});
+
+test('v0.68 user-approved API bases and relays', () => {
+  const byId = Object.fromEntries(providers.map(p => [p.id, p]));
+  const has = (record, url) => record.api_base_urls.includes(url);
+  assert(has(byId['tu-zi'], 'https://api.tu-zi.com'));
+  assert(has(byId['tu-zi'], 'https://api.ourzhishi.top'));
+  assert(has(byId['tu-zi'], 'https://apisz.ourzhishi.top'));
+  assert.equal(byId['tu-zi'].type, 'relay');
+  assert.equal(byId['tu-zi'].sites.length, 1);
+  assert(has(byId['xfyun-astron'], 'https://maas-api.cn-huabei-1.xf-yun.com'));
+  assert(has(byId['xfyun-astron'], 'https://maas-coding-api.cn-huabei-1.xf-yun.com/v2'));
+  assert(has(byId['xfyun-astron'], 'https://maas-coding-api.cn-huabei-1.xf-yun.com/anthropic'));
+  assert(has(byId['xfyun-astron'], 'https://maas-coding-api.cn-huabei-1.xf-yun.com/v1/responses'));
+  assert(has(byId['xfyun-astron'], 'https://maas-coding-api.cn-huabei-1.xf-yun.com/v1'));
+  assert(has(byId.dashscope, 'https://portal.qwen.ai/v1'));
+  assert(has(byId.dashscope, 'https://dashscope.aliyuncs.com'));
+  assert.match(evidence.dashscope.notes, /2026-04-15/);
+  assert.equal(byId.cctq.type, 'relay');
+  assert.equal(byId.cctq.website, 'https://www.cctq.ai');
+  assert.deepEqual(byId.cctq.api_base_urls, ['https://www.cctq.ai/v1']);
+  assert.equal(byId.cctq.backend.software, 'new-api/one-api');
+  assert(byId.cctq.related_sites.includes('https://doc.cctq.ai'));
+  assert.equal(byId.baomiao.type, 'relay');
+  assert.deepEqual(byId.baomiao.api_base_urls, ['https://open-ai.baomiao.cn/v1']);
+  assert.equal(byId.this52.type, 'relay');
+  assert.equal(byId.this52.website, 'https://sub2api.this52.cn');
+  assert.deepEqual(byId.this52.api_base_urls, [
+    'https://sub2api.this52.cn',
+    'https://api-cf.this52.cn',
+    'https://api-ppf.this52.cn',
+    'https://api-zg.this52.cn',
+  ]);
+  assert.equal(byId.this52.backend.software, 'sub2api');
+  assert.equal(byId['ctm-qzz-io'].type, 'relay');
+  assert.equal(byId['ctm-qzz-io'].website, 'https://ai.ctm.qzz.io:58317');
+  assert.deepEqual(byId['ctm-qzz-io'].api_base_urls, ['https://ai.ctm.qzz.io:58317/v1']);
+  assert.equal(new URL(byId['ctm-qzz-io'].api_base_urls[0]).port, '58317');
+  assert.equal(byId.trtyr.type, 'relay');
+  assert.equal(byId.trtyr.status, 'dead');
+  assert.equal(byId.trtyr.trust_level, 'low');
+  assert.deepEqual(byId.trtyr.api_base_urls, ['https://newapi.trtyr.top/v1']);
+  assert.match(evidence.trtyr.notes, /ENOTFOUND|NXDOMAIN/);
+  assert(!providers.some(p => p.api_base_urls.some(url => /loomyad\.xunfei\.cn/i.test(url))));
+  for (const id of ['cctq', 'baomiao', 'this52', 'ctm-qzz-io', 'trtyr']) {
+    assert.equal(byId[id].sites.length, 1, id);
+    assert.equal(byId[id].sites[0].id, id);
+  }
 });

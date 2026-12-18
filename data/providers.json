@@ -2202,6 +2202,80 @@
     ]
   },
   {
+    "id": "baomiao",
+    "name": "暴喵 API",
+    "aliases": [
+      "baomiao"
+    ],
+    "operator": "暴喵 API",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://open-ai.baomiao.cn",
+    "sites": [
+      {
+        "id": "baomiao",
+        "name": "暴喵 API",
+        "website": "https://open-ai.baomiao.cn",
+        "api_base_urls": [
+          "https://open-ai.baomiao.cn/v1"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-18",
+        "aliases": [
+          "baomiao"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://open-ai.baomiao.cn/v1"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /v1/models one_api_error"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-18",
+    "last_checked": "2026-12-18",
+    "discovery_source": {
+      "channel": "manual",
+      "url": "https://open-ai.baomiao.cn"
+    },
+    "related_ids": [],
+    "related_sites": [
+      "https://www.baomiao.cn"
+    ],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://open-ai.baomiao.cn",
+        "title": "Welcome to nginx!",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "404"
+      },
+      {
+        "url": "https://open-ai.baomiao.cn/v1",
+        "title": "暴喵 API",
+        "checked_at": "2026-12-18",
+        "http": 404,
+        "api_status": "404"
+      }
+    ]
+  },
+  {
     "id": "baseten",
     "name": "Baseten",
     "aliases": [],
@@ -2811,6 +2885,88 @@
         "checked_at": "2026-10-20",
         "http": 200,
         "api_status": "头顶冒火  v0.0.0"
+      }
+    ]
+  },
+  {
+    "id": "cctq",
+    "name": "CCTQ",
+    "aliases": [
+      "cctq.ai"
+    ],
+    "operator": "CCTQ",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://www.cctq.ai",
+    "sites": [
+      {
+        "id": "cctq",
+        "name": "CCTQ",
+        "website": "https://www.cctq.ai",
+        "api_base_urls": [
+          "https://www.cctq.ai/v1"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-18",
+        "aliases": [
+          "cctq.ai"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://www.cctq.ai/v1"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "v1.0.0-rc.52-363-ge7c68e608",
+      "detected_by": "GET /api/status header x-new-api-version"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-18",
+    "last_checked": "2026-12-18",
+    "discovery_source": {
+      "channel": "manual",
+      "url": "https://www.cctq.ai"
+    },
+    "related_ids": [],
+    "related_sites": [
+      "https://doc.cctq.ai"
+    ],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://www.cctq.ai",
+        "title": "New API",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://www.cctq.ai/v1",
+        "title": "CCTQ API",
+        "checked_at": "2026-12-18",
+        "http": 404,
+        "api_status": "401"
+      },
+      {
+        "url": "https://doc.cctq.ai",
+        "title": "CCTQ-Doc",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "200"
       }
     ]
   },
@@ -3964,6 +4120,80 @@
     ]
   },
   {
+    "id": "ctm-qzz-io",
+    "name": "ai.ctm.qzz.io",
+    "aliases": [
+      "ctm.qzz.io",
+      "Codex Proxy RS"
+    ],
+    "operator": "ai.ctm.qzz.io",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://ai.ctm.qzz.io:58317",
+    "sites": [
+      {
+        "id": "ctm-qzz-io",
+        "name": "ai.ctm.qzz.io",
+        "website": "https://ai.ctm.qzz.io:58317",
+        "api_base_urls": [
+          "https://ai.ctm.qzz.io:58317/v1"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-18",
+        "aliases": [
+          "ctm.qzz.io",
+          "Codex Proxy RS"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://ai.ctm.qzz.io:58317/v1"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "codex-proxy-rs",
+      "version": "",
+      "detected_by": "GET /health title Codex Proxy RS"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-18",
+    "last_checked": "2026-12-18",
+    "discovery_source": {
+      "channel": "manual",
+      "url": "https://ai.ctm.qzz.io:58317"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://ai.ctm.qzz.io:58317/health",
+        "title": "Codex Proxy RS",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://ai.ctm.qzz.io:58317/v1",
+        "title": "Codex Proxy RS API",
+        "checked_at": "2026-12-18",
+        "http": 404,
+        "api_status": "404"
+      }
+    ]
+  },
+  {
     "id": "cursorai-art",
     "name": "CURSOR API",
     "aliases": [],
@@ -4052,11 +4282,12 @@
           "https://dashscope.aliyuncs.com/compatible-mode/v1",
           "https://dashscope.aliyuncs.com/apps/anthropic",
           "https://cn-hongkong.dashscope.aliyuncs.com/compatible-mode/v1",
-          "https://cn-hongkong.dashscope.aliyuncs.com/apps/anthropic"
+          "https://cn-hongkong.dashscope.aliyuncs.com/apps/anthropic",
+          "https://portal.qwen.ai/v1"
         ],
         "region": "CN",
         "status": "active",
-        "last_checked": "2026-12-15",
+        "last_checked": "2026-12-18",
         "aliases": [
           "DashScope",
           "Qwen API"
@@ -4097,6 +4328,7 @@
       "https://dashscope.aliyuncs.com/apps/anthropic",
       "https://cn-hongkong.dashscope.aliyuncs.com/compatible-mode/v1",
       "https://cn-hongkong.dashscope.aliyuncs.com/apps/anthropic",
+      "https://portal.qwen.ai/v1",
       "https://dashscope-intl.aliyuncs.com",
       "https://coding-intl.dashscope.aliyuncs.com/v1",
       "https://coding-intl.dashscope.aliyuncs.com/apps/anthropic",
@@ -4125,7 +4357,7 @@
     "region": "CN",
     "status": "active",
     "first_seen": "2026-10-20",
-    "last_checked": "2026-12-15",
+    "last_checked": "2026-12-18",
     "discovery_source": {
       "channel": "known",
       "url": "https://dashscope.aliyuncs.com"
@@ -4160,6 +4392,20 @@
         "url": "https://www.alibabacloud.com/help/en/model-studio/models",
         "title": "Supported Models and Capabilities Overview - Model Studio - Alibaba Cloud_Alibaba Cloud Model Studio(Model Studio) - Alibaba Cloud Model Studio - Alibaba Cloud Documentation Center",
         "checked_at": "2026-11-04",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://portal.qwen.ai/v1",
+        "title": "Qwen OAuth API",
+        "checked_at": "2026-12-18",
+        "http": 404,
+        "api_status": "404"
+      },
+      {
+        "url": "https://github.com/QwenLM/qwen-code/issues/17505",
+        "title": "Qwen Code still offers the discontinued free OAuth tier at sign-in",
+        "checked_at": "2026-12-18",
         "http": 200,
         "api_status": "200"
       }
@@ -12758,6 +13004,100 @@
     ]
   },
   {
+    "id": "this52",
+    "name": "Sub2API",
+    "aliases": [
+      "this52",
+      "sub2api.this52.cn"
+    ],
+    "operator": "Sub2API",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://sub2api.this52.cn",
+    "sites": [
+      {
+        "id": "this52",
+        "name": "Sub2API",
+        "website": "https://sub2api.this52.cn",
+        "api_base_urls": [
+          "https://sub2api.this52.cn",
+          "https://api-cf.this52.cn",
+          "https://api-ppf.this52.cn",
+          "https://api-zg.this52.cn"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-18",
+        "aliases": [
+          "this52",
+          "sub2api.this52.cn"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://sub2api.this52.cn",
+      "https://api-cf.this52.cn",
+      "https://api-ppf.this52.cn",
+      "https://api-zg.this52.cn"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "sub2api",
+      "version": "0.2.30",
+      "detected_by": "GET /api/v1/settings/public"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-18",
+    "last_checked": "2026-12-18",
+    "discovery_source": {
+      "channel": "manual",
+      "url": "https://sub2api.this52.cn"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://sub2api.this52.cn",
+        "title": "Sub2API - AI API Gateway",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "404"
+      },
+      {
+        "url": "https://api-cf.this52.cn",
+        "title": "Sub2API CF线路",
+        "checked_at": "2026-12-18",
+        "http": 403,
+        "api_status": "403"
+      },
+      {
+        "url": "https://api-ppf.this52.cn",
+        "title": "Sub2API - AI API Gateway",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://api-zg.this52.cn",
+        "title": "Sub2API - AI API Gateway",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
     "id": "timicc",
     "name": "TiMi CC",
     "aliases": [],
@@ -13159,6 +13499,76 @@
     ]
   },
   {
+    "id": "trtyr",
+    "name": "newapi.trtyr.top",
+    "aliases": [
+      "trtyr.top"
+    ],
+    "operator": "trtyr.top",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://newapi.trtyr.top",
+    "sites": [
+      {
+        "id": "trtyr",
+        "name": "newapi.trtyr.top",
+        "website": "https://newapi.trtyr.top",
+        "api_base_urls": [
+          "https://newapi.trtyr.top/v1"
+        ],
+        "region": "unverified",
+        "status": "dead",
+        "last_checked": "2026-12-18",
+        "aliases": [
+          "trtyr.top"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://newapi.trtyr.top/v1"
+    ],
+    "api_compat": [],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "dead",
+    "first_seen": "2026-12-18",
+    "last_checked": "2026-12-18",
+    "discovery_source": {
+      "channel": "manual",
+      "url": "https://newapi.trtyr.top"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://newapi.trtyr.top",
+        "title": "newapi.trtyr.top",
+        "checked_at": "2026-12-18",
+        "http": 0,
+        "api_status": "ENOTFOUND"
+      },
+      {
+        "url": "https://newapi.trtyr.top/v1",
+        "title": "newapi.trtyr.top API",
+        "checked_at": "2026-12-18",
+        "http": 0,
+        "api_status": "ENOTFOUND"
+      }
+    ]
+  },
+  {
     "id": "tu-zi",
     "name": "Tu-zi 兔子API",
     "aliases": [
@@ -13175,11 +13585,13 @@
         "name": "Tu-zi 兔子API",
         "website": "https://api.tu-zi.com",
         "api_base_urls": [
-          "https://api.tu-zi.com"
+          "https://api.tu-zi.com",
+          "https://api.ourzhishi.top",
+          "https://apisz.ourzhishi.top"
         ],
         "region": "CN",
         "status": "active",
-        "last_checked": "2026-11-04",
+        "last_checked": "2026-12-18",
         "aliases": [
           "tu-zi"
         ],
@@ -13187,7 +13599,9 @@
       }
     ],
     "api_base_urls": [
-      "https://api.tu-zi.com"
+      "https://api.tu-zi.com",
+      "https://api.ourzhishi.top",
+      "https://apisz.ourzhishi.top"
     ],
     "api_compat": [
       "openai",
@@ -13207,7 +13621,7 @@
     "region": "CN",
     "status": "active",
     "first_seen": "2026-11-04",
-    "last_checked": "2026-11-04",
+    "last_checked": "2026-12-18",
     "discovery_source": {
       "channel": "cc-switch",
       "url": "https://github.com/farion1231/cc-switch"
@@ -13221,6 +13635,20 @@
         "url": "https://api.tu-zi.com",
         "title": "兔子API",
         "checked_at": "2026-11-04",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://api.ourzhishi.top",
+        "title": "API 转发服务",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://apisz.ourzhishi.top",
+        "title": "API 转发服务",
+        "checked_at": "2026-12-18",
         "http": 200,
         "api_status": "200"
       }
@@ -14611,11 +15039,15 @@
         "name": "讯飞星辰 MaaS",
         "website": "https://maas.xfyun.cn",
         "api_base_urls": [
-          "https://maas-api.cn-huabei-1.xf-yun.com"
+          "https://maas-api.cn-huabei-1.xf-yun.com",
+          "https://maas-coding-api.cn-huabei-1.xf-yun.com/v2",
+          "https://maas-coding-api.cn-huabei-1.xf-yun.com/anthropic",
+          "https://maas-coding-api.cn-huabei-1.xf-yun.com/v1/responses",
+          "https://maas-coding-api.cn-huabei-1.xf-yun.com/v1"
         ],
         "region": "CN",
         "status": "active",
-        "last_checked": "2026-11-04",
+        "last_checked": "2026-12-18",
         "aliases": [
           "Astron MaaS"
         ],
@@ -14623,7 +15055,11 @@
       }
     ],
     "api_base_urls": [
-      "https://maas-api.cn-huabei-1.xf-yun.com"
+      "https://maas-api.cn-huabei-1.xf-yun.com",
+      "https://maas-coding-api.cn-huabei-1.xf-yun.com/v2",
+      "https://maas-coding-api.cn-huabei-1.xf-yun.com/anthropic",
+      "https://maas-coding-api.cn-huabei-1.xf-yun.com/v1/responses",
+      "https://maas-coding-api.cn-huabei-1.xf-yun.com/v1"
     ],
     "api_compat": [
       "openai",
@@ -14643,7 +15079,7 @@
     "region": "CN",
     "status": "active",
     "first_seen": "2026-11-04",
-    "last_checked": "2026-11-04",
+    "last_checked": "2026-12-18",
     "discovery_source": {
       "channel": "cc-switch",
       "url": "https://github.com/farion1231/cc-switch"
@@ -14673,6 +15109,20 @@
         "checked_at": "2026-11-04",
         "http": 200,
         "api_status": "200"
+      },
+      {
+        "url": "https://www.xfyun.cn/doc/spark/CodingPlan.html",
+        "title": "讯飞星辰 MaaS · Astron Coding Plan 使用文档 | 讯飞开放平台文档中心",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://maas-coding-api.cn-huabei-1.xf-yun.com/v2",
+        "title": "Astron Coding Plan OpenAI 协议",
+        "checked_at": "2026-12-18",
+        "http": 401,
+        "api_status": "401"
       }
     ]
   },

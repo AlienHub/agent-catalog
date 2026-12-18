@@ -178,7 +178,7 @@ import dataset from '@alienhub/agent-atlas/dataset.json' with { type: 'json' };
 
 ## 数据含义与限制
 
-当前导入快照为 v0.67（2026-12-15），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围、`provider_count`（供应商条数）与 `provider_site_count`（站点/地址数）。`website/` 中不维护第二份数据。产品归组、`chinese_agents` 口径与 `type`/`svg_status` 词表见 [目录约定](./docs/catalog-conventions.md)。
+当前导入快照为 v0.68（2026-12-18），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围、`provider_count`（供应商条数）与 `provider_site_count`（站点/地址数）。`website/` 中不维护第二份数据。产品归组、`chinese_agents` 口径与 `type`/`svg_status` 词表见 [目录约定](./docs/catalog-conventions.md)。
 
 - `id` 标识应用的具体条目、形态或版本；已有 ID 应保持稳定
 - `product_id` 关联同一产品的不同条目，`vendor_id` 关联供应商，不能用条目数量冒充独立产品数量
@@ -1020,3 +1020,26 @@ Logo：Lumo Code 沿用已核验 `lumo.svg`。bubugx Lumo / Phasor 无纯矢量 
 - **硅基流动 / 阶跃星辰 / 火山引擎**：官方 `/v1`、`/step_plan`、`/api/coding` 与 `/api/plan` 路径
 
 未收录：WorkBuddy；`https://cloudcode-pa.googleapis.com`；trial 域；WorkspaceId 占位域；当前公开文档未列出的 `api.lkeap.cloud.tencent.com/plan/v3`。
+
+## v0.68 补录 8 个供应商及中转站 API 地址（2026-12-18）
+
+应用目录保持 v0.62：636 条应用 / 437 个产品。未改 `data/schema.json`。未恢复 `former_ids`。共享 `dataVersion` **0.68**，相对 v0.67 / `main` @ `0a4478f`。
+
+在既有供应商上补录用户点名的 API 基址；新增 5 条中转站（按运营域名各一条）。不为备用节点另建记录。跳过 `https://loomyad.xunfei.cn/api/v1`。
+
+- **兔子API**（`tu-zi`）：广州无前端 `https://api.ourzhishi.top`；深圳无前端 `https://apisz.ourzhishi.top`（主站与两节点 `/api/status` 均自称 system_name=兔子API）
+- **讯飞星辰 MaaS**（`xfyun-astron`）：Astron Coding Plan 文档中的 `/v2`、`/anthropic`、`/v1/responses`、Codex `/v1`；保留 `https://maas-api.cn-huabei-1.xf-yun.com`
+- **阿里云百炼**（`dashscope`）：`https://portal.qwen.ai/v1`（证书属于阿里巴巴 `qwen.ai`）。免费 OAuth 档 2026-04-15 停用（QwenLM/qwen-code#17505），端点仍对鉴权请求返回 401
+- **CCTQ**（`cctq`）：公开商业 New API 中转，`https://www.cctq.ai/v1`，system_name=CCTQ
+- **暴喵 API**（`baomiao`）：`https://open-ai.baomiao.cn/v1`，`/v1/models` 返回 `one_api_error`
+- **Sub2API**（`this52`）：邀请码实例 `https://sub2api.this52.cn` 及其 public settings 线路 `api-cf` / `api-ppf` / `api-zg`
+- **ai.ctm.qzz.io**（`ctm-qzz-io`）：免费 `qzz.io` 子域 Codex Proxy RS，基址保留端口 `https://ai.ctm.qzz.io:58317/v1`
+- **newapi.trtyr.top**（`trtyr`）：用户点名记录；2026-12-18 DNS ENOTFOUND / 悬空 CNAME，`status=dead`
+
+| 口径 | v0.67 | v0.68 |
+| --- | ---: | ---: |
+| 供应商记录 | 209 | **214** |
+| 站点 / 地址 | 221 | **226** |
+| model-vendor | 24 | 24 |
+| third-party | 81 | 81 |
+| relay | 104 | **109** |
