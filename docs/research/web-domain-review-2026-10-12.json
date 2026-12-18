@@ -5158,6 +5158,30 @@
         }
       ],
       "notes": "2026-12-07 新增已核验 Web 入口 app.obvious.ai。营销站 www.obvious.ai 不是应用主机。"
+    },
+    {
+      "id": "baizhi-cloud-web",
+      "name": "长亭百智云",
+      "website": "https://baizhi.cloud/",
+      "status": "verified",
+      "domains": [
+        "baizhi.cloud"
+      ],
+      "sources": [
+        {
+          "url": "https://baizhi.cloud/",
+          "title": "长亭百智云官网与控制台主机 baizhi.cloud"
+        },
+        {
+          "url": "https://baizhi.cloud/sign-in?redirect=%2Fconsole%2Fapps",
+          "title": "已核验登录/控制台入口"
+        },
+        {
+          "url": "https://baizhi.cloud/about",
+          "title": "关于我们：长亭科技开发"
+        }
+      ],
+      "notes": "2026-12-18 新增已核验 Web 入口 baizhi.cloud。work.baizhi.cloud 仍是百智办公产品站，不写入本条 web_domains。"
     }
   ],
   "added_web_records_20261013": 4,
@@ -5185,5 +5209,6 @@
   "added_web_records_20261124": 2,
   "added_web_records_20261130": 3,
   "added_web_records_20261203": 1,
-  "added_web_records_20261207": 3
+  "added_web_records_20261207": 3,
+  "added_web_records_20261218": 1
 }

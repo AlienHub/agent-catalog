@@ -2239,6 +2239,162 @@
     ]
   },
   {
+    "id": "baizhi-cloud",
+    "name": "长亭百智云",
+    "aliases": [
+      "百智云",
+      "baizhi.cloud",
+      "百智办公",
+      "MonkeyAI",
+      "MonkeyCode"
+    ],
+    "operator": "长亭科技",
+    "vendor_id": "chaitin",
+    "type": "third-party",
+    "trust_level": "high",
+    "website": "https://baizhi.cloud",
+    "sites": [
+      {
+        "id": "baizhi-cloud",
+        "name": "长亭百智云",
+        "website": "https://baizhi.cloud",
+        "api_base_urls": [],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-18",
+        "aliases": [
+          "百智云",
+          "baizhi.cloud"
+        ]
+      },
+      {
+        "id": "baizhi-models",
+        "name": "百智云模型商店",
+        "website": "https://ai-models.app.baizhi.cloud",
+        "api_base_urls": [
+          "https://ai-models.app.baizhi.cloud/api/openai/chat/completions",
+          "https://ai-models.app.baizhi.cloud/api/openai/responses",
+          "https://ai-models.app.baizhi.cloud/api/anthropic/v1/messages"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-18",
+        "aliases": [
+          "模型商店"
+        ]
+      },
+      {
+        "id": "baizhi-office",
+        "name": "百智办公",
+        "website": "https://work.baizhi.cloud",
+        "api_base_urls": [],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-18",
+        "aliases": [
+          "MonkeyAI",
+          "百智办公"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://ai-models.app.baizhi.cloud/api/openai/chat/completions",
+      "https://ai-models.app.baizhi.cloud/api/openai/responses",
+      "https://ai-models.app.baizhi.cloud/api/anthropic/v1/messages"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-18",
+    "last_checked": "2026-12-18",
+    "discovery_source": {
+      "channel": "official-docs",
+      "url": "https://baizhi.cloud"
+    },
+    "related_ids": [],
+    "related_sites": [
+      "https://baizhi.cloud/landing/model-square",
+      "https://baizhi.cloud/landing/monkeycode",
+      "https://modelsquare.docs.baizhi.cloud",
+      "https://monkeycode-ai.net"
+    ],
+    "icon": "",
+    "svg_status": "缺失：页头与 rel=icon 为官方 PNG；/favicon.svg 是 Astro 默认框架标，不是百智云品牌矢量",
+    "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
+    "evidence": [
+      {
+        "url": "https://baizhi.cloud",
+        "title": "长亭百智云 | 全新一代 AI 基础服务",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://baizhi.cloud/landing/model-square",
+        "title": "一站式大模型 API 服务平台 | 长亭百智云",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://ai-models.app.baizhi.cloud/api/openai/chat/completions",
+        "title": "模型商店 OpenAI Chat 路径（无密钥 401）",
+        "checked_at": "2026-12-18",
+        "http": 401,
+        "api_status": "401"
+      },
+      {
+        "url": "https://ai-models.app.baizhi.cloud/api/openai/responses",
+        "title": "模型商店 OpenAI Response 路径（无密钥 401）",
+        "checked_at": "2026-12-18",
+        "http": 401,
+        "api_status": "401"
+      },
+      {
+        "url": "https://ai-models.app.baizhi.cloud/api/anthropic/v1/messages",
+        "title": "模型商店 Anthropic Messages 路径（无密钥 401）",
+        "checked_at": "2026-12-18",
+        "http": 401,
+        "api_status": "401"
+      },
+      {
+        "url": "https://modelsquare.docs.baizhi.cloud/node/01a123f1-5cc4-7dda-963a-8a8a5075051e",
+        "title": "官方文档给出的三类调用路径",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://work.baizhi.cloud",
+        "title": "百智办公产品站（同供应商，无独立 LLM API 基址）",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://baizhi.cloud/landing/monkeycode",
+        "title": "MonkeyCode 落地页（同供应商产品，无独立 LLM API 基址）",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
     "id": "baomiao",
     "name": "暴喵 API",
     "aliases": [
