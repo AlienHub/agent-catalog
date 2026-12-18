@@ -16277,5 +16277,33 @@
     ],
     "web_domain_status": "verified",
     "web_domain_verified_at": "2026-12-07"
+  },
+  {
+    "id": "baizhi-cloud-web",
+    "name": "长亭百智云",
+    "aliases": [
+      "百智云",
+      "baizhi.cloud"
+    ],
+    "vendor": "长亭科技 Chaitin",
+    "type": "AI 应用构建",
+    "website": "https://baizhi.cloud/",
+    "platforms": [
+      "Web"
+    ],
+    "icon": "icons/baizhi-cloud.png",
+    "vendor_id": "chaitin",
+    "product_id": "baizhi-cloud",
+    "interfaces": [
+      "Web"
+    ],
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [
+      "baizhi.cloud"
+    ],
+    "web_domain_status": "verified",
+    "web_domain_verified_at": "2026-12-18"
   }
 ]

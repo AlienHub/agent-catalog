@@ -2421,5 +2421,16 @@
         "title": "Obvious 官方定价：Standard / Pro / Enterprise"
       }
     ]
+  },
+  "baizhi-cloud-web": {
+    "offer": "paid-service",
+    "verified_at": "2026-12-18",
+    "notes": "官方计费标准按积分结算模型商店与多项在线服务（文档写明 1 元 = 100 积分），并有企业算力补贴活动。按已核验官方付费服务记录，不记录易变价格。此标签不表示必须付费才能打开官网。",
+    "sources": [
+      {
+        "url": "https://modelsquare.docs.baizhi.cloud/node/019fb61d-8a78-76e1-97c7-bc80b8eb432b",
+        "title": "百智云官方计费标准：模型商店及其他在线服务按积分计价"
+      }
+    ]
   }
 }

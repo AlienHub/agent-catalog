@@ -178,7 +178,7 @@ import dataset from '@alienhub/agent-atlas/dataset.json' with { type: 'json' };
 
 ## 数据含义与限制
 
-当前导入快照为 v0.69（2026-12-18），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围、`provider_count`（供应商条数）与 `provider_site_count`（站点/地址数）。`website/` 中不维护第二份数据。产品归组、`chinese_agents` 口径与 `type`/`svg_status` 词表见 [目录约定](./docs/catalog-conventions.md)。
+当前导入快照为 v0.70（2026-12-18），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围、`provider_count`（供应商条数）与 `provider_site_count`（站点/地址数）。`website/` 中不维护第二份数据。产品归组、`chinese_agents` 口径与 `type`/`svg_status` 词表见 [目录约定](./docs/catalog-conventions.md)。
 
 - `id` 标识应用的具体条目、形态或版本；已有 ID 应保持稳定
 - `product_id` 关联同一产品的不同条目，`vendor_id` 关联供应商，不能用条目数量冒充独立产品数量
@@ -1060,3 +1060,24 @@ Logo：Lumo Code 沿用已核验 `lumo.svg`。bubugx Lumo / Phasor 无纯矢量 
 | model-vendor | **22** | 24 |
 | third-party | **53** | 81 |
 | relay | 0 | 109 |
+
+## v0.70 长亭百智云（2026-12-18）
+
+新增 1 条应用、1 个产品，目录共 **637** 条应用、**438** 个产品。未改 `data/schema.json`。未恢复 `former_ids`。共享 `dataVersion` **0.70**，相对 v0.69 / `main` @ `68c97da`。
+
+长亭科技名下百智云、MonkeyCode、百智办公在应用目录统一 `vendor: "长亭科技 Chaitin"`、`vendor_id: "chaitin"`，各自保持独立 `product_id`（`baizhi-cloud` / `monkeycode` / `monkeyai`），不是互相更名。
+
+- **长亭百智云 Web**（`baizhi-cloud-web`）：官网与控制台主机 `baizhi.cloud`。类型 **AI 应用构建**。收录官方页头 PNG，未把 Astro 默认 `/favicon.svg` 当作品牌矢量。
+- **百智办公 Web 域名不变**：`monkeyai-web` 的 `website` 仍是 `https://work.baizhi.cloud/`，已核验应用主机仍是 `demo.monkeycode-ai.com`，不把 `baizhi.cloud` 写进该条 `web_domains`。
+- **供应商一条记录**：`baizhi-cloud`，`operator: "长亭科技"`，`vendor_id: "chaitin"`。`sites[]` 含百智云平台、模型商店、百智办公产品站。已核验 API 仅为模型商店路径级基址 `https://ai-models.app.baizhi.cloud/api/openai/chat/completions`、`/api/openai/responses`、`/api/anthropic/v1/messages`（无密钥 HTTP 401）。未编造模型 ID，未把主机 `/v1` 记为 API 基址。供应商 `icon` 留空（仅官方 PNG，目录供应商侧要求 SVG）。
+
+未收录：百智云桌面/CLI；智能语音 `asrmodel.app.baizhi.cloud`；把 MonkeyCode / 百智办公拆成第二条供应商。
+
+| 口径 | v0.69 | v0.70 |
+| --- | ---: | ---: |
+| 应用 / 产品 | 636 / 437 | **637 / 438** |
+| 供应商记录 | 214 | **215** |
+| 站点 / 地址 | 226 | **229** |
+| model-vendor | 24 | 24 |
+| third-party | 81 | **82** |
+| relay | 109 | 109 |

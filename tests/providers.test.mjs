@@ -17,10 +17,10 @@ test('provider catalog count, unique IDs and metadata', async () => {
   assert.equal(validated.providers.length, providers.length);
   assert.equal(metadata.provider_count, providers.length);
   assert.equal(metadata.provider_site_count, siteCount);
-  assert.equal(metadata.dataVersion, '0.69');
+  assert.equal(metadata.dataVersion, '0.70');
   assert.equal(new Set(providers.map(p => p.id)).size, providers.length);
-  assert.equal(providers.length, 214);
-  assert.equal(siteCount, 226);
+  assert.equal(providers.length, 215);
+  assert.equal(siteCount, 229);
   assert(providers.length >= 100, 'taxonomy expansion should keep a substantial operating catalog');
 });
 
@@ -57,7 +57,7 @@ test('provider URLs, type and status enumerations', () => {
   }
   assert.equal(Object.values(counts).reduce((a, b) => a + b, 0), providers.length);
   assert.equal(counts['model-vendor'], 24);
-  assert.equal(counts['third-party'], 81);
+  assert.equal(counts['third-party'], 82);
   assert.equal(counts.relay, 109);
   assert(!providers.some(p => ['official', 'aggregator', 'third-party-proxy', 'community-relay'].includes(p.type)));
 });
@@ -102,7 +102,7 @@ test('historical ids remain resolvable after supplier collapse', () => {
   assert.equal(resolveProvider(providers, 'kimi-coding').id, 'moonshot');
   assert.equal(resolveProvider(providers, 'zai').id, 'bigmodel');
   assert.equal(resolveProvider(providers, 'byteplus-ark').id, 'volcengine-ark');
-  assert.equal(new Set(providers.flatMap(p => p.sites.map(site => site.id))).size, 226);
+  assert.equal(new Set(providers.flatMap(p => p.sites.map(site => site.id))).size, 229);
 });
 
 test('v0.64 writes model vendors and third parties as suppliers with grouped sites', () => {
@@ -319,4 +319,32 @@ test('v0.69 operator, vendor_id, icon and svg_status', async () => {
   assert.equal(counts['model-vendor'].svg, 22);
   assert(counts['third-party'].svg >= 50, 'major third-party SVG coverage');
   assert.equal(counts.relay.svg, 0);
+});
+
+test('v0.70 Chaitin 长亭百智云 is one supplier covering Baizhi Cloud product sites', () => {
+  const byId = Object.fromEntries(providers.map(p => [p.id, p]));
+  const chaitin = providers.filter(p => p.vendor_id === 'chaitin' || p.operator === '长亭科技' || /baizhi|chaitin|monkeycode|monkeyai|百智/i.test(JSON.stringify(p)));
+  assert.equal(chaitin.length, 1);
+  const provider = byId['baizhi-cloud'];
+  assert.equal(provider.operator, '长亭科技');
+  assert.equal(provider.vendor_id, 'chaitin');
+  assert.equal(provider.type, 'third-party');
+  assert.equal(provider.trust_level, 'high');
+  assert.equal(provider.website, 'https://baizhi.cloud');
+  assert.deepEqual(provider.sites.map(site => site.id), ['baizhi-cloud', 'baizhi-models', 'baizhi-office']);
+  assert.equal(provider.sites.find(site => site.id === 'baizhi-cloud').api_base_urls.length, 0);
+  assert.equal(provider.sites.find(site => site.id === 'baizhi-office').website, 'https://work.baizhi.cloud');
+  assert.deepEqual(provider.sites.find(site => site.id === 'baizhi-office').api_base_urls, []);
+  assert.deepEqual(provider.api_base_urls, [
+    'https://ai-models.app.baizhi.cloud/api/openai/chat/completions',
+    'https://ai-models.app.baizhi.cloud/api/openai/responses',
+    'https://ai-models.app.baizhi.cloud/api/anthropic/v1/messages',
+  ]);
+  assert(provider.aliases.includes('百智办公'));
+  assert(provider.aliases.includes('MonkeyCode'));
+  assert(provider.related_sites.includes('https://baizhi.cloud/landing/monkeycode'));
+  assert(!('former_ids' in provider));
+  assert.equal(provider.icon, '');
+  assert.match(provider.svg_status, /^缺失/);
+  assert.match(evidence['baizhi-cloud'].notes, /不拆成多个供应商/);
 });

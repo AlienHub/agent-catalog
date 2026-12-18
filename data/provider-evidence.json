@@ -1401,6 +1401,126 @@
       }
     ]
   },
+  "baizhi-cloud": {
+    "notes": "2026-12-18 无登录、无付费、无 API key 探测。长亭百智云（baizhi.cloud）为北京长亭科技有限公司的一站式 AI 基础服务平台；vendor_id=chaitin，operator=长亭科技。与应用目录 MonkeyCode / 百智办公同一法律主体，按供应商一条记录收录：sites 含百智云平台、模型商店、百智办公产品站，不拆成多个供应商。模型商店官方文档给出路径级接口 /api/openai/chat/completions、/api/openai/responses、/api/anthropic/v1/messages；计费页将控制台放在 https://ai-models.app.baizhi.cloud/console/models。将上述路径接到该官方主机后，无密钥 GET 均 HTTP 401，不是 SPA HTML 回退。未把 /v1 或主机根路径记为 API 基址（根路径与 /v1 返回 HTML 200）。百智办公官网 work.baizhi.cloud 与 MonkeyCode 落地页 /landing/monkeycode、monkeycode-ai.net 无独立已核验 LLM API 基址，只作为产品站/相关站，不另建供应商。未把智能语音 https://asrmodel.app.baizhi.cloud/openapi/v1 写入本 LLM 供应商记录。未编造模型 ID 列表。页头品牌为 PNG；/favicon.svg 为 Astro 默认标，供应商 icon 留空。",
+    "checked_at": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://baizhi.cloud",
+        "title": "长亭百智云官网"
+      },
+      {
+        "url": "https://baizhi.cloud/landing/model-square",
+        "title": "模型商店落地页"
+      },
+      {
+        "url": "https://modelsquare.docs.baizhi.cloud/node/01a123f1-5cc4-7dda-963a-8a8a5075051e",
+        "title": "官方模型商店文档：三类调用路径"
+      },
+      {
+        "url": "https://modelsquare.docs.baizhi.cloud/node/019fb61d-8a78-76e1-97c7-bc80b8eb432b",
+        "title": "官方计费标准：模型商店控制台主机 ai-models.app.baizhi.cloud"
+      },
+      {
+        "url": "https://ai-models.app.baizhi.cloud",
+        "title": "模型商店控制台 / API 主机"
+      },
+      {
+        "url": "https://work.baizhi.cloud",
+        "title": "百智办公产品站"
+      },
+      {
+        "url": "https://baizhi.cloud/landing/monkeycode",
+        "title": "MonkeyCode 落地页"
+      },
+      {
+        "url": "https://monkeycode-ai.net",
+        "title": "MonkeyCode 官网"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://baizhi.cloud/",
+        "title": "长亭百智云",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://baizhi.cloud/"
+      },
+      {
+        "url": "https://ai-models.app.baizhi.cloud/",
+        "title": "模型商店主机",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://ai-models.app.baizhi.cloud/"
+      },
+      {
+        "url": "https://ai-models.app.baizhi.cloud/api/openai/chat/completions",
+        "title": "OpenAI Chat 路径状态码",
+        "checked_at": "2026-12-18",
+        "http": 401,
+        "api_status": "401",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://ai-models.app.baizhi.cloud/api/openai/chat/completions"
+      },
+      {
+        "url": "https://ai-models.app.baizhi.cloud/api/openai/responses",
+        "title": "OpenAI Response 路径状态码",
+        "checked_at": "2026-12-18",
+        "http": 401,
+        "api_status": "401",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://ai-models.app.baizhi.cloud/api/openai/responses"
+      },
+      {
+        "url": "https://ai-models.app.baizhi.cloud/api/anthropic/v1/messages",
+        "title": "Anthropic Messages 路径状态码",
+        "checked_at": "2026-12-18",
+        "http": 401,
+        "api_status": "401",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://ai-models.app.baizhi.cloud/api/anthropic/v1/messages"
+      },
+      {
+        "url": "https://ai-models.app.baizhi.cloud/api/anthropic/v1/models",
+        "title": "/api/anthropic/v1/models 状态码（文档未列此路径，仅作探测）",
+        "checked_at": "2026-12-18",
+        "http": 401,
+        "api_status": "401",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://ai-models.app.baizhi.cloud/api/anthropic/v1/models"
+      },
+      {
+        "url": "https://work.baizhi.cloud/",
+        "title": "百智办公产品站",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://work.baizhi.cloud/"
+      },
+      {
+        "url": "https://baizhi.cloud/landing/monkeycode",
+        "title": "MonkeyCode 落地页",
+        "checked_at": "2026-12-18",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://baizhi.cloud/landing/monkeycode"
+      }
+    ]
+  },
   "baomiao": {
     "notes": "2026-12-18 无登录、无付费、无 API key 探测。运营域 https://open-ai.baomiao.cn，证书 SAN *.baomiao.cn / baomiao.cn。根路径 nginx 默认页 HTTP 200；GET /api/status HTTP 404；GET /v1/models HTTP 401，body type=one_api_error（「未提供令牌」）。品牌站 https://www.baomiao.cn 标题「暴喵官网｜修复匠、变声器与 AI 管家」，写入 related_sites，不另建记录。backend 记为 new-api/one-api 属性。",
     "checked_at": "2026-12-18",
