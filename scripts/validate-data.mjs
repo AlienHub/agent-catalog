@@ -110,6 +110,13 @@ export async function validateData() {
     assert.equal(new Set(members).size, members.length, `Duplicate collection IDs: ${name}`);
     for (const id of members) assert(ids.has(id), `Unknown collection ID: ${name}/${id}`);
   }
+  const providersForIcons = JSON.parse(await readFile(resolve(root, 'data/providers.json'), 'utf8'));
+  for (const provider of providersForIcons) {
+    if (provider.icon) {
+      assert(/^icons\/[a-z0-9-]+\.(?:svg|png)$/.test(provider.icon), `Nonportable provider Logo path: ${provider.id}/${provider.icon}`);
+      iconPaths.add(provider.icon);
+    }
+  }
   const svgs = {}; const pngs = {};
   for (const path of [...iconPaths].sort()) {
     const bytes = await readFile(resolve(root, 'assets', path));

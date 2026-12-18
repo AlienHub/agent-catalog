@@ -1,6 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { resolveProvider, validateProviders } from '../scripts/validate-providers.mjs';
 
 const providers = JSON.parse(await readFile(new URL('../data/providers.json', import.meta.url)));
@@ -14,7 +17,7 @@ test('provider catalog count, unique IDs and metadata', async () => {
   assert.equal(validated.providers.length, providers.length);
   assert.equal(metadata.provider_count, providers.length);
   assert.equal(metadata.provider_site_count, siteCount);
-  assert.equal(metadata.dataVersion, '0.68');
+  assert.equal(metadata.dataVersion, '0.69');
   assert.equal(new Set(providers.map(p => p.id)).size, providers.length);
   assert.equal(providers.length, 214);
   assert.equal(siteCount, 226);
@@ -30,6 +33,11 @@ test('provider URLs, type and status enumerations', () => {
   assert(!schema.items.required.includes('former_ids'));
   assert(!('former_ids' in schema.items.properties));
   assert(schema.items.required.includes('sites'));
+  assert(schema.items.required.includes('svg_status'));
+  assert(schema.items.required.includes('icon'));
+  assert(schema.items.required.includes('operator'));
+  assert(!schema.items.required.includes('vendor_id'));
+  assert('vendor_id' in schema.items.properties);
   const counts = { 'model-vendor': 0, 'third-party': 0, relay: 0 };
   for (const provider of providers) {
     assert(types.includes(provider.type), provider.id);
@@ -267,4 +275,48 @@ test('v0.68 user-approved API bases and relays', () => {
     assert.equal(byId[id].sites.length, 1, id);
     assert.equal(byId[id].sites[0].id, id);
   }
+});
+
+test('v0.69 operator, vendor_id, icon and svg_status', async () => {
+  const apps = JSON.parse(await readFile(new URL('../data/dataset.json', import.meta.url)));
+  const vendorIds = new Set(apps.map(app => app.vendor_id));
+  const iconsRoot = fileURLToPath(new URL('../assets/icons/', import.meta.url));
+  const byId = Object.fromEntries(providers.map(p => [p.id, p]));
+  const counts = { 'model-vendor': { svg: 0, total: 0 }, 'third-party': { svg: 0, total: 0 }, relay: { svg: 0, total: 0 } };
+  for (const provider of providers) {
+    assert(provider.operator.trim() === provider.operator, provider.id);
+    assert(typeof provider.svg_status === 'string' && provider.svg_status.trim(), provider.id);
+    if (provider.icon) {
+      assert(provider.icon.endsWith('.svg'), provider.id);
+      assert(existsSync(join(iconsRoot, provider.icon.slice('icons/'.length))), `${provider.id} ${provider.icon}`);
+      assert(!provider.svg_status.startsWith('缺失'), provider.id);
+    } else {
+      assert(provider.svg_status.startsWith('缺失'), provider.id);
+    }
+    if (provider.vendor_id) assert(vendorIds.has(provider.vendor_id), `${provider.id}/${provider.vendor_id}`);
+    counts[provider.type].total++;
+    if (provider.icon.endsWith('.svg')) counts[provider.type].svg++;
+  }
+  assert.equal(byId['google-gemini'].operator, 'Google');
+  assert.equal(byId['google-gemini'].vendor_id, 'google');
+  assert.equal(byId['google-gemini'].icon, 'icons/gemini.svg');
+  assert.equal(byId['azure-openai'].operator, 'Microsoft');
+  assert.equal(byId.dashscope.operator, '阿里云');
+  assert.equal(byId['tencent-hunyuan'].operator, '腾讯云');
+  assert.equal(byId['xfyun-astron'].operator, '科大讯飞');
+  assert.equal(byId['baidu-qianfan'].operator, '百度智能云');
+  assert.equal(byId['volcengine-ark'].operator, '火山引擎');
+  assert.equal(byId.bigmodel.operator, '智谱 AI');
+  assert.equal(byId.longcat.operator, '美团');
+  assert.equal(byId.poe.operator, 'Quora');
+  assert.equal(byId['tu-zi'].operator, '兔子API');
+  assert.equal(byId['ctm-qzz-io'].operator, 'ai.ctm.qzz.io');
+  assert.equal(byId.trtyr.operator, 'trtyr.top');
+  assert.equal(byId.writer.icon, '');
+  assert.match(byId.writer.svg_status, /wordmark/);
+  assert.equal(byId.ai21.icon, '');
+  assert.match(byId.ai21.svg_status, /wordmark/);
+  assert.equal(counts['model-vendor'].svg, 22);
+  assert(counts['third-party'].svg >= 50, 'major third-party SVG coverage');
+  assert.equal(counts.relay.svg, 0);
 });

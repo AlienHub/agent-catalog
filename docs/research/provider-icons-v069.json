@@ -1,0 +1,496 @@
+{
+  "checked_at": "2026-12-18",
+  "lobe_base": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons",
+  "simple_icons": "https://cdn.jsdelivr.net/npm/simple-icons@15.22.0/icons",
+  "reuse": {
+    "openai": "icons/chatgpt.svg",
+    "anthropic": "icons/claude.svg",
+    "deepseek": "icons/deepseek.svg",
+    "google-gemini": "icons/gemini.svg",
+    "meta-llama": "icons/meta-ai.svg",
+    "minimax": "icons/minimax.svg",
+    "mistral": "icons/mistral-vibe.svg",
+    "moonshot": "icons/kimi.svg",
+    "perplexity": "icons/perplexity.svg",
+    "stepfun": "icons/stepfun.svg",
+    "xai": "icons/grok.svg",
+    "bigmodel": "icons/qingyan.svg",
+    "baidu-qianfan": "icons/wenxin.svg",
+    "dashscope": "icons/qianwen.svg",
+    "github-copilot": "icons/github-copilot.svg",
+    "clinepass": "icons/cline.svg",
+    "opencode-zen": "icons/opencode.svg",
+    "poe": "icons/poe.svg",
+    "snowflake-cortex": "icons/snowflake-cortex-code.svg",
+    "xfyun-astron": "icons/spark.svg"
+  },
+  "lobeNew": {
+    "ai21": "ai21.svg",
+    "baichuan": "baichuan-color.svg",
+    "bailing": "antgroup-color.svg",
+    "cohere": "cohere-color.svg",
+    "inception": "inception.svg",
+    "longcat": "longcat-color.svg",
+    "poolside": "poolside-color.svg",
+    "sensenova": "sensenova-color.svg",
+    "upstage": "upstage-color.svg",
+    "xiaomi-mimo": "xiaomimimo.svg",
+    "yi": "yi-color.svg",
+    "ai302": "ai302-color.svg",
+    "aihubmix": "aihubmix-color.svg",
+    "amazon-bedrock": "bedrock-color.svg",
+    "atlascloud": "atlascloud.svg",
+    "azure-openai": "azureai-color.svg",
+    "baseten": "baseten.svg",
+    "cerebras": "cerebras-color.svg",
+    "chutes": "chutes.svg",
+    "cloudflare-ai-gateway": "cloudflare-color.svg",
+    "crusoe": "crusoe-color.svg",
+    "deepinfra": "deepinfra-color.svg",
+    "digitalocean-inference": "digitalocean.svg",
+    "featherless": "featherless-color.svg",
+    "fireworks": "fireworks-color.svg",
+    "friendli": "friendli.svg",
+    "gmicloud": "gmicloud.svg",
+    "google-vertex": "vertexai-color.svg",
+    "groq": "groq.svg",
+    "huggingface": "huggingface-color.svg",
+    "hyperbolic": "hyperbolic-color.svg",
+    "ibm-watsonx": "ibm.svg",
+    "io-net": "ionet.svg",
+    "lambda-ai": "lambda.svg",
+    "llmgateway": "llmgateway.svg",
+    "modelscope": "modelscope-color.svg",
+    "nebius": "nebius.svg",
+    "novita": "novita-color.svg",
+    "nvidia-nim": "nvidia-color.svg",
+    "openrouter": "openrouter-color.svg",
+    "ppinfra": "ppio-color.svg",
+    "qiniu-ai": "qiniu-color.svg",
+    "replicate": "replicate.svg",
+    "sambanova": "sambanova-color.svg",
+    "siliconflow": "siliconcloud-color.svg",
+    "streamlake": "streamlake-color.svg",
+    "tencent-hunyuan": "tencentcloud-color.svg",
+    "together-ai": "together-color.svg",
+    "venice": "venice-color.svg",
+    "vercel-ai-gateway": "vercel.svg",
+    "volcengine-ark": "volcengine-color.svg"
+  },
+  "simpleNew": {
+    "databricks": "databricks.svg",
+    "modal": "modal.svg",
+    "ovhcloud-ai": "ovh.svg",
+    "scaleway": "scaleway.svg",
+    "vultr-inference": "vultr.svg"
+  },
+  "sources": [
+    {
+      "provider_id": "ai302",
+      "path": "assets/icons/ai302.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "35ede625cfc22335fc9b252e96dc7992e4e08a399bb7a714f8570f6779d19e11",
+      "bytes": 1484
+    },
+    {
+      "provider_id": "aihubmix",
+      "path": "assets/icons/aihubmix.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "e0ba11dd4b14fce9df434604cb081749b8f3347392d263d7d6f291b81f113f7f",
+      "bytes": 1441
+    },
+    {
+      "provider_id": "amazon-bedrock",
+      "path": "assets/icons/amazon-bedrock.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "a149a5678ce2b5d821759aabca7b815867027a8231a76723b3673580e8177a60",
+      "bytes": 2270
+    },
+    {
+      "provider_id": "atlascloud",
+      "path": "assets/icons/atlascloud.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "f4b4170259c722a970176763fd9f3b18fe34a661e063afb88ae340f4c7ff1474",
+      "bytes": 473
+    },
+    {
+      "provider_id": "azure-openai",
+      "path": "assets/icons/azure-openai.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "89bef85d67f45984dba85f8d7e6a8ed91585f706c43f7236a89590d8f4940fde",
+      "bytes": 2606
+    },
+    {
+      "provider_id": "baichuan",
+      "path": "assets/icons/baichuan.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "7d49311206402734850ed9dc112759780429bb363dcee31eccb5a92f428532a6",
+      "bytes": 571
+    },
+    {
+      "provider_id": "bailing",
+      "path": "assets/icons/bailing.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "d8ee74ad28e56310258002abf3c4194f4a962ffa51bc5e4d615818750eab04c0",
+      "bytes": 2460
+    },
+    {
+      "provider_id": "baseten",
+      "path": "assets/icons/baseten.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "d560883f6df500c1290b2fb2018836d853c72697c1fc252793538fabf53ff28d",
+      "bytes": 559
+    },
+    {
+      "provider_id": "cerebras",
+      "path": "assets/icons/cerebras.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "355c2225284cd06c9cf4246110b60cb21bc86039872981e1be6bb82deec2ffa7",
+      "bytes": 1250
+    },
+    {
+      "provider_id": "chutes",
+      "path": "assets/icons/chutes.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "0fe386fe669b0902b97122d370f7031ac52d714f1ec841b3158242a2c341e0ca",
+      "bytes": 815
+    },
+    {
+      "provider_id": "cloudflare-ai-gateway",
+      "path": "assets/icons/cloudflare-ai-gateway.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "cee35d3f0ecb7925ce0a89aeaff8b907cadae7c3fe44a23e4001cc8d5ee57502",
+      "bytes": 1073
+    },
+    {
+      "provider_id": "cohere",
+      "path": "assets/icons/cohere.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "84d0ee3cbe66f030e5a18cb2c86da9166ab2137c7a98781693bb1fbf31e392b9",
+      "bytes": 769
+    },
+    {
+      "provider_id": "crusoe",
+      "path": "assets/icons/crusoe.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "4aaec4fa4b003d63d03ec9f2ab14d4c1fb94bb40d919cd57d7194f0d4f6bf2e8",
+      "bytes": 628
+    },
+    {
+      "provider_id": "databricks",
+      "path": "assets/icons/databricks.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "454aa3efdb318c655e3da2ea844e3577a9c47a20e24d20fff6489362176e5fe4",
+      "bytes": 422
+    },
+    {
+      "provider_id": "deepinfra",
+      "path": "assets/icons/deepinfra.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "bfc78853fe658f6446651d03218f3e809215fd7cb3bce841a6526de383286544",
+      "bytes": 3415
+    },
+    {
+      "provider_id": "digitalocean-inference",
+      "path": "assets/icons/digitalocean-inference.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "33e12e29c0cdacd1539863407d7911a82f7a5896af2d7cb9d062f1ddae5373d9",
+      "bytes": 539
+    },
+    {
+      "provider_id": "featherless",
+      "path": "assets/icons/featherless.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "45efbd887b9cfbef1bcef24c202df762ea2fa71a8fa5d96903cdad72a23a0965",
+      "bytes": 987
+    },
+    {
+      "provider_id": "fireworks",
+      "path": "assets/icons/fireworks.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "f1c4782b86bc03a36323fd68ad6cc376c6b2ebe57b701cc958ebd6b8d37effd6",
+      "bytes": 592
+    },
+    {
+      "provider_id": "friendli",
+      "path": "assets/icons/friendli.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "0ea6e5b955988d330951c463ea99babb3292e9859008cf8b66c85bf853d4a4aa",
+      "bytes": 1473
+    },
+    {
+      "provider_id": "gmicloud",
+      "path": "assets/icons/gmicloud.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "22b0d7150d3d04fc8a498ab5de03c130b25127910c356660df913f2f769d4f61",
+      "bytes": 886
+    },
+    {
+      "provider_id": "google-vertex",
+      "path": "assets/icons/google-vertex.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "40f8bb6f7aca8d80ce2b0bd0d976e8e3ddeada3719758d262ea20075c11ad764",
+      "bytes": 2171
+    },
+    {
+      "provider_id": "groq",
+      "path": "assets/icons/groq.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "078d5cf6e7a54905040c15ddacf5ea33c13042fe7739e820cedc2096e4406651",
+      "bytes": 568
+    },
+    {
+      "provider_id": "huggingface",
+      "path": "assets/icons/huggingface.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "5d39d66bb6c9b026d3cb5de7bd9978dad3906570df2aca8f00078a6f8a3d0f5e",
+      "bytes": 3768
+    },
+    {
+      "provider_id": "hyperbolic",
+      "path": "assets/icons/hyperbolic.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "459ebd5a986f2ba3dded01c29b97fb708893064ba64f5aa2131fd9690b32f503",
+      "bytes": 1272
+    },
+    {
+      "provider_id": "ibm-watsonx",
+      "path": "assets/icons/ibm-watsonx.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "62c37af8c3f191572921197a29c90687079e62d3033f503faae59cdc96af0fb2",
+      "bytes": 1651
+    },
+    {
+      "provider_id": "inception",
+      "path": "assets/icons/inception.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "aa491f544e8b77f520e7d7d1dc2362a2212dc6cd1a9373b97bb447c3f848d213",
+      "bytes": 309
+    },
+    {
+      "provider_id": "io-net",
+      "path": "assets/icons/io-net.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "016951c6aaa2f29ee71885048a802da71ce46b03882418d3d83e85655609fb7a",
+      "bytes": 702
+    },
+    {
+      "provider_id": "lambda-ai",
+      "path": "assets/icons/lambda-ai.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "0fda3913e9969665646d82752c785189fa07c851c90272ff93f68139d369d3b5",
+      "bytes": 350
+    },
+    {
+      "provider_id": "llmgateway",
+      "path": "assets/icons/llmgateway.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "494679b76df710115dbd9007d43b87c1b89122d7d73e61dd99785e0d6fa99ca3",
+      "bytes": 1401
+    },
+    {
+      "provider_id": "longcat",
+      "path": "assets/icons/longcat.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "227f808520d700bc4dc762d8978a737ab149fb53cecb581d71548bacfd26722a",
+      "bytes": 819
+    },
+    {
+      "provider_id": "modal",
+      "path": "assets/icons/modal.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "7759009735dbb2407c9ccc29a4fac0243a4bd545c65a8c39aaa7e56e357cd670",
+      "bytes": 482
+    },
+    {
+      "provider_id": "modelscope",
+      "path": "assets/icons/modelscope.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "21841ddba0c560ad44c4def00a66f2a9b31703438ba390ea0b8e01cfbf39b5e4",
+      "bytes": 632
+    },
+    {
+      "provider_id": "nebius",
+      "path": "assets/icons/nebius.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "4213ea25ec4c782688a7dafdad4bb828096151639077001c4df9c10a315f1af1",
+      "bytes": 519
+    },
+    {
+      "provider_id": "novita",
+      "path": "assets/icons/novita.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "e41321ff6a421b958c7f402f11ffcf44dbcef9c703c952736bcc92c0fd6624c4",
+      "bytes": 286
+    },
+    {
+      "provider_id": "nvidia-nim",
+      "path": "assets/icons/nvidia-nim.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "8c941e4eb8b782eccaaea1240c059d20be33ab8eda28d7c9ed9b53ac802fe683",
+      "bytes": 1025
+    },
+    {
+      "provider_id": "openrouter",
+      "path": "assets/icons/openrouter.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "17bede1b89166f824ee06753dc526a3f5e18b769706deaab09d04a3a98de1a78",
+      "bytes": 357
+    },
+    {
+      "provider_id": "ovhcloud-ai",
+      "path": "assets/icons/ovhcloud-ai.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "6edb906775201860a3d306b93c652943b207d8f968af05a5e38efc12f87ef4ed",
+      "bytes": 364
+    },
+    {
+      "provider_id": "poolside",
+      "path": "assets/icons/poolside.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "5df24fb33e364f9762952088b1ffd9b537dd3ddb6d3e1e5fec6893898eb29667",
+      "bytes": 2509
+    },
+    {
+      "provider_id": "ppinfra",
+      "path": "assets/icons/ppinfra.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "a1735277c456430e099bdc397b29e817c27c3890a7d072926be3125812ce0942",
+      "bytes": 808
+    },
+    {
+      "provider_id": "qiniu-ai",
+      "path": "assets/icons/qiniu-ai.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "a3b7b47f1127448d32efee0abc38b495ed183518fb9847905fcad7b05839ba53",
+      "bytes": 649
+    },
+    {
+      "provider_id": "replicate",
+      "path": "assets/icons/replicate.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "ff02158db5bc4a693d7f690c36cd7d547b8ca3313accba0783b2d3af28dae1e6",
+      "bytes": 313
+    },
+    {
+      "provider_id": "sambanova",
+      "path": "assets/icons/sambanova.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "411ab881318738b7689e5fc6c4e0879a22913aabb9bc2125e3fc03f24e3214d5",
+      "bytes": 1602
+    },
+    {
+      "provider_id": "scaleway",
+      "path": "assets/icons/scaleway.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "4fc81081bd54878b20e05c9344f34d9e77df4a8f37844f4e29a7cfe99eaeea76",
+      "bytes": 723
+    },
+    {
+      "provider_id": "sensenova",
+      "path": "assets/icons/sensenova.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "bd2e0f8e310ff6a5edcc56a85560221923262767ba76b660a193f45c40c123fa",
+      "bytes": 1559
+    },
+    {
+      "provider_id": "siliconflow",
+      "path": "assets/icons/siliconflow.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "a02d8d7ccb81739fbc720e2e5daaf149013dd5088605dc2dce1b71df0784d424",
+      "bytes": 520
+    },
+    {
+      "provider_id": "streamlake",
+      "path": "assets/icons/streamlake.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "29d922732dd3e5c1ebdc83829e03f6502ecf00d341bdc96f9ba066c9b3e65e03",
+      "bytes": 639
+    },
+    {
+      "provider_id": "tencent-hunyuan",
+      "path": "assets/icons/tencent-hunyuan.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "f860dae064a3afd24970efd2bc5892f39438526bf52c3a9748f61fc05c1cfd58",
+      "bytes": 2124
+    },
+    {
+      "provider_id": "together-ai",
+      "path": "assets/icons/together-ai.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "27ccaf118a431c386b88418a34a4346afd9638dde10e3f2295db2eec1fa5898a",
+      "bytes": 582
+    },
+    {
+      "provider_id": "upstage",
+      "path": "assets/icons/upstage.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "206e23f9143cd308998cddae36b674651d7435eebc357c596dacb2b39228a485",
+      "bytes": 946
+    },
+    {
+      "provider_id": "venice",
+      "path": "assets/icons/venice.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "a4a909b289b05d3b4cc716452d0c744619b23e110d2853bafd81bfba7c8c165f",
+      "bytes": 2683
+    },
+    {
+      "provider_id": "vercel-ai-gateway",
+      "path": "assets/icons/vercel-ai-gateway.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "4874d52d8b2ce7c309cbd10c424fee123b2c9483e76d76ad0dca41794483eb24",
+      "bytes": 225
+    },
+    {
+      "provider_id": "volcengine-ark",
+      "path": "assets/icons/volcengine-ark.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "84f9e2cd1da7e73dc6c9a0f2521745d39cae96c008752cdb1baf57a8c94393a1",
+      "bytes": 858
+    },
+    {
+      "provider_id": "vultr-inference",
+      "path": "assets/icons/vultr-inference.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "eabba9b156f25d9bc9c1379d05c5b5e9433b88e38146beaa16769c2089b6065a",
+      "bytes": 493
+    },
+    {
+      "provider_id": "xiaomi-mimo",
+      "path": "assets/icons/xiaomi-mimo.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "8866d12a70d85ab43acd3b9c80f1b37792d91160d8273efffdf817af5fd608cb",
+      "bytes": 903
+    },
+    {
+      "provider_id": "yi",
+      "path": "assets/icons/yi.svg",
+      "svg_status": "已验证 SVG · 图标库",
+      "sha256": "d78b1ce0eeb7a7d1a6132785dfa0218be48d6d1ccd3751ca3f9240a2e3b38756",
+      "bytes": 786
+    }
+  ],
+  "rejected_wordmarks": {
+    "writer": "官方新闻室 Writer_wordmark_*.svg 仅为 wordmark",
+    "ai21": "Lobe Icons ai21.svg / ai21-brand.svg 均为 wordmark"
+  },
+  "xiaomi_mimo": "Simple Icons 15.22.0 icons/xiaomi.svg（公司标，替换 Lobe 的 MiMo wordmark）",
+  "coverage": {
+    "model-vendor": {
+      "svg": 22,
+      "total": 24
+    },
+    "third-party": {
+      "svg": 53,
+      "total": 81
+    },
+    "relay": {
+      "svg": 0,
+      "total": 109
+    },
+    "reuse_existing": 20,
+    "new_files": 55,
+    "vendor_id": 29
+  }
+}

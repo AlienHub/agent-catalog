@@ -17,7 +17,8 @@
 /* Original white symbols need a dark surface in both cards and details. */
 .appicon[src="icons/minimax-code.svg"],
 .appicon[src="icons/openrouter-lemonade.svg"],
-.appicon[src="icons/anythingllm.svg"]{background:#202124;border-color:#202124}
+.appicon[src="icons/anythingllm.svg"],
+.appicon[src="icons/vercel-ai-gateway.svg"]{background:#202124;border-color:#202124}
 
 .web-domain{font-size:10px;line-height:1.5;color:#73757b;padding:7px 14px;overflow-wrap:anywhere;border-top:1px solid var(--line)}
 
@@ -34,6 +35,9 @@ header .view-switch .collection{padding:7px 11px;white-space:nowrap}
 .provider-table tbody tr{cursor:pointer}
 .provider-table tbody tr:hover{background:#f7f8f9}
 .provider-table .appname{max-width:260px}
+.provider-identity{display:flex;align-items:flex-start;gap:10px;min-width:0}
+.provider-identity .appicon{width:28px;height:28px;padding:3px;margin-top:1px}
+.provider-operator{color:#868a92;font-size:11px;margin-top:1px}
 .provider-table td .pill{margin-right:4px}
 .provider-host{color:#868a92;font-size:11px;margin-top:2px;overflow-wrap:anywhere}
 .provider-sites{margin-top:3px}

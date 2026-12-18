@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { resolve } from 'node:path';
+import { assertSvgStatus } from './catalog-vocabularies.mjs';
 
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 const ID = /^[a-z][a-z0-9-]*$/;
@@ -9,7 +10,7 @@ const TYPES = ['model-vendor', 'third-party', 'relay'];
 const TRUST_LEVELS = ['high', 'medium', 'low'];
 const STATUSES = ['active', 'unstable', 'dead', 'closed'];
 const COMPAT = ['openai', 'anthropic', 'gemini'];
-const OPTIONAL = ['models_dev_id', 'ccswitch_preset_id'];
+const OPTIONAL = ['models_dev_id', 'ccswitch_preset_id', 'vendor_id'];
 const SITE_OPTIONAL = ['aliases', 'models_dev_id', 'ccswitch_preset_id'];
 const BLOCKED_PROJECTS = [
   'github.com/songquanpeng/one-api',
@@ -76,6 +77,8 @@ export async function validateProviders() {
   const schema = JSON.parse(await readFile(new URL('providers-schema.json', root), 'utf8'));
   const evidence = JSON.parse(await readFile(new URL('provider-evidence.json', root), 'utf8'));
   const metadata = JSON.parse(await readFile(new URL('metadata.json', root), 'utf8'));
+  const apps = JSON.parse(await readFile(new URL('dataset.json', root), 'utf8'));
+  const datasetVendors = new Set(apps.map(app => app.vendor_id));
   const required = schema.items.required;
   assert(Array.isArray(providers) && providers.length > 0, 'providers.json must be a nonempty array');
   assert.equal(metadata.provider_count, providers.length, 'metadata.provider_count must match providers.json');
@@ -95,6 +98,11 @@ export async function validateProviders() {
     ids.add(provider.id);
     assert(typeof provider.name === 'string' && provider.name.trim(), `Name: ${provider.id}`);
     assert(typeof provider.operator === 'string' && provider.operator.trim(), `Operator: ${provider.id}`);
+    assert(provider.operator === provider.operator.trim(), `Operator padding: ${provider.id}`);
+    if (provider.vendor_id !== undefined) {
+      assert(/^[a-z][a-z0-9-]*$/.test(provider.vendor_id), `vendor_id: ${provider.id}`);
+      assert(datasetVendors.has(provider.vendor_id), `vendor_id must match dataset.json: ${provider.id}/${provider.vendor_id}`);
+    }
     uniqueStrings(provider.aliases, `Aliases: ${provider.id}`);
     assert(TYPES.includes(provider.type), `Type: ${provider.id}`);
     assert(TRUST_LEVELS.includes(provider.trust_level), `trust_level: ${provider.id}`);
@@ -145,6 +153,9 @@ export async function validateProviders() {
     }
     assert.equal(typeof provider.icon, 'string');
     if (provider.icon) assert(/^icons\/[a-z0-9-]+\.(?:svg|png)$/.test(provider.icon), `Icon: ${provider.id}`);
+    assert.equal(typeof provider.svg_status, 'string');
+    assert(provider.svg_status.trim(), `svg_status: ${provider.id}`);
+    assertSvgStatus(provider, assert);
     assert(typeof provider.risk_notes === 'string' && provider.risk_notes.trim(), `risk_notes: ${provider.id}`);
     assert(provider.evidence.length > 0, `Evidence: ${provider.id}`);
     for (const item of provider.evidence) {

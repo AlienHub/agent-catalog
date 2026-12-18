@@ -30,6 +30,7 @@
       "related_ids",
       "related_sites",
       "icon",
+      "svg_status",
       "risk_notes",
       "evidence"
     ],
@@ -53,7 +54,13 @@
       },
       "operator": {
         "type": "string",
-        "minLength": 1
+        "minLength": 1,
+        "description": "Canonical supplier/company name, distinct from product display name when they differ. For model-vendor and third-party this is the verified company or cloud brand. For relays: a verified public brand/company when known from the site or evidence; otherwise the operating domain. Do not invent a legal entity for anonymous or domain-only relays."
+      },
+      "vendor_id": {
+        "type": "string",
+        "pattern": "^[a-z][a-z0-9-]*$",
+        "description": "Optional link to data/dataset.json vendor_id when this supplier is the same entity as an application-catalog vendor. Omit when no clean match exists. Does not replace operator."
       },
       "type": {
         "enum": [
@@ -284,7 +291,13 @@
         "uniqueItems": true
       },
       "icon": {
-        "type": "string"
+        "type": "string",
+        "description": "Relative path icons/<filename>.svg to a verified vector Logo, matching the application catalog. Empty when no clean vector SVG exists. Do not store raster-wrapped SVGs, guessed marks, or wordmarks used as icons."
+      },
+      "svg_status": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Same vocabulary as the application catalog (docs/catalog-conventions.md). Present SVG: 已验证 SVG · 官方素材, 已验证 SVG · 图标库, or 沿用已核验官方品牌 SVG. Empty icon: starts with 缺失."
       },
       "risk_notes": {
         "type": "string",
