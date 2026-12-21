@@ -17,7 +17,7 @@ test('provider catalog count, unique IDs and metadata', async () => {
   assert.equal(validated.providers.length, providers.length);
   assert.equal(metadata.provider_count, providers.length);
   assert.equal(metadata.provider_site_count, siteCount);
-  assert.equal(metadata.dataVersion, '0.70');
+  assert.equal(metadata.dataVersion, '0.71');
   assert.equal(new Set(providers.map(p => p.id)).size, providers.length);
   assert.equal(providers.length, 215);
   assert.equal(siteCount, 229);

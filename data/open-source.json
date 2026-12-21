@@ -5566,5 +5566,33 @@
         "title": "Official README; desktop client + Hub"
       }
     ]
+  },
+  "sakana-code-cli": {
+    "repository_url": "https://github.com/SakanaAI/SakanaCode",
+    "source_model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/SakanaAI/SakanaCode/blob/main/LICENSE",
+    "maintenance": {
+      "status": "maintained",
+      "checked_at": "2026-12-21",
+      "github_archived": false,
+      "last_push_at": "2026-12-21T00:54:59Z"
+    },
+    "classification": "application",
+    "notes": "官方产品页与 README 写明 core 与 CLI 以 Apache 2.0 开源；根 LICENSE 为 Apache License 2.0，版权 2026 Sakana AI K.K.。结论仅限已核查的公开仓库源码（cli/ 与 core/），不外推桌面应用二进制或 Sakana API Platform。维护状态参考公开仓库与 crates.io 0.2.1，非仅依据 push 时间。未运行或安装。",
+    "sources": [
+      {
+        "url": "https://github.com/SakanaAI/SakanaCode/blob/main/LICENSE",
+        "title": "Official Apache License 2.0"
+      },
+      {
+        "url": "https://github.com/SakanaAI/SakanaCode/blob/main/README.md",
+        "title": "Official README; CLI and core, desktop builds on sakana.ai/code"
+      },
+      {
+        "url": "https://sakana.ai/code",
+        "title": "Official product page: core and CLI Apache 2.0"
+      }
+    ]
   }
 }

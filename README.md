@@ -178,7 +178,7 @@ import dataset from '@alienhub/agent-atlas/dataset.json' with { type: 'json' };
 
 ## 数据含义与限制
 
-当前导入快照为 v0.70（2026-12-18），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围、`provider_count`（供应商条数）与 `provider_site_count`（站点/地址数）。`website/` 中不维护第二份数据。产品归组、`chinese_agents` 口径与 `type`/`svg_status` 词表见 [目录约定](./docs/catalog-conventions.md)。
+当前导入快照为 v0.71（2026-12-21），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围、`provider_count`（供应商条数）与 `provider_site_count`（站点/地址数）。`website/` 中不维护第二份数据。产品归组、`chinese_agents` 口径与 `type`/`svg_status` 词表见 [目录约定](./docs/catalog-conventions.md)。
 
 - `id` 标识应用的具体条目、形态或版本；已有 ID 应保持稳定
 - `product_id` 关联同一产品的不同条目，`vendor_id` 关联供应商，不能用条目数量冒充独立产品数量
@@ -1081,3 +1081,17 @@ Logo：Lumo Code 沿用已核验 `lumo.svg`。bubugx Lumo / Phasor 无纯矢量 
 | model-vendor | 24 | 24 |
 | third-party | 81 | **82** |
 | relay | 109 | 109 |
+
+## v0.71 周更：Sakana Code 与 Perplexity CLI（2026-12-21）
+
+新增 3 条应用、2 个产品，目录共 **640** 条应用、**440** 个产品。未改 `data/schema.json`。未恢复 `former_ids`。供应商目录不变。共享 `dataVersion` **0.71**，相对 v0.70 / `main` @ `fa9b72b`。
+
+- **Sakana Code CLI**（`sakana-code-cli`）与 **Sakana Code desktop**（`sakana-code-desktop`）：共用 `product_id=sakana-code`、`vendor_id=sakana-ai`。官方 2026-12-15 博客与产品页。CLI 为 macOS / Linux；桌面仅 macOS。官方稳定安装脚本与 crates.io 最新非 yank 均为 **0.2.1**；GitHub Releases 无 tag。core 与 CLI Apache-2.0，写入 `open-source.json`；桌面二进制不在公开仓，不写入开源元数据。应用本身免费，不把 Sakana API 按量计费记为本条付费套餐。
+- **Perplexity CLI**（`perplexity-cli`）：独立产品，不并入已有 Web 搜索 `perplexity` 或 Comet。macOS / Linux。官方安装脚本核验日构件 **2026.12.19**；文档示例 “Perplexity 2026.12.17” 不当作最新版。文档仓非源码。需要 Pro / Max / Enterprise。Logo 沿用 `icons/perplexity.svg`。
+- **未收录**：Hermes Mobile、NAVER Bird（当前 `applicationScope` 排除移动端）；Perplexity Computer / Mac 应用、Hermes Web、OpenAI Skydive、Gemini Agent mode、社区 Skydive 克隆。
+
+| 口径 | v0.70 | v0.71 |
+| --- | ---: | ---: |
+| 应用 / 产品 | 637 / 438 | **640 / 440** |
+| 供应商记录 | 215 | 215 |
+| 站点 / 地址 | 229 | 229 |

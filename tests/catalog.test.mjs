@@ -11,8 +11,8 @@ test('canonical snapshot preserved, including all record fields and IDs', () => 
   assert.deepEqual(catalog.apps, raw);
   assert.equal(catalog.catalogMeta.recordCount, raw.length);
   assert.equal(catalog.catalogMeta.productCount, new Set(raw.map(app => app.product_id)).size);
-  assert.equal(catalog.catalogMeta.dataVersion, '0.70');
-  for (const id of ['qwenwork-desktop-cn', 'qwenwork-web-cn', 'doubao-desktop', 'dropstone-cli', 'muse-code', 'hermes-agent-desktop', 'xxl-ai-web', 'manus-desktop', 'xiryn-web', 'kai-web', 'kai-desktop', 'sugabots-web', 'agency-orchestrator-cli', 'orca-desktop', 'pilotdeck-web', 'openbitfun-desktop', 'craft-agents-desktop', 'openharness-cli', 'talorys-web', 'openmuse-web', 'reason-agent-web', 'viktor-web', 'octop-web', 'lobsterai-desktop', 'starkomand-desktop', 'fade-cli', 'readywhen-web', 'rea-cli', 'openfilm-cli', 'openfilm-web', 'openfilm-desktop', 'craig-cli', 'halis-code-cli', 'halis-code-desktop', 'emdash-desktop', 'claude-duet-web', 'pandacode-desktop', 'maka-desktop', 'maka-cli', 'band-desktop', 'aulos-cli', 'aulos-desktop', 'monkeyai-web', 'monkeyai-desktop', 'fx-cli', 'bits-web', 'cutbay-web', 'heal-web', 'offrun-desktop', 'dumate-web', 'dumate-desktop', 'whiteboard-desktop', 'breken-web', 'thinkrail-cli', 'thinkrail-desktop', 'cindy-desktop', 'junior-desktop', 'shogunai-desktop', 'vibeide-desktop', 'manyagents-desktop', 'aibridge-desktop', 'paradev-desktop', 'paradev-cli', 'tabsh-cli', 'tabsh-web', 'hob-desktop', 'botnow-web', 'openduet-web', 'meta-muse-web', 'meta-muse-desktop', 'strawberry-desktop', 'openbot-desktop', 't3-code-desktop', 't3-code-web', 'cusp-desktop', 'cusp-cli', 'switch-desktop', 'herdr-desktop', 'herdr-cli', 'mao-desktop', 'yardlet-desktop', 'mudroom-desktop', 'mudroom-cli', 'zest-desktop', 'jimmy-desktop', 'empacer-web', 'intrascope-web', 'mo-desktop', 'pluto-door-desktop', 'clawsgo-science-web', 'clawsgo-science-desktop', 'fluent-desktop', 'agentmash-web', 'agentmash-cli', 'termy-desktop', 'aura-autopilot-ide', 'craft-anything-desktop', 'craft-anything-cli', 'craft-anything-web', 'fastbrowse-cli', 'fastbrowse-web', 'vaani-web', 'embage-web', 'coincide-desktop', 'caprock-desktop', 'ai-codeops-web', 'mercury-cli', 'friday-desktop', 'wavefunction-desktop', 'nana-desktop', 'teamily-web', 'teamily-desktop', 'looper-web', 'prism-desktop', 'testifly-web', 'momentic-mo-web', 'digpool-desktop', 'aipy-pro-desktop', 'aipyapp-cli', 'autocua-desktop', 'one-code-cli', 'soiawork-web', 'wanaka-studio-web', 'cxagent-cli', 'apus-reflex-desktop', 'cowboy-web', 'kino-desktop', 'cinnamon-web', 'dessn-web', 'rerun-web', 'everywhere-desktop', 'mooring-desktop', 'getvector-desktop', 'nico-desktop', 'ztc-cli', 'ztc-desktop', 'stitch-ai-web', 'turnstone-desktop', 'wonder-desktop', 'crystl-desktop', 'agent-clan-desktop', 'letronna-desktop', 'letronna-cli', 'alysis-code-desktop', 'alysis-code-cli', 'termexo-desktop', 'cobalt-web', 'cobalt-desktop', 'relay-desktop', 'desk-desktop', 'voyager-desktop', 'byteask-cli', 'wdx-cli', 'nekotrail-desktop', 'orkas-desktop', 'nod-desktop', 'linger-desktop', 'mimzie-desktop', 'ducter-desktop', 'ducter-cli', 'buzz-desktop', 'kwant-desktop', 'kwant-web', 'grok-bot-desktop', 'youart-desktop', 'rakazo-desktop', 'rakazo-web', 'caveman-code-desktop', 'caveman-code-web', 'timon-desktop', 'timon-web', 'copilotkit-openbot-desktop', 'kilo-code-desktop', 'lumo-desktop', 'lumo-web', 'hako-desktop', 'dusk-bot-desktop', 'toone-desktop', 's-space-desktop', 's-space-web', 'fieldwork-code-desktop', 'testsprite-web', 'testsprite-cli', 'gemini-desktop', 'mistral-vibe-desktop', 'tecla-desktop', 'oovi-desktop', 'omi-cli', 'omi-ide', 'openvorld-desktop', 'tamekoshi-desktop', 'chat-with-work-web', 'chat-with-work-desktop', 'omi-work-web', 'mingent-desktop', 'pi-bot-desktop', 'granular-desktop', 'fleetify-desktop', 'pax-cli', 'hub-web', 'myclaw-web', 'stardust-desktop', 'deskfleet-desktop', 'deskfleet-web', 'doodle-desktop', 'doubao-work-desktop', 'doubao-work-web', 'lumo-code-cli', 'lumo-workbench-desktop', 'phasor-desktop', 'freehand-cli', 'freehand-web', 'freehand-desktop', 'soduwork-desktop', 'mira-desktop', 'mira-cli', 'youju-web', 'youju-desktop', 'obvious-desktop', 'obvious-web', 'baizhi-cloud-web']) assert(catalog.getApp(id));
+  assert.equal(catalog.catalogMeta.dataVersion, '0.71');
+  for (const id of ['qwenwork-desktop-cn', 'qwenwork-web-cn', 'doubao-desktop', 'dropstone-cli', 'muse-code', 'hermes-agent-desktop', 'xxl-ai-web', 'manus-desktop', 'xiryn-web', 'kai-web', 'kai-desktop', 'sugabots-web', 'agency-orchestrator-cli', 'orca-desktop', 'pilotdeck-web', 'openbitfun-desktop', 'craft-agents-desktop', 'openharness-cli', 'talorys-web', 'openmuse-web', 'reason-agent-web', 'viktor-web', 'octop-web', 'lobsterai-desktop', 'starkomand-desktop', 'fade-cli', 'readywhen-web', 'rea-cli', 'openfilm-cli', 'openfilm-web', 'openfilm-desktop', 'craig-cli', 'halis-code-cli', 'halis-code-desktop', 'emdash-desktop', 'claude-duet-web', 'pandacode-desktop', 'maka-desktop', 'maka-cli', 'band-desktop', 'aulos-cli', 'aulos-desktop', 'monkeyai-web', 'monkeyai-desktop', 'fx-cli', 'bits-web', 'cutbay-web', 'heal-web', 'offrun-desktop', 'dumate-web', 'dumate-desktop', 'whiteboard-desktop', 'breken-web', 'thinkrail-cli', 'thinkrail-desktop', 'cindy-desktop', 'junior-desktop', 'shogunai-desktop', 'vibeide-desktop', 'manyagents-desktop', 'aibridge-desktop', 'paradev-desktop', 'paradev-cli', 'tabsh-cli', 'tabsh-web', 'hob-desktop', 'botnow-web', 'openduet-web', 'meta-muse-web', 'meta-muse-desktop', 'strawberry-desktop', 'openbot-desktop', 't3-code-desktop', 't3-code-web', 'cusp-desktop', 'cusp-cli', 'switch-desktop', 'herdr-desktop', 'herdr-cli', 'mao-desktop', 'yardlet-desktop', 'mudroom-desktop', 'mudroom-cli', 'zest-desktop', 'jimmy-desktop', 'empacer-web', 'intrascope-web', 'mo-desktop', 'pluto-door-desktop', 'clawsgo-science-web', 'clawsgo-science-desktop', 'fluent-desktop', 'agentmash-web', 'agentmash-cli', 'termy-desktop', 'aura-autopilot-ide', 'craft-anything-desktop', 'craft-anything-cli', 'craft-anything-web', 'fastbrowse-cli', 'fastbrowse-web', 'vaani-web', 'embage-web', 'coincide-desktop', 'caprock-desktop', 'ai-codeops-web', 'mercury-cli', 'friday-desktop', 'wavefunction-desktop', 'nana-desktop', 'teamily-web', 'teamily-desktop', 'looper-web', 'prism-desktop', 'testifly-web', 'momentic-mo-web', 'digpool-desktop', 'aipy-pro-desktop', 'aipyapp-cli', 'autocua-desktop', 'one-code-cli', 'soiawork-web', 'wanaka-studio-web', 'cxagent-cli', 'apus-reflex-desktop', 'cowboy-web', 'kino-desktop', 'cinnamon-web', 'dessn-web', 'rerun-web', 'everywhere-desktop', 'mooring-desktop', 'getvector-desktop', 'nico-desktop', 'ztc-cli', 'ztc-desktop', 'stitch-ai-web', 'turnstone-desktop', 'wonder-desktop', 'crystl-desktop', 'agent-clan-desktop', 'letronna-desktop', 'letronna-cli', 'alysis-code-desktop', 'alysis-code-cli', 'termexo-desktop', 'cobalt-web', 'cobalt-desktop', 'relay-desktop', 'desk-desktop', 'voyager-desktop', 'byteask-cli', 'wdx-cli', 'nekotrail-desktop', 'orkas-desktop', 'nod-desktop', 'linger-desktop', 'mimzie-desktop', 'ducter-desktop', 'ducter-cli', 'buzz-desktop', 'kwant-desktop', 'kwant-web', 'grok-bot-desktop', 'youart-desktop', 'rakazo-desktop', 'rakazo-web', 'caveman-code-desktop', 'caveman-code-web', 'timon-desktop', 'timon-web', 'copilotkit-openbot-desktop', 'kilo-code-desktop', 'lumo-desktop', 'lumo-web', 'hako-desktop', 'dusk-bot-desktop', 'toone-desktop', 's-space-desktop', 's-space-web', 'fieldwork-code-desktop', 'testsprite-web', 'testsprite-cli', 'gemini-desktop', 'mistral-vibe-desktop', 'tecla-desktop', 'oovi-desktop', 'omi-cli', 'omi-ide', 'openvorld-desktop', 'tamekoshi-desktop', 'chat-with-work-web', 'chat-with-work-desktop', 'omi-work-web', 'mingent-desktop', 'pi-bot-desktop', 'granular-desktop', 'fleetify-desktop', 'pax-cli', 'hub-web', 'myclaw-web', 'stardust-desktop', 'deskfleet-desktop', 'deskfleet-web', 'doodle-desktop', 'doubao-work-desktop', 'doubao-work-web', 'lumo-code-cli', 'lumo-workbench-desktop', 'phasor-desktop', 'freehand-cli', 'freehand-web', 'freehand-desktop', 'soduwork-desktop', 'mira-desktop', 'mira-cli', 'youju-web', 'youju-desktop', 'obvious-desktop', 'obvious-web', 'baizhi-cloud-web', 'sakana-code-cli', 'sakana-code-desktop', 'perplexity-cli']) assert(catalog.getApp(id));
   assert.equal(catalog.getApp('not-an-app'), undefined);
 });
 test('ESM and CommonJS core exports agree', () => {
@@ -2510,6 +2510,61 @@ test('v0.70 长亭百智云 is a sibling Chaitin product, not a MonkeyCode/Monke
   assert(catalog.searchApps('长亭百智云').some(item => item.id === 'baizhi-cloud-web'));
   assert.equal(catalog.getApp('baizhi-cloud-desktop'), undefined);
   assert.equal(catalog.getApp('baizhi-cloud-cli'), undefined);
+});
+
+test('2026-12-21 weekly: Sakana Code CLI/desktop and Perplexity CLI; mobile still out of scope', async () => {
+  const source = JSON.parse(await readFile(new URL('../data/open-source.json', import.meta.url)));
+  const commercial = JSON.parse(await readFile(new URL('../data/commercial.json', import.meta.url)));
+
+  const sakanaCli = catalog.getApp('sakana-code-cli');
+  const sakanaDesktop = catalog.getApp('sakana-code-desktop');
+  assert.equal(sakanaCli.name, 'Sakana Code');
+  assert.equal(sakanaDesktop.name, 'Sakana Code');
+  assert.equal(sakanaCli.vendor, 'Sakana AI');
+  assert.equal(sakanaCli.vendor_id, 'sakana-ai');
+  assert.equal(sakanaCli.product_id, 'sakana-code');
+  assert.equal(sakanaDesktop.product_id, sakanaCli.product_id);
+  assert.equal(sakanaCli.type, 'AI 编程');
+  assert.deepEqual(sakanaCli.interfaces, ['CLI']);
+  assert.deepEqual(sakanaDesktop.interfaces, ['GUI']);
+  assert.deepEqual(sakanaCli.platforms, ['macOS', 'Linux']);
+  assert.deepEqual(sakanaDesktop.platforms, ['macOS']);
+  assert.equal(sakanaCli.icon, 'icons/sakana.svg');
+  assert.equal(sakanaDesktop.icon, 'icons/sakana.svg');
+  assert.match(sakanaCli.svg_status, /已验证 SVG · 图标库/);
+  assert.equal(source['sakana-code-cli'].source_model, 'open-source');
+  assert.equal(source['sakana-code-cli'].license, 'Apache-2.0');
+  assert.equal(source['sakana-code-cli'].repository_url, 'https://github.com/SakanaAI/SakanaCode');
+  assert.equal(source['sakana-code-desktop'], undefined);
+  assert.match(catalog.getEvidence('sakana-code-cli').notes, /0\.2\.1/);
+  assert.match(catalog.getEvidence('sakana-code-cli').notes, /pinned_version/);
+  assert.match(catalog.getEvidence('sakana-code-desktop').notes, /不写入 open-source/);
+  assert.equal(commercial['sakana-code-cli'], undefined);
+  assert.equal(catalog.getApp('sakana-code-web'), undefined);
+
+  const pplxCli = catalog.getApp('perplexity-cli');
+  assert.equal(pplxCli.name, 'Perplexity CLI');
+  assert.equal(pplxCli.vendor, 'Perplexity AI');
+  assert.equal(pplxCli.vendor_id, 'perplexity-ai');
+  assert.equal(pplxCli.product_id, 'perplexity-cli');
+  assert.notEqual(pplxCli.product_id, catalog.getApp('perplexity').product_id);
+  assert.notEqual(pplxCli.product_id, catalog.getApp('comet-desktop').product_id);
+  assert.equal(pplxCli.type, 'AI 编程');
+  assert.deepEqual(pplxCli.interfaces, ['CLI']);
+  assert.deepEqual(pplxCli.platforms, ['macOS', 'Linux']);
+  assert.equal(pplxCli.icon, 'icons/perplexity.svg');
+  assert.match(pplxCli.svg_status, /沿用已核验官方品牌 SVG/);
+  assert.equal(source['perplexity-cli'], undefined);
+  assert.equal(commercial['perplexity-cli'].offer, 'paid-service');
+  assert.match(catalog.getEvidence('perplexity-cli').notes, /2026\.12\.19/);
+  assert.match(catalog.getEvidence('perplexity-cli').notes, /pplx/);
+  assert.equal(catalog.getApp('perplexity-computer'), undefined);
+  assert.equal(catalog.getApp('perplexity-mac'), undefined);
+
+  assert.equal(catalog.getApp('hermes-agent-mobile'), undefined);
+  assert.equal(catalog.getApp('bird-mobile'), undefined);
+  assert.equal(catalog.getApp('naver-bird'), undefined);
+  assert(catalog.apps.every(a => !a.platforms.some(p => ['iOS', 'iPadOS', 'Android', 'Mobile'].includes(p))));
 });
 
 test('Domain-only schema removes Web entry URLs and keeps frozen hostname arrays', () => {

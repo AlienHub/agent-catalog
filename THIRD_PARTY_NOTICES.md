@@ -431,6 +431,14 @@ PNG 原样保存，未改后缀、未矢量化。官方站点素材以其来源�
 | --- | --- | --- |
 | `assets/icons/baizhi-cloud.png` | [长亭百智云页头 `platform-logo.png`](https://baizhi.cloud/images/platform-logo.png) | `094ee91434bd595ffd1624fad17c5e1707b9c78ef9ff5850ed7dbd3b2323e3ea` |
 
+## v0.71 Logo 收录（2026-12-21）
+
+本批 SVG 原样保存，未重绘。Lobe Icons 素材继续适用随附 [MIT 文本](./licenses/lobehub.txt)。官方品牌与商标权仍归权利人，公开下载或图标库许可不授予商标/背书授权。Perplexity CLI 沿用已核验 `assets/icons/perplexity.svg`，不另增文件。仓库 `SakanaAI/SakanaCode` 品牌为 PNG，未当作 SVG。
+
+| 文件 | 来源 | SHA-256 |
+| --- | --- | --- |
+| `assets/icons/sakana.svg` | [Lobe Icons `sakana-color.svg`](https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/sakana-color.svg) | `a635d8f584502c97d16b7682664c2420331c770445ae181f1c2673d6d97d0f38` |
+
 ## v0.61 Logo 收录（2026-12-14）
 
 本批未新增 SVG 或 PNG 文件。Lumo Code 沿用已核验官方 Lumo 产品标 `assets/icons/lumo.svg`，不另增文件。bubugx/lumo 与 emo-xiaoyu/Phasor 仓库图标为 PNG/ICNS/ICO，未找到可核验纯矢量 SVG，保持空 `icon`。官方品牌资产归权利人，未推定商标许可。
