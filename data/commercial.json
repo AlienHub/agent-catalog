@@ -2432,5 +2432,20 @@
         "title": "百智云官方计费标准：模型商店及其他在线服务按积分计价"
       }
     ]
+  },
+  "perplexity-cli": {
+    "offer": "paid-service",
+    "verified_at": "2026-12-21",
+    "notes": "官方 CLI 文档写明需要 Perplexity Pro、Max 或 Enterprise 账户且开通 Computer；此标签指官方订阅门槛，不表示客户端源码许可证。",
+    "sources": [
+      {
+        "url": "https://github.com/perplexityai/perplexity/blob/main/README.md",
+        "title": "官方 README：Pro / Max / Enterprise 才能使用 Perplexity CLI"
+      },
+      {
+        "url": "https://www.perplexity.ai/help-center/en/articles/2026121102-use-computer-from-your-terminal-with-the-perplexity-cli",
+        "title": "Help Center：需要 Pro、Max 或 Enterprise 且可使用 CLI"
+      }
+    ]
   }
 }

@@ -15168,5 +15168,131 @@
       }
     ],
     "verified_at": "2026-12-18"
+  },
+  "sakana-code-cli": {
+    "notes": "Sakana AI（Sakana AI 株式会社 / Sakana AI K.K.）于 2026-12-15 公开的编程 Agent。本条仅 CLI/TUI（命令 sakana），平台 macOS 与 Linux（x86_64 / aarch64）。官方 FAQ 写明 Windows 尚不支持。桌面 GUI 见 sakana-code-desktop。官方博客 dated December 15, 2026；仓库 SakanaAI/SakanaCode 含提交 first public release（df9187eaf65697f368277cde575e1c4fe7d8ddca，2026-12-14T06:41:23Z）。GitHub Releases/tags 为空，版本不以该页为准。核验日官方稳定安装脚本 https://dl.code.sakana.ai/cli/install.sh 钉死 pinned_version=**0.2.1**，稳定通道 feed https://dl.code.sakana.ai/cli/feeds/stable 返回 0.2.1；crates.io sakanacode 最新非 yank **0.2.1**（发布 2026-12-15T00:38:35Z）。根 LICENSE Apache-2.0，官方产品页写明 core 与 CLI 以 Apache 2.0 开源。应用与 CLI 免费，模型走 Sakana API Platform 按量计费，不把 API 平台记为本条付费套餐，不写入 commercial.json。Logo 收录 Lobe Icons 纯矢量 sakana-color.svg（鱼形标，非 wordmark）。官网/仓库/crates.io/安装脚本核验，未做安装、登录、运行或区域可用性测试。官方品牌资产归权利人，未推定商标许可。",
+    "sources": [
+      {
+        "url": "https://sakana.ai/sakana-code-release/",
+        "title": "官方博客：Sakana Code and Fugu Max v2（December 15, 2026）"
+      },
+      {
+        "url": "https://sakana.ai/code",
+        "title": "Sakana Code 官方产品页：macOS 桌面与 macOS/Linux CLI；core 与 CLI Apache 2.0"
+      },
+      {
+        "url": "https://github.com/SakanaAI/SakanaCode",
+        "title": "官方仓库 SakanaAI/SakanaCode：sakana CLI 与 sakanacode-core"
+      },
+      {
+        "url": "https://github.com/SakanaAI/SakanaCode/blob/main/README.md",
+        "title": "官方 README：CLI 安装、桌面指向 sakana.ai/code、无 Windows"
+      },
+      {
+        "url": "https://github.com/SakanaAI/SakanaCode/blob/main/LICENSE",
+        "title": "官方 LICENSE：Apache License 2.0"
+      },
+      {
+        "url": "https://github.com/SakanaAI/SakanaCode/blob/main/docs/USER_GUIDE.md",
+        "title": "官方用户指南：Desktop GUI 与 sakana CLI 共用 Rust 核心"
+      },
+      {
+        "url": "https://github.com/SakanaAI/SakanaCode/releases",
+        "title": "GitHub Releases 页（核验日无 tag / 无发行物）"
+      },
+      {
+        "url": "https://github.com/SakanaAI/SakanaCode/commit/df9187eaf65697f368277cde575e1c4fe7d8ddca",
+        "title": "仓库提交 first public release（2026-12-14T06:41:23Z）"
+      },
+      {
+        "url": "https://dl.code.sakana.ai/cli/install.sh",
+        "title": "官方稳定安装脚本：channel=stable，pinned_version=0.2.1"
+      },
+      {
+        "url": "https://dl.code.sakana.ai/cli/feeds/stable",
+        "title": "官方稳定通道 feed：0.2.1"
+      },
+      {
+        "url": "https://crates.io/crates/sakanacode",
+        "title": "crates.io sakanacode 0.2.1（2026-12-15T00:38:35Z，最新非 yank）"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/sakana-color.svg",
+        "title": "LobeHub Icons — Sakana 纯矢量彩色 SVG"
+      },
+      {
+        "url": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
+        "title": "LobeHub Icons MIT 许可；商标归各自权利人"
+      }
+    ],
+    "verified_at": "2026-12-21"
+  },
+  "sakana-code-desktop": {
+    "notes": "Sakana Code 的 macOS 桌面 GUI（Apple Silicon / Intel），与 CLI 共用 sakanacode-core。本条仅 GUI。官方产品页与 FAQ：桌面仅 macOS，Windows 不支持。GitHub 仓库含 core/CLI/SDK，不含桌面应用源码；官方写明 core 与 CLI 为 Apache 2.0，未把桌面二进制推定为同一开源认定，不写入 open-source.json。无 GitHub Releases/tags；用户指南仍指向 Releases 的 sakanacode-macos-universal.zip，核验日该页无发行物。桌面独立版本号未在官网或安装渠道列出，不以 CLI 的 0.2.1 外推为本条已核验桌面版本。下载以 https://sakana.ai/code 为准。Logo 与 CLI 同用 Lobe Icons sakana-color.svg。官网/仓库资料核验，未做安装、登录、运行或区域可用性测试。官方品牌资产归权利人，未推定商标许可。",
+    "sources": [
+      {
+        "url": "https://sakana.ai/code",
+        "title": "官方产品页：Desktop macOS（Apple Silicon / Intel）；CLI 另列"
+      },
+      {
+        "url": "https://sakana.ai/sakana-code-release/",
+        "title": "官方博客：Sakana Code 公开发布（December 15, 2026）"
+      },
+      {
+        "url": "https://github.com/SakanaAI/SakanaCode/blob/main/README.md",
+        "title": "官方 README：桌面官方构建见 sakana.ai/code，仓库只含 CLI 与 core"
+      },
+      {
+        "url": "https://github.com/SakanaAI/SakanaCode/blob/main/docs/USER_GUIDE.md",
+        "title": "官方用户指南：macOS Desktop App 与 CLI 共用核心"
+      },
+      {
+        "url": "https://github.com/SakanaAI/SakanaCode/releases",
+        "title": "GitHub Releases 页（核验日无桌面发行包）"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/sakana-color.svg",
+        "title": "LobeHub Icons — Sakana 纯矢量彩色 SVG"
+      },
+      {
+        "url": "https://github.com/lobehub/lobe-icons/blob/master/LICENSE",
+        "title": "LobeHub Icons MIT 许可；商标归各自权利人"
+      }
+    ],
+    "verified_at": "2026-12-21"
+  },
+  "perplexity-cli": {
+    "notes": "Perplexity AI 于 2026-12-17 随 Perplexity for Engineering 发布的终端 CLI（命令 perplexity），把 Perplexity Computer 接到终端、脚本与 CI。本条仅 CLI，平台 macOS（Apple silicon / Intel）与 Linux（x86_64 / ARM64）。与已收录 Perplexity Web 搜索（id=perplexity，product_id=perplexity，类型 AI 搜索）和 Comet 浏览器（comet-desktop）不是同一产品；不补录既有 Perplexity Mac 应用或 Perplexity Computer 桌面/Web。亦不同于 Search API CLI pplx（仓库 perplexityai/perplexity-cli）。官方文档仓 perplexityai/perplexity 明确仅文档与 issue tracker，CLI 软件与发行二进制专有，受 Perplexity 服务条款约束。核验日官方安装脚本 https://releases.perplexity.ai/install.sh 指向构件 **2026.12.19.1797639550+cd581c9**；文档「Install and update」里的更新通知示例仍写 “Perplexity 2026.12.17”，不以该示例为当前最新版。需要 Perplexity Pro、Max 或 Enterprise 且开通 Computer。Logo 沿用已核验 icons/perplexity.svg。官网/文档仓/安装脚本核验，未做安装、登录、运行或区域可用性测试。官方品牌资产归权利人，未推定商标许可。",
+    "sources": [
+      {
+        "url": "https://github.com/perplexityai/perplexity",
+        "title": "官方 CLI 文档仓：Perplexity CLI · Computer in your terminal（文档与 issue，非源码）"
+      },
+      {
+        "url": "https://github.com/perplexityai/perplexity/blob/main/README.md",
+        "title": "官方 README：macOS/Linux 安装、Pro/Max/Enterprise、与 pplx 的区别、专有软件"
+      },
+      {
+        "url": "https://github.com/perplexityai/perplexity/blob/main/docs/getting-started/install-and-update.md",
+        "title": "官方安装与更新文档：平台、install.sh、更新通知示例 2026.12.17"
+      },
+      {
+        "url": "https://www.perplexity.ai/help-center/en/articles/2026121102-use-computer-from-your-terminal-with-the-perplexity-cli",
+        "title": "Perplexity Help Center：在终端使用 Computer（2026-12-18 修订）"
+      },
+      {
+        "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+        "title": "官方博客线索：Introducing Perplexity for Engineering（2026-12-17）"
+      },
+      {
+        "url": "https://releases.perplexity.ai/install.sh",
+        "title": "官方安装脚本：核验日构件 2026.12.19.1797639550+cd581c9"
+      },
+      {
+        "url": "https://www.perplexity.ai/",
+        "title": "Perplexity 官网（已收录 Web 搜索与 Comet，不把本条并入搜索产品）"
+      }
+    ],
+    "verified_at": "2026-12-21"
   }
 }

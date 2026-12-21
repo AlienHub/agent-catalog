@@ -16305,5 +16305,76 @@
     ],
     "web_domain_status": "verified",
     "web_domain_verified_at": "2026-12-18"
+  },
+  {
+    "id": "sakana-code-cli",
+    "name": "Sakana Code",
+    "aliases": [],
+    "vendor": "Sakana AI",
+    "type": "AI 编程",
+    "website": "https://sakana.ai/code",
+    "platforms": [
+      "macOS",
+      "Linux"
+    ],
+    "icon": "icons/sakana.svg",
+    "vendor_id": "sakana-ai",
+    "product_id": "sakana-code",
+    "svg_status": "已验证 SVG · 图标库",
+    "interfaces": [
+      "CLI"
+    ],
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [],
+    "web_domain_status": "not-applicable",
+    "web_domain_verified_at": ""
+  },
+  {
+    "id": "sakana-code-desktop",
+    "name": "Sakana Code",
+    "aliases": [],
+    "vendor": "Sakana AI",
+    "type": "AI 编程",
+    "website": "https://sakana.ai/code",
+    "platforms": [
+      "macOS"
+    ],
+    "icon": "icons/sakana.svg",
+    "vendor_id": "sakana-ai",
+    "product_id": "sakana-code",
+    "svg_status": "已验证 SVG · 图标库",
+    "interfaces": [
+      "GUI"
+    ],
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [],
+    "web_domain_status": "not-applicable",
+    "web_domain_verified_at": ""
+  },
+  {
+    "id": "perplexity-cli",
+    "name": "Perplexity CLI",
+    "aliases": [],
+    "vendor": "Perplexity AI",
+    "type": "AI 编程",
+    "website": "https://github.com/perplexityai/perplexity",
+    "platforms": [
+      "macOS",
+      "Linux"
+    ],
+    "icon": "icons/perplexity.svg",
+    "vendor_id": "perplexity-ai",
+    "product_id": "perplexity-cli",
+    "svg_status": "沿用已核验官方品牌 SVG",
+    "interfaces": [
+      "CLI"
+    ],
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [],
+    "web_domain_status": "not-applicable",
+    "web_domain_verified_at": ""
   }
 ]
