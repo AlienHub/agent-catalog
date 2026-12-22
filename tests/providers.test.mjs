@@ -17,10 +17,10 @@ test('provider catalog count, unique IDs and metadata', async () => {
   assert.equal(validated.providers.length, providers.length);
   assert.equal(metadata.provider_count, providers.length);
   assert.equal(metadata.provider_site_count, siteCount);
-  assert.equal(metadata.dataVersion, '0.71');
+  assert.equal(metadata.dataVersion, '0.72');
   assert.equal(new Set(providers.map(p => p.id)).size, providers.length);
-  assert.equal(providers.length, 215);
-  assert.equal(siteCount, 229);
+  assert.equal(providers.length, 221);
+  assert.equal(siteCount, 241);
   assert(providers.length >= 100, 'taxonomy expansion should keep a substantial operating catalog');
 });
 
@@ -57,7 +57,7 @@ test('provider URLs, type and status enumerations', () => {
   }
   assert.equal(Object.values(counts).reduce((a, b) => a + b, 0), providers.length);
   assert.equal(counts['model-vendor'], 24);
-  assert.equal(counts['third-party'], 82);
+  assert.equal(counts['third-party'], 88);
   assert.equal(counts.relay, 109);
   assert(!providers.some(p => ['official', 'aggregator', 'third-party-proxy', 'community-relay'].includes(p.type)));
 });
@@ -102,7 +102,7 @@ test('historical ids remain resolvable after supplier collapse', () => {
   assert.equal(resolveProvider(providers, 'kimi-coding').id, 'moonshot');
   assert.equal(resolveProvider(providers, 'zai').id, 'bigmodel');
   assert.equal(resolveProvider(providers, 'byteplus-ark').id, 'volcengine-ark');
-  assert.equal(new Set(providers.flatMap(p => p.sites.map(site => site.id))).size, 229);
+  assert.equal(new Set(providers.flatMap(p => p.sites.map(site => site.id))).size, 241);
 });
 
 test('v0.64 writes model vendors and third parties as suppliers with grouped sites', () => {

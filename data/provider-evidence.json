@@ -2162,8 +2162,8 @@
     ]
   },
   "cherryin": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200 · new-api/one-api v0.13.2-patch-202609111834-26-gdda905a3；GET /v1/models 仅看状态码 401。页面标题：New API。发现渠道 cc-switch。",
-    "checked_at": "2026-11-04",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200 · new-api/one-api v0.13.2-patch-202609111834-26-gdda905a3；GET /v1/models 仅看状态码 401。页面标题：New API。发现渠道 cc-switch。\n2026-12-22 CherryIN 官方接入指南将 open.cherryin.net/v1 列为 OpenAI 兼容基址。保留原有 open.cherryin.ai 记录。 本次仅核对公开资料，未调用推理接口。",
+    "checked_at": "2026-12-22",
     "sources": [
       {
         "url": "https://open.cherryin.ai",
@@ -2172,6 +2172,10 @@
       {
         "url": "https://github.com/farion1231/cc-switch",
         "title": "cc-switch:cherryin"
+      },
+      {
+        "url": "https://docs.cherryin.ai/zh/docs/newapi/openai-compatible-usage/",
+        "title": "OpenAI 兼容接入指南 | CherryIN Docs"
       }
     ],
     "probes": [
@@ -2204,6 +2208,16 @@
         "models_http": 401,
         "error": "",
         "final_url": "https://open.cherryin.ai/v1/models"
+      },
+      {
+        "url": "https://docs.cherryin.ai/zh/docs/newapi/openai-compatible-usage/",
+        "title": "OpenAI 兼容接入指南 | CherryIN Docs",
+        "checked_at": "2026-12-22",
+        "http": 200,
+        "api_status": "not tested",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://docs.cherryin.ai/zh/docs/newapi/openai-compatible-usage/"
       }
     ]
   },
@@ -2284,6 +2298,42 @@
         "models_http": 200,
         "error": "",
         "final_url": "https://llm.chutes.ai/v1/models"
+      }
+    ]
+  },
+  "clarifai": {
+    "notes": "2026-12-22 官方文档网页在本次网络环境下无法直连。核对 Clarifai 官方文档仓库固定提交中的 OpenAI 说明及其引用的 Python 示例，确认 base_url。HTTP 状态来自文档源码页面。 本次仅核对公开资料，未调用推理接口。",
+    "checked_at": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://github.com/Clarifai/docs/blob/76eefab5275d027043a09fa1762240d1f2fbcb09/code_snippets/python-sdk/compute-orchestration/openai_1.py",
+        "title": "Clarifai Docs · OpenAI client example"
+      },
+      {
+        "url": "https://github.com/Clarifai/docs/blob/76eefab5275d027043a09fa1762240d1f2fbcb09/docs/compute/inference/open-ai.md",
+        "title": "Clarifai Docs · OpenAI inference"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://github.com/Clarifai/docs/blob/76eefab5275d027043a09fa1762240d1f2fbcb09/code_snippets/python-sdk/compute-orchestration/openai_1.py",
+        "title": "Clarifai Docs · OpenAI client example",
+        "checked_at": "2026-12-22",
+        "http": 200,
+        "api_status": "not tested",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://github.com/Clarifai/docs/blob/76eefab5275d027043a09fa1762240d1f2fbcb09/code_snippets/python-sdk/compute-orchestration/openai_1.py"
+      },
+      {
+        "url": "https://github.com/Clarifai/docs/blob/76eefab5275d027043a09fa1762240d1f2fbcb09/docs/compute/inference/open-ai.md",
+        "title": "Clarifai Docs · OpenAI inference",
+        "checked_at": "2026-12-22",
+        "http": 200,
+        "api_status": "not tested",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://github.com/Clarifai/docs/blob/76eefab5275d027043a09fa1762240d1f2fbcb09/docs/compute/inference/open-ai.md"
       }
     ]
   },
@@ -2646,8 +2696,8 @@
     ]
   },
   "compshare": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 200。页面标题：优云智算 - 简单、可靠、高性价比的GPU云平台。发现渠道 cc-switch。",
-    "checked_at": "2026-11-04",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 200。页面标题：优云智算 - 简单、可靠、高性价比的GPU云平台。发现渠道 cc-switch。\n2026-12-22 优云智算套餐文档给出独立的 Coding Plan 入口。Claude Code 使用主机根地址，OpenAI 兼容客户端使用 /v1。保留原有 ModelVerse 地址。 本次仅核对公开资料，未调用推理接口。",
+    "checked_at": "2026-12-22",
     "sources": [
       {
         "url": "https://www.compshare.cn",
@@ -2656,6 +2706,14 @@
       {
         "url": "https://github.com/farion1231/cc-switch",
         "title": "cc-switch:compshare"
+      },
+      {
+        "url": "https://www.compshare.cn/docs/modelverse/package_plan/usecases",
+        "title": "套餐调用及客户端配置 · 优云智算文档"
+      },
+      {
+        "url": "https://compshare.cn/coding-plan",
+        "title": "优云智算Coding Plan_一键解锁DeepSeekV4/GLM5.1"
       }
     ],
     "probes": [
@@ -2688,6 +2746,26 @@
         "models_http": 200,
         "error": "",
         "final_url": "https://api.modelverse.cn/v1/models"
+      },
+      {
+        "url": "https://www.compshare.cn/docs/modelverse/package_plan/usecases",
+        "title": "套餐调用及客户端配置 · 优云智算文档",
+        "checked_at": "2026-12-22",
+        "http": 200,
+        "api_status": "not tested",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.compshare.cn/docs/modelverse/package_plan/usecases"
+      },
+      {
+        "url": "https://compshare.cn/coding-plan",
+        "title": "优云智算Coding Plan_一键解锁DeepSeekV4/GLM5.1",
+        "checked_at": "2026-12-22",
+        "http": 200,
+        "api_status": "not tested",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://compshare.cn/coding-plan"
       }
     ]
   },
@@ -2872,6 +2950,56 @@
         "models_http": 401,
         "error": "",
         "final_url": ""
+      }
+    ]
+  },
+  "d-run": {
+    "notes": "2026-12-22 d.run 文档将 chat.d.run 列为 MaaS by Token 公共入口，并在 OpenAI 示例中给出 /v1 基址。未收录用户专属部署地址。 本次仅核对公开资料，未调用推理接口。",
+    "checked_at": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://docs.d.run/models/api-call",
+        "title": "模型调用 - d.run 让算力更自由"
+      },
+      {
+        "url": "https://docs.d.run/",
+        "title": "注册账号 - d.run 让算力更自由"
+      },
+      {
+        "url": "https://www.d.run",
+        "title": "d.run Token 工厂共营生态 | DaoCloud 道客"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://docs.d.run/models/api-call",
+        "title": "模型调用 - d.run 让算力更自由",
+        "checked_at": "2026-12-22",
+        "http": 200,
+        "api_status": "not tested",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://docs.d.run/models/api-call"
+      },
+      {
+        "url": "https://docs.d.run/",
+        "title": "注册账号 - d.run 让算力更自由",
+        "checked_at": "2026-12-22",
+        "http": 200,
+        "api_status": "not tested",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://docs.d.run/"
+      },
+      {
+        "url": "https://www.d.run",
+        "title": "d.run Token 工厂共营生态 | DaoCloud 道客",
+        "checked_at": "2026-12-22",
+        "http": 200,
+        "api_status": "not tested",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.d.run/"
       }
     ]
   },
@@ -3242,12 +3370,24 @@
     ]
   },
   "dmxapi": {
-    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。 页面标题：DMXAPI - Global AI Model API Aggregation, OpenAI API Proxy with Discount 2026-11-04 三分类迁移：type=third-party，trust_level=high。未重复登录探测。",
-    "checked_at": "2026-10-20",
+    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。 页面标题：DMXAPI - Global AI Model API Aggregation, OpenAI API Proxy with Discount 2026-11-04 三分类迁移：type=third-party，trust_level=high。未重复登录探测。\n2026-12-22 官方介绍区分 .com 国际站与 .cn 国内站。国内站公开的 OpenAI 兼容基址为 https://www.dmxapi.cn/v1，两个站点共用 dmxapi 供应商记录。 本次仅核对公开资料，未调用推理接口。",
+    "checked_at": "2026-12-22",
     "sources": [
       {
         "url": "https://dmxapi.com",
         "title": "DMXAPI 站点"
+      },
+      {
+        "url": "https://doc.dmxapi.cn/jichu.html",
+        "title": "DMXAPI 快速开始 | DMXAPI 文档"
+      },
+      {
+        "url": "https://doc.dmxapi.cn/qiyuan.html",
+        "title": "我们的AI探索之路 | DMXAPI 文档"
+      },
+      {
+        "url": "https://www.dmxapi.cn",
+        "title": "DMX API"
       }
     ],
     "probes": [
@@ -3280,6 +3420,36 @@
         "models_http": 404,
         "error": "",
         "final_url": ""
+      },
+      {
+        "url": "https://doc.dmxapi.cn/jichu.html",
+        "title": "DMXAPI 快速开始 | DMXAPI 文档",
+        "checked_at": "2026-12-22",
+        "http": 200,
+        "api_status": "not tested",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://doc.dmxapi.cn/jichu.html"
+      },
+      {
+        "url": "https://doc.dmxapi.cn/qiyuan.html",
+        "title": "我们的AI探索之路 | DMXAPI 文档",
+        "checked_at": "2026-12-22",
+        "http": 200,
+        "api_status": "not tested",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://doc.dmxapi.cn/qiyuan.html"
+      },
+      {
+        "url": "https://www.dmxapi.cn",
+        "title": "DMX API",
+        "checked_at": "2026-12-22",
+        "http": 200,
+        "api_status": "not tested",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.dmxapi.cn/"
       }
     ]
   },
@@ -4819,6 +4989,78 @@
       }
     ]
   },
+  "kilo-gateway": {
+    "notes": "2026-12-22 Kilo Gateway 官方页面的 OpenAI 客户端示例给出 https://api.kilo.ai/api/gateway。沿用 Kilo Code 品牌关联。 本次仅核对公开资料，未调用推理接口。",
+    "checked_at": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://kilo.ai/gateway",
+        "title": "Kilo Gateway - Universal AI Inference API"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://kilo.ai/gateway",
+        "title": "Kilo Gateway - Universal AI Inference API",
+        "checked_at": "2026-12-22",
+        "http": 200,
+        "api_status": "not tested",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://kilo.ai/gateway"
+      }
+    ]
+  },
+  "kuae-cloud": {
+    "notes": "2026-12-22 摩尔线程夸娥云文档为同一 Coding Plan 指定两种协议的接入方式。Anthropic 兼容客户端使用根地址，OpenAI 兼容客户端使用 /v1。 本次仅核对公开资料，未调用推理接口。",
+    "checked_at": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://docs.mthreads.com/kuaecloud/kuaecloud-doc-online/coding_plan/tools_config/",
+        "title": "接入AI编程工具 | 摩尔线程文档中心"
+      },
+      {
+        "url": "https://docs.mthreads.com/kuaecloud/kuaecloud-doc-online/introduction/",
+        "title": "产品介绍 | 摩尔线程文档中心"
+      },
+      {
+        "url": "https://code.mthreads.com",
+        "title": "摩尔线程 Coding Plan"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://docs.mthreads.com/kuaecloud/kuaecloud-doc-online/coding_plan/tools_config/",
+        "title": "接入AI编程工具 | 摩尔线程文档中心",
+        "checked_at": "2026-12-22",
+        "http": 200,
+        "api_status": "not tested",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://docs.mthreads.com/kuaecloud/kuaecloud-doc-online/coding_plan/tools_config/"
+      },
+      {
+        "url": "https://docs.mthreads.com/kuaecloud/kuaecloud-doc-online/introduction/",
+        "title": "产品介绍 | 摩尔线程文档中心",
+        "checked_at": "2026-12-22",
+        "http": 200,
+        "api_status": "not tested",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://docs.mthreads.com/kuaecloud/kuaecloud-doc-online/introduction/"
+      },
+      {
+        "url": "https://code.mthreads.com",
+        "title": "摩尔线程 Coding Plan",
+        "checked_at": "2026-12-22",
+        "http": 200,
+        "api_status": "not tested",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://code.mthreads.com/"
+      }
+    ]
+  },
   "kunkunai": {
     "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
     "checked_at": "2026-12-14",
@@ -6174,6 +6416,56 @@
         "models_http": 404,
         "error": "",
         "final_url": ""
+      }
+    ]
+  },
+  "ollama-cloud": {
+    "notes": "2026-12-22 官方云端示例给出 ollama.com/v1 下的 Chat Completions、Responses 与 Messages 路径。目录仅记录官方云服务，保留应用目录的 Ollama 品牌关联。 本次仅核对公开资料，未调用推理接口。",
+    "checked_at": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://docs.ollama.com/quickstart",
+        "title": "Quickstart - Ollama"
+      },
+      {
+        "url": "https://docs.ollama.com/api/openai-compatibility",
+        "title": "OpenAI compatibility - Ollama"
+      },
+      {
+        "url": "https://ollama.com",
+        "title": "Ollama · Ready for work"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://docs.ollama.com/quickstart",
+        "title": "Quickstart - Ollama",
+        "checked_at": "2026-12-22",
+        "http": 200,
+        "api_status": "not tested",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://docs.ollama.com/quickstart"
+      },
+      {
+        "url": "https://docs.ollama.com/api/openai-compatibility",
+        "title": "OpenAI compatibility - Ollama",
+        "checked_at": "2026-12-22",
+        "http": 200,
+        "api_status": "not tested",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://docs.ollama.com/api/openai-compatibility"
+      },
+      {
+        "url": "https://ollama.com",
+        "title": "Ollama · Ready for work",
+        "checked_at": "2026-12-22",
+        "http": 200,
+        "api_status": "not tested",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://ollama.com/"
       }
     ]
   },
@@ -8200,8 +8492,8 @@
     ]
   },
   "tencent-hunyuan": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：腾讯混元大模型_大语言模型_自然语言大模型- 腾讯云。发现渠道 manual。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 混元与 TokenHub 是腾讯云不同产品，名称与 id 保留。 2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：TokenHub_腾讯云。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 混元与 TokenHub 是腾讯云不同产品，名称与 id 保留。 2026-12-15 供应商视角：同一供应商压成一条记录，各产品站写入 sites；中转站仍按运营域名各一条。 2026-12-15 按腾讯云 TokenHub API 使用说明与 TRAE/Cline 文档补录国际节点、备用域与 plan 路径。tokenhub-intl.tencentcloudmaas.com/plan/v3 来自腾讯云国际站 Token Plan 文档。当前公开文档未列出 api.lkeap.cloud.tencent.com/plan/v3，故不补该路径；保留既有 lkeap 主机。未登录、无 API key。",
-    "checked_at": "2026-12-15",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：腾讯混元大模型_大语言模型_自然语言大模型- 腾讯云。发现渠道 manual。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 混元与 TokenHub 是腾讯云不同产品，名称与 id 保留。 2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：TokenHub_腾讯云。发现渠道 models.dev。 2026-12-14 按供应商归组：保留各产品记录与稳定 id（schema 的 website 为单值，related_ids 必须指向仍存在的记录，故不合并删除），api_base_urls 与 related_sites 收齐同一 operator 已有地址。 混元与 TokenHub 是腾讯云不同产品，名称与 id 保留。 2026-12-15 供应商视角：同一供应商压成一条记录，各产品站写入 sites；中转站仍按运营域名各一条。 2026-12-15 按腾讯云 TokenHub API 使用说明与 TRAE/Cline 文档补录国际节点、备用域与 plan 路径。tokenhub-intl.tencentcloudmaas.com/plan/v3 来自腾讯云国际站 Token Plan 文档。当前公开文档未列出 api.lkeap.cloud.tencent.com/plan/v3，故不补该路径；保留既有 lkeap 主机。未登录、无 API key。\n2026-12-22 腾讯云产品资料确认 WorkBuddy 和 CodeBuddy 的归属。国内和国际官网分别记为产品站，未核实独立的通用推理基址，四个站点的 api_base_urls 均留空。copilot.tencent.com/profile/ 是账号管理入口。自定义模型应按实际接入地址识别供应商，产品名不能用于判断订阅归属。 本次仅核对公开资料，未调用推理接口。",
+    "checked_at": "2026-12-22",
     "sources": [
       {
         "url": "https://cloud.tencent.com/product/hunyuan",
@@ -8242,6 +8534,38 @@
       {
         "url": "https://www.tencentcloud.com/zh/document/product/1300/81317",
         "title": "Tencent Cloud Token Plan 国际站"
+      },
+      {
+        "url": "https://www.tencentcloud.com/zh/document/product/1300/81046",
+        "title": "腾讯云 · WorkBuddy 接入 Token Plan"
+      },
+      {
+        "url": "https://cloud.tencent.com/product/acc",
+        "title": "腾讯云代码助手 CodeBuddy 产品介绍"
+      },
+      {
+        "url": "https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model",
+        "title": "WorkBuddy 模型配置"
+      },
+      {
+        "url": "https://www.codebuddy.cn/docs/cli/iam",
+        "title": "CodeBuddy Code 身份和访问管理"
+      },
+      {
+        "url": "https://www.workbuddy.cn",
+        "title": "WorkBuddy - AI Agent 办公新范式"
+      },
+      {
+        "url": "https://www.workbuddy.ai",
+        "title": "WorkBuddy - AI Agent for Everyday Office Work"
+      },
+      {
+        "url": "https://www.codebuddy.cn",
+        "title": "腾讯云代码助手 WorkBuddy Code - AI 时代的智能编程伙伴"
+      },
+      {
+        "url": "https://www.codebuddy.ai",
+        "title": "CodeBuddy international website"
       }
     ],
     "probes": [
@@ -8304,6 +8628,86 @@
         "models_http": 401,
         "error": "",
         "final_url": "https://tokenhub.tencentmaas.com/v1/models"
+      },
+      {
+        "url": "https://www.tencentcloud.com/zh/document/product/1300/81046",
+        "title": "腾讯云 · WorkBuddy 接入 Token Plan",
+        "checked_at": "2026-12-22",
+        "http": 200,
+        "api_status": "not tested",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.tencentcloud.com/zh/document/product/1300/81046"
+      },
+      {
+        "url": "https://cloud.tencent.com/product/acc",
+        "title": "腾讯云代码助手 CodeBuddy 产品介绍",
+        "checked_at": "2026-12-22",
+        "http": 200,
+        "api_status": "not tested",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://cloud.tencent.com/product/acc"
+      },
+      {
+        "url": "https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model",
+        "title": "WorkBuddy 模型配置",
+        "checked_at": "2026-12-22",
+        "http": 200,
+        "api_status": "not tested",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Model"
+      },
+      {
+        "url": "https://www.codebuddy.cn/docs/cli/iam",
+        "title": "CodeBuddy Code 身份和访问管理",
+        "checked_at": "2026-12-22",
+        "http": 200,
+        "api_status": "not tested",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.codebuddy.cn/docs/cli/iam"
+      },
+      {
+        "url": "https://www.workbuddy.cn",
+        "title": "WorkBuddy - AI Agent 办公新范式",
+        "checked_at": "2026-12-22",
+        "http": 200,
+        "api_status": "not tested",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.workbuddy.cn/"
+      },
+      {
+        "url": "https://www.workbuddy.ai",
+        "title": "WorkBuddy - AI Agent for Everyday Office Work",
+        "checked_at": "2026-12-22",
+        "http": 200,
+        "api_status": "not tested",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.workbuddy.ai/"
+      },
+      {
+        "url": "https://www.codebuddy.cn",
+        "title": "腾讯云代码助手 WorkBuddy Code - AI 时代的智能编程伙伴",
+        "checked_at": "2026-12-22",
+        "http": 200,
+        "api_status": "not tested",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.codebuddy.cn/"
+      },
+      {
+        "url": "https://www.codebuddy.ai",
+        "title": "CodeBuddy international website",
+        "checked_at": "2026-12-22",
+        "http": 200,
+        "api_status": "not tested",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.codebuddy.ai/"
       }
     ]
   },
@@ -10098,6 +10502,42 @@
         "models_http": null,
         "error": "",
         "final_url": "https://zen-ai.top/"
+      }
+    ]
+  },
+  "zenmux": {
+    "notes": "2026-12-22 官方快速开始分别给出 OpenAI、Anthropic 和 Gemini 兼容路径。OpenAI Chat Completions 与 Responses 共用 /api/v1。 本次仅核对公开资料，未调用推理接口。",
+    "checked_at": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://zenmux.ai/docs/zh/guide/quickstart",
+        "title": "快速开始 | ZenMux | Documentation"
+      },
+      {
+        "url": "https://zenmux.ai",
+        "title": "ZenMux unified model API"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://zenmux.ai/docs/zh/guide/quickstart",
+        "title": "快速开始 | ZenMux | Documentation",
+        "checked_at": "2026-12-22",
+        "http": 200,
+        "api_status": "not tested",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://zenmux.ai/docs/zh/guide/quickstart"
+      },
+      {
+        "url": "https://zenmux.ai",
+        "title": "ZenMux unified model API",
+        "checked_at": "2026-12-22",
+        "http": 200,
+        "api_status": "not tested",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://zenmux.ai/"
       }
     ]
   },
