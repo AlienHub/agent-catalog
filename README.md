@@ -178,7 +178,7 @@ import dataset from '@alienhub/agent-atlas/dataset.json' with { type: 'json' };
 
 ## 数据含义与限制
 
-当前导入快照为 v0.71（2026-12-21），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围、`provider_count`（供应商条数）与 `provider_site_count`（站点/地址数）。`website/` 中不维护第二份数据。产品归组、`chinese_agents` 口径与 `type`/`svg_status` 词表见 [目录约定](./docs/catalog-conventions.md)。
+当前导入快照为 v0.72（2026-12-22），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围、`provider_count`（供应商条数）与 `provider_site_count`（站点/地址数）。`website/` 中不维护第二份数据。产品归组、`chinese_agents` 口径与 `type`/`svg_status` 词表见 [目录约定](./docs/catalog-conventions.md)。
 
 - `id` 标识应用的具体条目、形态或版本；已有 ID 应保持稳定
 - `product_id` 关联同一产品的不同条目，`vendor_id` 关联供应商，不能用条目数量冒充独立产品数量
@@ -1095,3 +1095,13 @@ Logo：Lumo Code 沿用已核验 `lumo.svg`。bubugx Lumo / Phasor 无纯矢量 
 | 应用 / 产品 | 637 / 438 | **640 / 440** |
 | 供应商记录 | 215 | 215 |
 | 站点 / 地址 | 229 | 229 |
+
+## v0.72 补充模型服务地址和腾讯云产品站（2026-12-22）
+
+供应商从 215 家增至 **221 家**，站点从 229 个增至 **241 个**。应用目录保持 640 条应用、440 个产品。保留已有供应商 ID、站点 ID、分类和接口地址。
+
+- 新增摩尔线程夸娥云、d.run、ZenMux、Kilo Gateway、Ollama Cloud 和 Clarifai，均归入三方供应商。Ollama Cloud 仅收录官方云端接口。
+- 在现有供应商下补充优云智算 Coding Plan、DMXAPI 国内站和 CherryIN 的 OpenAI 兼容地址。
+- 腾讯云新增 WorkBuddy 和 CodeBuddy 的国内、国际产品站。搜索产品名可找到腾讯云。四个站点的 `api_base_urls` 均为空，官网和账号入口仅供查找产品。识别自定义模型时请使用实际配置的 API 地址。
+
+本次依据公开文档及官方示例核对地址。核验来源和日期见 [供应商证据](./data/provider-evidence.json)。未使用凭据或调用模型，文档页面的 HTTP 状态仅反映页面访问结果。
