@@ -2332,8 +2332,8 @@
       "https://modelsquare.docs.baizhi.cloud",
       "https://monkeycode-ai.net"
     ],
-    "icon": "",
-    "svg_status": "缺失：页头与 rel=icon 为官方 PNG；/favicon.svg 是 Astro 默认框架标，不是百智云品牌矢量",
+    "icon": "icons/baizhi-cloud.png",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
     "risk_notes": "合法商业三方供应商（商业聚合器 / 云 MaaS / 推理托管），不是中转站。目录收录不等于背书。",
     "evidence": [
       {

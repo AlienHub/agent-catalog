@@ -119,4 +119,4 @@
 - 同一公司但明显不是同一产品/角色时保持分开（例如百炼 vs 魔搭，Gemini API vs Vertex AI，三方供应商 vs 中转站）
 - `name` 是产品/站点展示名；`operator` 是规范供应商/公司名。二者不同时都保留（如 Google Gemini / Google，阿里云百炼 / 阿里云）。中转站有核验过的公开品牌就写品牌；匿名或仅有域名时写运营域名，不要编造公司名
 - 可选 `vendor_id` 仅在能干净对应 `dataset.json` 同一法律主体时填写，取值必须已存在于应用目录。不要为中转站或不在应用目录中的供应商发明 slug
-- `icon` / `svg_status` 沿用本文词表。优先复用 `assets/icons/` 里已核验的同品牌 SVG（`沿用已核验官方品牌 SVG`）。新文件必须是纯矢量；wordmark、位图包进 SVG、未核验素材不得标成已验证。空 `icon` 时 `svg_status` 以 `缺失` 开头
+- `icon` / `svg_status` 沿用本文词表。优先复用 `assets/icons/` 里已核验的同品牌 SVG（`沿用已核验官方品牌 SVG`）。无可靠 SVG 时可复用应用目录已核验的同品牌官方 PNG，并沿用其位图状态。新文件必须是纯矢量；wordmark、位图包进 SVG、未核验素材不得标成已验证。空 `icon` 时 `svg_status` 以 `缺失` 开头

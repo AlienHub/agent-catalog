@@ -292,12 +292,12 @@
       },
       "icon": {
         "type": "string",
-        "description": "Relative path icons/<filename>.svg to a verified vector Logo, matching the application catalog. Empty when no clean vector SVG exists. Do not store raster-wrapped SVGs, guessed marks, or wordmarks used as icons."
+        "description": "Relative path to a verified SVG under icons/ or a verified same-brand PNG reused from the application catalog. Empty when neither is available. Do not store raster-wrapped SVGs, guessed marks, or wordmarks used as icons."
       },
       "svg_status": {
         "type": "string",
         "minLength": 1,
-        "description": "Same vocabulary as the application catalog (docs/catalog-conventions.md). Present SVG: 已验证 SVG · 官方素材, 已验证 SVG · 图标库, or 沿用已核验官方品牌 SVG. Empty icon: starts with 缺失."
+        "description": "Same vocabulary as the application catalog (docs/catalog-conventions.md). Present SVG: 已验证 SVG · 官方素材, 已验证 SVG · 图标库, or 沿用已核验官方品牌 SVG. Reused PNG: includes 未收录 SVG and PNG. Empty icon: starts with 缺失."
       },
       "risk_notes": {
         "type": "string",

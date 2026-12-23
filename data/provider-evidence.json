@@ -1402,12 +1402,16 @@
     ]
   },
   "baizhi-cloud": {
-    "notes": "2026-12-18 无登录、无付费、无 API key 探测。长亭百智云（baizhi.cloud）为北京长亭科技有限公司的一站式 AI 基础服务平台；vendor_id=chaitin，operator=长亭科技。与应用目录 MonkeyCode / 百智办公同一法律主体，按供应商一条记录收录：sites 含百智云平台、模型商店、百智办公产品站，不拆成多个供应商。模型商店官方文档给出路径级接口 /api/openai/chat/completions、/api/openai/responses、/api/anthropic/v1/messages；计费页将控制台放在 https://ai-models.app.baizhi.cloud/console/models。将上述路径接到该官方主机后，无密钥 GET 均 HTTP 401，不是 SPA HTML 回退。未把 /v1 或主机根路径记为 API 基址（根路径与 /v1 返回 HTML 200）。百智办公官网 work.baizhi.cloud 与 MonkeyCode 落地页 /landing/monkeycode、monkeycode-ai.net 无独立已核验 LLM API 基址，只作为产品站/相关站，不另建供应商。未把智能语音 https://asrmodel.app.baizhi.cloud/openapi/v1 写入本 LLM 供应商记录。未编造模型 ID 列表。页头品牌为 PNG；/favicon.svg 为 Astro 默认标，供应商 icon 留空。",
-    "checked_at": "2026-12-18",
+    "notes": "2026-12-18 无登录、无付费、无 API key 探测。长亭百智云（baizhi.cloud）为北京长亭科技有限公司的一站式 AI 基础服务平台；vendor_id=chaitin，operator=长亭科技。与应用目录 MonkeyCode / 百智办公同一法律主体，按供应商一条记录收录：sites 含百智云平台、模型商店、百智办公产品站，不拆成多个供应商。模型商店官方文档给出路径级接口 /api/openai/chat/completions、/api/openai/responses、/api/anthropic/v1/messages；计费页将控制台放在 https://ai-models.app.baizhi.cloud/console/models。将上述路径接到该官方主机后，无密钥 GET 均 HTTP 401，不是 SPA HTML 回退。未把 /v1 或主机根路径记为 API 基址（根路径与 /v1 返回 HTML 200）。百智办公官网 work.baizhi.cloud 与 MonkeyCode 落地页 /landing/monkeycode、monkeycode-ai.net 无独立已核验 LLM API 基址，只作为产品站/相关站，不另建供应商。未把智能语音 https://asrmodel.app.baizhi.cloud/openapi/v1 写入本 LLM 供应商记录。未编造模型 ID 列表。2026-12-23 仅复核品牌图标。控制台官方 PNG 与应用目录 baizhi-cloud-web 的页头图标逐字节一致，供应商复用 icons/baizhi-cloud.png。/favicon.svg 为 Astro 默认标。",
+    "checked_at": "2026-12-23",
     "sources": [
       {
         "url": "https://baizhi.cloud",
         "title": "长亭百智云官网"
+      },
+      {
+        "url": "https://baizhi.cloud/console/images/platform-logo.png",
+        "title": "长亭百智云控制台官方 Logo（PNG）"
       },
       {
         "url": "https://baizhi.cloud/landing/model-square",

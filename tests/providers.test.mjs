@@ -17,7 +17,7 @@ test('provider catalog count, unique IDs and metadata', async () => {
   assert.equal(validated.providers.length, providers.length);
   assert.equal(metadata.provider_count, providers.length);
   assert.equal(metadata.provider_site_count, siteCount);
-  assert.equal(metadata.dataVersion, '0.72');
+  assert.equal(metadata.dataVersion, '0.73');
   assert.equal(new Set(providers.map(p => p.id)).size, providers.length);
   assert.equal(providers.length, 221);
   assert.equal(siteCount, 241);
@@ -287,7 +287,11 @@ test('v0.69 operator, vendor_id, icon and svg_status', async () => {
     assert(provider.operator.trim() === provider.operator, provider.id);
     assert(typeof provider.svg_status === 'string' && provider.svg_status.trim(), provider.id);
     if (provider.icon) {
-      assert(provider.icon.endsWith('.svg'), provider.id);
+      if (provider.icon.endsWith('.png')) {
+        assert(apps.some(app => app.icon === provider.icon && app.svg_status === provider.svg_status), provider.id);
+      } else {
+        assert(provider.icon.endsWith('.svg'), provider.id);
+      }
       assert(existsSync(join(iconsRoot, provider.icon.slice('icons/'.length))), `${provider.id} ${provider.icon}`);
       assert(!provider.svg_status.startsWith('缺失'), provider.id);
     } else {
@@ -344,7 +348,7 @@ test('v0.70 Chaitin 长亭百智云 is one supplier covering Baizhi Cloud produc
   assert(provider.aliases.includes('MonkeyCode'));
   assert(provider.related_sites.includes('https://baizhi.cloud/landing/monkeycode'));
   assert(!('former_ids' in provider));
-  assert.equal(provider.icon, '');
-  assert.match(provider.svg_status, /^缺失/);
+  assert.equal(provider.icon, 'icons/baizhi-cloud.png');
+  assert.equal(provider.svg_status, '未收录 SVG · 已验证 PNG 位图 · 官方素材');
   assert.match(evidence['baizhi-cloud'].notes, /不拆成多个供应商/);
 });
