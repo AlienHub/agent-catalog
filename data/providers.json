@@ -71,6 +71,84 @@
     ]
   },
   {
+    "id": "agentrouter",
+    "name": "AgentRouter",
+    "aliases": [
+      "agentrouter.org"
+    ],
+    "operator": "AgentRouter",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://agentrouter.org",
+    "sites": [
+      {
+        "id": "agentrouter",
+        "name": "AgentRouter",
+        "website": "https://agentrouter.org",
+        "api_base_urls": [
+          "https://agentrouter.org",
+          "https://ps.air-outer.com"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "agentrouter.org"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://agentrouter.org",
+      "https://ps.air-outer.com"
+    ],
+    "api_compat": [
+      "anthropic",
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://github.com/wynx1123/ai-welfare-hub"
+    },
+    "related_ids": [],
+    "related_sites": [
+      "https://agentrouter.org/docs/index.html"
+    ],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://agentrouter.org",
+        "title": "AgentRouter",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://ps.air-outer.com",
+        "title": "AgentRouter API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
     "id": "agicto",
     "name": "AGICTO",
     "aliases": [],
@@ -346,16 +424,20 @@
         "name": "AICodeMirror",
         "website": "https://www.aicodemirror.ai",
         "api_base_urls": [
-          "https://api.aicodemirror.ai"
+          "https://api.aicodemirror.ai",
+          "https://api.aicodemirror.net",
+          "https://api.claudecode.net.cn"
         ],
         "region": "unverified",
         "status": "active",
-        "last_checked": "2026-11-04",
+        "last_checked": "2026-12-24",
         "ccswitch_preset_id": "aicodemirror"
       }
     ],
     "api_base_urls": [
-      "https://api.aicodemirror.ai"
+      "https://api.aicodemirror.ai",
+      "https://api.aicodemirror.net",
+      "https://api.claudecode.net.cn"
     ],
     "api_compat": [
       "anthropic"
@@ -374,13 +456,15 @@
     "region": "unverified",
     "status": "active",
     "first_seen": "2026-11-04",
-    "last_checked": "2026-11-04",
+    "last_checked": "2026-12-24",
     "discovery_source": {
       "channel": "cc-switch",
       "url": "https://github.com/farion1231/cc-switch"
     },
     "related_ids": [],
-    "related_sites": [],
+    "related_sites": [
+      "https://www.aicodemirror.net"
+    ],
     "icon": "",
     "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
@@ -397,6 +481,158 @@
         "title": "AICodeMirror API",
         "checked_at": "2026-11-04",
         "http": 404,
+        "api_status": "401"
+      }
+    ]
+  },
+  {
+    "id": "aicodewith",
+    "name": "AICodeWith",
+    "aliases": [
+      "aicodewith.ai"
+    ],
+    "operator": "AICodeWith",
+    "type": "relay",
+    "trust_level": "low",
+    "ccswitch_preset_id": "aicodewith",
+    "website": "https://aicodewith.ai",
+    "sites": [
+      {
+        "id": "aicodewith",
+        "name": "AICodeWith",
+        "website": "https://aicodewith.ai",
+        "api_base_urls": [
+          "https://api.aicodewith.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "ccswitch_preset_id": "aicodewith",
+        "aliases": [
+          "aicodewith.ai"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://api.aicodewith.ai"
+    ],
+    "api_compat": [
+      "anthropic",
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "cc-switch",
+      "url": "https://github.com/farion1231/cc-switch"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://aicodewith.ai",
+        "title": "AICodeWith",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "403"
+      },
+      {
+        "url": "https://api.aicodewith.ai",
+        "title": "AICodeWith API",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "aicoming",
+    "name": "AIComing",
+    "aliases": [
+      "aicoming.top"
+    ],
+    "operator": "AIComing",
+    "type": "relay",
+    "trust_level": "low",
+    "ccswitch_preset_id": "aicoming",
+    "website": "https://aicoming.top",
+    "sites": [
+      {
+        "id": "aicoming",
+        "name": "AIComing",
+        "website": "https://aicoming.top",
+        "api_base_urls": [
+          "https://api.aicoming.top"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "ccswitch_preset_id": "aicoming",
+        "aliases": [
+          "aicoming.top"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://api.aicoming.top"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "cc-switch",
+      "url": "https://github.com/farion1231/cc-switch"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://aicoming.top",
+        "title": "AIComing — AI 词元交易平台",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
+      },
+      {
+        "url": "https://api.aicoming.top",
+        "title": "AIComing API",
+        "checked_at": "2026-12-24",
+        "http": 200,
         "api_status": "401"
       }
     ]
@@ -597,6 +833,86 @@
     ]
   },
   {
+    "id": "aigocode",
+    "name": "AIGoCode",
+    "aliases": [],
+    "operator": "AIGoCode",
+    "type": "relay",
+    "trust_level": "low",
+    "ccswitch_preset_id": "aigocode",
+    "website": "https://aigocode.net",
+    "sites": [
+      {
+        "id": "aigocode",
+        "name": "AIGoCode",
+        "website": "https://aigocode.net",
+        "api_base_urls": [
+          "https://api.aigocode.dev",
+          "https://api.aigocode.app"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "ccswitch_preset_id": "aigocode"
+      }
+    ],
+    "api_base_urls": [
+      "https://api.aigocode.dev",
+      "https://api.aigocode.app"
+    ],
+    "api_compat": [
+      "anthropic",
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "cc-switch",
+      "url": "https://github.com/farion1231/cc-switch"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://aigocode.net",
+        "title": "AIGoCode - 订阅制 AI 模型 API 平台 | Claude、GPT、Gemini、Grok",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
+      },
+      {
+        "url": "https://api.aigocode.dev",
+        "title": "AIGoCode API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "401"
+      },
+      {
+        "url": "https://api.aigocode.app",
+        "title": "AIGoCode API",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "0"
+      }
+    ]
+  },
+  {
     "id": "aihubmix",
     "name": "AIHubMix",
     "aliases": [],
@@ -721,6 +1037,144 @@
     ]
   },
   {
+    "id": "aisz",
+    "name": "词元枢阁",
+    "aliases": [
+      "Token Nexus",
+      "aisz.mom"
+    ],
+    "operator": "词元枢阁",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://api.aisz.mom",
+    "sites": [
+      {
+        "id": "aisz",
+        "name": "词元枢阁",
+        "website": "https://api.aisz.mom",
+        "api_base_urls": [
+          "https://api.aisz.mom"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "Token Nexus",
+          "aisz.mom"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://api.aisz.mom"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://github.com/wynx1123/ai-welfare-hub"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://api.aisz.mom",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "akile",
+    "name": "AK AI Gateway",
+    "aliases": [
+      "akile.ai",
+      "ai.akile.ai"
+    ],
+    "operator": "AK AI Gateway",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://ai.akile.ai",
+    "sites": [
+      {
+        "id": "akile",
+        "name": "AK AI Gateway",
+        "website": "https://ai.akile.ai",
+        "api_base_urls": [
+          "https://ai.akile.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "akile.ai",
+          "ai.akile.ai"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://ai.akile.ai"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://ai.akile.ai",
+        "title": "AK AI Gateway - AI API Gateway",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
+      }
+    ]
+  },
+  {
     "id": "alltokens",
     "name": "AllTokens",
     "aliases": [],
@@ -735,16 +1189,18 @@
         "name": "AllTokens",
         "website": "https://alltokens.cc",
         "api_base_urls": [
-          "https://alltokens.cc"
+          "https://alltokens.cc",
+          "https://alltokens.si"
         ],
         "region": "unverified",
         "status": "active",
-        "last_checked": "2026-11-04",
+        "last_checked": "2026-12-24",
         "ccswitch_preset_id": "alltokens"
       }
     ],
     "api_base_urls": [
-      "https://alltokens.cc"
+      "https://alltokens.cc",
+      "https://alltokens.si"
     ],
     "api_compat": [
       "anthropic",
@@ -764,7 +1220,7 @@
     "region": "unverified",
     "status": "active",
     "first_seen": "2026-11-04",
-    "last_checked": "2026-11-04",
+    "last_checked": "2026-12-24",
     "discovery_source": {
       "channel": "cc-switch",
       "url": "https://github.com/farion1231/cc-switch"
@@ -864,6 +1320,82 @@
         "url": "https://docs.aws.amazon.com/bedrock/",
         "title": "Amazon Bedrock docs",
         "checked_at": "2026-11-04",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "amux",
+    "name": "Amux",
+    "aliases": [
+      "amux.ai"
+    ],
+    "operator": "Amux",
+    "type": "relay",
+    "trust_level": "low",
+    "ccswitch_preset_id": "amux",
+    "website": "https://amux.ai",
+    "sites": [
+      {
+        "id": "amux",
+        "name": "Amux",
+        "website": "https://amux.ai",
+        "api_base_urls": [
+          "https://api.amux.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "ccswitch_preset_id": "amux",
+        "aliases": [
+          "amux.ai"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://api.amux.ai"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "cc-switch",
+      "url": "https://github.com/farion1231/cc-switch"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://amux.ai",
+        "title": "Amux AI — LLM API Gateway for Claude, GPT, Gemini & BYOK",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
+      },
+      {
+        "url": "https://api.amux.ai",
+        "title": "Amux API",
+        "checked_at": "2026-12-24",
         "http": 200,
         "api_status": "200"
       }
@@ -1100,6 +1632,213 @@
     ]
   },
   {
+    "id": "anyrouter",
+    "name": "AnyRouter",
+    "aliases": [
+      "anyrouter.top"
+    ],
+    "operator": "AnyRouter",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://anyrouter.top",
+    "sites": [
+      {
+        "id": "anyrouter",
+        "name": "AnyRouter",
+        "website": "https://anyrouter.top",
+        "api_base_urls": [
+          "https://anyrouter.top"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "anyrouter.top"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://anyrouter.top"
+    ],
+    "api_compat": [
+      "anthropic",
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://github.com/ImYourFans/awesome-claude-code-codex-relay"
+    },
+    "related_ids": [],
+    "related_sites": [
+      "https://docs.anyrouter.top"
+    ],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://anyrouter.top",
+        "title": "AnyRouter",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "api-12zx",
+    "name": "12ZX API",
+    "aliases": [
+      "12zx",
+      "api.12zx.net"
+    ],
+    "operator": "12ZX API",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://api.12zx.net",
+    "sites": [
+      {
+        "id": "api-12zx",
+        "name": "12ZX API",
+        "website": "https://api.12zx.net",
+        "api_base_urls": [
+          "https://api.12zx.net"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "12zx",
+          "api.12zx.net"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://api.12zx.net"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://jliushi.github.io/ai-relay/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://api.12zx.net",
+        "title": "12ZX AI中转 - 聚合全球顶尖大模型",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "api-91kun",
+    "name": "深空 API",
+    "aliases": [
+      "91kun",
+      "api.91kun.top"
+    ],
+    "operator": "深空 API",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://api.91kun.top",
+    "sites": [
+      {
+        "id": "api-91kun",
+        "name": "深空 API",
+        "website": "https://api.91kun.top",
+        "api_base_urls": [
+          "https://api.91kun.top"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "91kun",
+          "api.91kun.top"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://api.91kun.top"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://www.aiapipk.com/tag/claude-code/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://api.91kun.top",
+        "title": "深空 API 官网｜AI API 中转站与多模型接入",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
     "id": "api2d",
     "name": "API2D",
     "aliases": [],
@@ -1154,6 +1893,143 @@
         "title": "Just a moment...",
         "checked_at": "2026-10-20",
         "http": 403,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "api456",
+    "name": "api456",
+    "aliases": [
+      "可萌云接口",
+      "api456.me"
+    ],
+    "operator": "api456.me",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://api456.me",
+    "sites": [
+      {
+        "id": "api456",
+        "name": "api456",
+        "website": "https://api456.me",
+        "api_base_urls": [
+          "https://api456.me"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "可萌云接口",
+          "api456.me"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://api456.me"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://github.com/wynx1123/ai-welfare-hub"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://api456.me",
+        "title": "可萌云接口",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "api520",
+    "name": "熊猫 API",
+    "aliases": [
+      "api520",
+      "熊猫API"
+    ],
+    "operator": "熊猫 API",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://api520.pro",
+    "sites": [
+      {
+        "id": "api520",
+        "name": "熊猫 API",
+        "website": "https://api520.pro",
+        "api_base_urls": [
+          "https://api520.pro"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "api520",
+          "熊猫API"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://api520.pro"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://github.com/q-shuang-dot/ai-coding-welfare"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://api520.pro",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
         "api_status": "200"
       }
     ]
@@ -1318,16 +2194,18 @@
         "name": "APINebula",
         "website": "https://apinebula.ai",
         "api_base_urls": [
-          "https://apinebula.ai"
+          "https://apinebula.ai",
+          "https://apinebula.cc"
         ],
         "region": "unverified",
         "status": "active",
-        "last_checked": "2026-11-04",
+        "last_checked": "2026-12-24",
         "ccswitch_preset_id": "apinebula"
       }
     ],
     "api_base_urls": [
-      "https://apinebula.ai"
+      "https://apinebula.ai",
+      "https://apinebula.cc"
     ],
     "api_compat": [
       "anthropic",
@@ -1347,7 +2225,7 @@
     "region": "unverified",
     "status": "active",
     "first_seen": "2026-11-04",
-    "last_checked": "2026-11-04",
+    "last_checked": "2026-12-24",
     "discovery_source": {
       "channel": "cc-switch",
       "url": "https://github.com/farion1231/cc-switch"
@@ -1432,6 +2310,82 @@
         "checked_at": "2026-12-14",
         "http": 0,
         "api_status": ""
+      }
+    ]
+  },
+  {
+    "id": "apione",
+    "name": "APIONE",
+    "aliases": [
+      "apione.ai"
+    ],
+    "operator": "APIONE",
+    "type": "relay",
+    "trust_level": "low",
+    "ccswitch_preset_id": "apione",
+    "website": "https://apione.ai",
+    "sites": [
+      {
+        "id": "apione",
+        "name": "APIONE",
+        "website": "https://apione.ai",
+        "api_base_urls": [
+          "https://api.apione.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "ccswitch_preset_id": "apione",
+        "aliases": [
+          "apione.ai"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://api.apione.ai"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "cc-switch",
+      "url": "https://github.com/farion1231/cc-switch"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://apione.ai",
+        "title": "APIONE — One gateway to every top AI model",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
+      },
+      {
+        "url": "https://api.apione.ai",
+        "title": "APIONE API",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "401"
       }
     ]
   },
@@ -2893,6 +3847,75 @@
     ]
   },
   {
+    "id": "biubiu",
+    "name": "BiuBiu API",
+    "aliases": [
+      "biubiu.best",
+      "api.biubiu.best"
+    ],
+    "operator": "BiuBiu API",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://api.biubiu.best",
+    "sites": [
+      {
+        "id": "biubiu",
+        "name": "BiuBiu API",
+        "website": "https://api.biubiu.best",
+        "api_base_urls": [
+          "https://api.biubiu.best"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "biubiu.best",
+          "api.biubiu.best"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://api.biubiu.best"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://www.aiapipk.com/tag/claude-code/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://api.biubiu.best",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
     "id": "bltcy",
     "name": "柏拉图AI",
     "aliases": [],
@@ -2950,6 +3973,75 @@
         "checked_at": "2026-10-20",
         "http": 200,
         "api_status": "柏拉图AI v4.9.61-v2"
+      }
+    ]
+  },
+  {
+    "id": "botcf",
+    "name": "BotCF",
+    "aliases": [
+      "Bot Compute Fabric"
+    ],
+    "operator": "BotCF",
+    "type": "relay",
+    "trust_level": "low",
+    "ccswitch_preset_id": "botcf",
+    "website": "https://botcf.com",
+    "sites": [
+      {
+        "id": "botcf",
+        "name": "BotCF",
+        "website": "https://botcf.com",
+        "api_base_urls": [
+          "https://botcf.com"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "ccswitch_preset_id": "botcf",
+        "aliases": [
+          "Bot Compute Fabric"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://botcf.com"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "cc-switch",
+      "url": "https://github.com/farion1231/cc-switch"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://botcf.com",
+        "title": "Bot Compute Fabric",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
       }
     ]
   },
@@ -3088,6 +4180,354 @@
         "checked_at": "2026-10-20",
         "http": 200,
         "api_status": "头顶冒火  v0.0.0"
+      }
+    ]
+  },
+  {
+    "id": "burncloud",
+    "name": "Burncloud",
+    "aliases": [
+      "ai.burncloud.com"
+    ],
+    "operator": "Burncloud",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://ai.burncloud.com",
+    "sites": [
+      {
+        "id": "burncloud",
+        "name": "Burncloud",
+        "website": "https://ai.burncloud.com",
+        "api_base_urls": [
+          "https://ai.burncloud.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "ai.burncloud.com"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://ai.burncloud.com"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://www.aiapipk.com/tag/claude-code/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://ai.burncloud.com",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "buytoken",
+    "name": "BuyToken",
+    "aliases": [
+      "buytoken.work"
+    ],
+    "operator": "BuyToken",
+    "type": "relay",
+    "trust_level": "low",
+    "ccswitch_preset_id": "buytoken",
+    "website": "https://buytoken.work",
+    "sites": [
+      {
+        "id": "buytoken",
+        "name": "BuyToken",
+        "website": "https://buytoken.work",
+        "api_base_urls": [
+          "https://api.buytoken.work"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "ccswitch_preset_id": "buytoken",
+        "aliases": [
+          "buytoken.work"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://api.buytoken.work"
+    ],
+    "api_compat": [
+      "anthropic",
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "cc-switch",
+      "url": "https://github.com/farion1231/cc-switch"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://buytoken.work",
+        "title": "BuyToken · Claude Code / Codex API 中转，人民币按量计费",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
+      },
+      {
+        "url": "https://api.buytoken.work",
+        "title": "BuyToken API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "401"
+      }
+    ]
+  },
+  {
+    "id": "cccccccc",
+    "name": "C神 VIP",
+    "aliases": [
+      "sub2api.cccccccc.vip",
+      "cccccccc.vip"
+    ],
+    "operator": "sub2api.cccccccc.vip",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://sub2api.cccccccc.vip",
+    "sites": [
+      {
+        "id": "cccccccc",
+        "name": "C神 VIP",
+        "website": "https://sub2api.cccccccc.vip",
+        "api_base_urls": [
+          "https://sub2api.cccccccc.vip"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "sub2api.cccccccc.vip",
+          "cccccccc.vip"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://sub2api.cccccccc.vip"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "sub2api",
+      "version": "",
+      "detected_by": "homepage title"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://sub2api.cccccccc.vip",
+        "title": "C神（VIP专享） - AI API Gateway",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
+      }
+    ]
+  },
+  {
+    "id": "cccode",
+    "name": "ccCode",
+    "aliases": [
+      "direct.cccode.pro"
+    ],
+    "operator": "ccCode",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://direct.cccode.pro",
+    "sites": [
+      {
+        "id": "cccode",
+        "name": "ccCode",
+        "website": "https://direct.cccode.pro",
+        "api_base_urls": [
+          "https://direct.cccode.pro"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "direct.cccode.pro"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://direct.cccode.pro"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://direct.cccode.pro",
+        "title": "ccCode - OpenAI 兼容 AI API 网关",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
+      }
+    ]
+  },
+  {
+    "id": "ccsub",
+    "name": "CCSub",
+    "aliases": [
+      "ccsub.net"
+    ],
+    "operator": "CCSub",
+    "type": "relay",
+    "trust_level": "low",
+    "ccswitch_preset_id": "ccsub",
+    "website": "https://www.ccsub.net",
+    "sites": [
+      {
+        "id": "ccsub",
+        "name": "CCSub",
+        "website": "https://www.ccsub.net",
+        "api_base_urls": [
+          "https://www.ccsub.net"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "ccswitch_preset_id": "ccsub",
+        "aliases": [
+          "ccsub.net"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://www.ccsub.net"
+    ],
+    "api_compat": [
+      "anthropic",
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "cc-switch",
+      "url": "https://github.com/farion1231/cc-switch"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://www.ccsub.net",
+        "title": "Claude 中转站｜Claude Code 中转站、Claude API 中转，1元=1刀 | CCSub",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
       }
     ]
   },
@@ -3265,15 +4705,17 @@
         "name": "ChatAnywhere",
         "website": "https://chatanywhere.tech",
         "api_base_urls": [
-          "https://api.chatanywhere.tech"
+          "https://api.chatanywhere.tech",
+          "https://api.chatanywhere.org"
         ],
         "region": "unverified",
         "status": "active",
-        "last_checked": "2026-10-20"
+        "last_checked": "2026-12-24"
       }
     ],
     "api_base_urls": [
-      "https://api.chatanywhere.tech"
+      "https://api.chatanywhere.tech",
+      "https://api.chatanywhere.org"
     ],
     "api_compat": [
       "openai"
@@ -3292,7 +4734,7 @@
     "region": "unverified",
     "status": "active",
     "first_seen": "2026-10-20",
-    "last_checked": "2026-10-20",
+    "last_checked": "2026-12-24",
     "discovery_source": {
       "channel": "github",
       "url": "https://github.com/chatanywhere/GPT_API_free"
@@ -3377,6 +4819,73 @@
         "checked_at": "2026-10-20",
         "http": 200,
         "api_status": "ChatfireAPI🔥 5.14.18"
+      }
+    ]
+  },
+  {
+    "id": "chatflowsai",
+    "name": "ChatflowsAI",
+    "aliases": [
+      "ai.chatflowsai.com"
+    ],
+    "operator": "ChatflowsAI",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://ai.chatflowsai.com",
+    "sites": [
+      {
+        "id": "chatflowsai",
+        "name": "ChatflowsAI",
+        "website": "https://ai.chatflowsai.com",
+        "api_base_urls": [
+          "https://ai.chatflowsai.com"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "ai.chatflowsai.com"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://ai.chatflowsai.com"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "sub2api",
+      "version": "",
+      "detected_by": "homepage title"
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://jliushi.github.io/ai-relay/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://ai.chatflowsai.com",
+        "title": "Sub2API - AI API Gateway",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
       }
     ]
   },
@@ -3980,6 +5489,153 @@
     ]
   },
   {
+    "id": "code0",
+    "name": "Code0",
+    "aliases": [
+      "code0.ai"
+    ],
+    "operator": "Code0",
+    "type": "relay",
+    "trust_level": "low",
+    "ccswitch_preset_id": "code0",
+    "website": "https://code0.ai",
+    "sites": [
+      {
+        "id": "code0",
+        "name": "Code0",
+        "website": "https://code0.ai",
+        "api_base_urls": [
+          "https://code0.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "ccswitch_preset_id": "code0",
+        "aliases": [
+          "code0.ai"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://code0.ai"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "cc-switch",
+      "url": "https://github.com/farion1231/cc-switch"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://code0.ai",
+        "title": "Code0 - 一个Key，接入所有主流AI大模型",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "code88",
+    "name": "88code",
+    "aliases": [
+      "88code.ai",
+      "88code.org"
+    ],
+    "operator": "88code",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://www.88code.ai",
+    "sites": [
+      {
+        "id": "code88",
+        "name": "88code",
+        "website": "https://www.88code.ai",
+        "api_base_urls": [
+          "https://www.88code.ai/api"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "88code.ai",
+          "88code.org"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://www.88code.ai/api"
+    ],
+    "api_compat": [
+      "anthropic",
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://github.com/ImYourFans/awesome-claude-code-codex-relay"
+    },
+    "related_ids": [],
+    "related_sites": [
+      "https://docs.88code.org"
+    ],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://www.88code.ai",
+        "title": "88code - 平价Claude Code中转站",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
+      },
+      {
+        "url": "https://www.88code.ai/api",
+        "title": "88code API",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "0"
+      }
+    ]
+  },
+  {
     "id": "codeilab",
     "name": "CodeI Lab",
     "aliases": [],
@@ -4048,6 +5704,73 @@
     ]
   },
   {
+    "id": "coderplan",
+    "name": "CoderPlan",
+    "aliases": [
+      "coderplan.ai"
+    ],
+    "operator": "CoderPlan",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://coderplan.ai",
+    "sites": [
+      {
+        "id": "coderplan",
+        "name": "CoderPlan",
+        "website": "https://coderplan.ai",
+        "api_base_urls": [
+          "https://coderplan.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "coderplan.ai"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://coderplan.ai"
+    ],
+    "api_compat": [
+      "anthropic",
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://github.com/ImYourFans/awesome-claude-code-codex-relay"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://coderplan.ai",
+        "title": "CoderPlan - 开发者首选 Claude Code/Codex 中转、Gemini CLI 中转站",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
     "id": "codes9527",
     "name": "9527CODE",
     "aliases": [
@@ -4064,11 +5787,14 @@
         "name": "9527CODE",
         "website": "https://9527.codes",
         "api_base_urls": [
-          "https://9527.codes"
+          "https://9527.codes",
+          "https://9527code.fun",
+          "https://api.9527.codes",
+          "https://cdn.9527.codes"
         ],
         "region": "unverified",
         "status": "active",
-        "last_checked": "2026-11-04",
+        "last_checked": "2026-12-24",
         "aliases": [
           "9527.codes"
         ],
@@ -4076,7 +5802,10 @@
       }
     ],
     "api_base_urls": [
-      "https://9527.codes"
+      "https://9527.codes",
+      "https://9527code.fun",
+      "https://api.9527.codes",
+      "https://cdn.9527.codes"
     ],
     "api_compat": [
       "anthropic",
@@ -4096,7 +5825,7 @@
     "region": "unverified",
     "status": "active",
     "first_seen": "2026-11-04",
-    "last_checked": "2026-11-04",
+    "last_checked": "2026-12-24",
     "discovery_source": {
       "channel": "cc-switch",
       "url": "https://github.com/farion1231/cc-switch"
@@ -4522,6 +6251,104 @@
         "checked_at": "2026-12-18",
         "http": 404,
         "api_status": "404"
+      }
+    ]
+  },
+  {
+    "id": "cubence",
+    "name": "Cubence",
+    "aliases": [],
+    "operator": "Cubence",
+    "type": "relay",
+    "trust_level": "low",
+    "ccswitch_preset_id": "cubence",
+    "website": "https://cubence.com",
+    "sites": [
+      {
+        "id": "cubence",
+        "name": "Cubence",
+        "website": "https://cubence.com",
+        "api_base_urls": [
+          "https://api.cubence.com",
+          "https://api-cf.cubence.com",
+          "https://api-dmit.cubence.com",
+          "https://api-bwg.cubence.com"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "ccswitch_preset_id": "cubence"
+      }
+    ],
+    "api_base_urls": [
+      "https://api.cubence.com",
+      "https://api-cf.cubence.com",
+      "https://api-dmit.cubence.com",
+      "https://api-bwg.cubence.com"
+    ],
+    "api_compat": [
+      "anthropic",
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "cc-switch",
+      "url": "https://github.com/farion1231/cc-switch"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://cubence.com",
+        "title": "Cubence",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
+      },
+      {
+        "url": "https://api.cubence.com",
+        "title": "Cubence API",
+        "checked_at": "2026-12-24",
+        "http": 403,
+        "api_status": "403"
+      },
+      {
+        "url": "https://api-cf.cubence.com",
+        "title": "Cubence API",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "0"
+      },
+      {
+        "url": "https://api-dmit.cubence.com",
+        "title": "Cubence API",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "0"
+      },
+      {
+        "url": "https://api-bwg.cubence.com",
+        "title": "Cubence API",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "0"
       }
     ]
   },
@@ -5291,6 +7118,211 @@
     ]
   },
   {
+    "id": "docode",
+    "name": "DoCode",
+    "aliases": [
+      "docode.cc"
+    ],
+    "operator": "DoCode",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://docode.cc",
+    "sites": [
+      {
+        "id": "docode",
+        "name": "DoCode",
+        "website": "https://docode.cc",
+        "api_base_urls": [
+          "https://docode.cc"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "docode.cc"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://docode.cc"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://github.com/q-shuang-dot/ai-coding-welfare"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://docode.cc",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "duckcoding",
+    "name": "DuckCoding",
+    "aliases": [
+      "duckcoding.ai"
+    ],
+    "operator": "DuckCoding",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://www.duckcoding.ai",
+    "sites": [
+      {
+        "id": "duckcoding",
+        "name": "DuckCoding",
+        "website": "https://www.duckcoding.ai",
+        "api_base_urls": [
+          "https://www.duckcoding.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "duckcoding.ai"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://www.duckcoding.ai"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://github.com/ImYourFans/awesome-claude-code-codex-relay"
+    },
+    "related_ids": [],
+    "related_sites": [
+      "https://docs.duckcoding.ai"
+    ],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://www.duckcoding.ai",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "e-flowcode",
+    "name": "E-FlowCode",
+    "aliases": [
+      "e-flowcode.cc"
+    ],
+    "operator": "E-FlowCode",
+    "type": "relay",
+    "trust_level": "low",
+    "ccswitch_preset_id": "e-flowcode",
+    "website": "https://e-flowcode.cc",
+    "sites": [
+      {
+        "id": "e-flowcode",
+        "name": "E-FlowCode",
+        "website": "https://e-flowcode.cc",
+        "api_base_urls": [
+          "https://e-flowcode.cc"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "ccswitch_preset_id": "e-flowcode",
+        "aliases": [
+          "e-flowcode.cc"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://e-flowcode.cc"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "cc-switch",
+      "url": "https://github.com/farion1231/cc-switch"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://e-flowcode.cc",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
     "id": "edenai",
     "name": "Eden AI",
     "aliases": [],
@@ -5432,6 +7464,70 @@
         "checked_at": "2026-10-20",
         "http": 200,
         "api_status": "ePhone AI 6.5.28"
+      }
+    ]
+  },
+  {
+    "id": "fastaitoken",
+    "name": "FastAIToken",
+    "aliases": [],
+    "operator": "FastAIToken",
+    "type": "relay",
+    "trust_level": "low",
+    "ccswitch_preset_id": "fastaitoken",
+    "website": "https://www.fastaitoken.com",
+    "sites": [
+      {
+        "id": "fastaitoken",
+        "name": "FastAIToken",
+        "website": "https://www.fastaitoken.com",
+        "api_base_urls": [
+          "https://www.fastaitoken.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "ccswitch_preset_id": "fastaitoken"
+      }
+    ],
+    "api_base_urls": [
+      "https://www.fastaitoken.com"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "cc-switch",
+      "url": "https://github.com/farion1231/cc-switch"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://www.fastaitoken.com",
+        "title": "FastAIToken｜一个接口，连接全球主流 AI 模型",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
       }
     ]
   },
@@ -5715,6 +7811,73 @@
     ]
   },
   {
+    "id": "freemodel",
+    "name": "FreeModel",
+    "aliases": [
+      "freemodel.dev"
+    ],
+    "operator": "FreeModel",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://freemodel.dev",
+    "sites": [
+      {
+        "id": "freemodel",
+        "name": "FreeModel",
+        "website": "https://freemodel.dev",
+        "api_base_urls": [
+          "https://freemodel.dev"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "freemodel.dev"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://freemodel.dev"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://gongyizhan.com/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://freemodel.dev",
+        "title": "FreeModel — One API for every frontier model",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "401"
+      }
+    ]
+  },
+  {
     "id": "friendli",
     "name": "FriendliAI",
     "aliases": [
@@ -5861,6 +8024,75 @@
         "checked_at": "2026-12-14",
         "http": 0,
         "api_status": ""
+      }
+    ]
+  },
+  {
+    "id": "geiliapi",
+    "name": "给力 API",
+    "aliases": [
+      "geiliapi",
+      "sub.geiliapi.com"
+    ],
+    "operator": "给力 API",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://sub.geiliapi.com",
+    "sites": [
+      {
+        "id": "geiliapi",
+        "name": "给力 API",
+        "website": "https://sub.geiliapi.com",
+        "api_base_urls": [
+          "https://sub.geiliapi.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "geiliapi",
+          "sub.geiliapi.com"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://sub.geiliapi.com"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://gongyizhan.com/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://sub.geiliapi.com",
+        "title": "给力API — AI 模型网关，Token 即通货",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
       }
     ]
   },
@@ -6582,6 +8814,86 @@
     ]
   },
   {
+    "id": "grooroute",
+    "name": "GrooRoute Pro",
+    "aliases": [
+      "GrooRoute",
+      "grooroute.pro"
+    ],
+    "operator": "GrooRoute",
+    "type": "relay",
+    "trust_level": "low",
+    "ccswitch_preset_id": "grooroute-pro",
+    "website": "https://grooroute.pro",
+    "sites": [
+      {
+        "id": "grooroute",
+        "name": "GrooRoute Pro",
+        "website": "https://grooroute.pro",
+        "api_base_urls": [
+          "https://grooroute.pro",
+          "https://grooroute.xyz"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "ccswitch_preset_id": "grooroute-pro",
+        "aliases": [
+          "GrooRoute",
+          "grooroute.pro"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://grooroute.pro",
+      "https://grooroute.xyz"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "cc-switch",
+      "url": "https://github.com/farion1231/cc-switch"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://grooroute.pro",
+        "title": "GrooRoute Pro｜OpenAI 兼容的 AI 模型 API 网关",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://grooroute.xyz",
+        "title": "GrooRoute Pro API",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "0"
+      }
+    ]
+  },
+  {
     "id": "groq",
     "name": "Groq",
     "aliases": [],
@@ -6641,6 +8953,82 @@
         "checked_at": "2026-10-20",
         "http": 200,
         "api_status": "404"
+      }
+    ]
+  },
+  {
+    "id": "hajimi",
+    "name": "哈吉米 API",
+    "aliases": [
+      "hajimi.men",
+      "hajimi"
+    ],
+    "operator": "哈吉米 API",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://hajimi.men",
+    "sites": [
+      {
+        "id": "hajimi",
+        "name": "哈吉米 API",
+        "website": "https://hajimi.men",
+        "api_base_urls": [
+          "https://api.hajimi.men"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "hajimi.men",
+          "hajimi"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://api.hajimi.men"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://github.com/q-shuang-dot/ai-coding-welfare"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://hajimi.men",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://api.hajimi.men",
+        "title": "哈吉米 API API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "401"
       }
     ]
   },
@@ -6787,6 +9175,75 @@
         "checked_at": "2026-12-14",
         "http": 0,
         "api_status": ""
+      }
+    ]
+  },
+  {
+    "id": "hcnsec",
+    "name": "幻城网安",
+    "aliases": [
+      "新疆幻城网安",
+      "hcnsec"
+    ],
+    "operator": "幻城网安",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://api.hcnsec.cn",
+    "sites": [
+      {
+        "id": "hcnsec",
+        "name": "幻城网安",
+        "website": "https://api.hcnsec.cn",
+        "api_base_urls": [
+          "https://api.hcnsec.cn"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "新疆幻城网安",
+          "hcnsec"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://api.hcnsec.cn"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://github.com/wynx1123/ai-welfare-hub"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://api.hcnsec.cn",
+        "title": "免费GLM·DeepSeek·Qwen·Kimi·Step API接口 - 新疆幻城网安公益大模型安全网关",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
       }
     ]
   },
@@ -7279,16 +9736,18 @@
         "name": "IKunCode",
         "website": "https://api.ikuncode.ai",
         "api_base_urls": [
-          "https://api.ikuncode.ai"
+          "https://api.ikuncode.ai",
+          "https://api.ikuncode.cc"
         ],
         "region": "unverified",
         "status": "active",
-        "last_checked": "2026-11-04",
+        "last_checked": "2026-12-24",
         "ccswitch_preset_id": "ikuncode"
       }
     ],
     "api_base_urls": [
-      "https://api.ikuncode.ai"
+      "https://api.ikuncode.ai",
+      "https://api.ikuncode.cc"
     ],
     "api_compat": [
       "openai",
@@ -7308,7 +9767,7 @@
     "region": "unverified",
     "status": "active",
     "first_seen": "2026-11-04",
-    "last_checked": "2026-11-04",
+    "last_checked": "2026-12-24",
     "discovery_source": {
       "channel": "cc-switch",
       "url": "https://github.com/farion1231/cc-switch"
@@ -7324,6 +9783,80 @@
         "title": "IKunCode",
         "checked_at": "2026-11-04",
         "http": 0,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "impact-relay",
+    "name": "Impact Relay",
+    "aliases": [
+      "impact-relay.com"
+    ],
+    "operator": "Impact Relay",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://impact-relay.com",
+    "sites": [
+      {
+        "id": "impact-relay",
+        "name": "Impact Relay",
+        "website": "https://impact-relay.com",
+        "api_base_urls": [
+          "https://api.impact-relay.com"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "impact-relay.com"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://api.impact-relay.com"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://github.com/wynx1123/ai-welfare-hub"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://impact-relay.com",
+        "title": "Impact Relay · One gateway to every model",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://api.impact-relay.com",
+        "title": "Impact Relay API",
+        "checked_at": "2026-12-24",
+        "http": 200,
         "api_status": "200"
       }
     ]
@@ -7790,6 +10323,73 @@
     ]
   },
   {
+    "id": "jucodex",
+    "name": "JuCodex",
+    "aliases": [
+      "jucodex.com"
+    ],
+    "operator": "JuCodex",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://jucodex.com",
+    "sites": [
+      {
+        "id": "jucodex",
+        "name": "JuCodex",
+        "website": "https://jucodex.com",
+        "api_base_urls": [
+          "https://jucodex.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "jucodex.com"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://jucodex.com"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://gongyizhan.com/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://jucodex.com",
+        "title": "JuCodex.com",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
     "id": "juxingai",
     "name": "聚星AI",
     "aliases": [],
@@ -7854,6 +10454,142 @@
         "checked_at": "2026-12-14",
         "http": 0,
         "api_status": ""
+      }
+    ]
+  },
+  {
+    "id": "juziai",
+    "name": "橘子 API",
+    "aliases": [
+      "juziai",
+      "橘子AI"
+    ],
+    "operator": "橘子 API",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://api.juziai.cc",
+    "sites": [
+      {
+        "id": "juziai",
+        "name": "橘子 API",
+        "website": "https://api.juziai.cc",
+        "api_base_urls": [
+          "https://api.juziai.cc"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "juziai",
+          "橘子AI"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://api.juziai.cc"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://github.com/wynx1123/ai-welfare-hub"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://api.juziai.cc",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "kapibala",
+    "name": "卡皮巴拉 API",
+    "aliases": [
+      "kapibala.asia"
+    ],
+    "operator": "卡皮巴拉 API",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://kapibala.asia",
+    "sites": [
+      {
+        "id": "kapibala",
+        "name": "卡皮巴拉 API",
+        "website": "https://kapibala.asia",
+        "api_base_urls": [
+          "https://kapibala.asia"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "kapibala.asia"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://kapibala.asia"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://www.aiapipk.com/tag/claude-code/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://kapibala.asia",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
       }
     ]
   },
@@ -8007,6 +10743,227 @@
     ]
   },
   {
+    "id": "kiosapi",
+    "name": "KiosAPI",
+    "aliases": [
+      "kiosapi.com"
+    ],
+    "operator": "KiosAPI",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://kiosapi.com",
+    "sites": [
+      {
+        "id": "kiosapi",
+        "name": "KiosAPI",
+        "website": "https://kiosapi.com",
+        "api_base_urls": [
+          "https://kiosapi.com"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "kiosapi.com"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://kiosapi.com"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://github.com/wynx1123/ai-welfare-hub"
+    },
+    "related_ids": [],
+    "related_sites": [
+      "https://kiosapi.mintlify.app"
+    ],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://kiosapi.com",
+        "title": "KiosAPI",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "klao",
+    "name": "Klao",
+    "aliases": [
+      "klao.top"
+    ],
+    "operator": "Klao",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://klao.top",
+    "sites": [
+      {
+        "id": "klao",
+        "name": "Klao",
+        "website": "https://klao.top",
+        "api_base_urls": [
+          "https://klao.top"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "klao.top"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://klao.top"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://klao.top",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "koozhan",
+    "name": "酷站 AI",
+    "aliases": [
+      "koozhan",
+      "api.koozhan.com"
+    ],
+    "operator": "酷站 AI",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://www.koozhan.com",
+    "sites": [
+      {
+        "id": "koozhan",
+        "name": "酷站 AI",
+        "website": "https://www.koozhan.com",
+        "api_base_urls": [
+          "https://api.koozhan.com",
+          "https://api.koozhan.vip"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "koozhan",
+          "api.koozhan.com"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://api.koozhan.com",
+      "https://api.koozhan.vip"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://www.koozhan.com",
+        "title": "酷站AI · 高性价比文本模型 API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
+      },
+      {
+        "url": "https://api.koozhan.com",
+        "title": "酷站 AI API",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "401"
+      },
+      {
+        "url": "https://api.koozhan.vip",
+        "title": "酷站 AI API",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "401"
+      }
+    ]
+  },
+  {
     "id": "kuae-cloud",
     "name": "摩尔线程夸娥云",
     "aliases": [
@@ -8086,6 +11043,73 @@
         "checked_at": "2026-12-22",
         "http": 200,
         "api_status": "not tested"
+      }
+    ]
+  },
+  {
+    "id": "kuaiapi",
+    "name": "KuaiAPI",
+    "aliases": [
+      "kuaiapi.net"
+    ],
+    "operator": "KuaiAPI",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://kuaiapi.net",
+    "sites": [
+      {
+        "id": "kuaiapi",
+        "name": "KuaiAPI",
+        "website": "https://kuaiapi.net",
+        "api_base_urls": [
+          "https://kuaiapi.net"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "kuaiapi.net"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://kuaiapi.net"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://kuaiapi.net",
+        "title": "Cheap GPT, Claude & Grok API — one key, 38+ models | KuaiAPI",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
       }
     ]
   },
@@ -8245,6 +11269,149 @@
     ]
   },
   {
+    "id": "latentide",
+    "name": "微澜",
+    "aliases": [
+      "latentide.com",
+      "Latentide"
+    ],
+    "operator": "微澜",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://latentide.com",
+    "sites": [
+      {
+        "id": "latentide",
+        "name": "微澜",
+        "website": "https://latentide.com",
+        "api_base_urls": [
+          "https://latentide.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "latentide.com",
+          "Latentide"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://latentide.com"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://latentide.com",
+        "title": "微澜 · 低价 Claude / GPT API，一个 Key 连接主流模型",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
+      }
+    ]
+  },
+  {
+    "id": "layso",
+    "name": "LAYSO",
+    "aliases": [
+      "layso.ai"
+    ],
+    "operator": "LAYSO",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://layso.ai",
+    "sites": [
+      {
+        "id": "layso",
+        "name": "LAYSO",
+        "website": "https://layso.ai",
+        "api_base_urls": [
+          "https://api.layso.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "layso.ai"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://api.layso.ai"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://layso.ai",
+        "title": "LAYSO | One API for Leading AI Models at Lower Cost",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://api.layso.ai",
+        "title": "LAYSO API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
     "id": "lingsuan",
     "name": "灵算",
     "aliases": [],
@@ -8309,6 +11476,215 @@
         "checked_at": "2026-10-20",
         "http": 200,
         "api_status": "404"
+      }
+    ]
+  },
+  {
+    "id": "lingtuapi",
+    "name": "灵途 API",
+    "aliases": [
+      "Brick Cat",
+      "lingtuapi.net"
+    ],
+    "operator": "灵途 API",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://lingtuapi.net",
+    "sites": [
+      {
+        "id": "lingtuapi",
+        "name": "灵途 API",
+        "website": "https://lingtuapi.net",
+        "api_base_urls": [
+          "https://lingtuapi.net"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "Brick Cat",
+          "lingtuapi.net"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://lingtuapi.net"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://lingtuapi.net",
+        "title": "Brick Cat · 多模型 AI 网关",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
+      }
+    ]
+  },
+  {
+    "id": "lingyaai",
+    "name": "灵芽 API",
+    "aliases": [
+      "lingyaai"
+    ],
+    "operator": "灵芽 API",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://api.lingyaai.cn",
+    "sites": [
+      {
+        "id": "lingyaai",
+        "name": "灵芽 API",
+        "website": "https://api.lingyaai.cn",
+        "api_base_urls": [
+          "https://api.lingyaai.cn"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "lingyaai"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://api.lingyaai.cn"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://github.com/ImYourFans/awesome-claude-code-codex-relay"
+    },
+    "related_ids": [],
+    "related_sites": [
+      "https://api.lingyaai.cn/aicoding.html"
+    ],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://api.lingyaai.cn",
+        "title": "灵芽API - 大模型API中转服务 | 稳定Deepseek、Qwen、Kimi、智谱接口对接，低延迟7x24直连",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "linkagi",
+    "name": "LinkAGI",
+    "aliases": [
+      "linktoagi",
+      "api.linktoagi.com"
+    ],
+    "operator": "LinkAGI",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://api.linktoagi.com",
+    "sites": [
+      {
+        "id": "linkagi",
+        "name": "LinkAGI",
+        "website": "https://api.linktoagi.com",
+        "api_base_urls": [
+          "https://api.linktoagi.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "linktoagi",
+          "api.linktoagi.com"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://api.linktoagi.com"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://www.aiapipk.com/tag/claude-code/"
+    },
+    "related_ids": [],
+    "related_sites": [
+      "https://docs.linktoagi.com"
+    ],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://api.linktoagi.com",
+        "title": "LinkAGI",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
       }
     ]
   },
@@ -8537,6 +11913,75 @@
         "url": "https://llmgateway.io/docs",
         "title": "LLM Gateway Documentation — OpenAI-Compatible AI Gateway",
         "checked_at": "2026-11-04",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "longai",
+    "name": "Long的AI",
+    "aliases": [
+      "aaawinn.xyz",
+      "Long AI"
+    ],
+    "operator": "Long的AI",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://aaawinn.xyz",
+    "sites": [
+      {
+        "id": "longai",
+        "name": "Long的AI",
+        "website": "https://aaawinn.xyz",
+        "api_base_urls": [
+          "https://aaawinn.xyz"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "aaawinn.xyz",
+          "Long AI"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://aaawinn.xyz"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://github.com/wynx1123/ai-welfare-hub"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://aaawinn.xyz",
+        "title": "New API",
+        "checked_at": "2026-12-24",
         "http": 200,
         "api_status": "200"
       }
@@ -9159,6 +12604,160 @@
     ]
   },
   {
+    "id": "modelflare",
+    "name": "Modelflare",
+    "aliases": [
+      "modelflare.dev"
+    ],
+    "operator": "Modelflare",
+    "type": "relay",
+    "trust_level": "low",
+    "ccswitch_preset_id": "modelflare",
+    "website": "https://modelflare.dev",
+    "sites": [
+      {
+        "id": "modelflare",
+        "name": "Modelflare",
+        "website": "https://modelflare.dev",
+        "api_base_urls": [
+          "https://modelflare.dev",
+          "https://origin.modelflare.dev"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "ccswitch_preset_id": "modelflare",
+        "aliases": [
+          "modelflare.dev"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://modelflare.dev",
+      "https://origin.modelflare.dev"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "cc-switch",
+      "url": "https://github.com/farion1231/cc-switch"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://modelflare.dev",
+        "title": "Modelflare — One AI API for GPT, Claude and Gemini",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://origin.modelflare.dev",
+        "title": "Modelflare API",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "0"
+      }
+    ]
+  },
+  {
+    "id": "modelgo",
+    "name": "ModelGo",
+    "aliases": [
+      "modelgo.ai"
+    ],
+    "operator": "ModelGo",
+    "type": "relay",
+    "trust_level": "low",
+    "ccswitch_preset_id": "modelgo",
+    "website": "https://modelgo.ai",
+    "sites": [
+      {
+        "id": "modelgo",
+        "name": "ModelGo",
+        "website": "https://modelgo.ai",
+        "api_base_urls": [
+          "https://api.modelgo.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "ccswitch_preset_id": "modelgo",
+        "aliases": [
+          "modelgo.ai"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://api.modelgo.ai"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "cc-switch",
+      "url": "https://github.com/farion1231/cc-switch"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://modelgo.ai",
+        "title": "ModelGo | Enterprise AI Model Gateway",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
+      },
+      {
+        "url": "https://api.modelgo.ai",
+        "title": "ModelGo API",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "401"
+      }
+    ]
+  },
+  {
     "id": "modelscope",
     "name": "ModelScope",
     "aliases": [
@@ -9412,6 +13011,73 @@
     ]
   },
   {
+    "id": "moyuu",
+    "name": "Moyuu AI",
+    "aliases": [
+      "moyuu.cc"
+    ],
+    "operator": "Moyuu AI",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://moyuu.cc",
+    "sites": [
+      {
+        "id": "moyuu",
+        "name": "Moyuu AI",
+        "website": "https://moyuu.cc",
+        "api_base_urls": [
+          "https://moyuu.cc"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "moyuu.cc"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://moyuu.cc"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://github.com/wynx1123/ai-welfare-hub"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://moyuu.cc",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
     "id": "nano-gpt",
     "name": "NanoGPT",
     "aliases": [],
@@ -9649,6 +13315,211 @@
         "checked_at": "2026-12-14",
         "http": 0,
         "api_status": ""
+      }
+    ]
+  },
+  {
+    "id": "nekocode",
+    "name": "NekoCode",
+    "aliases": [
+      "nekoapi.ai"
+    ],
+    "operator": "NekoCode",
+    "type": "relay",
+    "trust_level": "low",
+    "ccswitch_preset_id": "nekocode",
+    "website": "https://nekoapi.ai",
+    "sites": [
+      {
+        "id": "nekocode",
+        "name": "NekoCode",
+        "website": "https://nekoapi.ai",
+        "api_base_urls": [
+          "https://nekoapi.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "ccswitch_preset_id": "nekocode",
+        "aliases": [
+          "nekoapi.ai"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://nekoapi.ai"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "cc-switch",
+      "url": "https://github.com/farion1231/cc-switch"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://nekoapi.ai",
+        "title": "攻击防护模式™ - Cloudflare",
+        "checked_at": "2026-12-24",
+        "http": 403,
+        "api_status": "403"
+      }
+    ]
+  },
+  {
+    "id": "nexahub",
+    "name": "NexaHub AI",
+    "aliases": [
+      "nexahub",
+      "ai.nexahub.one"
+    ],
+    "operator": "NexaHub AI",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://ai.nexahub.one",
+    "sites": [
+      {
+        "id": "nexahub",
+        "name": "NexaHub AI",
+        "website": "https://ai.nexahub.one",
+        "api_base_urls": [
+          "https://ai.nexahub.one"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "nexahub",
+          "ai.nexahub.one"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://ai.nexahub.one"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://gongyizhan.com/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://ai.nexahub.one",
+        "title": "NexaHub AI - AI API Gateway",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
+      }
+    ]
+  },
+  {
+    "id": "nexarelay",
+    "name": "NexaRelay",
+    "aliases": [
+      "nexarelay.com"
+    ],
+    "operator": "NexaRelay",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://api.nexarelay.com",
+    "sites": [
+      {
+        "id": "nexarelay",
+        "name": "NexaRelay",
+        "website": "https://api.nexarelay.com",
+        "api_base_urls": [
+          "https://api.nexarelay.com"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "nexarelay.com"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://api.nexarelay.com"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://gongyizhan.com/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://api.nexarelay.com",
+        "title": "NexaRelay - AI API Gateway",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
       }
     ]
   },
@@ -10142,6 +14013,73 @@
     ]
   },
   {
+    "id": "ofapp",
+    "name": "OfApp",
+    "aliases": [
+      "ofapp.cn"
+    ],
+    "operator": "OfApp",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://api.ofapp.cn",
+    "sites": [
+      {
+        "id": "ofapp",
+        "name": "OfApp",
+        "website": "https://api.ofapp.cn",
+        "api_base_urls": [
+          "https://api.ofapp.cn"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "ofapp.cn"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://api.ofapp.cn"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://www.aiapipk.com/tag/claude-code/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://api.ofapp.cn",
+        "title": "OfApp.cn - OpenAI Token 中转站 | ChatGPT、Claude、GPT Image 与 Codex",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
+      }
+    ]
+  },
+  {
     "id": "ofox",
     "name": "Ofox",
     "aliases": [
@@ -10358,6 +14296,73 @@
         "checked_at": "2026-12-22",
         "http": 200,
         "api_status": "not tested"
+      }
+    ]
+  },
+  {
+    "id": "omniai",
+    "name": "OmniAI",
+    "aliases": [
+      "sub.omniai.cc"
+    ],
+    "operator": "OmniAI",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://sub.omniai.cc",
+    "sites": [
+      {
+        "id": "omniai",
+        "name": "OmniAI",
+        "website": "https://sub.omniai.cc",
+        "api_base_urls": [
+          "https://sub.omniai.cc"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "sub.omniai.cc"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://sub.omniai.cc"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "sub2api",
+      "version": "",
+      "detected_by": "homepage title"
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://jliushi.github.io/ai-relay/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://sub.omniai.cc",
+        "title": "Sub2API - AI API Gateway",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
       }
     ]
   },
@@ -10763,6 +14768,150 @@
     ]
   },
   {
+    "id": "openkodo",
+    "name": "OpenKodo",
+    "aliases": [],
+    "operator": "OpenKodo",
+    "type": "relay",
+    "trust_level": "low",
+    "ccswitch_preset_id": "openkodo",
+    "website": "https://openkodo.ai",
+    "sites": [
+      {
+        "id": "openkodo",
+        "name": "OpenKodo",
+        "website": "https://openkodo.ai",
+        "api_base_urls": [
+          "https://api.openkodo.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "ccswitch_preset_id": "openkodo"
+      }
+    ],
+    "api_base_urls": [
+      "https://api.openkodo.ai"
+    ],
+    "api_compat": [
+      "anthropic",
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "cc-switch",
+      "url": "https://github.com/farion1231/cc-switch"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://openkodo.ai",
+        "title": "OpenKodo — Claude, GPT, DeepSeek and GLM in one subscription",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
+      },
+      {
+        "url": "https://api.openkodo.ai",
+        "title": "OpenKodo API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "openminds",
+    "name": "OpenMinds",
+    "aliases": [
+      "openminds.one"
+    ],
+    "operator": "OpenMinds",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://openminds.one",
+    "sites": [
+      {
+        "id": "openminds",
+        "name": "OpenMinds",
+        "website": "https://openminds.one",
+        "api_base_urls": [
+          "https://openminds.one/v1"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "openminds.one"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://openminds.one/v1"
+    ],
+    "api_compat": [
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://jliushi.github.io/ai-relay/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://openminds.one",
+        "title": "OpenMinds",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
+      },
+      {
+        "url": "https://openminds.one/v1",
+        "title": "OpenMinds API",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "0"
+      }
+    ]
+  },
+  {
     "id": "openmodel",
     "name": "OpenModel",
     "aliases": [],
@@ -11069,11 +15218,15 @@
         "name": "PackyCode",
         "website": "https://www.packyapi.ai",
         "api_base_urls": [
-          "https://www.packyapi.ai"
+          "https://www.packyapi.ai",
+          "https://www.packyapi.net",
+          "https://slb-v1.api.fan",
+          "https://cf.api.fan",
+          "https://www.packyapi.com"
         ],
         "region": "unverified",
         "status": "active",
-        "last_checked": "2026-11-04",
+        "last_checked": "2026-12-24",
         "aliases": [
           "PackyAPI"
         ],
@@ -11081,7 +15234,11 @@
       }
     ],
     "api_base_urls": [
-      "https://www.packyapi.ai"
+      "https://www.packyapi.ai",
+      "https://www.packyapi.net",
+      "https://slb-v1.api.fan",
+      "https://cf.api.fan",
+      "https://www.packyapi.com"
     ],
     "api_compat": [
       "anthropic",
@@ -11101,7 +15258,7 @@
     "region": "unverified",
     "status": "active",
     "first_seen": "2026-11-04",
-    "last_checked": "2026-11-04",
+    "last_checked": "2026-12-24",
     "discovery_source": {
       "channel": "cc-switch",
       "url": "https://github.com/farion1231/cc-switch"
@@ -11118,6 +15275,80 @@
         "checked_at": "2026-11-04",
         "http": 200,
         "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "paoluai",
+    "name": "跑路 AI",
+    "aliases": [
+      "paoluai.com"
+    ],
+    "operator": "跑路 AI",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://www.paoluai.com",
+    "sites": [
+      {
+        "id": "paoluai",
+        "name": "跑路 AI",
+        "website": "https://www.paoluai.com",
+        "api_base_urls": [
+          "https://api.paoluai.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "paoluai.com"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://api.paoluai.com"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://www.paoluai.com",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://api.paoluai.com",
+        "title": "跑路 AI API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "401"
       }
     ]
   },
@@ -11340,6 +15571,81 @@
         "checked_at": "2026-11-04",
         "http": 200,
         "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "pipellm",
+    "name": "PIPELLM",
+    "aliases": [
+      "PIPELLM AI"
+    ],
+    "operator": "PIPELLM",
+    "type": "relay",
+    "trust_level": "low",
+    "ccswitch_preset_id": "pipellm",
+    "website": "https://code.pipellm.ai",
+    "sites": [
+      {
+        "id": "pipellm",
+        "name": "PIPELLM",
+        "website": "https://code.pipellm.ai",
+        "api_base_urls": [
+          "https://cc-api.pipellm.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "ccswitch_preset_id": "pipellm",
+        "aliases": [
+          "PIPELLM AI"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://cc-api.pipellm.ai"
+    ],
+    "api_compat": [
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "cc-switch",
+      "url": "https://github.com/farion1231/cc-switch"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://code.pipellm.ai",
+        "title": "PIPELLM AI - AI Coding Assistant",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://cc-api.pipellm.ai",
+        "title": "PIPELLM API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "401"
       }
     ]
   },
@@ -11968,6 +16274,206 @@
     ]
   },
   {
+    "id": "queqiaoapi",
+    "name": "鹊桥 API",
+    "aliases": [
+      "queqiaoapi.com"
+    ],
+    "operator": "鹊桥 API",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://queqiaoapi.com",
+    "sites": [
+      {
+        "id": "queqiaoapi",
+        "name": "鹊桥 API",
+        "website": "https://queqiaoapi.com",
+        "api_base_urls": [
+          "https://queqiaoapi.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "queqiaoapi.com"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://queqiaoapi.com"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://queqiaoapi.com",
+        "title": "鹊桥 API · 官方满血大模型接口，国内直连",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "redapi",
+    "name": "Redapi",
+    "aliases": [
+      "红联 API",
+      "redapi.vip"
+    ],
+    "operator": "Redapi",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://redapi.vip",
+    "sites": [
+      {
+        "id": "redapi",
+        "name": "Redapi",
+        "website": "https://redapi.vip",
+        "api_base_urls": [
+          "https://redapi.vip"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "红联 API",
+          "redapi.vip"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://redapi.vip"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://github.com/q-shuang-dot/ai-coding-welfare"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://redapi.vip",
+        "title": "红联 API · 让 AI 能力触手可及",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
+      }
+    ]
+  },
+  {
+    "id": "relaxycode",
+    "name": "RelaxyCode",
+    "aliases": [],
+    "operator": "RelaxyCode",
+    "type": "relay",
+    "trust_level": "low",
+    "ccswitch_preset_id": "relaxycode",
+    "website": "https://www.relaxycode.com",
+    "sites": [
+      {
+        "id": "relaxycode",
+        "name": "RelaxyCode",
+        "website": "https://www.relaxycode.com",
+        "api_base_urls": [
+          "https://www.relaxycode.com"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "ccswitch_preset_id": "relaxycode"
+      }
+    ],
+    "api_base_urls": [
+      "https://www.relaxycode.com"
+    ],
+    "api_compat": [
+      "anthropic",
+      "openai"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "cc-switch",
+      "url": "https://github.com/farion1231/cc-switch"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://www.relaxycode.com",
+        "title": "AI API Relay for Claude, GPT, GLM & DeepSeek | RelaxyCode",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
+      }
+    ]
+  },
+  {
     "id": "relayai",
     "name": "RelayAI",
     "aliases": [],
@@ -12270,6 +16776,73 @@
     ]
   },
   {
+    "id": "router-team",
+    "name": "RouterTeam",
+    "aliases": [
+      "ai.router.team"
+    ],
+    "operator": "RouterTeam",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://ai.router.team",
+    "sites": [
+      {
+        "id": "router-team",
+        "name": "RouterTeam",
+        "website": "https://ai.router.team",
+        "api_base_urls": [
+          "https://ai.router.team"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "ai.router.team"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://ai.router.team"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://gongyizhan.com/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://ai.router.team",
+        "title": "RouterTeam",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
+      }
+    ]
+  },
+  {
     "id": "runapi",
     "name": "RunAPI",
     "aliases": [],
@@ -12284,16 +16857,20 @@
         "name": "RunAPI",
         "website": "https://runapi.host",
         "api_base_urls": [
-          "https://runapi.host"
+          "https://runapi.host",
+          "https://runapi.site",
+          "https://runapi.co"
         ],
         "region": "unverified",
         "status": "active",
-        "last_checked": "2026-11-04",
+        "last_checked": "2026-12-24",
         "ccswitch_preset_id": "runapi"
       }
     ],
     "api_base_urls": [
-      "https://runapi.host"
+      "https://runapi.host",
+      "https://runapi.site",
+      "https://runapi.co"
     ],
     "api_compat": [
       "anthropic",
@@ -12313,7 +16890,7 @@
     "region": "unverified",
     "status": "active",
     "first_seen": "2026-11-04",
-    "last_checked": "2026-11-04",
+    "last_checked": "2026-12-24",
     "discovery_source": {
       "channel": "cc-switch",
       "url": "https://github.com/farion1231/cc-switch"
@@ -12405,6 +16982,79 @@
         "checked_at": "2026-11-04",
         "http": 200,
         "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "runtoken",
+    "name": "RunToken",
+    "aliases": [],
+    "operator": "RunToken",
+    "type": "relay",
+    "trust_level": "low",
+    "ccswitch_preset_id": "runtoken",
+    "website": "https://www.runtoken.ai",
+    "sites": [
+      {
+        "id": "runtoken",
+        "name": "RunToken",
+        "website": "https://www.runtoken.ai",
+        "api_base_urls": [
+          "https://www.runtoken.ai",
+          "https://fast.runtoken.ai"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "ccswitch_preset_id": "runtoken"
+      }
+    ],
+    "api_base_urls": [
+      "https://www.runtoken.ai",
+      "https://fast.runtoken.ai"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "cc-switch",
+      "url": "https://github.com/farion1231/cc-switch"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://www.runtoken.ai",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://fast.runtoken.ai",
+        "title": "RunToken API",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "0"
       }
     ]
   },
@@ -12707,6 +17357,73 @@
     ]
   },
   {
+    "id": "sharellm",
+    "name": "ShareLLM",
+    "aliases": [
+      "sharellm.net"
+    ],
+    "operator": "ShareLLM",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://sharellm.net",
+    "sites": [
+      {
+        "id": "sharellm",
+        "name": "ShareLLM",
+        "website": "https://sharellm.net",
+        "api_base_urls": [
+          "https://sharellm.net"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "sharellm.net"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://sharellm.net"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://github.com/wynx1123/ai-welfare-hub"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://sharellm.net",
+        "title": "ShareLLM — Authentic AI Models, Verified & Shared",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
     "id": "shengsuanyun",
     "name": "硅基流动生态 / 胜算云 Shengsuanyun",
     "aliases": [
@@ -12778,6 +17495,75 @@
         "title": "硅基流动生态 / 胜算云 Shengsuanyun API",
         "checked_at": "2026-11-04",
         "http": 404,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "shushutoken",
+    "name": "鼠鼠 Token",
+    "aliases": [
+      "shushutoken.com",
+      "鼠鼠Token"
+    ],
+    "operator": "鼠鼠 Token",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://shushutoken.com",
+    "sites": [
+      {
+        "id": "shushutoken",
+        "name": "鼠鼠 Token",
+        "website": "https://shushutoken.com",
+        "api_base_urls": [
+          "https://shushutoken.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "shushutoken.com",
+          "鼠鼠Token"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://shushutoken.com"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://shushutoken.com",
+        "title": "鼠鼠Token | 剑桥大学与官方签约的 API 调用",
+        "checked_at": "2026-12-24",
+        "http": 200,
         "api_status": "200"
       }
     ]
@@ -12985,6 +17771,75 @@
     ]
   },
   {
+    "id": "soleapi",
+    "name": "SoleAPI",
+    "aliases": [
+      "soleapi.com"
+    ],
+    "operator": "SoleAPI",
+    "type": "relay",
+    "trust_level": "low",
+    "ccswitch_preset_id": "soleapi",
+    "website": "https://soleapi.com",
+    "sites": [
+      {
+        "id": "soleapi",
+        "name": "SoleAPI",
+        "website": "https://soleapi.com",
+        "api_base_urls": [
+          "https://soleapi.com"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "ccswitch_preset_id": "soleapi",
+        "aliases": [
+          "soleapi.com"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://soleapi.com"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "cc-switch",
+      "url": "https://github.com/farion1231/cc-switch"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://soleapi.com",
+        "title": "SoleAPI - LLM API Gateway | One API Key for Claude, GPT & Gemini",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "401"
+      }
+    ]
+  },
+  {
     "id": "soruxgpt",
     "name": "SoruxGPT",
     "aliases": [],
@@ -13063,16 +17918,20 @@
         "name": "SSSAiCode",
         "website": "https://sssaicodeapi.com",
         "api_base_urls": [
-          "https://node-hk.sssaicodeapi.com"
+          "https://node-hk.sssaicodeapi.com",
+          "https://node-cf.sssaicodeapi.com",
+          "https://node-hk.sssaiapi.com"
         ],
         "region": "unverified",
         "status": "active",
-        "last_checked": "2026-11-04",
+        "last_checked": "2026-12-24",
         "ccswitch_preset_id": "sssaicode"
       }
     ],
     "api_base_urls": [
-      "https://node-hk.sssaicodeapi.com"
+      "https://node-hk.sssaicodeapi.com",
+      "https://node-cf.sssaicodeapi.com",
+      "https://node-hk.sssaiapi.com"
     ],
     "api_compat": [
       "anthropic"
@@ -13091,7 +17950,7 @@
     "region": "unverified",
     "status": "active",
     "first_seen": "2026-11-04",
-    "last_checked": "2026-11-04",
+    "last_checked": "2026-12-24",
     "discovery_source": {
       "channel": "cc-switch",
       "url": "https://github.com/farion1231/cc-switch"
@@ -13314,6 +18173,142 @@
     ]
   },
   {
+    "id": "stringai",
+    "name": "StringAI",
+    "aliases": [
+      "string.ink"
+    ],
+    "operator": "StringAI",
+    "type": "relay",
+    "trust_level": "low",
+    "ccswitch_preset_id": "stringai",
+    "website": "https://www.string.ink",
+    "sites": [
+      {
+        "id": "stringai",
+        "name": "StringAI",
+        "website": "https://www.string.ink",
+        "api_base_urls": [
+          "https://www.string.ink"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "ccswitch_preset_id": "stringai",
+        "aliases": [
+          "string.ink"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://www.string.ink"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "cc-switch",
+      "url": "https://github.com/farion1231/cc-switch"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://www.string.ink",
+        "title": "Unified LLM, Image & Video API: GPT, Claude - String AI",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "sublyx",
+    "name": "Sublyx",
+    "aliases": [
+      "sublyx.org"
+    ],
+    "operator": "Sublyx",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://sublyx.org",
+    "sites": [
+      {
+        "id": "sublyx",
+        "name": "Sublyx",
+        "website": "https://sublyx.org",
+        "api_base_urls": [
+          "https://sublyx.org"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "sublyx.org"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://sublyx.org"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://apitokennav.com/claude-code-api/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://sublyx.org",
+        "title": "Sublyx | AI API 聚合网关",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
     "id": "subrouter",
     "name": "SubRouter",
     "aliases": [],
@@ -13478,16 +18473,22 @@
         "name": "SudoCode",
         "website": "https://sudocode.chat",
         "api_base_urls": [
-          "https://api.sudocode.chat"
+          "https://api.sudocode.chat",
+          "https://sudocode.us",
+          "https://sudocode.run",
+          "https://api.sudorelay.com"
         ],
         "region": "unverified",
         "status": "active",
-        "last_checked": "2026-11-04",
+        "last_checked": "2026-12-24",
         "ccswitch_preset_id": "sudocode-chat"
       }
     ],
     "api_base_urls": [
-      "https://api.sudocode.chat"
+      "https://api.sudocode.chat",
+      "https://sudocode.us",
+      "https://sudocode.run",
+      "https://api.sudorelay.com"
     ],
     "api_compat": [
       "anthropic",
@@ -13507,7 +18508,7 @@
     "region": "unverified",
     "status": "active",
     "first_seen": "2026-11-04",
-    "last_checked": "2026-11-04",
+    "last_checked": "2026-12-24",
     "discovery_source": {
       "channel": "cc-switch",
       "url": "https://github.com/farion1231/cc-switch"
@@ -13535,6 +18536,77 @@
     ]
   },
   {
+    "id": "supxh",
+    "name": "肖恩 AI",
+    "aliases": [
+      "Sean AI",
+      "肖恩API",
+      "supxh"
+    ],
+    "operator": "肖恩 AI",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://free.supxh.xin",
+    "sites": [
+      {
+        "id": "supxh",
+        "name": "肖恩 AI",
+        "website": "https://free.supxh.xin",
+        "api_base_urls": [
+          "https://free.supxh.xin"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "Sean AI",
+          "肖恩API",
+          "supxh"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://free.supxh.xin"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://github.com/wynx1123/ai-welfare-hub"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://free.supxh.xin",
+        "title": "Sean AI（肖恩AI / 肖恩API）- DeepSeek 等主流模型包月不限额不限次 API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
     "id": "teamorouter",
     "name": "TeamoRouter",
     "aliases": [],
@@ -13549,16 +18621,18 @@
         "name": "TeamoRouter",
         "website": "https://teamorouter.cn",
         "api_base_urls": [
-          "https://api.teamorouter.cn"
+          "https://api.teamorouter.cn",
+          "https://api.teamorouter.com"
         ],
         "region": "CN",
         "status": "active",
-        "last_checked": "2026-11-04",
+        "last_checked": "2026-12-24",
         "ccswitch_preset_id": "teamorouter"
       }
     ],
     "api_base_urls": [
-      "https://api.teamorouter.cn"
+      "https://api.teamorouter.cn",
+      "https://api.teamorouter.com"
     ],
     "api_compat": [
       "openai",
@@ -13578,13 +18652,15 @@
     "region": "CN",
     "status": "active",
     "first_seen": "2026-11-04",
-    "last_checked": "2026-11-04",
+    "last_checked": "2026-12-24",
     "discovery_source": {
       "channel": "cc-switch",
       "url": "https://github.com/farion1231/cc-switch"
     },
     "related_ids": [],
-    "related_sites": [],
+    "related_sites": [
+      "https://teamorouter.com"
+    ],
     "icon": "",
     "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
@@ -14158,6 +19234,151 @@
     ]
   },
   {
+    "id": "token-91",
+    "name": "91Token",
+    "aliases": [
+      "91token.com",
+      "91token"
+    ],
+    "operator": "91Token",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://91token.com",
+    "sites": [
+      {
+        "id": "token-91",
+        "name": "91Token",
+        "website": "https://91token.com",
+        "api_base_urls": [
+          "https://91token.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "91token.com",
+          "91token"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://91token.com"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://91token.com",
+        "title": "91Token｜AI API 中转站 · Claude、GPT、Gemini、Seedance",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "tokeness",
+    "name": "Tokeness",
+    "aliases": [
+      "tokeness.ai"
+    ],
+    "operator": "Tokeness",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://tokeness.ai",
+    "sites": [
+      {
+        "id": "tokeness",
+        "name": "Tokeness",
+        "website": "https://tokeness.ai",
+        "api_base_urls": [
+          "https://n.tokeness.dev"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "tokeness.ai"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://n.tokeness.dev"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://github.com/wynx1123/ai-welfare-hub"
+    },
+    "related_ids": [],
+    "related_sites": [
+      "https://docs.tokeness.ai"
+    ],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://tokeness.ai",
+        "title": "Tokeness - One Entry, All Models | AI API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      },
+      {
+        "url": "https://n.tokeness.dev",
+        "title": "Tokeness API",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "401"
+      }
+    ]
+  },
+  {
     "id": "tokenfactory",
     "name": "TokenFactory",
     "aliases": [],
@@ -14243,16 +19464,18 @@
         "name": "TokenFlux",
         "website": "https://tokenflux.com",
         "api_base_urls": [
-          "https://tokenflux.com"
+          "https://tokenflux.com",
+          "https://tokenflux.dev"
         ],
         "region": "unverified",
         "status": "active",
-        "last_checked": "2026-11-04",
+        "last_checked": "2026-12-24",
         "ccswitch_preset_id": "tokenflux"
       }
     ],
     "api_base_urls": [
-      "https://tokenflux.com"
+      "https://tokenflux.com",
+      "https://tokenflux.dev"
     ],
     "api_compat": [
       "openai",
@@ -14272,7 +19495,7 @@
     "region": "unverified",
     "status": "active",
     "first_seen": "2026-11-04",
-    "last_checked": "2026-11-04",
+    "last_checked": "2026-12-24",
     "discovery_source": {
       "channel": "cc-switch",
       "url": "https://github.com/farion1231/cc-switch"
@@ -14289,6 +19512,81 @@
         "checked_at": "2026-11-04",
         "http": 200,
         "api_status": "404"
+      }
+    ]
+  },
+  {
+    "id": "tokenplus",
+    "name": "TokenPlus",
+    "aliases": [
+      "TokenPlus.cn"
+    ],
+    "operator": "TokenPlus",
+    "type": "relay",
+    "trust_level": "low",
+    "ccswitch_preset_id": "tokenplus",
+    "website": "https://www.tokenplus.cn",
+    "sites": [
+      {
+        "id": "tokenplus",
+        "name": "TokenPlus",
+        "website": "https://www.tokenplus.cn",
+        "api_base_urls": [
+          "https://api.tokenplus.cn"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "ccswitch_preset_id": "tokenplus",
+        "aliases": [
+          "TokenPlus.cn"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://api.tokenplus.cn"
+    ],
+    "api_compat": [
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "cc-switch",
+      "url": "https://github.com/farion1231/cc-switch"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://www.tokenplus.cn",
+        "title": "TokenPlus | 一站式 Token 智能调度平台",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
+      },
+      {
+        "url": "https://api.tokenplus.cn",
+        "title": "TokenPlus API",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "401"
       }
     ]
   },
@@ -14429,6 +19727,140 @@
     ]
   },
   {
+    "id": "toooooken",
+    "name": "toooooken",
+    "aliases": [
+      "toooooken.net"
+    ],
+    "operator": "toooooken",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://www.toooooken.net",
+    "sites": [
+      {
+        "id": "toooooken",
+        "name": "toooooken",
+        "website": "https://www.toooooken.net",
+        "api_base_urls": [
+          "https://www.toooooken.net"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "toooooken.net"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://www.toooooken.net"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://www.toooooken.net",
+        "title": "toooooken - AI API Gateway",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
+      }
+    ]
+  },
+  {
+    "id": "topapi",
+    "name": "Top API",
+    "aliases": [
+      "topapi.io"
+    ],
+    "operator": "Top API",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://topapi.io",
+    "sites": [
+      {
+        "id": "topapi",
+        "name": "Top API",
+        "website": "https://topapi.io",
+        "api_base_urls": [
+          "https://topapi.io"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "topapi.io"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://topapi.io"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://topapi.io",
+        "title": "Top API｜企业级 AI 模型接入服务",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
     "id": "trtyr",
     "name": "newapi.trtyr.top",
     "aliases": [
@@ -14518,11 +19950,13 @@
         "api_base_urls": [
           "https://api.tu-zi.com",
           "https://api.ourzhishi.top",
-          "https://apisz.ourzhishi.top"
+          "https://apisz.ourzhishi.top",
+          "https://api.sydney-ai.com",
+          "https://apicdn.tu-zi.com"
         ],
         "region": "CN",
         "status": "active",
-        "last_checked": "2026-12-18",
+        "last_checked": "2026-12-24",
         "aliases": [
           "tu-zi"
         ],
@@ -14532,7 +19966,9 @@
     "api_base_urls": [
       "https://api.tu-zi.com",
       "https://api.ourzhishi.top",
-      "https://apisz.ourzhishi.top"
+      "https://apisz.ourzhishi.top",
+      "https://api.sydney-ai.com",
+      "https://apicdn.tu-zi.com"
     ],
     "api_compat": [
       "openai",
@@ -14552,7 +19988,7 @@
     "region": "CN",
     "status": "active",
     "first_seen": "2026-11-04",
-    "last_checked": "2026-12-18",
+    "last_checked": "2026-12-24",
     "discovery_source": {
       "channel": "cc-switch",
       "url": "https://github.com/farion1231/cc-switch"
@@ -15314,6 +20750,75 @@
     ]
   },
   {
+    "id": "vsllm",
+    "name": "维云 vsllm",
+    "aliases": [
+      "vsllm",
+      "维云"
+    ],
+    "operator": "维云",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://vsllm.com",
+    "sites": [
+      {
+        "id": "vsllm",
+        "name": "维云 vsllm",
+        "website": "https://vsllm.com",
+        "api_base_urls": [
+          "https://vsllm.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "vsllm",
+          "维云"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://vsllm.com"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://github.com/wynx1123/ai-welfare-hub"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://vsllm.com",
+        "title": "一站式大模型开发与应用平台 - 维云模型开放平台",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
     "id": "vultr-inference",
     "name": "Vultr Inference",
     "aliases": [],
@@ -15459,6 +20964,75 @@
     ]
   },
   {
+    "id": "vxvxvx",
+    "name": "VX API",
+    "aliases": [
+      "la-api.vxvxvx.top",
+      "vxvxvx"
+    ],
+    "operator": "VX API",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://la-api.vxvxvx.top",
+    "sites": [
+      {
+        "id": "vxvxvx",
+        "name": "VX API",
+        "website": "https://la-api.vxvxvx.top",
+        "api_base_urls": [
+          "https://la-api.vxvxvx.top"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "la-api.vxvxvx.top",
+          "vxvxvx"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://la-api.vxvxvx.top"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://la-api.vxvxvx.top",
+        "title": "VX API | 文本模型 API 聚合与接入",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
     "id": "wandb-coreweave",
     "name": "CoreWeave / W&B Inference",
     "aliases": [
@@ -15535,6 +21109,73 @@
         "url": "https://docs.wandb.ai/inference",
         "title": "Serverless Inference - CoreWeave Docs",
         "checked_at": "2026-11-04",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
+    "id": "waooapi",
+    "name": "哇哦 API",
+    "aliases": [
+      "waooapi.com"
+    ],
+    "operator": "哇哦 API",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://waooapi.com",
+    "sites": [
+      {
+        "id": "waooapi",
+        "name": "哇哦 API",
+        "website": "https://waooapi.com",
+        "api_base_urls": [
+          "https://waooapi.com"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "waooapi.com"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://waooapi.com"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://www.aiapipk.com/tag/claude-code/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://waooapi.com",
+        "title": "New API",
+        "checked_at": "2026-12-24",
         "http": 200,
         "api_status": "200"
       }
@@ -16336,6 +21977,73 @@
     ]
   },
   {
+    "id": "xiuai",
+    "name": "XiuAI",
+    "aliases": [
+      "xiu.ai"
+    ],
+    "operator": "XiuAI",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://xiu.ai",
+    "sites": [
+      {
+        "id": "xiuai",
+        "name": "XiuAI",
+        "website": "https://xiu.ai",
+        "api_base_urls": [
+          "https://xiu.ai"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "xiu.ai"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://xiu.ai"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://www.aiapipk.com/tag/claude-code/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://xiu.ai",
+        "title": "XiuAI · Leading models. Discounted rates. Pay as you go.",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
     "id": "xyc-ai",
     "name": "XycAi",
     "aliases": [
@@ -16351,18 +22059,20 @@
         "name": "XycAi",
         "website": "https://www.xyc.ai",
         "api_base_urls": [
-          "https://www.xyc.ai"
+          "https://www.xyc.ai",
+          "https://apicdn.xycai.us"
         ],
         "region": "CN",
         "status": "active",
-        "last_checked": "2026-12-14",
+        "last_checked": "2026-12-24",
         "aliases": [
           "星道智能"
         ]
       }
     ],
     "api_base_urls": [
-      "https://www.xyc.ai"
+      "https://www.xyc.ai",
+      "https://apicdn.xycai.us"
     ],
     "api_compat": [
       "openai"
@@ -16381,13 +22091,15 @@
     "region": "CN",
     "status": "active",
     "first_seen": "2026-12-14",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-24",
     "discovery_source": {
       "channel": "public-directory",
       "url": "https://cardpilot.modelbridge.cc/gateways"
     },
     "related_ids": [],
-    "related_sites": [],
+    "related_sites": [
+      "https://xycai.us"
+    ],
     "icon": "",
     "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
@@ -16405,6 +22117,73 @@
         "checked_at": "2026-12-14",
         "http": 0,
         "api_status": ""
+      }
+    ]
+  },
+  {
+    "id": "yescode",
+    "name": "YesCode",
+    "aliases": [
+      "co.yes.vg"
+    ],
+    "operator": "YesCode",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://co.yes.vg",
+    "sites": [
+      {
+        "id": "yescode",
+        "name": "YesCode",
+        "website": "https://co.yes.vg",
+        "api_base_urls": [
+          "https://co.yes.vg"
+        ],
+        "region": "unverified",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "co.yes.vg"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://co.yes.vg"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "unverified",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://github.com/ImYourFans/awesome-claude-code-codex-relay"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://co.yes.vg",
+        "title": "Loading...",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
       }
     ]
   },
@@ -16548,6 +22327,75 @@
         "checked_at": "2026-12-14",
         "http": 0,
         "api_status": ""
+      }
+    ]
+  },
+  {
+    "id": "yunhe",
+    "name": "云鹤 API",
+    "aliases": [
+      "yunhe.one",
+      "api.yunhe.one"
+    ],
+    "operator": "云鹤 API",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://api.yunhe.one",
+    "sites": [
+      {
+        "id": "yunhe",
+        "name": "云鹤 API",
+        "website": "https://api.yunhe.one",
+        "api_base_urls": [
+          "https://api.yunhe.one"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "yunhe.one",
+          "api.yunhe.one"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://api.yunhe.one"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://gongyizhan.com/"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://api.yunhe.one",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
       }
     ]
   },
@@ -16768,6 +22616,75 @@
     ]
   },
   {
+    "id": "yzzt",
+    "name": "CC API",
+    "aliases": [
+      "yzzt",
+      "cc.yzzt.top"
+    ],
+    "operator": "cc.yzzt.top",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://cc.yzzt.top",
+    "sites": [
+      {
+        "id": "yzzt",
+        "name": "CC API",
+        "website": "https://cc.yzzt.top",
+        "api_base_urls": [
+          "https://cc.yzzt.top"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "yzzt",
+          "cc.yzzt.top"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://cc.yzzt.top"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "new-api/one-api",
+      "version": "",
+      "detected_by": "GET /api/status"
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://cc.yzzt.top",
+        "title": "CC API - Claude Code / Codex 中转站｜Gemini · Grok · DeepSeek · GLM · Kimi 一站接入｜Claude 官转约 1.9 折",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200"
+      }
+    ]
+  },
+  {
     "id": "zen-ai",
     "name": "zen-ai.top",
     "aliases": [],
@@ -16906,6 +22823,75 @@
         "checked_at": "2026-12-22",
         "http": 200,
         "api_status": "not tested"
+      }
+    ]
+  },
+  {
+    "id": "zhenapi",
+    "name": "真 API",
+    "aliases": [
+      "ZhenAPI",
+      "zhenapi.ai"
+    ],
+    "operator": "真 API",
+    "type": "relay",
+    "trust_level": "low",
+    "website": "https://zhenapi.ai",
+    "sites": [
+      {
+        "id": "zhenapi",
+        "name": "真 API",
+        "website": "https://zhenapi.ai",
+        "api_base_urls": [
+          "https://zhenapi.ai"
+        ],
+        "region": "CN",
+        "status": "active",
+        "last_checked": "2026-12-24",
+        "aliases": [
+          "ZhenAPI",
+          "zhenapi.ai"
+        ]
+      }
+    ],
+    "api_base_urls": [
+      "https://zhenapi.ai"
+    ],
+    "api_compat": [
+      "openai",
+      "anthropic"
+    ],
+    "models": [],
+    "pricing": {
+      "unit": "",
+      "ratio_note": ""
+    },
+    "payment_methods": [],
+    "backend": {
+      "software": "",
+      "version": "",
+      "detected_by": ""
+    },
+    "region": "CN",
+    "status": "active",
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "discovery_source": {
+      "channel": "community-list",
+      "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan"
+    },
+    "related_ids": [],
+    "related_sites": [],
+    "icon": "",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "risk_notes": "社区 / 灰色 / 个人中转站，信任度低。收录不等于推荐。可能与上游服务条款或当地法规冲突。",
+    "evidence": [
+      {
+        "url": "https://zhenapi.ai",
+        "title": "真API (ZhenAPI) - Claude/GPT/Codex/Gemini 官方 API 中转",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404"
       }
     ]
   },

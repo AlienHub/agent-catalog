@@ -17,10 +17,10 @@ test('provider catalog count, unique IDs and metadata', async () => {
   assert.equal(validated.providers.length, providers.length);
   assert.equal(metadata.provider_count, providers.length);
   assert.equal(metadata.provider_site_count, siteCount);
-  assert.equal(metadata.dataVersion, '0.73');
+  assert.equal(metadata.dataVersion, '0.74');
   assert.equal(new Set(providers.map(p => p.id)).size, providers.length);
-  assert.equal(providers.length, 221);
-  assert.equal(siteCount, 241);
+  assert.equal(providers.length, 305);
+  assert.equal(siteCount, 325);
   assert(providers.length >= 100, 'taxonomy expansion should keep a substantial operating catalog');
 });
 
@@ -58,7 +58,7 @@ test('provider URLs, type and status enumerations', () => {
   assert.equal(Object.values(counts).reduce((a, b) => a + b, 0), providers.length);
   assert.equal(counts['model-vendor'], 24);
   assert.equal(counts['third-party'], 88);
-  assert.equal(counts.relay, 109);
+  assert.equal(counts.relay, 193);
   assert(!providers.some(p => ['official', 'aggregator', 'third-party-proxy', 'community-relay'].includes(p.type)));
 });
 
@@ -102,7 +102,7 @@ test('historical ids remain resolvable after supplier collapse', () => {
   assert.equal(resolveProvider(providers, 'kimi-coding').id, 'moonshot');
   assert.equal(resolveProvider(providers, 'zai').id, 'bigmodel');
   assert.equal(resolveProvider(providers, 'byteplus-ark').id, 'volcengine-ark');
-  assert.equal(new Set(providers.flatMap(p => p.sites.map(site => site.id))).size, 241);
+  assert.equal(new Set(providers.flatMap(p => p.sites.map(site => site.id))).size, 325);
 });
 
 test('v0.64 writes model vendors and third parties as suppliers with grouped sites', () => {
@@ -157,7 +157,7 @@ test('ambiguous groups kept separate have documented reasons', () => {
 
 test('relays stay one entry per operating domain', () => {
   const relays = providers.filter(p => p.type === 'relay');
-  assert.equal(relays.length, 109);
+  assert.equal(relays.length, 193);
   for (const relay of relays) {
     assert.equal(relay.sites.length, 1, relay.id);
     assert.equal(relay.sites[0].id, relay.id);
@@ -351,4 +351,50 @@ test('v0.70 Chaitin 长亭百智云 is one supplier covering Baizhi Cloud produc
   assert.equal(provider.icon, 'icons/baizhi-cloud.png');
   assert.equal(provider.svg_status, '未收录 SVG · 已验证 PNG 位图 · 官方素材');
   assert.match(evidence['baizhi-cloud'].notes, /不拆成多个供应商/);
+});
+
+test('v0.74 adds verified relays and merges backup nodes of the same service', () => {
+  const byId = Object.fromEntries(providers.map(p => [p.id, p]));
+  const has = (record, url) => record.api_base_urls.includes(url);
+  assert.equal(byId.agentrouter.type, 'relay');
+  assert.equal(byId.agentrouter.website, 'https://agentrouter.org');
+  assert(has(byId.agentrouter, 'https://agentrouter.org'));
+  assert(has(byId.agentrouter, 'https://ps.air-outer.com'));
+  assert.equal(byId.agentrouter.sites.length, 1);
+  assert(!providers.some(p => p.id !== 'agentrouter' && /air-outer\.com/i.test(JSON.stringify(p.api_base_urls))));
+  assert.equal(byId.code88.name, '88code');
+  assert.deepEqual(byId.code88.api_base_urls, ['https://www.88code.ai/api']);
+  assert(byId.code88.related_sites.includes('https://docs.88code.org'));
+  assert.equal(byId.anyrouter.type, 'relay');
+  assert.equal(byId.cubence.sites.length, 1);
+  assert(has(byId.cubence, 'https://api.cubence.com'));
+  assert(has(byId.cubence, 'https://api-cf.cubence.com'));
+  assert.equal(byId['token-91'].website, 'https://91token.com');
+  assert.equal(byId['api-12zx'].website, 'https://api.12zx.net');
+  assert.equal(byId['api-91kun'].website, 'https://api.91kun.top');
+  assert.equal(byId.nekocode.website, 'https://nekoapi.ai');
+  assert.equal(byId.nekoapi.website, 'https://999555999.com');
+  assert.notEqual(byId.nekocode.id, byId.nekoapi.id);
+  assert(has(byId.packyapi, 'https://www.packyapi.net'));
+  assert(has(byId.packyapi, 'https://slb-v1.api.fan'));
+  assert.equal(byId.packyapi.website, 'https://www.packyapi.ai');
+  assert(!providers.some(p => p.website.includes('packyapi.com')));
+  assert(has(byId.teamorouter, 'https://api.teamorouter.cn'));
+  assert(has(byId.teamorouter, 'https://api.teamorouter.com'));
+  assert.equal(byId.teamorouter.sites.length, 1);
+  assert(has(byId['tu-zi'], 'https://api.sydney-ai.com'));
+  assert(has(byId['tu-zi'], 'https://apicdn.tu-zi.com'));
+  assert.equal(byId.this52.backend.software, 'sub2api');
+  assert.equal(byId.chatflowsai.backend.software, 'sub2api');
+  assert.equal(byId.hajimi.type, 'relay');
+  assert.deepEqual(byId.hajimi.api_base_urls, ['https://api.hajimi.men']);
+  assert.equal(byId.trtyr.status, 'dead');
+  assert(!providers.some(p => p.api_base_urls.some(url => /loomyad\.xunfei\.cn/i.test(url))));
+  assert(!providers.some(p => 'former_ids' in p));
+  for (const id of ['agentrouter', 'code88', 'anyrouter', 'cubence', 'docode', 'lingyaai', 'tokenplus']) {
+    assert.equal(byId[id].icon, '', id);
+    assert.match(byId[id].svg_status, /^缺失/, id);
+    assert.equal(byId[id].trust_level, 'low', id);
+    assert(evidence[id], id);
+  }
 });

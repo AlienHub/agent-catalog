@@ -45,6 +45,90 @@
       }
     ]
   },
+  "agentrouter": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。公益站。Anthropic 基址 https://agentrouter.org，OpenAI 兼容 https://agentrouter.org/v1。大陆备用域名 ps.air-outer.com 写入同一条 api_base_urls，不另建记录。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://agentrouter.org",
+        "title": "AgentRouter 站点"
+      },
+      {
+        "url": "https://ps.air-outer.com",
+        "title": "AgentRouter 大陆备用"
+      },
+      {
+        "url": "https://agentrouter.org/docs/index.html",
+        "title": "AgentRouter 文档"
+      },
+      {
+        "url": "https://github.com/wynx1123/ai-welfare-hub",
+        "title": "ai-welfare-hub"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://agentrouter.org/",
+        "title": "AgentRouter",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 200,
+        "error": "",
+        "final_url": "https://agentrouter.org/"
+      },
+      {
+        "url": "https://agentrouter.org/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://agentrouter.org/api/status"
+      },
+      {
+        "url": "https://agentrouter.org/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "",
+        "models_http": 200,
+        "error": "",
+        "final_url": "https://agentrouter.org/v1/models"
+      },
+      {
+        "url": "https://ps.air-outer.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "",
+        "models_http": 200,
+        "error": "",
+        "final_url": "https://ps.air-outer.com/v1/models"
+      },
+      {
+        "url": "https://ps.air-outer.com/",
+        "title": "AgentRouter API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 200,
+        "error": "",
+        "final_url": "https://ps.air-outer.com/"
+      },
+      {
+        "url": "https://ps.air-outer.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://ps.air-outer.com/api/status"
+      }
+    ]
+  },
   "agicto": {
     "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 200。 页面标题：AGICTO 2026-11-04 三分类迁移：type=third-party，trust_level=medium。未重复登录探测。",
     "checked_at": "2026-10-20",
@@ -248,8 +332,8 @@
     ]
   },
   "aicodemirror": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 403；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：Just a moment...。发现渠道 cc-switch。",
-    "checked_at": "2026-11-04",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 403；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：Just a moment...。发现渠道 cc-switch。 2026-12-24 cc-switch 备用节点 api.aicodemirror.net、api.claudecode.net.cn 写入本条。",
+    "checked_at": "2026-12-24",
     "sources": [
       {
         "url": "https://www.aicodemirror.ai",
@@ -258,6 +342,18 @@
       {
         "url": "https://github.com/farion1231/cc-switch",
         "title": "cc-switch:aicodemirror"
+      },
+      {
+        "url": "https://api.aicodemirror.net",
+        "title": "AICodeMirror 备用节点"
+      },
+      {
+        "url": "https://api.claudecode.net.cn",
+        "title": "AICodeMirror 备用节点"
+      },
+      {
+        "url": "https://www.aicodemirror.net",
+        "title": "AICodeMirror 相关站点"
       }
     ],
     "probes": [
@@ -290,6 +386,216 @@
         "models_http": 401,
         "error": "",
         "final_url": "https://api.aicodemirror.ai/v1/models"
+      },
+      {
+        "url": "https://api.aicodemirror.net/",
+        "title": "AICodeMirror 备用节点",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://www.aicodemirror.net/"
+      },
+      {
+        "url": "https://api.aicodemirror.net/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.aicodemirror.net/v1/models"
+      },
+      {
+        "url": "https://api.aicodemirror.net/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.aicodemirror.net/api/status"
+      },
+      {
+        "url": "https://api.claudecode.net.cn/",
+        "title": "AICodeMirror 备用节点",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://www.aicodemirror.net/"
+      },
+      {
+        "url": "https://api.claudecode.net.cn/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.claudecode.net.cn/v1/models"
+      },
+      {
+        "url": "https://api.claudecode.net.cn/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.claudecode.net.cn/api/status"
+      },
+      {
+        "url": "https://www.aicodemirror.net/",
+        "title": "AICodeMirror 相关站点",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 404,
+        "error": "",
+        "final_url": "https://www.aicodemirror.net/"
+      }
+    ]
+  },
+  "aicodewith": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。cc-switch 预设 AICodeWith。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://aicodewith.ai",
+        "title": "AICodeWith 站点"
+      },
+      {
+        "url": "https://api.aicodewith.ai",
+        "title": "AICodeWith API"
+      },
+      {
+        "url": "https://github.com/farion1231/cc-switch",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://aicodewith.ai/",
+        "title": "AICodeWith",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "403",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://aicodewith.ai/zh"
+      },
+      {
+        "url": "https://aicodewith.ai/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 403,
+        "api_status": "403",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://aicodewith.ai/api/status"
+      },
+      {
+        "url": "https://api.aicodewith.ai/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "",
+        "models_http": 200,
+        "error": "",
+        "final_url": "https://api.aicodewith.ai/v1/models"
+      },
+      {
+        "url": "https://api.aicodewith.ai/",
+        "title": "AICodeWith API",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "401",
+        "models_http": 200,
+        "error": "",
+        "final_url": "https://api.aicodewith.ai/"
+      },
+      {
+        "url": "https://api.aicodewith.ai/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "401",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.aicodewith.ai/api/status"
+      }
+    ]
+  },
+  "aicoming": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。cc-switch 预设 AIComing。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://aicoming.top",
+        "title": "AIComing 站点"
+      },
+      {
+        "url": "https://api.aicoming.top",
+        "title": "AIComing API"
+      },
+      {
+        "url": "https://github.com/farion1231/cc-switch",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://aicoming.top/",
+        "title": "AIComing — AI 词元交易平台",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://aicoming.top/"
+      },
+      {
+        "url": "https://aicoming.top/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://aicoming.top/api/status"
+      },
+      {
+        "url": "https://api.aicoming.top/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.aicoming.top/v1/models"
+      },
+      {
+        "url": "https://api.aicoming.top/",
+        "title": "AIComing API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.aicoming.top/"
+      },
+      {
+        "url": "https://api.aicoming.top/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.aicoming.top/api/status"
       }
     ]
   },
@@ -419,6 +725,106 @@
       }
     ]
   },
+  "aigocode": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。cc-switch 预设 AIGoCode；官网 aigocode.net，API api.aigocode.dev，备用 api.aigocode.app。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://aigocode.net",
+        "title": "AIGoCode 站点"
+      },
+      {
+        "url": "https://api.aigocode.dev",
+        "title": "AIGoCode API"
+      },
+      {
+        "url": "https://github.com/farion1231/cc-switch",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://aigocode.net/",
+        "title": "AIGoCode - 订阅制 AI 模型 API 平台 | Claude、GPT、Gemini、Grok",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.aigocode.net/"
+      },
+      {
+        "url": "https://aigocode.net/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.aigocode.net/api/status"
+      },
+      {
+        "url": "https://api.aigocode.dev/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.aigocode.dev/v1/models"
+      },
+      {
+        "url": "https://api.aigocode.dev/",
+        "title": "AIGoCode API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://aigocode.com/"
+      },
+      {
+        "url": "https://api.aigocode.dev/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.aigocode.dev/api/status"
+      },
+      {
+        "url": "https://api.aigocode.app/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.aigocode.app/v1/models"
+      },
+      {
+        "url": "https://api.aigocode.app/",
+        "title": "AIGoCode API",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "0",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.aigocode.app/"
+      },
+      {
+        "url": "https://api.aigocode.app/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.aigocode.app/api/status"
+      }
+    ]
+  },
   "aihubmix": {
     "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200 · AIHubMix；GET /v1/models 仅看状态码 200。 页面标题：AIHubMix - One API for Any Model 2026-11-04 三分类迁移：type=third-party，trust_level=high。未重复登录探测。",
     "checked_at": "2026-10-20",
@@ -503,9 +909,105 @@
       }
     ]
   },
+  "aisz": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。公益 New API 中转。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://api.aisz.mom",
+        "title": "词元枢阁站点"
+      },
+      {
+        "url": "https://gongyizhan.com/",
+        "title": "公益站导航"
+      },
+      {
+        "url": "https://github.com/wynx1123/ai-welfare-hub",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://api.aisz.mom/",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.aisz.mom/"
+      },
+      {
+        "url": "https://api.aisz.mom/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.aisz.mom/api/status"
+      },
+      {
+        "url": "https://api.aisz.mom/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.aisz.mom/v1/models"
+      }
+    ]
+  },
+  "akile": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /v1/models 401。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://ai.akile.ai",
+        "title": "AK AI Gateway 站点"
+      },
+      {
+        "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan",
+        "title": "Veridrop Claude Code 中转站名单"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://ai.akile.ai/",
+        "title": "AK AI Gateway - AI API Gateway",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://ai.akile.ai/"
+      },
+      {
+        "url": "https://ai.akile.ai/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://ai.akile.ai/api/status"
+      },
+      {
+        "url": "https://ai.akile.ai/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://ai.akile.ai/v1/models"
+      }
+    ]
+  },
   "alltokens": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：AllTokens - AI API Gateway。发现渠道 cc-switch。",
-    "checked_at": "2026-11-04",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：AllTokens - AI API Gateway。发现渠道 cc-switch。 2026-12-24 cc-switch AllTokens SI 备用域 alltokens.si 写入本条。",
+    "checked_at": "2026-12-24",
     "sources": [
       {
         "url": "https://alltokens.cc",
@@ -514,6 +1016,10 @@
       {
         "url": "https://github.com/farion1231/cc-switch",
         "title": "cc-switch:alltokens"
+      },
+      {
+        "url": "https://alltokens.si",
+        "title": "AllTokens 备用节点"
       }
     ],
     "probes": [
@@ -546,6 +1052,36 @@
         "models_http": 401,
         "error": "",
         "final_url": "https://alltokens.cc/v1/models"
+      },
+      {
+        "url": "https://alltokens.si/",
+        "title": "AllTokens 备用节点",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://alltokens.si/"
+      },
+      {
+        "url": "https://alltokens.si/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://alltokens.si/v1/models"
+      },
+      {
+        "url": "https://alltokens.si/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://alltokens.si/api/status"
       }
     ]
   },
@@ -600,6 +1136,76 @@
         "models_http": 404,
         "error": "",
         "final_url": "https://bedrock-runtime.us-east-1.amazonaws.com/v1/models"
+      }
+    ]
+  },
+  "amux": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。cc-switch 预设 Amux。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://amux.ai",
+        "title": "Amux 站点"
+      },
+      {
+        "url": "https://api.amux.ai",
+        "title": "Amux API"
+      },
+      {
+        "url": "https://github.com/farion1231/cc-switch",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://amux.ai/",
+        "title": "Amux AI — LLM API Gateway for Claude, GPT, Gemini & BYOK",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://amux.ai/"
+      },
+      {
+        "url": "https://amux.ai/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://amux.ai/api/status"
+      },
+      {
+        "url": "https://api.amux.ai/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "",
+        "models_http": 200,
+        "error": "",
+        "final_url": "https://api.amux.ai/v1/models"
+      },
+      {
+        "url": "https://api.amux.ai/",
+        "title": "Amux API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 200,
+        "error": "",
+        "final_url": "https://amux.ai/"
+      },
+      {
+        "url": "https://api.amux.ai/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.amux.ai/api/status"
       }
     ]
   },
@@ -733,6 +1339,152 @@
       }
     ]
   },
+  "anyrouter": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。公益 New API 中转。首页 HTTP 200；GET /api/status 200；GET /v1/models 401。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://anyrouter.top",
+        "title": "AnyRouter 站点"
+      },
+      {
+        "url": "https://docs.anyrouter.top/",
+        "title": "AnyRouter 文档"
+      },
+      {
+        "url": "https://gongyizhan.com/",
+        "title": "公益站导航"
+      },
+      {
+        "url": "https://github.com/ImYourFans/awesome-claude-code-codex-relay",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://anyrouter.top/",
+        "title": "AnyRouter",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://anyrouter.top/"
+      },
+      {
+        "url": "https://anyrouter.top/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://anyrouter.top/api/status"
+      },
+      {
+        "url": "https://anyrouter.top/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://anyrouter.top/v1/models"
+      }
+    ]
+  },
+  "api-12zx": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。公益站清单 12ZX API。id 不能以数字开头，用 api-12zx。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://api.12zx.net",
+        "title": "12ZX API 站点"
+      },
+      {
+        "url": "https://jliushi.github.io/ai-relay/",
+        "title": "AI 公益站清单"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://api.12zx.net/",
+        "title": "12ZX AI中转 - 聚合全球顶尖大模型",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.12zx.net/"
+      },
+      {
+        "url": "https://api.12zx.net/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.12zx.net/api/status"
+      },
+      {
+        "url": "https://api.12zx.net/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.12zx.net/v1/models"
+      }
+    ]
+  },
+  "api-91kun": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。id 不能以数字开头，用 api-91kun。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://api.91kun.top",
+        "title": "深空 API 站点"
+      },
+      {
+        "url": "https://www.aiapipk.com/tag/claude-code/",
+        "title": "AIAPIPK Claude Code 中转站目录"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://api.91kun.top/",
+        "title": "深空 API 官网｜AI API 中转站与多模型接入",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.91kun.top/"
+      },
+      {
+        "url": "https://api.91kun.top/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.91kun.top/api/status"
+      },
+      {
+        "url": "https://api.91kun.top/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.91kun.top/v1/models"
+      }
+    ]
+  },
   "api2d": {
     "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 403；GET /api/status HTTP 200；GET /v1/models 仅看状态码 200。 页面标题：Just a moment... 2026-11-04 三分类迁移：type=third-party，trust_level=medium。未重复登录探测。",
     "checked_at": "2026-10-20",
@@ -772,6 +1524,106 @@
         "models_http": 200,
         "error": "",
         "final_url": ""
+      }
+    ]
+  },
+  "api456": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。公益 New API 中转。页面标题可萌云接口。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://api456.me",
+        "title": "api456 站点"
+      },
+      {
+        "url": "https://gongyizhan.com/",
+        "title": "公益站导航"
+      },
+      {
+        "url": "https://github.com/wynx1123/ai-welfare-hub",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://api456.me/",
+        "title": "可萌云接口",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api456.me/"
+      },
+      {
+        "url": "https://api456.me/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api456.me/api/status"
+      },
+      {
+        "url": "https://api456.me/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api456.me/v1/models"
+      }
+    ]
+  },
+  "api520": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。付费 New API 中转，社区列表按公开域名收录。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://api520.pro",
+        "title": "熊猫 API 站点"
+      },
+      {
+        "url": "https://github.com/q-shuang-dot/ai-coding-welfare",
+        "title": "ai-coding-welfare"
+      },
+      {
+        "url": "https://gongyizhan.com/",
+        "title": "公益站导航"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://api520.pro/",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api520.pro/"
+      },
+      {
+        "url": "https://api520.pro/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api520.pro/api/status"
+      },
+      {
+        "url": "https://api520.pro/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api520.pro/v1/models"
       }
     ]
   },
@@ -872,8 +1724,8 @@
     ]
   },
   "apinebula": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 401。页面标题：APINebula。发现渠道 cc-switch。",
-    "checked_at": "2026-11-04",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 401。页面标题：APINebula。发现渠道 cc-switch。 2026-12-24 cc-switch 备用域 apinebula.cc 写入本条，不另建记录。",
+    "checked_at": "2026-12-24",
     "sources": [
       {
         "url": "https://apinebula.ai",
@@ -882,6 +1734,10 @@
       {
         "url": "https://github.com/farion1231/cc-switch",
         "title": "cc-switch:apinebula"
+      },
+      {
+        "url": "https://apinebula.cc",
+        "title": "APINebula 备用节点"
       }
     ],
     "probes": [
@@ -914,6 +1770,36 @@
         "models_http": 401,
         "error": "",
         "final_url": "https://apinebula.ai/v1/models"
+      },
+      {
+        "url": "https://apinebula.cc/",
+        "title": "APINebula 备用节点",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://apinebula.cc/"
+      },
+      {
+        "url": "https://apinebula.cc/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://apinebula.cc/v1/models"
+      },
+      {
+        "url": "https://apinebula.cc/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://apinebula.cc/api/status"
       }
     ]
   },
@@ -940,6 +1826,76 @@
         "models_http": null,
         "error": "",
         "final_url": "https://apinoma.com/"
+      }
+    ]
+  },
+  "apione": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。cc-switch 预设 APIONE。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://apione.ai",
+        "title": "APIONE 站点"
+      },
+      {
+        "url": "https://api.apione.ai",
+        "title": "APIONE API"
+      },
+      {
+        "url": "https://github.com/farion1231/cc-switch",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://apione.ai/",
+        "title": "APIONE — One gateway to every top AI model",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://apione.ai/en"
+      },
+      {
+        "url": "https://apione.ai/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://apione.ai/api/status"
+      },
+      {
+        "url": "https://api.apione.ai/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.apione.ai/v1/models"
+      },
+      {
+        "url": "https://api.apione.ai/",
+        "title": "APIONE API",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.apione.ai/"
+      },
+      {
+        "url": "https://api.apione.ai/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.apione.ai/api/status"
       }
     ]
   },
@@ -1823,6 +2779,52 @@
       }
     ]
   },
+  "biubiu": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://api.biubiu.best",
+        "title": "BiuBiu API 站点"
+      },
+      {
+        "url": "https://www.aiapipk.com/tag/claude-code/",
+        "title": "AIAPIPK Claude Code 中转站目录"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://api.biubiu.best/",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.biubiu.best/"
+      },
+      {
+        "url": "https://api.biubiu.best/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.biubiu.best/api/status"
+      },
+      {
+        "url": "https://api.biubiu.best/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.biubiu.best/v1/models"
+      }
+    ]
+  },
   "bltcy": {
     "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200 · 柏拉图AI v4.9.61-v2；GET /v1/models 仅看状态码 401。 页面标题：柏拉图AI_API中转站 2026-11-04 三分类迁移：type=relay，trust_level=low。未重复登录探测。",
     "checked_at": "2026-10-20",
@@ -1862,6 +2864,52 @@
         "models_http": 401,
         "error": "",
         "final_url": ""
+      }
+    ]
+  },
+  "botcf": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。cc-switch 预设 BotCF。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://botcf.com",
+        "title": "BotCF 站点"
+      },
+      {
+        "url": "https://github.com/farion1231/cc-switch",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://botcf.com/",
+        "title": "Bot Compute Fabric",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://botcf.com/"
+      },
+      {
+        "url": "https://botcf.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://botcf.com/api/status"
+      },
+      {
+        "url": "https://botcf.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://botcf.com/v1/models"
       }
     ]
   },
@@ -1954,6 +3002,260 @@
         "models_http": 401,
         "error": "",
         "final_url": ""
+      }
+    ]
+  },
+  "burncloud": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://ai.burncloud.com",
+        "title": "Burncloud 站点"
+      },
+      {
+        "url": "https://www.aiapipk.com/tag/claude-code/",
+        "title": "AIAPIPK Claude Code 中转站目录"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://ai.burncloud.com/",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://ai.burncloud.com/"
+      },
+      {
+        "url": "https://ai.burncloud.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://ai.burncloud.com/api/status"
+      },
+      {
+        "url": "https://ai.burncloud.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://ai.burncloud.com/v1/models"
+      }
+    ]
+  },
+  "buytoken": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。cc-switch 预设 BuyToken。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://buytoken.work",
+        "title": "BuyToken 站点"
+      },
+      {
+        "url": "https://api.buytoken.work",
+        "title": "BuyToken API"
+      },
+      {
+        "url": "https://github.com/farion1231/cc-switch",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://buytoken.work/",
+        "title": "BuyToken · Claude Code / Codex API 中转，人民币按量计费",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://buytoken.work/"
+      },
+      {
+        "url": "https://buytoken.work/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://buytoken.work/api/status"
+      },
+      {
+        "url": "https://api.buytoken.work/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.buytoken.work/v1/models"
+      },
+      {
+        "url": "https://api.buytoken.work/",
+        "title": "BuyToken API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.buytoken.work/"
+      },
+      {
+        "url": "https://api.buytoken.work/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.buytoken.work/api/status"
+      }
+    ]
+  },
+  "cccccccc": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。页面标题 C神（VIP专享）- AI API Gateway。backend 记为 sub2api 属性。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://sub2api.cccccccc.vip",
+        "title": "C神 VIP 站点"
+      },
+      {
+        "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan",
+        "title": "Veridrop Claude Code 中转站名单"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://sub2api.cccccccc.vip/",
+        "title": "C神（VIP专享） - AI API Gateway",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://sub2api.cccccccc.vip/"
+      },
+      {
+        "url": "https://sub2api.cccccccc.vip/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://sub2api.cccccccc.vip/api/status"
+      },
+      {
+        "url": "https://sub2api.cccccccc.vip/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://sub2api.cccccccc.vip/v1/models"
+      }
+    ]
+  },
+  "cccode": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /v1/models 401。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://direct.cccode.pro",
+        "title": "ccCode 站点"
+      },
+      {
+        "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan",
+        "title": "Veridrop Claude Code 中转站名单"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://direct.cccode.pro/",
+        "title": "ccCode - OpenAI 兼容 AI API 网关",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://direct.cccode.pro/"
+      },
+      {
+        "url": "https://direct.cccode.pro/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://direct.cccode.pro/api/status"
+      },
+      {
+        "url": "https://direct.cccode.pro/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://direct.cccode.pro/v1/models"
+      }
+    ]
+  },
+  "ccsub": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。cc-switch 预设 CCSub；标题为 Claude 中转站。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://www.ccsub.net",
+        "title": "CCSub 站点"
+      },
+      {
+        "url": "https://github.com/farion1231/cc-switch",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://www.ccsub.net/",
+        "title": "Claude 中转站｜Claude Code 中转站、Claude API 中转，1元=1刀 | CCSub",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 200,
+        "error": "",
+        "final_url": "https://www.ccsub.net/zh"
+      },
+      {
+        "url": "https://www.ccsub.net/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.ccsub.net/api/status"
+      },
+      {
+        "url": "https://www.ccsub.net/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "",
+        "models_http": 200,
+        "error": "",
+        "final_url": "https://www.ccsub.net/v1/models"
       }
     ]
   },
@@ -2078,8 +3380,8 @@
     ]
   },
   "chatanywhere": {
-    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 401。 页面标题：ChatAnywhere 2026-11-04 三分类迁移：type=relay，trust_level=low。未重复登录探测。",
-    "checked_at": "2026-10-20",
+    "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 401。 页面标题：ChatAnywhere 2026-11-04 三分类迁移：type=relay，trust_level=low。未重复登录探测。 2026-12-24 社区合集给出的备用 API 主机 api.chatanywhere.org 写入本条。",
+    "checked_at": "2026-12-24",
     "sources": [
       {
         "url": "https://chatanywhere.tech",
@@ -2088,6 +3390,10 @@
       {
         "url": "https://github.com/chatanywhere/GPT_API_free",
         "title": "发现渠道 github"
+      },
+      {
+        "url": "https://api.chatanywhere.org",
+        "title": "ChatAnywhere 备用节点"
       }
     ],
     "probes": [
@@ -2120,6 +3426,36 @@
         "models_http": 401,
         "error": "",
         "final_url": ""
+      },
+      {
+        "url": "https://api.chatanywhere.org/",
+        "title": "ChatAnywhere 备用节点",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://chatanywhere.tech/"
+      },
+      {
+        "url": "https://api.chatanywhere.org/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.chatanywhere.org/v1/models"
+      },
+      {
+        "url": "https://api.chatanywhere.org/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.chatanywhere.org/api/status"
       }
     ]
   },
@@ -2162,6 +3498,52 @@
         "models_http": 401,
         "error": "",
         "final_url": ""
+      }
+    ]
+  },
+  "chatflowsai": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。公益站。页面标题 Sub2API，backend 记为 sub2api 属性。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://ai.chatflowsai.com",
+        "title": "ChatflowsAI 站点"
+      },
+      {
+        "url": "https://jliushi.github.io/ai-relay/",
+        "title": "AI 公益站清单"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://ai.chatflowsai.com/",
+        "title": "Sub2API - AI API Gateway",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://ai.chatflowsai.com/"
+      },
+      {
+        "url": "https://ai.chatflowsai.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://ai.chatflowsai.com/api/status"
+      },
+      {
+        "url": "https://ai.chatflowsai.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://ai.chatflowsai.com/v1/models"
       }
     ]
   },
@@ -2567,6 +3949,126 @@
       }
     ]
   },
+  "code0": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。cc-switch 预设 Code0。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://code0.ai",
+        "title": "Code0 站点"
+      },
+      {
+        "url": "https://github.com/farion1231/cc-switch",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://code0.ai/",
+        "title": "Code0 - 一个Key，接入所有主流AI大模型",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://code0.ai/zh"
+      },
+      {
+        "url": "https://code0.ai/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://code0.ai/api/status"
+      },
+      {
+        "url": "https://code0.ai/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://code0.ai/v1/models"
+      }
+    ]
+  },
+  "code88": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。文档给出 Claude Code ANTHROPIC_BASE_URL=https://www.88code.ai/api。88code.org 跳转到 88code.ai，不另建记录。id 不能以数字开头，用 code88。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://www.88code.ai",
+        "title": "88code 站点"
+      },
+      {
+        "url": "https://docs.88code.org/ClaudeCode/Windows.html",
+        "title": "88code Claude Code 文档"
+      },
+      {
+        "url": "https://www.88code.ai/api",
+        "title": "88code API"
+      },
+      {
+        "url": "https://github.com/ImYourFans/awesome-claude-code-codex-relay",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://www.88code.ai/",
+        "title": "88code - 平价Claude Code中转站",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 200,
+        "error": "",
+        "final_url": "https://www.88code.ai/"
+      },
+      {
+        "url": "https://www.88code.ai/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.88code.ai/api/status"
+      },
+      {
+        "url": "https://www.88code.ai/api/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.88code.ai/api/v1/models"
+      },
+      {
+        "url": "https://www.88code.ai/api/",
+        "title": "88code API",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "0",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.88code.ai/api/"
+      },
+      {
+        "url": "https://www.88code.ai/api/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.88code.ai/api/api/status"
+      }
+    ]
+  },
   "codeilab": {
     "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
     "checked_at": "2026-12-14",
@@ -2603,9 +4105,55 @@
       }
     ]
   },
+  "coderplan": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。导航表 CoderPlan。GET /api/status 返回 JSON success/401。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://coderplan.ai",
+        "title": "CoderPlan 站点"
+      },
+      {
+        "url": "https://github.com/ImYourFans/awesome-claude-code-codex-relay",
+        "title": "awesome-claude-code-codex-relay"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://coderplan.ai/",
+        "title": "CoderPlan - 开发者首选 Claude Code/Codex 中转、Gemini CLI 中转站",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 404,
+        "error": "",
+        "final_url": "https://coderplan.ai/"
+      },
+      {
+        "url": "https://coderplan.ai/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://coderplan.ai/api/status"
+      },
+      {
+        "url": "https://coderplan.ai/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "",
+        "models_http": 404,
+        "error": "",
+        "final_url": "https://coderplan.ai/v1/models"
+      }
+    ]
+  },
   "codes9527": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 401。页面标题：9527 CODE - AI中转站 | 企业级API中转 稳定可靠。发现渠道 cc-switch。 2026-12-14 目录外候选 9527code.com 跳转到 qy-ku5.pages.dev，与已收录 9527.codes 不能直接当成同一运营证明，不合并、不另建条目。",
-    "checked_at": "2026-11-04",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 401。页面标题：9527 CODE - AI中转站 | 企业级API中转 稳定可靠。发现渠道 cc-switch。 2026-12-14 目录外候选 9527code.com 跳转到 qy-ku5.pages.dev，与已收录 9527.codes 不能直接当成同一运营证明，不合并、不另建条目。 2026-12-24 备用域 9527code.fun、api.9527.codes、cdn.9527.codes 写入本条。website 仍为 9527.codes，不收录 9527code.com 为独立站。",
+    "checked_at": "2026-12-24",
     "sources": [
       {
         "url": "https://9527.codes",
@@ -2614,6 +4162,18 @@
       {
         "url": "https://github.com/farion1231/cc-switch",
         "title": "cc-switch:9527code"
+      },
+      {
+        "url": "https://9527code.fun",
+        "title": "9527CODE 备用节点"
+      },
+      {
+        "url": "https://api.9527.codes",
+        "title": "9527CODE 备用节点"
+      },
+      {
+        "url": "https://cdn.9527.codes",
+        "title": "9527CODE 备用节点"
       }
     ],
     "probes": [
@@ -2646,6 +4206,96 @@
         "models_http": 401,
         "error": "",
         "final_url": "https://9527.codes/v1/models"
+      },
+      {
+        "url": "https://9527code.fun/",
+        "title": "9527CODE 备用节点",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://9527code.fun/"
+      },
+      {
+        "url": "https://9527code.fun/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://9527code.fun/v1/models"
+      },
+      {
+        "url": "https://9527code.fun/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://9527code.fun/api/status"
+      },
+      {
+        "url": "https://api.9527.codes/",
+        "title": "9527CODE 备用节点",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.9527.codes/"
+      },
+      {
+        "url": "https://api.9527.codes/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.9527.codes/v1/models"
+      },
+      {
+        "url": "https://api.9527.codes/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.9527.codes/api/status"
+      },
+      {
+        "url": "https://cdn.9527.codes/",
+        "title": "9527CODE 备用节点",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://cdn.9527.codes/"
+      },
+      {
+        "url": "https://cdn.9527.codes/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://cdn.9527.codes/v1/models"
+      },
+      {
+        "url": "https://cdn.9527.codes/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://cdn.9527.codes/api/status"
       }
     ]
   },
@@ -2912,6 +4562,166 @@
         "models_http": 401,
         "error": "",
         "final_url": "https://ai.ctm.qzz.io:58317/v1/models"
+      }
+    ]
+  },
+  "cubence": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。cc-switch 预设 Cubence，主 API api.cubence.com，备用 api-cf / api-dmit / api-bwg。本轮探测首页与 API 经 Cloudflare 返回 403，按公开预设地址收录，不另拆节点。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://cubence.com",
+        "title": "Cubence 站点"
+      },
+      {
+        "url": "https://api.cubence.com",
+        "title": "Cubence API"
+      },
+      {
+        "url": "https://github.com/farion1231/cc-switch",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://cubence.com/",
+        "title": "Cubence",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://cubence.com/en"
+      },
+      {
+        "url": "https://cubence.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://cubence.com/api/status"
+      },
+      {
+        "url": "https://api.cubence.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 403,
+        "api_status": "",
+        "models_http": 403,
+        "error": "",
+        "final_url": "https://api.cubence.com/v1/models"
+      },
+      {
+        "url": "https://api.cubence.com/",
+        "title": "Cubence API",
+        "checked_at": "2026-12-24",
+        "http": 403,
+        "api_status": "403",
+        "models_http": 403,
+        "error": "",
+        "final_url": "https://api.cubence.com/"
+      },
+      {
+        "url": "https://api.cubence.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 403,
+        "api_status": "403",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.cubence.com/api/status"
+      },
+      {
+        "url": "https://api-cf.cubence.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api-cf.cubence.com/v1/models"
+      },
+      {
+        "url": "https://api-cf.cubence.com/",
+        "title": "Cubence API",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "0",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api-cf.cubence.com/"
+      },
+      {
+        "url": "https://api-cf.cubence.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api-cf.cubence.com/api/status"
+      },
+      {
+        "url": "https://api-dmit.cubence.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api-dmit.cubence.com/v1/models"
+      },
+      {
+        "url": "https://api-dmit.cubence.com/",
+        "title": "Cubence API",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "0",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api-dmit.cubence.com/"
+      },
+      {
+        "url": "https://api-dmit.cubence.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api-dmit.cubence.com/api/status"
+      },
+      {
+        "url": "https://api-bwg.cubence.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api-bwg.cubence.com/v1/models"
+      },
+      {
+        "url": "https://api-bwg.cubence.com/",
+        "title": "Cubence API",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "0",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api-bwg.cubence.com/"
+      },
+      {
+        "url": "https://api-bwg.cubence.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api-bwg.cubence.com/api/status"
       }
     ]
   },
@@ -3457,6 +5267,148 @@
       }
     ]
   },
+  "docode": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。New API 中转。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://docode.cc",
+        "title": "DoCode 站点"
+      },
+      {
+        "url": "https://github.com/q-shuang-dot/ai-coding-welfare",
+        "title": "ai-coding-welfare"
+      },
+      {
+        "url": "https://gongyizhan.com/",
+        "title": "公益站导航"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://docode.cc/",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://docode.cc/"
+      },
+      {
+        "url": "https://docode.cc/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://docode.cc/api/status"
+      },
+      {
+        "url": "https://docode.cc/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://docode.cc/v1/models"
+      }
+    ]
+  },
+  "duckcoding": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。GET /api/status 返回 New API 面板 JSON。duckcoding.com 未作为独立运营域收录。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://www.duckcoding.ai",
+        "title": "DuckCoding 站点"
+      },
+      {
+        "url": "https://github.com/ImYourFans/awesome-claude-code-codex-relay",
+        "title": "awesome-claude-code-codex-relay"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://www.duckcoding.ai/",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://www.duckcoding.ai/"
+      },
+      {
+        "url": "https://www.duckcoding.ai/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.duckcoding.ai/api/status"
+      },
+      {
+        "url": "https://www.duckcoding.ai/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://www.duckcoding.ai/v1/models"
+      }
+    ]
+  },
+  "e-flowcode": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。cc-switch 预设 E-FlowCode。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://e-flowcode.cc",
+        "title": "E-FlowCode 站点"
+      },
+      {
+        "url": "https://github.com/farion1231/cc-switch",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://e-flowcode.cc/",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://e-flowcode.cc/"
+      },
+      {
+        "url": "https://e-flowcode.cc/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://e-flowcode.cc/api/status"
+      },
+      {
+        "url": "https://e-flowcode.cc/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://e-flowcode.cc/v1/models"
+      }
+    ]
+  },
   "edenai": {
     "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。页面标题：Eden AI | European AI Gateway &amp; LLM Router for ~1000 Models。发现渠道 models.dev。",
     "checked_at": "2026-11-04",
@@ -3546,6 +5498,52 @@
         "models_http": 401,
         "error": "",
         "final_url": ""
+      }
+    ]
+  },
+  "fastaitoken": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。cc-switch 预设 FastAIToken。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://www.fastaitoken.com",
+        "title": "FastAIToken 站点"
+      },
+      {
+        "url": "https://github.com/farion1231/cc-switch",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://www.fastaitoken.com/",
+        "title": "FastAIToken｜一个接口，连接全球主流 AI 模型",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://www.fastaitoken.com/"
+      },
+      {
+        "url": "https://www.fastaitoken.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.fastaitoken.com/api/status"
+      },
+      {
+        "url": "https://www.fastaitoken.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://www.fastaitoken.com/v1/models"
       }
     ]
   },
@@ -3717,6 +5715,52 @@
       }
     ]
   },
+  "freemodel": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /v1/models 200（无密钥可见模型列表，未登录、未调用推理）。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://freemodel.dev",
+        "title": "FreeModel 站点"
+      },
+      {
+        "url": "https://gongyizhan.com/",
+        "title": "公益站导航"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://freemodel.dev/",
+        "title": "FreeModel — One API for every frontier model",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "401",
+        "models_http": 200,
+        "error": "",
+        "final_url": "https://freemodel.dev/"
+      },
+      {
+        "url": "https://freemodel.dev/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "401",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://freemodel.dev/api/status"
+      },
+      {
+        "url": "https://freemodel.dev/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "",
+        "models_http": 200,
+        "error": "",
+        "final_url": "https://freemodel.dev/v1/models"
+      }
+    ]
+  },
   "friendli": {
     "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 404。页面标题：FriendliAI | The Frontier AI Inference Cloud。发现渠道 models.dev。",
     "checked_at": "2026-11-04",
@@ -3790,6 +5834,52 @@
         "models_http": null,
         "error": "",
         "final_url": "https://fuelapi.top/"
+      }
+    ]
+  },
+  "geiliapi": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /v1/models 401。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://sub.geiliapi.com",
+        "title": "给力 API 站点"
+      },
+      {
+        "url": "https://gongyizhan.com/",
+        "title": "公益站导航"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://sub.geiliapi.com/",
+        "title": "给力API — AI 模型网关，Token 即通货",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://sub.geiliapi.com/"
+      },
+      {
+        "url": "https://sub.geiliapi.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://sub.geiliapi.com/api/status"
+      },
+      {
+        "url": "https://sub.geiliapi.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://sub.geiliapi.com/v1/models"
       }
     ]
   },
@@ -4233,6 +6323,82 @@
       }
     ]
   },
+  "grooroute": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。cc-switch 预设 GrooRoute Pro，备用 grooroute.xyz。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://grooroute.pro",
+        "title": "GrooRoute 站点"
+      },
+      {
+        "url": "https://github.com/farion1231/cc-switch",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://grooroute.pro/",
+        "title": "GrooRoute Pro｜OpenAI 兼容的 AI 模型 API 网关",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://grooroute.pro/"
+      },
+      {
+        "url": "https://grooroute.pro/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://grooroute.pro/api/status"
+      },
+      {
+        "url": "https://grooroute.pro/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://grooroute.pro/v1/models"
+      },
+      {
+        "url": "https://grooroute.xyz/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://grooroute.xyz/v1/models"
+      },
+      {
+        "url": "https://grooroute.xyz/",
+        "title": "GrooRoute Pro API",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "0",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://grooroute.xyz/"
+      },
+      {
+        "url": "https://grooroute.xyz/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://grooroute.xyz/api/status"
+      }
+    ]
+  },
   "groq": {
     "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。 页面标题：Groq 2026-11-04 三分类迁移：type=third-party，trust_level=high。未重复登录探测。",
     "checked_at": "2026-10-20",
@@ -4272,6 +6438,76 @@
         "models_http": 404,
         "error": "",
         "final_url": ""
+      }
+    ]
+  },
+  "hajimi": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。文档：Claude 类填 https://api.hajimi.men，OpenAI 兼容填 /v1。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://hajimi.men",
+        "title": "哈吉米站点"
+      },
+      {
+        "url": "https://api.hajimi.men",
+        "title": "哈吉米 API"
+      },
+      {
+        "url": "https://github.com/q-shuang-dot/ai-coding-welfare",
+        "title": "ai-coding-welfare"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://hajimi.men/",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://hajimi.men/sign-in"
+      },
+      {
+        "url": "https://hajimi.men/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://hajimi.men/api/status"
+      },
+      {
+        "url": "https://api.hajimi.men/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.hajimi.men/v1/models"
+      },
+      {
+        "url": "https://api.hajimi.men/",
+        "title": "哈吉米 API API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://hajimi.men/sign-in"
+      },
+      {
+        "url": "https://api.hajimi.men/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.hajimi.men/api/status"
       }
     ]
   },
@@ -4348,6 +6584,60 @@
         "models_http": null,
         "error": "",
         "final_url": "https://hapiopen.cc/"
+      }
+    ]
+  },
+  "hcnsec": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。公益站。首页 HTTP 200；GET /v1/models 401。本轮 /api/status 无响应，不把失败探测当成停站。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://api.hcnsec.cn",
+        "title": "幻城网安站点"
+      },
+      {
+        "url": "https://github.com/q-shuang-dot/ai-coding-welfare",
+        "title": "ai-coding-welfare"
+      },
+      {
+        "url": "https://gongyizhan.com/",
+        "title": "公益站导航"
+      },
+      {
+        "url": "https://github.com/wynx1123/ai-welfare-hub",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://api.hcnsec.cn/",
+        "title": "免费GLM·DeepSeek·Qwen·Kimi·Step API接口 - 新疆幻城网安公益大模型安全网关",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.hcnsec.cn/"
+      },
+      {
+        "url": "https://api.hcnsec.cn/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "",
+        "models_http": null,
+        "error": "curl: (28) Operation timed out after 10002 milliseconds with 0 bytes received",
+        "final_url": "https://api.hcnsec.cn/api/status"
+      },
+      {
+        "url": "https://api.hcnsec.cn/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.hcnsec.cn/v1/models"
       }
     ]
   },
@@ -4622,8 +6912,8 @@
     ]
   },
   "ikuncode": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 0 (UND_ERR_CONNECT_TIMEOUT)；GET /api/status HTTP 200；GET /v1/models 仅看状态码 401。页面标题：IKunCode。发现渠道 cc-switch。",
-    "checked_at": "2026-11-04",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 0 (UND_ERR_CONNECT_TIMEOUT)；GET /api/status HTTP 200；GET /v1/models 仅看状态码 401。页面标题：IKunCode。发现渠道 cc-switch。 2026-12-24 cc-switch 备用域 api.ikuncode.cc 写入本条。",
+    "checked_at": "2026-12-24",
     "sources": [
       {
         "url": "https://api.ikuncode.ai",
@@ -4632,6 +6922,10 @@
       {
         "url": "https://github.com/farion1231/cc-switch",
         "title": "cc-switch:ikuncode"
+      },
+      {
+        "url": "https://api.ikuncode.cc",
+        "title": "IKunCode 备用节点"
       }
     ],
     "probes": [
@@ -4664,6 +6958,106 @@
         "models_http": 401,
         "error": "",
         "final_url": "https://api.ikuncode.ai/v1/models"
+      },
+      {
+        "url": "https://api.ikuncode.cc/",
+        "title": "IKunCode 备用节点",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.ikuncode.cc/"
+      },
+      {
+        "url": "https://api.ikuncode.cc/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.ikuncode.cc/v1/models"
+      },
+      {
+        "url": "https://api.ikuncode.cc/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.ikuncode.cc/api/status"
+      }
+    ]
+  },
+  "impact-relay": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。公开网关。/api/status 返回自有 health JSON，不是 New API 指纹。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://impact-relay.com",
+        "title": "Impact Relay 站点"
+      },
+      {
+        "url": "https://api.impact-relay.com",
+        "title": "Impact Relay API"
+      },
+      {
+        "url": "https://github.com/wynx1123/ai-welfare-hub",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://impact-relay.com/",
+        "title": "Impact Relay · One gateway to every model",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://impact-relay.com/"
+      },
+      {
+        "url": "https://impact-relay.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://impact-relay.com/api/status"
+      },
+      {
+        "url": "https://api.impact-relay.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "",
+        "models_http": 200,
+        "error": "",
+        "final_url": "https://api.impact-relay.com/v1/models"
+      },
+      {
+        "url": "https://api.impact-relay.com/",
+        "title": "Impact Relay API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 200,
+        "error": "",
+        "final_url": "https://impact-relay.com/"
+      },
+      {
+        "url": "https://api.impact-relay.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.impact-relay.com/api/status"
       }
     ]
   },
@@ -4923,6 +7317,52 @@
       }
     ]
   },
+  "jucodex": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://jucodex.com",
+        "title": "JuCodex 站点"
+      },
+      {
+        "url": "https://gongyizhan.com/",
+        "title": "公益站导航"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://jucodex.com/",
+        "title": "JuCodex.com",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://jucodex.com/"
+      },
+      {
+        "url": "https://jucodex.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://jucodex.com/api/status"
+      },
+      {
+        "url": "https://jucodex.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://jucodex.com/v1/models"
+      }
+    ]
+  },
   "juxingai": {
     "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
     "checked_at": "2026-12-14",
@@ -4946,6 +7386,102 @@
         "models_http": null,
         "error": "",
         "final_url": "https://juxingai.top/"
+      }
+    ]
+  },
+  "juziai": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。公益 New API 中转。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://api.juziai.cc",
+        "title": "橘子 API 站点"
+      },
+      {
+        "url": "https://gongyizhan.com/",
+        "title": "公益站导航"
+      },
+      {
+        "url": "https://github.com/wynx1123/ai-welfare-hub",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://api.juziai.cc/",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.juziai.cc/"
+      },
+      {
+        "url": "https://api.juziai.cc/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.juziai.cc/api/status"
+      },
+      {
+        "url": "https://api.juziai.cc/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.juziai.cc/v1/models"
+      }
+    ]
+  },
+  "kapibala": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://kapibala.asia",
+        "title": "卡皮巴拉 API 站点"
+      },
+      {
+        "url": "https://www.aiapipk.com/tag/claude-code/",
+        "title": "AIAPIPK Claude Code 中转站目录"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://kapibala.asia/",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://kapibala.asia/"
+      },
+      {
+        "url": "https://kapibala.asia/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://kapibala.asia/api/status"
+      },
+      {
+        "url": "https://kapibala.asia/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://kapibala.asia/v1/models"
       }
     ]
   },
@@ -5015,6 +7551,198 @@
       }
     ]
   },
+  "kiosapi": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://kiosapi.com",
+        "title": "KiosAPI 站点"
+      },
+      {
+        "url": "https://github.com/wynx1123/ai-welfare-hub",
+        "title": "ai-welfare-hub"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://kiosapi.com/",
+        "title": "KiosAPI",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://kiosapi.com/"
+      },
+      {
+        "url": "https://kiosapi.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://kiosapi.com/api/status"
+      },
+      {
+        "url": "https://kiosapi.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://kiosapi.com/v1/models"
+      }
+    ]
+  },
+  "klao": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://klao.top",
+        "title": "Klao 站点"
+      },
+      {
+        "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan",
+        "title": "Veridrop Claude Code 中转站名单"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://klao.top/",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://klao.top/"
+      },
+      {
+        "url": "https://klao.top/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://klao.top/api/status"
+      },
+      {
+        "url": "https://klao.top/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://klao.top/v1/models"
+      }
+    ]
+  },
+  "koozhan": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。Veridrop Claude 榜收录。备用 api.koozhan.vip 写入同一条。首页 200，API /v1/models 401。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://www.koozhan.com",
+        "title": "酷站 AI 站点"
+      },
+      {
+        "url": "https://api.koozhan.com",
+        "title": "酷站 AI API"
+      },
+      {
+        "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan",
+        "title": "Veridrop Claude Code 中转站名单"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://www.koozhan.com/",
+        "title": "酷站AI · 高性价比文本模型 API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://koozhan.com/"
+      },
+      {
+        "url": "https://www.koozhan.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://koozhan.com/api/status"
+      },
+      {
+        "url": "https://api.koozhan.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.koozhan.com/v1/models"
+      },
+      {
+        "url": "https://api.koozhan.com/",
+        "title": "酷站 AI API",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.koozhan.com/"
+      },
+      {
+        "url": "https://api.koozhan.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.koozhan.com/api/status"
+      },
+      {
+        "url": "https://api.koozhan.vip/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.koozhan.vip/v1/models"
+      },
+      {
+        "url": "https://api.koozhan.vip/",
+        "title": "酷站 AI API",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.koozhan.vip/"
+      },
+      {
+        "url": "https://api.koozhan.vip/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.koozhan.vip/api/status"
+      }
+    ]
+  },
   "kuae-cloud": {
     "notes": "2026-12-22 摩尔线程夸娥云文档为同一 Coding Plan 指定两种协议的接入方式。Anthropic 兼容客户端使用根地址，OpenAI 兼容客户端使用 /v1。 本次仅核对公开资料，未调用推理接口。",
     "checked_at": "2026-12-22",
@@ -5062,6 +7790,52 @@
         "models_http": null,
         "error": "",
         "final_url": "https://code.mthreads.com/"
+      }
+    ]
+  },
+  "kuaiapi": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /v1/models 401。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://kuaiapi.net",
+        "title": "KuaiAPI 站点"
+      },
+      {
+        "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan",
+        "title": "Veridrop Claude Code 中转站名单"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://kuaiapi.net/",
+        "title": "Cheap GPT, Claude & Grok API — one key, 38+ models | KuaiAPI",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://kuaiapi.net/en/"
+      },
+      {
+        "url": "https://kuaiapi.net/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://kuaiapi.net/api/status"
+      },
+      {
+        "url": "https://kuaiapi.net/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://kuaiapi.net/v1/models"
       }
     ]
   },
@@ -5145,6 +7919,122 @@
       }
     ]
   },
+  "latentide": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /v1/models 401。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://latentide.com",
+        "title": "微澜站点"
+      },
+      {
+        "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan",
+        "title": "Veridrop Claude Code 中转站名单"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://latentide.com/",
+        "title": "微澜 · 低价 Claude / GPT API，一个 Key 连接主流模型",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://latentide.com/"
+      },
+      {
+        "url": "https://latentide.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://latentide.com/api/status"
+      },
+      {
+        "url": "https://latentide.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://latentide.com/v1/models"
+      }
+    ]
+  },
+  "layso": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://layso.ai",
+        "title": "LAYSO 站点"
+      },
+      {
+        "url": "https://api.layso.ai",
+        "title": "LAYSO API"
+      },
+      {
+        "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan",
+        "title": "Veridrop Claude Code 中转站名单"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://layso.ai/",
+        "title": "LAYSO | One API for Leading AI Models at Lower Cost",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://layso.ai/"
+      },
+      {
+        "url": "https://layso.ai/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://layso.ai/api/status"
+      },
+      {
+        "url": "https://api.layso.ai/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "",
+        "models_http": 200,
+        "error": "",
+        "final_url": "https://api.layso.ai/v1/models"
+      },
+      {
+        "url": "https://api.layso.ai/",
+        "title": "LAYSO API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 200,
+        "error": "",
+        "final_url": "https://api.layso.ai/"
+      },
+      {
+        "url": "https://api.layso.ai/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.layso.ai/api/status"
+      }
+    ]
+  },
   "lingsuan": {
     "notes": "2026-10-20 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。 页面标题：灵算 - AI API Gateway 2026-11-04 三分类迁移：type=relay，trust_level=low。未重复登录探测。",
     "checked_at": "2026-10-20",
@@ -5188,6 +8078,152 @@
         "models_http": 401,
         "error": "",
         "final_url": ""
+      }
+    ]
+  },
+  "lingtuapi": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。页面标题 Brick Cat。首页 HTTP 200；GET /v1/models 401。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://lingtuapi.net",
+        "title": "灵途 API 站点"
+      },
+      {
+        "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan",
+        "title": "Veridrop Claude Code 中转站名单"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://lingtuapi.net/",
+        "title": "Brick Cat · 多模型 AI 网关",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://aibrickcat.com/"
+      },
+      {
+        "url": "https://lingtuapi.net/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://lingtuapi.net/api/status"
+      },
+      {
+        "url": "https://lingtuapi.net/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://lingtuapi.net/v1/models"
+      }
+    ]
+  },
+  "lingyaai": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。国内 New API 中转。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://api.lingyaai.cn",
+        "title": "灵芽 API 站点"
+      },
+      {
+        "url": "https://api.lingyaai.cn/aicoding.html",
+        "title": "灵芽 API 接入说明"
+      },
+      {
+        "url": "https://github.com/ImYourFans/awesome-claude-code-codex-relay",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://api.lingyaai.cn/",
+        "title": "灵芽API - 大模型API中转服务 | 稳定Deepseek、Qwen、Kimi、智谱接口对接，低延迟7x24直连",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.lingyaai.cn/"
+      },
+      {
+        "url": "https://api.lingyaai.cn/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.lingyaai.cn/api/status"
+      },
+      {
+        "url": "https://api.lingyaai.cn/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.lingyaai.cn/v1/models"
+      }
+    ]
+  },
+  "linkagi": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://api.linktoagi.com",
+        "title": "LinkAGI 站点"
+      },
+      {
+        "url": "https://www.aiapipk.com/tag/claude-code/",
+        "title": "AIAPIPK Claude Code 中转站目录"
+      },
+      {
+        "url": "https://github.com/wynx1123/ai-welfare-hub",
+        "title": "ai-welfare-hub"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://api.linktoagi.com/",
+        "title": "LinkAGI",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.linktoagi.com/"
+      },
+      {
+        "url": "https://api.linktoagi.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.linktoagi.com/api/status"
+      },
+      {
+        "url": "https://api.linktoagi.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.linktoagi.com/v1/models"
       }
     ]
   },
@@ -5298,6 +8334,52 @@
         "models_http": 200,
         "error": "",
         "final_url": "https://api.llmgateway.io/v1/models"
+      }
+    ]
+  },
+  "longai": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。公益 New API 中转。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://aaawinn.xyz",
+        "title": "Long的AI 站点"
+      },
+      {
+        "url": "https://github.com/wynx1123/ai-welfare-hub",
+        "title": "ai-welfare-hub"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://aaawinn.xyz/",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://aaawinn.xyz/"
+      },
+      {
+        "url": "https://aaawinn.xyz/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://aaawinn.xyz/api/status"
+      },
+      {
+        "url": "https://aaawinn.xyz/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://aaawinn.xyz/v1/models"
       }
     ]
   },
@@ -5739,6 +8821,152 @@
       }
     ]
   },
+  "modelflare": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。cc-switch 预设 Modelflare，备用 origin.modelflare.dev。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://modelflare.dev",
+        "title": "Modelflare 站点"
+      },
+      {
+        "url": "https://github.com/farion1231/cc-switch",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://modelflare.dev/",
+        "title": "Modelflare — One AI API for GPT, Claude and Gemini",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://modelflare.dev/"
+      },
+      {
+        "url": "https://modelflare.dev/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://modelflare.dev/api/status"
+      },
+      {
+        "url": "https://modelflare.dev/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://modelflare.dev/v1/models"
+      },
+      {
+        "url": "https://origin.modelflare.dev/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://origin.modelflare.dev/v1/models"
+      },
+      {
+        "url": "https://origin.modelflare.dev/",
+        "title": "Modelflare API",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "0",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://origin.modelflare.dev/"
+      },
+      {
+        "url": "https://origin.modelflare.dev/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://origin.modelflare.dev/api/status"
+      }
+    ]
+  },
+  "modelgo": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。cc-switch 预设 ModelGo。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://modelgo.ai",
+        "title": "ModelGo 站点"
+      },
+      {
+        "url": "https://api.modelgo.ai",
+        "title": "ModelGo API"
+      },
+      {
+        "url": "https://github.com/farion1231/cc-switch",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://modelgo.ai/",
+        "title": "ModelGo | Enterprise AI Model Gateway",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://modelgo.ai/"
+      },
+      {
+        "url": "https://modelgo.ai/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://modelgo.ai/api/status"
+      },
+      {
+        "url": "https://api.modelgo.ai/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.modelgo.ai/v1/models"
+      },
+      {
+        "url": "https://api.modelgo.ai/",
+        "title": "ModelGo API",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.modelgo.ai/"
+      },
+      {
+        "url": "https://api.modelgo.ai/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.modelgo.ai/api/status"
+      }
+    ]
+  },
   "modelscope": {
     "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 200。页面标题：首页 - ModelScope 魔搭社区。发现渠道 models.dev。",
     "checked_at": "2026-11-04",
@@ -5931,6 +9159,56 @@
       }
     ]
   },
+  "moyuu": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。公益 New API 中转。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://moyuu.cc",
+        "title": "Moyuu 站点"
+      },
+      {
+        "url": "https://gongyizhan.com/",
+        "title": "公益站导航"
+      },
+      {
+        "url": "https://github.com/wynx1123/ai-welfare-hub",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://moyuu.cc/",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://moyuu.cc/"
+      },
+      {
+        "url": "https://moyuu.cc/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://moyuu.cc/api/status"
+      },
+      {
+        "url": "https://moyuu.cc/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://moyuu.cc/v1/models"
+      }
+    ]
+  },
   "nano-gpt": {
     "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 200。页面标题：NanoGPT – AI Models in One Place。发现渠道 models.dev。",
     "checked_at": "2026-11-04",
@@ -6062,6 +9340,144 @@
         "models_http": null,
         "error": "",
         "final_url": "https://999555999.com/"
+      }
+    ]
+  },
+  "nekocode": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。cc-switch 预设 NekoCode / nekoapi.ai。与已有肥猫中转 nekoapi（999555999.com）不是同一运营域名，不合并。本轮首页 Cloudflare 403，/v1/models 401。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://nekoapi.ai",
+        "title": "NekoCode 站点"
+      },
+      {
+        "url": "https://github.com/farion1231/cc-switch",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://nekoapi.ai/",
+        "title": "攻击防护模式™ - Cloudflare",
+        "checked_at": "2026-12-24",
+        "http": 403,
+        "api_status": "403",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://nekoapi.ai/"
+      },
+      {
+        "url": "https://nekoapi.ai/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 403,
+        "api_status": "403",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://nekoapi.ai/api/status"
+      },
+      {
+        "url": "https://nekoapi.ai/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://nekoapi.ai/v1/models"
+      }
+    ]
+  },
+  "nexahub": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /v1/models 401。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://ai.nexahub.one",
+        "title": "NexaHub 站点"
+      },
+      {
+        "url": "https://gongyizhan.com/",
+        "title": "公益站导航"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://ai.nexahub.one/",
+        "title": "NexaHub AI - AI API Gateway",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://ai.nexahub.one/"
+      },
+      {
+        "url": "https://ai.nexahub.one/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://ai.nexahub.one/api/status"
+      },
+      {
+        "url": "https://ai.nexahub.one/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://ai.nexahub.one/v1/models"
+      }
+    ]
+  },
+  "nexarelay": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /v1/models 401。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://api.nexarelay.com",
+        "title": "NexaRelay 站点"
+      },
+      {
+        "url": "https://gongyizhan.com/",
+        "title": "公益站导航"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://api.nexarelay.com/",
+        "title": "NexaRelay - AI API Gateway",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.nexarelay.com/"
+      },
+      {
+        "url": "https://api.nexarelay.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.nexarelay.com/api/status"
+      },
+      {
+        "url": "https://api.nexarelay.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.nexarelay.com/v1/models"
       }
     ]
   },
@@ -6347,6 +9763,52 @@
       }
     ]
   },
+  "ofapp": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /v1/models 401。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://api.ofapp.cn",
+        "title": "OfApp 站点"
+      },
+      {
+        "url": "https://www.aiapipk.com/tag/claude-code/",
+        "title": "AIAPIPK Claude Code 中转站目录"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://api.ofapp.cn/",
+        "title": "OfApp.cn - OpenAI Token 中转站 | ChatGPT、Claude、GPT Image 与 Codex",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.ofapp.cn/"
+      },
+      {
+        "url": "https://api.ofapp.cn/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.ofapp.cn/api/status"
+      },
+      {
+        "url": "https://api.ofapp.cn/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.ofapp.cn/v1/models"
+      }
+    ]
+  },
   "ofox": {
     "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。 社区与导航有名，域名本轮未稳",
     "checked_at": "2026-12-14",
@@ -6470,6 +9932,52 @@
         "models_http": null,
         "error": "",
         "final_url": "https://ollama.com/"
+      }
+    ]
+  },
+  "omniai": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。公益站。页面标题 Sub2API，backend 记为 sub2api 属性。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://sub.omniai.cc",
+        "title": "OmniAI 站点"
+      },
+      {
+        "url": "https://jliushi.github.io/ai-relay/",
+        "title": "AI 公益站清单"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://sub.omniai.cc/",
+        "title": "Sub2API - AI API Gateway",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 403,
+        "error": "",
+        "final_url": "https://sub.omniai.cc/"
+      },
+      {
+        "url": "https://sub.omniai.cc/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://sub.omniai.cc/api/status"
+      },
+      {
+        "url": "https://sub.omniai.cc/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 403,
+        "api_status": "",
+        "models_http": 403,
+        "error": "",
+        "final_url": "https://sub.omniai.cc/v1/models"
       }
     ]
   },
@@ -6749,6 +10257,142 @@
       }
     ]
   },
+  "openkodo": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。cc-switch 预设 OpenKodo。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://openkodo.ai",
+        "title": "OpenKodo 站点"
+      },
+      {
+        "url": "https://api.openkodo.ai",
+        "title": "OpenKodo API"
+      },
+      {
+        "url": "https://github.com/farion1231/cc-switch",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://openkodo.ai/",
+        "title": "OpenKodo — Claude, GPT, DeepSeek and GLM in one subscription",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://openkodo.ai/"
+      },
+      {
+        "url": "https://openkodo.ai/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://openkodo.ai/api/status"
+      },
+      {
+        "url": "https://api.openkodo.ai/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "",
+        "models_http": 200,
+        "error": "",
+        "final_url": "https://api.openkodo.ai/v1/models"
+      },
+      {
+        "url": "https://api.openkodo.ai/",
+        "title": "OpenKodo API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 200,
+        "error": "",
+        "final_url": "https://api.openkodo.ai/"
+      },
+      {
+        "url": "https://api.openkodo.ai/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.openkodo.ai/api/status"
+      }
+    ]
+  },
+  "openminds": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。公益站清单写明接口地址 https://openminds.one/v1。本轮 /v1/models HTTP 503，首页 200，按公开地址收录。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://openminds.one",
+        "title": "OpenMinds 站点"
+      },
+      {
+        "url": "https://jliushi.github.io/ai-relay/",
+        "title": "AI 公益站清单"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://openminds.one/",
+        "title": "OpenMinds",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 503,
+        "error": "",
+        "final_url": "https://openminds.one/"
+      },
+      {
+        "url": "https://openminds.one/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://openminds.one/api/status"
+      },
+      {
+        "url": "https://openminds.one/v1/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://openminds.one/v1/v1/models"
+      },
+      {
+        "url": "https://openminds.one/v1/",
+        "title": "OpenMinds API",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "0",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://openminds.one/v1/"
+      },
+      {
+        "url": "https://openminds.one/v1/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://openminds.one/v1/api/status"
+      }
+    ]
+  },
   "openmodel": {
     "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：OpenModel — Multi-Model LLM API Gateway。发现渠道 cc-switch。",
     "checked_at": "2026-11-04",
@@ -6922,8 +10566,8 @@
     ]
   },
   "packyapi": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 401。页面标题：PackyAPI - Global AI API Aggregation Platform | 全球领先的 AI API 聚合平台。发现渠道 cc-switch。 2026-12-14 目录外候选 packyapi.com DNS 无法解析；已有记录为 packyapi.ai。不能仅凭站名把失败域当成同一运营证明。",
-    "checked_at": "2026-11-04",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 401。页面标题：PackyAPI - Global AI API Aggregation Platform | 全球领先的 AI API 聚合平台。发现渠道 cc-switch。 2026-12-14 目录外候选 packyapi.com DNS 无法解析；已有记录为 packyapi.ai。不能仅凭站名把失败域当成同一运营证明。 2026-12-24 复核 cc-switch 预设备用节点：packyapi.net、slb-v1.api.fan、cf.api.fan、packyapi.com 写入本条 api_base_urls，不为 packyapi.com 另建记录（website 仍为 packyapi.ai）。",
+    "checked_at": "2026-12-24",
     "sources": [
       {
         "url": "https://www.packyapi.ai",
@@ -6932,6 +10576,22 @@
       {
         "url": "https://github.com/farion1231/cc-switch",
         "title": "cc-switch:packycode"
+      },
+      {
+        "url": "https://www.packyapi.net",
+        "title": "PackyCode 备用节点"
+      },
+      {
+        "url": "https://slb-v1.api.fan",
+        "title": "PackyCode 备用节点"
+      },
+      {
+        "url": "https://cf.api.fan",
+        "title": "PackyCode 备用节点"
+      },
+      {
+        "url": "https://www.packyapi.com",
+        "title": "PackyCode 备用节点"
       }
     ],
     "probes": [
@@ -6964,6 +10624,196 @@
         "models_http": 401,
         "error": "",
         "final_url": "https://www.packyapi.ai/v1/models"
+      },
+      {
+        "url": "https://www.packyapi.net/",
+        "title": "PackyCode 备用节点",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://www.packyapi.net/"
+      },
+      {
+        "url": "https://www.packyapi.net/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://www.packyapi.net/v1/models"
+      },
+      {
+        "url": "https://www.packyapi.net/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.packyapi.net/api/status"
+      },
+      {
+        "url": "https://slb-v1.api.fan/",
+        "title": "PackyCode 备用节点",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://slb-v1.api.fan/"
+      },
+      {
+        "url": "https://slb-v1.api.fan/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://slb-v1.api.fan/v1/models"
+      },
+      {
+        "url": "https://slb-v1.api.fan/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://slb-v1.api.fan/api/status"
+      },
+      {
+        "url": "https://cf.api.fan/",
+        "title": "PackyCode 备用节点",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://cf.api.fan/"
+      },
+      {
+        "url": "https://cf.api.fan/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://cf.api.fan/v1/models"
+      },
+      {
+        "url": "https://cf.api.fan/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://cf.api.fan/api/status"
+      },
+      {
+        "url": "https://www.packyapi.com/",
+        "title": "PackyCode 备用节点",
+        "checked_at": "2026-12-24",
+        "http": 403,
+        "api_status": "403",
+        "models_http": 403,
+        "error": "",
+        "final_url": "https://www.packyapi.com/"
+      },
+      {
+        "url": "https://www.packyapi.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 403,
+        "api_status": "",
+        "models_http": 403,
+        "error": "",
+        "final_url": "https://www.packyapi.com/v1/models"
+      },
+      {
+        "url": "https://www.packyapi.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 403,
+        "api_status": "403",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.packyapi.com/api/status"
+      }
+    ]
+  },
+  "paoluai": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。GET /api/status 返回 New API 面板 JSON。主站与 api 子域同条。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://www.paoluai.com",
+        "title": "跑路 AI 站点"
+      },
+      {
+        "url": "https://api.paoluai.com",
+        "title": "跑路 AI API"
+      },
+      {
+        "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan",
+        "title": "Veridrop Claude Code 中转站名单"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://www.paoluai.com/",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.paoluai.com/"
+      },
+      {
+        "url": "https://www.paoluai.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.paoluai.com/api/status"
+      },
+      {
+        "url": "https://api.paoluai.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.paoluai.com/v1/models"
+      },
+      {
+        "url": "https://api.paoluai.com/",
+        "title": "跑路 AI API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.paoluai.com/"
+      },
+      {
+        "url": "https://api.paoluai.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.paoluai.com/api/status"
       }
     ]
   },
@@ -7090,6 +10940,76 @@
         "models_http": 401,
         "error": "",
         "final_url": "https://api.perplexity.ai/v1/models"
+      }
+    ]
+  },
+  "pipellm": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。cc-switch 预设 PIPELLM，Claude 端点 cc-api.pipellm.ai。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://code.pipellm.ai",
+        "title": "PIPELLM 站点"
+      },
+      {
+        "url": "https://cc-api.pipellm.ai",
+        "title": "PIPELLM Claude API"
+      },
+      {
+        "url": "https://github.com/farion1231/cc-switch",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://code.pipellm.ai/",
+        "title": "PIPELLM AI - AI Coding Assistant",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://code.pipellm.ai/"
+      },
+      {
+        "url": "https://code.pipellm.ai/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://code.pipellm.ai/api/status"
+      },
+      {
+        "url": "https://cc-api.pipellm.ai/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://cc-api.pipellm.ai/v1/models"
+      },
+      {
+        "url": "https://cc-api.pipellm.ai/",
+        "title": "PIPELLM API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "401",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://cc-api.pipellm.ai/"
+      },
+      {
+        "url": "https://cc-api.pipellm.ai/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "401",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://cc-api.pipellm.ai/api/status"
       }
     ]
   },
@@ -7457,6 +11377,144 @@
       }
     ]
   },
+  "queqiaoapi": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://queqiaoapi.com",
+        "title": "鹊桥 API 站点"
+      },
+      {
+        "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan",
+        "title": "Veridrop Claude Code 中转站名单"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://queqiaoapi.com/",
+        "title": "鹊桥 API · 官方满血大模型接口，国内直连",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://queqiaoapi.com/"
+      },
+      {
+        "url": "https://queqiaoapi.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://queqiaoapi.com/api/status"
+      },
+      {
+        "url": "https://queqiaoapi.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://queqiaoapi.com/v1/models"
+      }
+    ]
+  },
+  "redapi": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。社区列表公开运营域名 redapi.vip。首页 HTTP 200；GET /v1/models 401。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://redapi.vip",
+        "title": "Redapi 站点"
+      },
+      {
+        "url": "https://github.com/q-shuang-dot/ai-coding-welfare",
+        "title": "ai-coding-welfare"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://redapi.vip/",
+        "title": "红联 API · 让 AI 能力触手可及",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://redapi.vip/"
+      },
+      {
+        "url": "https://redapi.vip/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://redapi.vip/api/status"
+      },
+      {
+        "url": "https://redapi.vip/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://redapi.vip/v1/models"
+      }
+    ]
+  },
+  "relaxycode": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。cc-switch 预设 RelaxyCode。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://www.relaxycode.com",
+        "title": "RelaxyCode 站点"
+      },
+      {
+        "url": "https://github.com/farion1231/cc-switch",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://www.relaxycode.com/",
+        "title": "AI API Relay for Claude, GPT, GLM & DeepSeek | RelaxyCode",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://www.relaxycode.com/"
+      },
+      {
+        "url": "https://www.relaxycode.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.relaxycode.com/api/status"
+      },
+      {
+        "url": "https://www.relaxycode.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://www.relaxycode.com/v1/models"
+      }
+    ]
+  },
   "relayai": {
     "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。 官网写明由理我互联网（深圳）有限公司运营的企业级大模型 API 聚合；api.relayai.com.cn/v1 本轮 HTTP 401（需密钥）。按三方供应商收录，不是中转站。 企业级聚合，自称深圳立沃互联运营；偏合规聚合而非私下中转",
     "checked_at": "2026-12-14",
@@ -7629,9 +11687,55 @@
       }
     ]
   },
+  "router-team": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /v1/models 401。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://ai.router.team",
+        "title": "RouterTeam 站点"
+      },
+      {
+        "url": "https://gongyizhan.com/",
+        "title": "公益站导航"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://ai.router.team/",
+        "title": "RouterTeam",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://ai.router.team/"
+      },
+      {
+        "url": "https://ai.router.team/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://ai.router.team/api/status"
+      },
+      {
+        "url": "https://ai.router.team/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://ai.router.team/v1/models"
+      }
+    ]
+  },
   "runapi": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200 · new-api/one-api RunAPI homepage info (fetched 2026-01-20)\r\n\r\nURL: https://runapi.co/\r\nTitle: RunAPI\r\nMeta description: Unified API gateway for AI models. Access multiple AI providers through a single API endpoint.\r\nMeta notes:\r\n- Open Graph / Twitter Card tags exist in HTML but are commented out (\"temporarily disabled\").\r\nApp notes:\r\n- Single-page app; <noscript> says: \"You need to enable JavaScript to run this app.\"\r\n- Loads module script: /assets/index-DDmuduCv.js\r\n- Preloads chunks: /assets/react-core-BNc9pxDP.js, /assets/semi-ui-YAz6vzx9.js, /assets/tools-D1zgZm5_.js, /assets/react-components-s0FKEbJK.js, /assets/i18n-BN8uAjke.js\r\n- CSS: /assets/semi-ui-yRXI6evF.css, /assets/index-BjzrouQ2.css\r；GET /v1/models 仅看状态码 401。页面标题：RunAPI:全球领先的API聚合平台。发现渠道 cc-switch。 2026-12-14 目录外候选 runapi.co 返回 502；已有记录为 runapi.host。backend 曾抓取 runapi.co，但是否持续同运营未再证实，不另建条目、不把失败域写入 related_sites。",
-    "checked_at": "2026-11-04",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200 · new-api/one-api RunAPI homepage info (fetched 2026-01-20)\r\n\r\nURL: https://runapi.co/\r\nTitle: RunAPI\r\nMeta description: Unified API gateway for AI models. Access multiple AI providers through a single API endpoint.\r\nMeta notes:\r\n- Open Graph / Twitter Card tags exist in HTML but are commented out (\"temporarily disabled\").\r\nApp notes:\r\n- Single-page app; <noscript> says: \"You need to enable JavaScript to run this app.\"\r\n- Loads module script: /assets/index-DDmuduCv.js\r\n- Preloads chunks: /assets/react-core-BNc9pxDP.js, /assets/semi-ui-YAz6vzx9.js, /assets/tools-D1zgZm5_.js, /assets/react-components-s0FKEbJK.js, /assets/i18n-BN8uAjke.js\r\n- CSS: /assets/semi-ui-yRXI6evF.css, /assets/index-BjzrouQ2.css\r；GET /v1/models 仅看状态码 401。页面标题：RunAPI:全球领先的API聚合平台。发现渠道 cc-switch。 2026-12-14 目录外候选 runapi.co 返回 502；已有记录为 runapi.host。backend 曾抓取 runapi.co，但是否持续同运营未再证实，不另建条目、不把失败域写入 related_sites。 2026-12-24 cc-switch 备用域 runapi.site、runapi.co 写入本条。website 仍为 runapi.host。",
+    "checked_at": "2026-12-24",
     "sources": [
       {
         "url": "https://runapi.host",
@@ -7640,6 +11744,14 @@
       {
         "url": "https://github.com/farion1231/cc-switch",
         "title": "cc-switch:runapi"
+      },
+      {
+        "url": "https://runapi.site",
+        "title": "RunAPI 备用节点"
+      },
+      {
+        "url": "https://runapi.co",
+        "title": "RunAPI 备用节点"
       }
     ],
     "probes": [
@@ -7672,6 +11784,66 @@
         "models_http": 401,
         "error": "",
         "final_url": "https://runapi.host/v1/models"
+      },
+      {
+        "url": "https://runapi.site/",
+        "title": "RunAPI 备用节点",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://runapi.site/"
+      },
+      {
+        "url": "https://runapi.site/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://runapi.site/v1/models"
+      },
+      {
+        "url": "https://runapi.site/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://runapi.site/api/status"
+      },
+      {
+        "url": "https://runapi.co/",
+        "title": "RunAPI 备用节点",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://runapi.co/"
+      },
+      {
+        "url": "https://runapi.co/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://runapi.co/v1/models"
+      },
+      {
+        "url": "https://runapi.co/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://runapi.co/api/status"
       }
     ]
   },
@@ -7718,6 +11890,82 @@
         "models_http": 404,
         "error": "",
         "final_url": "https://api.runpod.ai/v1/models"
+      }
+    ]
+  },
+  "runtoken": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。cc-switch 预设 RunToken，备用 fast.runtoken.ai。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://www.runtoken.ai",
+        "title": "RunToken 站点"
+      },
+      {
+        "url": "https://github.com/farion1231/cc-switch",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://www.runtoken.ai/",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://www.runtoken.ai/"
+      },
+      {
+        "url": "https://www.runtoken.ai/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.runtoken.ai/api/status"
+      },
+      {
+        "url": "https://www.runtoken.ai/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://www.runtoken.ai/v1/models"
+      },
+      {
+        "url": "https://fast.runtoken.ai/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://fast.runtoken.ai/v1/models"
+      },
+      {
+        "url": "https://fast.runtoken.ai/",
+        "title": "RunToken API",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "0",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://fast.runtoken.ai/"
+      },
+      {
+        "url": "https://fast.runtoken.ai/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://fast.runtoken.ai/api/status"
       }
     ]
   },
@@ -7913,6 +12161,52 @@
       }
     ]
   },
+  "sharellm": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://sharellm.net",
+        "title": "ShareLLM 站点"
+      },
+      {
+        "url": "https://github.com/wynx1123/ai-welfare-hub",
+        "title": "ai-welfare-hub"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://sharellm.net/",
+        "title": "ShareLLM — Authentic AI Models, Verified & Shared",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://sharellm.net/"
+      },
+      {
+        "url": "https://sharellm.net/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://sharellm.net/api/status"
+      },
+      {
+        "url": "https://sharellm.net/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://sharellm.net/v1/models"
+      }
+    ]
+  },
   "shengsuanyun": {
     "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 200。页面标题：胜算云 AI 规模化执行平台 - 大模型 API、企业网关与 LoomLoom。发现渠道 cc-switch。",
     "checked_at": "2026-11-04",
@@ -7956,6 +12250,52 @@
         "models_http": 200,
         "error": "",
         "final_url": "https://router.shengsuanyun.com/v1/models"
+      }
+    ]
+  },
+  "shushutoken": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://shushutoken.com",
+        "title": "鼠鼠 Token 站点"
+      },
+      {
+        "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan",
+        "title": "Veridrop Claude Code 中转站名单"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://shushutoken.com/",
+        "title": "鼠鼠Token | 剑桥大学与官方签约的 API 调用",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://shushutoken.com/"
+      },
+      {
+        "url": "https://shushutoken.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://shushutoken.com/api/status"
+      },
+      {
+        "url": "https://shushutoken.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://shushutoken.com/v1/models"
       }
     ]
   },
@@ -8101,6 +12441,52 @@
       }
     ]
   },
+  "soleapi": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。cc-switch 预设 SoleAPI。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://soleapi.com",
+        "title": "SoleAPI 站点"
+      },
+      {
+        "url": "https://github.com/farion1231/cc-switch",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://soleapi.com/",
+        "title": "SoleAPI - LLM API Gateway | One API Key for Claude, GPT & Gemini",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "401",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://soleapi.com/"
+      },
+      {
+        "url": "https://soleapi.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "401",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://soleapi.com/api/status"
+      },
+      {
+        "url": "https://soleapi.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://soleapi.com/v1/models"
+      }
+    ]
+  },
   "soruxgpt": {
     "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200 · new-api/one-api ；GET /v1/models 仅看状态码 401。页面标题：New API。发现渠道 cc-switch。",
     "checked_at": "2026-11-04",
@@ -8148,8 +12534,8 @@
     ]
   },
   "sssaicode": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。页面标题：SSSAiCode — Independent AI Gateway for Developers。发现渠道 cc-switch。",
-    "checked_at": "2026-11-04",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 404。页面标题：SSSAiCode — Independent AI Gateway for Developers。发现渠道 cc-switch。 2026-12-24 cc-switch 备用节点 node-cf.sssaicodeapi.com、node-hk.sssaiapi.com 写入本条。",
+    "checked_at": "2026-12-24",
     "sources": [
       {
         "url": "https://sssaicodeapi.com",
@@ -8158,6 +12544,14 @@
       {
         "url": "https://github.com/farion1231/cc-switch",
         "title": "cc-switch:sssaicode"
+      },
+      {
+        "url": "https://node-cf.sssaicodeapi.com",
+        "title": "SSSAiCode 备用节点"
+      },
+      {
+        "url": "https://node-hk.sssaiapi.com",
+        "title": "SSSAiCode 备用节点"
       }
     ],
     "probes": [
@@ -8190,6 +12584,66 @@
         "models_http": 404,
         "error": "",
         "final_url": "https://node-hk.sssaicodeapi.com/v1/models"
+      },
+      {
+        "url": "https://node-cf.sssaicodeapi.com/",
+        "title": "SSSAiCode 备用节点",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "0",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://node-cf.sssaicodeapi.com/"
+      },
+      {
+        "url": "https://node-cf.sssaicodeapi.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://node-cf.sssaicodeapi.com/v1/models"
+      },
+      {
+        "url": "https://node-cf.sssaicodeapi.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://node-cf.sssaicodeapi.com/api/status"
+      },
+      {
+        "url": "https://node-hk.sssaiapi.com/",
+        "title": "SSSAiCode 备用节点",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "0",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://node-hk.sssaiapi.com/"
+      },
+      {
+        "url": "https://node-hk.sssaiapi.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://node-hk.sssaiapi.com/v1/models"
+      },
+      {
+        "url": "https://node-hk.sssaiapi.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 0,
+        "api_status": "",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://node-hk.sssaiapi.com/api/status"
       }
     ]
   },
@@ -8339,6 +12793,98 @@
       }
     ]
   },
+  "stringai": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。cc-switch 预设 StringAI。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://www.string.ink",
+        "title": "StringAI 站点"
+      },
+      {
+        "url": "https://github.com/farion1231/cc-switch",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://www.string.ink/",
+        "title": "Unified LLM, Image & Video API: GPT, Claude - String AI",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://www.string.ink/"
+      },
+      {
+        "url": "https://www.string.ink/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.string.ink/api/status"
+      },
+      {
+        "url": "https://www.string.ink/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://www.string.ink/v1/models"
+      }
+    ]
+  },
+  "sublyx": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。公开 AI API 聚合网关。首页 HTTP 200。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://sublyx.org",
+        "title": "Sublyx 站点"
+      },
+      {
+        "url": "https://apitokennav.com/claude-code-api/",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://sublyx.org/",
+        "title": "Sublyx | AI API 聚合网关",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 200,
+        "error": "",
+        "final_url": "https://sublyx.org/"
+      },
+      {
+        "url": "https://sublyx.org/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://sublyx.org/api/status"
+      },
+      {
+        "url": "https://sublyx.org/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "",
+        "models_http": 200,
+        "error": "",
+        "final_url": "https://sublyx.org/v1/models"
+      }
+    ]
+  },
   "subrouter": {
     "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
     "checked_at": "2026-12-14",
@@ -8404,8 +12950,8 @@
     ]
   },
   "sudocode": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 403；GET /v1/models 仅看状态码 401。页面标题：SudoCode - Claude Code 与 Codex 统一 API Base。发现渠道 cc-switch。",
-    "checked_at": "2026-11-04",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 403；GET /v1/models 仅看状态码 401。页面标题：SudoCode - Claude Code 与 Codex 统一 API Base。发现渠道 cc-switch。 2026-12-24 cc-switch 备用域 sudocode.us、sudocode.run、api.sudorelay.com 写入本条。",
+    "checked_at": "2026-12-24",
     "sources": [
       {
         "url": "https://sudocode.chat",
@@ -8414,6 +12960,18 @@
       {
         "url": "https://github.com/farion1231/cc-switch",
         "title": "cc-switch:sudocode-chat"
+      },
+      {
+        "url": "https://sudocode.us",
+        "title": "SudoCode 备用节点"
+      },
+      {
+        "url": "https://sudocode.run",
+        "title": "SudoCode 备用节点"
+      },
+      {
+        "url": "https://api.sudorelay.com",
+        "title": "SudoCode 备用节点"
       }
     ],
     "probes": [
@@ -8446,12 +13004,156 @@
         "models_http": 401,
         "error": "",
         "final_url": "https://api.sudocode.chat/v1/models"
+      },
+      {
+        "url": "https://sudocode.us/",
+        "title": "SudoCode 备用节点",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://sudocode.us/"
+      },
+      {
+        "url": "https://sudocode.us/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://sudocode.us/v1/models"
+      },
+      {
+        "url": "https://sudocode.us/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://sudocode.us/api/status"
+      },
+      {
+        "url": "https://sudocode.run/",
+        "title": "SudoCode 备用节点",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://sudocode.run/"
+      },
+      {
+        "url": "https://sudocode.run/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://sudocode.run/v1/models"
+      },
+      {
+        "url": "https://sudocode.run/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://sudocode.run/api/status"
+      },
+      {
+        "url": "https://api.sudorelay.com/",
+        "title": "SudoCode 备用节点",
+        "checked_at": "2026-12-24",
+        "http": 403,
+        "api_status": "403",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.sudorelay.com/"
+      },
+      {
+        "url": "https://api.sudorelay.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.sudorelay.com/v1/models"
+      },
+      {
+        "url": "https://api.sudorelay.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 403,
+        "api_status": "403",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.sudorelay.com/api/status"
+      }
+    ]
+  },
+  "supxh": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。公益站。首页 HTTP 200；GET /api/status 200（非标准 New API 指纹）；GET /v1/models 401。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://free.supxh.xin",
+        "title": "肖恩 AI 站点"
+      },
+      {
+        "url": "https://github.com/q-shuang-dot/ai-coding-welfare",
+        "title": "ai-coding-welfare"
+      },
+      {
+        "url": "https://gongyizhan.com/",
+        "title": "公益站导航"
+      },
+      {
+        "url": "https://github.com/wynx1123/ai-welfare-hub",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://free.supxh.xin/",
+        "title": "Sean AI（肖恩AI / 肖恩API）- DeepSeek 等主流模型包月不限额不限次 API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://free.supxh.xin/"
+      },
+      {
+        "url": "https://free.supxh.xin/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://free.supxh.xin/api/status"
+      },
+      {
+        "url": "https://free.supxh.xin/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://free.supxh.xin/v1/models"
       }
     ]
   },
   "teamorouter": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：TeamoRouter。发现渠道 cc-switch。",
-    "checked_at": "2026-11-04",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：TeamoRouter。发现渠道 cc-switch。 2026-12-24 海外入口 api.teamorouter.com 与官网 teamorouter.com 并入本条；国内站 website 仍为 teamorouter.cn。",
+    "checked_at": "2026-12-24",
     "sources": [
       {
         "url": "https://teamorouter.cn",
@@ -8460,6 +13162,14 @@
       {
         "url": "https://github.com/farion1231/cc-switch",
         "title": "cc-switch:teamorouter"
+      },
+      {
+        "url": "https://api.teamorouter.com",
+        "title": "TeamoRouter 备用节点"
+      },
+      {
+        "url": "https://teamorouter.com",
+        "title": "TeamoRouter 相关站点"
       }
     ],
     "probes": [
@@ -8492,6 +13202,46 @@
         "models_http": 401,
         "error": "",
         "final_url": "https://api.teamorouter.cn/v1/models"
+      },
+      {
+        "url": "https://api.teamorouter.com/",
+        "title": "TeamoRouter 备用节点",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://teamorouter.com/"
+      },
+      {
+        "url": "https://api.teamorouter.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.teamorouter.com/v1/models"
+      },
+      {
+        "url": "https://api.teamorouter.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.teamorouter.com/api/status"
+      },
+      {
+        "url": "https://teamorouter.com/",
+        "title": "TeamoRouter 相关站点",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://teamorouter.com/"
       }
     ]
   },
@@ -8909,6 +13659,122 @@
       }
     ]
   },
+  "token-91": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。id 不能以数字开头，用 token-91。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://91token.com",
+        "title": "91Token 站点"
+      },
+      {
+        "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan",
+        "title": "Veridrop Claude Code 中转站名单"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://91token.com/",
+        "title": "91Token｜AI API 中转站 · Claude、GPT、Gemini、Seedance",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 404,
+        "error": "",
+        "final_url": "https://91token.com/"
+      },
+      {
+        "url": "https://91token.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://91token.com/api/status"
+      },
+      {
+        "url": "https://91token.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "",
+        "models_http": 404,
+        "error": "",
+        "final_url": "https://91token.com/v1/models"
+      }
+    ]
+  },
+  "tokeness": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。福利站合集给出 API 基址 n.tokeness.dev。主站 tokeness.ai 与 API 节点同条记录。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://tokeness.ai",
+        "title": "Tokeness 站点"
+      },
+      {
+        "url": "https://n.tokeness.dev",
+        "title": "Tokeness API"
+      },
+      {
+        "url": "https://github.com/wynx1123/ai-welfare-hub",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://tokeness.ai/",
+        "title": "Tokeness - One Entry, All Models | AI API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://tokeness.ai/"
+      },
+      {
+        "url": "https://tokeness.ai/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://tokeness.ai/api/status"
+      },
+      {
+        "url": "https://n.tokeness.dev/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://n.tokeness.dev/v1/models"
+      },
+      {
+        "url": "https://n.tokeness.dev/",
+        "title": "Tokeness API",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://n.tokeness.dev/"
+      },
+      {
+        "url": "https://n.tokeness.dev/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://n.tokeness.dev/api/status"
+      }
+    ]
+  },
   "tokenfactory": {
     "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：词元工厂 TokenFactory 国产大模型 API 统一平台，用词元创造可能。。发现渠道 cc-switch。",
     "checked_at": "2026-11-04",
@@ -8956,8 +13822,8 @@
     ]
   },
   "tokenflux": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：TokenFlux。发现渠道 cc-switch。",
-    "checked_at": "2026-11-04",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 404；GET /v1/models 仅看状态码 401。页面标题：TokenFlux。发现渠道 cc-switch。 2026-12-24 cc-switch 备用域 tokenflux.dev 写入本条。",
+    "checked_at": "2026-12-24",
     "sources": [
       {
         "url": "https://tokenflux.com",
@@ -8966,6 +13832,10 @@
       {
         "url": "https://github.com/farion1231/cc-switch",
         "title": "cc-switch:tokenflux"
+      },
+      {
+        "url": "https://tokenflux.dev",
+        "title": "TokenFlux 备用节点"
       }
     ],
     "probes": [
@@ -8998,6 +13868,106 @@
         "models_http": 401,
         "error": "",
         "final_url": "https://tokenflux.com/v1/models"
+      },
+      {
+        "url": "https://tokenflux.dev/",
+        "title": "TokenFlux 备用节点",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://tokenflux.com/"
+      },
+      {
+        "url": "https://tokenflux.dev/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://tokenflux.dev/v1/models"
+      },
+      {
+        "url": "https://tokenflux.dev/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://tokenflux.dev/api/status"
+      }
+    ]
+  },
+  "tokenplus": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。cc-switch 预设 TokenPlus；主站 tokenplus.cn，API api.tokenplus.cn。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://www.tokenplus.cn/",
+        "title": "TokenPlus 站点"
+      },
+      {
+        "url": "https://api.tokenplus.cn",
+        "title": "TokenPlus API"
+      },
+      {
+        "url": "https://github.com/farion1231/cc-switch",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://www.tokenplus.cn/",
+        "title": "TokenPlus | 一站式 Token 智能调度平台",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.tokenplus.cn/"
+      },
+      {
+        "url": "https://www.tokenplus.cn/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.tokenplus.cn/api/status"
+      },
+      {
+        "url": "https://api.tokenplus.cn/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.tokenplus.cn/v1/models"
+      },
+      {
+        "url": "https://api.tokenplus.cn/",
+        "title": "TokenPlus API",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.tokenplus.cn/"
+      },
+      {
+        "url": "https://api.tokenplus.cn/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.tokenplus.cn/api/status"
       }
     ]
   },
@@ -9053,6 +14023,98 @@
       }
     ]
   },
+  "toooooken": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /v1/models 401。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://www.toooooken.net",
+        "title": "toooooken 站点"
+      },
+      {
+        "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan",
+        "title": "Veridrop Claude Code 中转站名单"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://www.toooooken.net/",
+        "title": "toooooken - AI API Gateway",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://www.toooooken.net/"
+      },
+      {
+        "url": "https://www.toooooken.net/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://www.toooooken.net/api/status"
+      },
+      {
+        "url": "https://www.toooooken.net/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://www.toooooken.net/v1/models"
+      }
+    ]
+  },
+  "topapi": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://topapi.io",
+        "title": "Top API 站点"
+      },
+      {
+        "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan",
+        "title": "Veridrop Claude Code 中转站名单"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://topapi.io/",
+        "title": "Top API｜企业级 AI 模型接入服务",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://topapi.io/"
+      },
+      {
+        "url": "https://topapi.io/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://topapi.io/api/status"
+      },
+      {
+        "url": "https://topapi.io/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://topapi.io/v1/models"
+      }
+    ]
+  },
   "trtyr": {
     "notes": "2026-12-18 无登录、无付费、无 API key 探测。用户点名记录 https://newapi.trtyr.top/v1 为中转站。2026-12-18 DNS：newapi.trtyr.top CNAME 到 newapi.trtyr.top.eo.dnse2.com 且无 A/AAAA，getaddrinfo ENOTFOUND（客户端表现为 NXDOMAIN / 不可达，疑已下线）。status=dead，trust_level=low。不编造模型、价格或 Logo。",
     "checked_at": "2026-12-18",
@@ -9096,8 +14158,8 @@
     ]
   },
   "tu-zi": {
-    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 401。页面标题：兔子API。发现渠道 cc-switch。 2026-12-18 无登录、无付费、无 API key 探测。主站 GET /api/status 自称 system_name=兔子API，api_info 列出广州无前端 https://api.ourzhishi.top、深圳无前端 https://apisz.ourzhishi.top（同 system_name / x-new-api-version=dev-20261217-522441efb7c8，server_address 仍为 https://api.tu-zi.com）。两节点根路径 HTTP 200（无前端页「API 转发服务」），GET /v1/models 均 401 new_api_error。按同一服务备用节点写入本条 api_base_urls，不另建记录。未收录 api_info 中其余未点名节点。",
-    "checked_at": "2026-12-18",
+    "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 200；GET /v1/models 仅看状态码 401。页面标题：兔子API。发现渠道 cc-switch。 2026-12-18 无登录、无付费、无 API key 探测。主站 GET /api/status 自称 system_name=兔子API，api_info 列出广州无前端 https://api.ourzhishi.top、深圳无前端 https://apisz.ourzhishi.top（同 system_name / x-new-api-version=dev-20261217-522441efb7c8，server_address 仍为 https://api.tu-zi.com）。两节点根路径 HTTP 200（无前端页「API 转发服务」），GET /v1/models 均 401 new_api_error。按同一服务备用节点写入本条 api_base_urls，不另建记录。未收录 api_info 中其余未点名节点。 2026-12-24 cc-switch 备用节点 api.sydney-ai.com、apicdn.tu-zi.com 写入本条。",
+    "checked_at": "2026-12-24",
     "sources": [
       {
         "url": "https://api.tu-zi.com",
@@ -9114,6 +14176,14 @@
       {
         "url": "https://apisz.ourzhishi.top",
         "title": "兔子API 深圳无前端节点"
+      },
+      {
+        "url": "https://api.sydney-ai.com",
+        "title": "Tu-zi 兔子API 备用节点"
+      },
+      {
+        "url": "https://apicdn.tu-zi.com",
+        "title": "Tu-zi 兔子API 备用节点"
       }
     ],
     "probes": [
@@ -9206,6 +14276,66 @@
         "models_http": 401,
         "error": "",
         "final_url": "https://apisz.ourzhishi.top/v1/models"
+      },
+      {
+        "url": "https://api.sydney-ai.com/",
+        "title": "Tu-zi 兔子API 备用节点",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.sydney-ai.com/"
+      },
+      {
+        "url": "https://api.sydney-ai.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.sydney-ai.com/v1/models"
+      },
+      {
+        "url": "https://api.sydney-ai.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.sydney-ai.com/api/status"
+      },
+      {
+        "url": "https://apicdn.tu-zi.com/",
+        "title": "Tu-zi 兔子API 备用节点",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://apicdn.tu-zi.com/"
+      },
+      {
+        "url": "https://apicdn.tu-zi.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://apicdn.tu-zi.com/v1/models"
+      },
+      {
+        "url": "https://apicdn.tu-zi.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://apicdn.tu-zi.com/api/status"
       }
     ]
   },
@@ -9645,6 +14775,56 @@
       }
     ]
   },
+  "vsllm": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://vsllm.com",
+        "title": "维云站点"
+      },
+      {
+        "url": "https://gongyizhan.com/",
+        "title": "公益站导航"
+      },
+      {
+        "url": "https://github.com/wynx1123/ai-welfare-hub",
+        "title": "发现来源"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://vsllm.com/",
+        "title": "一站式大模型开发与应用平台 - 维云模型开放平台",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://vsllm.com/"
+      },
+      {
+        "url": "https://vsllm.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://vsllm.com/api/status"
+      },
+      {
+        "url": "https://vsllm.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://vsllm.com/v1/models"
+      }
+    ]
+  },
   "vultr-inference": {
     "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 403；GET /api/status HTTP 404；GET /v1/models 仅看状态码 200。页面标题：Just a moment...。发现渠道 models.dev。",
     "checked_at": "2026-11-04",
@@ -9731,6 +14911,52 @@
       }
     ]
   },
+  "vxvxvx": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://la-api.vxvxvx.top",
+        "title": "VX API 站点"
+      },
+      {
+        "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan",
+        "title": "Veridrop Claude Code 中转站名单"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://la-api.vxvxvx.top/",
+        "title": "VX API | 文本模型 API 聚合与接入",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://la-api.vxvxvx.top/"
+      },
+      {
+        "url": "https://la-api.vxvxvx.top/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://la-api.vxvxvx.top/api/status"
+      },
+      {
+        "url": "https://la-api.vxvxvx.top/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://la-api.vxvxvx.top/v1/models"
+      }
+    ]
+  },
   "wandb-coreweave": {
     "notes": "2026-11-04 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /api/status HTTP 401；GET /v1/models 仅看状态码 401。页面标题：Serverless Inference | CoreWeave。发现渠道 models.dev。",
     "checked_at": "2026-11-04",
@@ -9778,6 +15004,52 @@
         "models_http": 401,
         "error": "",
         "final_url": "https://api.inference.wandb.ai/v1/models"
+      }
+    ]
+  },
+  "waooapi": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://waooapi.com",
+        "title": "哇哦 API 站点"
+      },
+      {
+        "url": "https://www.aiapipk.com/tag/claude-code/",
+        "title": "AIAPIPK Claude Code 中转站目录"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://waooapi.com/",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://waooapi.com/"
+      },
+      {
+        "url": "https://waooapi.com/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://waooapi.com/api/status"
+      },
+      {
+        "url": "https://waooapi.com/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://waooapi.com/v1/models"
       }
     ]
   },
@@ -10257,9 +15529,55 @@
       }
     ]
   },
+  "xiuai": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。GET /api/status 返回 New API 面板 JSON。本轮 /v1/models 404，API 基址仍用公开主机。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://xiu.ai",
+        "title": "XiuAI 站点"
+      },
+      {
+        "url": "https://www.aiapipk.com/tag/claude-code/",
+        "title": "AIAPIPK Claude Code 中转站目录"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://xiu.ai/",
+        "title": "XiuAI · Leading models. Discounted rates. Pay as you go.",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 404,
+        "error": "",
+        "final_url": "https://xiu.ai/"
+      },
+      {
+        "url": "https://xiu.ai/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://xiu.ai/api/status"
+      },
+      {
+        "url": "https://xiu.ai/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "",
+        "models_http": 404,
+        "error": "",
+        "final_url": "https://xiu.ai/v1/models"
+      }
+    ]
+  },
   "xyc-ai": {
-    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
-    "checked_at": "2026-12-14",
+    "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。 2026-12-24 海外版 xycai.us / apicdn.xycai.us 并入本条，不另建中转站。",
+    "checked_at": "2026-12-24",
     "sources": [
       {
         "url": "https://cardpilot.modelbridge.cc/gateways",
@@ -10268,6 +15586,14 @@
       {
         "url": "https://www.xyc.ai",
         "title": "XycAi 站点"
+      },
+      {
+        "url": "https://apicdn.xycai.us",
+        "title": "XycAi 备用节点"
+      },
+      {
+        "url": "https://xycai.us",
+        "title": "XycAi 相关站点"
       }
     ],
     "probes": [
@@ -10290,6 +15616,92 @@
         "models_http": null,
         "error": "",
         "final_url": "https://www.xyc.ai/"
+      },
+      {
+        "url": "https://apicdn.xycai.us/",
+        "title": "XycAi 备用节点",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://apicdn.xycai.us/"
+      },
+      {
+        "url": "https://apicdn.xycai.us/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://apicdn.xycai.us/v1/models"
+      },
+      {
+        "url": "https://apicdn.xycai.us/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://apicdn.xycai.us/api/status"
+      },
+      {
+        "url": "https://xycai.us/",
+        "title": "XycAi 相关站点",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 403,
+        "error": "",
+        "final_url": "https://www.xycai.us/"
+      }
+    ]
+  },
+  "yescode": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。awesome-claude-code-codex-relay 导航表 YesCode。官网 SPA，探测首页 HTTP 200，/v1/models 401。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://co.yes.vg",
+        "title": "YesCode 站点"
+      },
+      {
+        "url": "https://github.com/ImYourFans/awesome-claude-code-codex-relay",
+        "title": "awesome-claude-code-codex-relay"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://co.yes.vg/",
+        "title": "Loading...",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://co.yes.vg/"
+      },
+      {
+        "url": "https://co.yes.vg/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://co.yes.vg/api/status"
+      },
+      {
+        "url": "https://co.yes.vg/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://co.yes.vg/v1/models"
       }
     ]
   },
@@ -10362,6 +15774,52 @@
         "models_http": null,
         "error": "",
         "final_url": "https://yiluapi.top/"
+      }
+    ]
+  },
+  "yunhe": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。公益 New API 中转。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://api.yunhe.one",
+        "title": "云鹤 API 站点"
+      },
+      {
+        "url": "https://gongyizhan.com/",
+        "title": "公益站导航"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://api.yunhe.one/",
+        "title": "New API",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.yunhe.one/"
+      },
+      {
+        "url": "https://api.yunhe.one/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://api.yunhe.one/api/status"
+      },
+      {
+        "url": "https://api.yunhe.one/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://api.yunhe.one/v1/models"
       }
     ]
   },
@@ -10483,6 +15941,52 @@
       }
     ]
   },
+  "yzzt": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。标题 CC API - Claude Code / Codex 中转站。GET /api/status 返回 New API 面板 JSON。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://cc.yzzt.top",
+        "title": "CC API 站点"
+      },
+      {
+        "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan",
+        "title": "Veridrop Claude Code 中转站名单"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://cc.yzzt.top/",
+        "title": "CC API - Claude Code / Codex 中转站｜Gemini · Grok · DeepSeek · GLM · Kimi 一站接入｜Claude 官转约 1.9 折",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://cc.yzzt.top/"
+      },
+      {
+        "url": "https://cc.yzzt.top/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "200",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://cc.yzzt.top/api/status"
+      },
+      {
+        "url": "https://cc.yzzt.top/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://cc.yzzt.top/v1/models"
+      }
+    ]
+  },
   "zen-ai": {
     "notes": "2026-12-14 无登录、无付费、无 API key 探测。收录公开运营站点，不编造模型、价格或 Logo。",
     "checked_at": "2026-12-14",
@@ -10542,6 +16046,52 @@
         "models_http": null,
         "error": "",
         "final_url": "https://zenmux.ai/"
+      }
+    ]
+  },
+  "zhenapi": {
+    "notes": "2026-12-24 无登录、无付费、无 API key 探测。首页 HTTP 200；GET /v1/models 401。 收录不等于推荐。",
+    "checked_at": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://zhenapi.ai",
+        "title": "真 API 站点"
+      },
+      {
+        "url": "https://veridrop.app/guide/claude-code-zhongzhuanzhan",
+        "title": "Veridrop Claude Code 中转站名单"
+      }
+    ],
+    "probes": [
+      {
+        "url": "https://zhenapi.ai/",
+        "title": "真API (ZhenAPI) - Claude/GPT/Codex/Gemini 官方 API 中转",
+        "checked_at": "2026-12-24",
+        "http": 200,
+        "api_status": "404",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://zhenapi.ai/"
+      },
+      {
+        "url": "https://zhenapi.ai/api/status",
+        "title": "/api/status",
+        "checked_at": "2026-12-24",
+        "http": 404,
+        "api_status": "404",
+        "models_http": null,
+        "error": "",
+        "final_url": "https://zhenapi.ai/api/status"
+      },
+      {
+        "url": "https://zhenapi.ai/v1/models",
+        "title": "/v1/models 状态码",
+        "checked_at": "2026-12-24",
+        "http": 401,
+        "api_status": "",
+        "models_http": 401,
+        "error": "",
+        "final_url": "https://zhenapi.ai/v1/models"
       }
     ]
   },
