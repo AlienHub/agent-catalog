@@ -178,7 +178,7 @@ import dataset from '@alienhub/agent-atlas/dataset.json' with { type: 'json' };
 
 ## 数据含义与限制
 
-当前导入快照为 v0.73（2026-12-23），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围、`provider_count`（供应商条数）与 `provider_site_count`（站点/地址数）。`website/` 中不维护第二份数据。产品归组、`chinese_agents` 口径与 `type`/`svg_status` 词表见 [目录约定](./docs/catalog-conventions.md)。
+当前导入快照为 v0.74（2026-12-24），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围、`provider_count`（供应商条数）与 `provider_site_count`（站点/地址数）。`website/` 中不维护第二份数据。产品归组、`chinese_agents` 口径与 `type`/`svg_status` 词表见 [目录约定](./docs/catalog-conventions.md)。
 
 - `id` 标识应用的具体条目、形态或版本；已有 ID 应保持稳定
 - `product_id` 关联同一产品的不同条目，`vendor_id` 关联供应商，不能用条目数量冒充独立产品数量
@@ -1109,3 +1109,18 @@ Logo：Lumo Code 沿用已核验 `lumo.svg`。bubugx Lumo / Phasor 无纯矢量 
 ## v0.73 补齐长亭百智云供应商 Logo（2026-12-23）
 
 长亭百智云供应商（`baizhi-cloud`）与 Web 应用（`baizhi-cloud-web`）共用 `icons/baizhi-cloud.png`。[控制台官方 PNG](https://baizhi.cloud/console/images/platform-logo.png) 与库内文件逐字节一致。读取供应商图标时可用 `getIconDataUri(provider.icon)` 同时支持 PNG 和 SVG。供应商、站点和 API 地址均未变更。
+
+## v0.74 补录中转站（2026-12-24）
+
+供应商从 221 家增至 **305 家**，站点从 241 个增至 **325 个**。其中中转站 109 → **193**。应用目录保持 640 条应用、440 个产品。未改 `data/schema.json`。未恢复 `former_ids`。未收录 `loomyad.xunfei.cn`。共享 `dataVersion` **0.74**，相对 v0.73 / `main` @ `489f369`。
+
+按「中转站一条运营域名、同一服务的备用节点写入 `api_base_urls`」补录公开可核验的国内 / 社区中转站，并把已有记录上文档给出的备用节点合并进去。无可靠矢量 Logo，新增中转 `icon` 留空。未登录、无 API key、未调用模型。
+
+| 口径 | v0.73 | v0.74 |
+| --- | ---: | ---: |
+| 应用 / 产品 | 640 / 440 | 640 / 440 |
+| 供应商记录 | 221 | **305** |
+| 站点 / 地址 | 241 | **325** |
+| model-vendor | 24 | 24 |
+| third-party | 88 | 88 |
+| relay | 109 | **193** |
