@@ -7252,7 +7252,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "v0.98.0",
     "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -8250,7 +8250,7 @@
     "interfaces": [
       "CLI"
     ],
-    "version": "",
+    "version": "0.2.30",
     "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -13390,7 +13390,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "2.0.7",
     "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -13975,7 +13975,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "v0.1.0-beta.6",
     "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -16081,7 +16081,7 @@
     "interfaces": [
       "IDE 插件"
     ],
-    "version": "",
+    "version": "0.4.3",
     "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -17010,7 +17010,7 @@
     "interfaces": [
       "CLI"
     ],
-    "version": "",
+    "version": "2026.12.27",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],

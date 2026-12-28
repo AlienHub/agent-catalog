@@ -4967,6 +4967,10 @@
       {
         "url": "https://raw.githubusercontent.com/hotovo/aider-desk/6f9e48a75a0d0acfbc63c302787a767d2dafca53/build/icon.png",
         "title": "Official project PNG Logo — original raster asset"
+      },
+      {
+        "url": "https://github.com/hotovo/aider-desk/releases/tag/v0.98.0",
+        "title": "GitHub Releases · v0.98.0（2026-12-27；桌面 dmg/zip/setup.exe/AppImage 等；2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-11"
@@ -6548,7 +6552,7 @@
       },
       {
         "url": "https://github.com/langchain-ai/deepagents/blob/main/libs/code/CHANGELOG.md",
-        "title": "官方 changelog 明确 deepagents-code 在2026-05-12 v0.1.0从 deepagents-cli fork；2026-10-07仍有发布记录，支持 active。不是把整个 SDK 简单改名。"
+        "title": "官方 changelog / PyPI deepagents-code：0.2.30（2026-12-23）"
       },
       {
         "url": "https://docs.langchain.com/oss/python/deepagents/cli/overview",
@@ -11666,7 +11670,7 @@
     "sources": [
       {
         "url": "https://appsbymo.app/mo/",
-        "title": "Mo 官方产品页：macOS 屏幕助手与版本历史"
+        "title": "官方产品页 Version history：最新 2.0.7（2026-12-17）"
       },
       {
         "url": "https://appsbymo.app/",
@@ -12218,7 +12222,7 @@
       },
       {
         "url": "https://github.com/Areshkew/nana/releases/tag/v0.1.0-beta.6",
-        "title": "GitHub Releases · nana v0.1.0-beta.6（2026-11-02，prerelease）"
+        "title": "GitHub Releases · Nana v0.1.0-beta.6（2026-11-02；当前公开最新官方版本，无稳定 GA）"
       },
       {
         "url": "https://nana.areshk.dev/llms-full.txt",
@@ -14668,7 +14672,7 @@
       },
       {
         "url": "https://cli.builditomi.com/omi-cli.vsix",
-        "title": "官方 VSIX：omi-cli-0.4.0.vsix（application/vsix）"
+        "title": "官方 VSIX Content-Disposition filename=\"omi-cli-0.4.3.vsix\"（2026-12-28 核验；不是 CLI npm 0.9.8）"
       },
       {
         "url": "https://cli.builditomi.com/",
@@ -15902,7 +15906,7 @@
       },
       {
         "url": "https://releases.perplexity.ai/install.sh",
-        "title": "官方安装脚本：核验日构件 2026.12.19.1797639550+cd581c9"
+        "title": "官方 install.sh 当前构件 2026.12.27.*；文档更新通知格式为 Perplexity YYYY.MM.DD（2026-12-28 核验）"
       },
       {
         "url": "https://www.perplexity.ai/",
