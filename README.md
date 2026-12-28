@@ -178,9 +178,10 @@ import dataset from '@alienhub/agent-atlas/dataset.json' with { type: 'json' };
 
 ## 数据含义与限制
 
-当前导入快照为 v0.75（2026-12-28），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围、`provider_count`（供应商条数）与 `provider_site_count`（站点/地址数）。`website/` 中不维护第二份数据。产品归组、`chinese_agents` 口径与 `type`/`svg_status` 词表见 [目录约定](./docs/catalog-conventions.md)。
+当前导入快照为 v0.76（2026-12-28），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围、`provider_count`（供应商条数）与 `provider_site_count`（站点/地址数）。`website/` 中不维护第二份数据。产品归组、`chinese_agents` 口径与 `type`/`svg_status` 词表见 [目录约定](./docs/catalog-conventions.md)。
 
 - `id` 标识应用的具体条目、形态或版本；已有 ID 应保持稳定
+- `version` 是本条应用形态已核验的产品版本；空字符串表示尚未核验或不适用。不要把同一 `product_id` 下其他形态的版本自动套用，也不要把它和快照 `dataVersion` 或供应商 `backend.version` 混用
 - `product_id` 关联同一产品的不同条目，`vendor_id` 关联供应商，不能用条目数量冒充独立产品数量
 - `interfaces` 只允许 GUI、CLI、IDE 插件、Web、浏览器插件、小程序，且每条记录只有一个值；每个形态独立定义为应用并拥有独立 `id`。`product_id` 关联产品，`platforms` 描述该应用支持系统。浏览器插件和小程序各自独立分类；钉钉内嵌 AI 能力归 GUI；IM 是接入渠道，不单独计为应用。
 - `evidence.json` 中的 `sources`、`notes` 和 `verified_at` 保留来源、核验日期及例外说明；官网资料核对不代表安装或运行测试
@@ -1140,3 +1141,17 @@ Logo：Lumo Code 沿用已核验 `lumo.svg`。bubugx Lumo / Phasor 无纯矢量 
 | 应用 / 产品 | 640 / 440 | **647 / 444** |
 | 供应商记录 | 305 | 305 |
 | 站点 / 地址 | 325 | 325 |
+
+## v0.76 应用版本字段（2026-12-28）
+
+Schema v8 为每条应用记录增加必填字符串 `version`：本条形态已核验的产品版本，空字符串表示尚未核验或不适用。不是目录快照 `dataVersion`，也不是供应商目录 `backend.version`。SDK 类型、搜索、CSV/ZIP 与网站详情/字段定义同步导出；空值在详情中显示为「未核验」。
+
+覆盖全部 **647** 条应用记录。能从该条 evidence 或官方 GitHub Releases / npm / VS Marketplace / Chrome Web Store / changelog / VERSION / appcast 明确核验的写入 **237** 条；其余 **410** 条留空。不把同一 `product_id` 下某一形态的版本自动复制到其他形态（例如 OpenCode CLI `v2.6.7` 不套到桌面版；Reasonix CLI `v2.61.0`、Studio `studio-v2.61.0`、1.x 桌面 `desktop-v1.39.11` 分记）。平台拆分标签无法统一时留空（如 OpenClaw 桌面、豆包工作 mac/Windows 发行号不一致、Dia Mac/Windows 版本线不同）。修正误把 Proton Authenticator 发行标签写成 Lumo Web、把 Yardlet CEF 构建输入标签写成产品版本的回填。nana-desktop 的公开最新官方版本为 `v0.1.0-beta.6`，与 ztc-cli 的 beta 口径一致，予以填写。未改供应商目录，未恢复 `former_ids`，未收录 loomyad。未删除已有应用。
+
+| 口径 | v0.75 | v0.76 |
+| --- | ---: | ---: |
+| 应用 / 产品 | 647 / 444 | 647 / 444 |
+| 已填 version | — | **237** |
+| 空 version | — | **410** |
+| schemaVersion | 7 | **8** |
+| 供应商记录 | 305 | 305 |

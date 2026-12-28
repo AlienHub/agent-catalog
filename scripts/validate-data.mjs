@@ -20,6 +20,9 @@ export async function validateData() {
     assert(!ids.has(app.id), `Duplicate ID: ${app.id}`); ids.add(app.id);
     for (const key of stringFields) assert.equal(typeof app[key], 'string', `${app.id}.${key}`);
     for (const key of ['name','vendor','vendor_id','product_id','type','svg_status']) assert(app[key].trim(), `${app.id}.${key} is empty`);
+    assert.equal(typeof app.version, 'string', `${app.id}.version`);
+    assert(!/[\r\n]/.test(app.version) && app.version.length <= 64, `Invalid version: ${app.id}/${app.version}`);
+    assert(!/^(latest|stable|current|unknown)$/i.test(app.version.trim()), `Placeholder version: ${app.id}/${app.version}`);
     assert(/^[a-z][a-z0-9-]*$/.test(app.vendor_id), `Invalid vendor_id: ${app.id}/${app.vendor_id}`);
     assert(/^[a-z][a-z0-9-]*$/.test(app.product_id), `Invalid product_id: ${app.id}/${app.product_id}`);
     assert(ALLOWED_TYPES.includes(app.type), `Unknown type: ${app.id}/${app.type}`);

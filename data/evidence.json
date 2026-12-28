@@ -1363,6 +1363,10 @@
       {
         "url": "https://cloud.dify.ai/",
         "title": "已核验实际应用 URL（不代表登录测试）"
+      },
+      {
+        "url": "https://github.com/langgenius/dify/releases/tag/1.21.1",
+        "title": "GitHub Releases · 1.21.1（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-02"
@@ -1385,6 +1389,10 @@
       {
         "url": "https://cloud.fastgpt.cn/",
         "title": "已核验实际应用 URL（不代表登录测试）"
+      },
+      {
+        "url": "https://github.com/labring/FastGPT/releases/tag/v4.18.4",
+        "title": "GitHub Releases · v4.18.4（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-02"
@@ -1739,6 +1747,10 @@
       {
         "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/geminicli-color.svg",
         "title": "Lobe Icons · matching product icon"
+      },
+      {
+        "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1",
+        "title": "GitHub Releases · v0.74.1（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-02"
@@ -1807,6 +1819,10 @@
       {
         "url": "https://cline.bot/cli",
         "title": "Cline CLI - Coding Agents in Your Terminal and on a Kanban Board"
+      },
+      {
+        "url": "https://github.com/cline/cline/releases/tag/cli-v3.0.77",
+        "title": "GitHub Releases · cli-v3.0.77（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-02"
@@ -1821,6 +1837,10 @@
       {
         "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/cline.svg",
         "title": "Lobe Icons · matching product icon"
+      },
+      {
+        "url": "https://github.com/cline/cline/releases/tag/desktop-v0.0.52",
+        "title": "GitHub Releases · desktop-v0.0.52（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-02"
@@ -1831,6 +1851,10 @@
       {
         "url": "https://zed.dev",
         "title": "Official website header logo · extracted unchanged inline SVG"
+      },
+      {
+        "url": "https://github.com/zed-industries/zed/releases/tag/v1.33.0",
+        "title": "GitHub Releases · v1.33.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-02"
@@ -1939,6 +1963,10 @@
       {
         "url": "https://learn.chatgpt.com/docs/codex/cli",
         "title": "Codex CLI official documentation"
+      },
+      {
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+        "title": "GitHub Releases · rust-v0.180.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-02"
@@ -2331,6 +2359,10 @@
       {
         "url": "https://raw.githubusercontent.com/Aider-AI/aider/main/aider/website/assets/logo.svg",
         "title": "Official Aider repository logo"
+      },
+      {
+        "url": "https://github.com/Aider-AI/aider/releases/tag/v0.86.0",
+        "title": "GitHub Releases · v0.86.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-02"
@@ -2381,6 +2413,10 @@
       {
         "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/openhands-color.svg",
         "title": "Lobe Icons · matching product icon"
+      },
+      {
+        "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.60.0",
+        "title": "GitHub Releases · v1.60.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-02"
@@ -2435,6 +2471,10 @@
       {
         "url": "https://raw.githubusercontent.com/TabbyML/tabby/main/clients/intellij/src/main/resources/META-INF/pluginIcon.svg",
         "title": "Official Tabby IDE plugin icon"
+      },
+      {
+        "url": "https://github.com/TabbyML/tabby/releases/tag/v0.32.0",
+        "title": "GitHub Releases · v0.32.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-02"
@@ -2819,6 +2859,10 @@
       {
         "url": "https://raw.githubusercontent.com/nomic-ai/gpt4all/main/gpt4all-chat/icons/gpt4all.svg",
         "title": "Official GPT4All application repository"
+      },
+      {
+        "url": "https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0",
+        "title": "GitHub Releases · v3.10.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-02"
@@ -2865,6 +2909,10 @@
       {
         "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/openwebui.svg",
         "title": "Lobe Icons · matching product icon"
+      },
+      {
+        "url": "https://github.com/open-webui/open-webui/releases/tag/v0.14.3",
+        "title": "GitHub Releases · v0.14.3（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-02"
@@ -2901,6 +2949,10 @@
       {
         "url": "https://pinokio.co/logo.png",
         "title": "官方品牌素材原始 PNG"
+      },
+      {
+        "url": "https://github.com/pinokiocomputer/pinokio/releases/tag/v8.4.1",
+        "title": "GitHub Releases · v8.4.1（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-02"
@@ -3079,6 +3131,10 @@
       {
         "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/opencode.svg",
         "title": "Lobe Icons · matching product icon"
+      },
+      {
+        "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7",
+        "title": "GitHub Releases · v2.6.7（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-13"
@@ -3118,6 +3174,10 @@
       {
         "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-latest",
         "title": "官方Qwen Code Desktop发布页"
+      },
+      {
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.33.1",
+        "title": "GitHub Releases · desktop-v0.33.1（2026-12-28 核验）"
       }
     ],
     "notes": "Qwen Code 是能读写代码、调用工具、运行命令的开源编程 Agent；不同入口共用 product_id，不作为独立产品计数。与 Qwen Chat、Qwen 模型API和SDK区分。官方GitHub于核验日显示约28.3k stars，属于社区关注信号而非活跃用户量。 本条为官方桌面应用，非第三方GUI封装。",
@@ -3172,6 +3232,10 @@
       {
         "url": "https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/apps/vscode/resources/kimi-icon.svg",
         "title": "Kimi Code 官方VS Code客户端原始SVG（MIT项目，商标归权利人）"
+      },
+      {
+        "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%402.11.1",
+        "title": "GitHub Releases · @moonshot-ai/kimi-code@2.11.1（2026-12-28 核验）"
       }
     ],
     "notes": "Kimi Code 是月之暗面的编程 Agent 产品，与Kimi通用聊天和模型API区分；多种客户端共用 product_id。官方CLI仓库核验日约7.8k stars，非活跃用户数。 当前CLI已由Python/uv旧实现升级；Kimi CLI作为旧称保留，不额外列为产品。",
@@ -3194,6 +3258,10 @@
       {
         "url": "https://www.kimi.com/code/docs/en/kimi-code-desktop/getting-started.html",
         "title": "Kimi Code Desktop官方快速开始"
+      },
+      {
+        "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/kimi-code-desktop%401.8.1",
+        "title": "GitHub Releases · kimi-code-desktop@1.8.1（2026-12-28 核验）"
       }
     ],
     "notes": "Kimi Code 是月之暗面的编程 Agent 产品，与Kimi通用聊天和模型API区分；多种客户端共用 product_id。官方CLI仓库核验日约7.8k stars，非活跃用户数。 官方独立桌面客户端可打开本地工程、编辑文件、执行命令与验证结果。仅确认macOS/Windows。",
@@ -3515,7 +3583,7 @@
       },
       {
         "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog",
-        "title": "持续发布更新，并明确出现海外版修复，支持国内/国际是地区形态而非异厂同名产品。"
+        "title": "官方 changelog：最新 5.14.1（2026-12-25，标注灰度中）"
       },
       {
         "url": "https://www.workbuddy.cn/",
@@ -4099,6 +4167,10 @@
       {
         "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3",
         "title": "Hermes Agent GitHub Releases · v1.0.3（2026-12-12，最新非预发布）"
+      },
+      {
+        "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+        "title": "GitHub Releases · v1.1.2（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-12-14"
@@ -4189,6 +4261,10 @@
       {
         "url": "https://raw.githubusercontent.com/agent0ai/agent-zero/main/webui/public/icon.svg",
         "title": "Agent Zero 官方仓库 webui/public/icon.svg 原始矢量"
+      },
+      {
+        "url": "https://github.com/agent0ai/agent-zero/releases/tag/v2.16",
+        "title": "GitHub Releases · v2.16（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-13"
@@ -4261,6 +4337,10 @@
       {
         "url": "https://www.eigent.ai/apple-icon.png",
         "title": "官方品牌素材原始 PNG"
+      },
+      {
+        "url": "https://github.com/eigent-ai/eigent/releases/tag/v1.0.12",
+        "title": "GitHub Releases · v1.0.12（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-04"
@@ -4315,6 +4395,10 @@
       {
         "url": "https://openworklabs.com/openwork-mark.svg",
         "title": "Official website asset — original SVG asset"
+      },
+      {
+        "url": "https://github.com/different-ai/openwork/releases/tag/v0.18.83",
+        "title": "GitHub Releases · v0.18.83（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-04"
@@ -4351,6 +4435,10 @@
       {
         "url": "https://raw.githubusercontent.com/openinterpreter/openinterpreter/ac1fcc8fe57aba51fcc3c79afd57a0883237fe87/logo/light.svg",
         "title": "SVG Logo — official brand asset"
+      },
+      {
+        "url": "https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.71",
+        "title": "GitHub Releases · rust-v0.0.71（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-11"
@@ -4439,6 +4527,10 @@
       {
         "url": "https://raw.githubusercontent.com/AstrBotDevs/AstrBot/master/dashboard/public/favicon.svg",
         "title": "Official website asset — original SVG asset"
+      },
+      {
+        "url": "https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.5",
+        "title": "GitHub Releases · v4.30.5（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-04"
@@ -4457,6 +4549,10 @@
       {
         "url": "https://langbot.app/logo-blue.png",
         "title": "官方品牌素材原始 PNG"
+      },
+      {
+        "url": "https://github.com/langbot-app/LangBot/releases/tag/v4.12.4",
+        "title": "GitHub Releases · v4.12.4（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-04"
@@ -4475,6 +4571,10 @@
       {
         "url": "https://github.com/FoundationAgents.png?size=460",
         "title": "Official GitHub organization avatar — original PNG asset"
+      },
+      {
+        "url": "https://github.com/FoundationAgents/OpenManus/releases/tag/v0.3.0",
+        "title": "GitHub Releases · v0.3.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-04"
@@ -4493,6 +4593,10 @@
       {
         "url": "https://raw.githubusercontent.com/plandex-ai/plandex/e2d772072efadbe41d2946d97d79be55532dbab5/images/plandex-logo-thumb.png",
         "title": "Official project PNG Logo — original raster asset"
+      },
+      {
+        "url": "https://github.com/plandex-ai/plandex/releases/tag/cli/v2.2.1",
+        "title": "GitHub Releases · cli/v2.2.1（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-11"
@@ -4533,6 +4637,10 @@
       {
         "url": "https://raw.githubusercontent.com/stackblitz-labs/bolt.diy/main/icons/logo.svg",
         "title": "bolt.diy 官方仓库 icons/logo.svg 原始矢量"
+      },
+      {
+        "url": "https://github.com/stackblitz-labs/bolt.diy/releases/tag/v1.0.3",
+        "title": "GitHub Releases · v1.0.3（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-13"
@@ -4859,6 +4967,10 @@
       {
         "url": "https://raw.githubusercontent.com/hotovo/aider-desk/6f9e48a75a0d0acfbc63c302787a767d2dafca53/build/icon.png",
         "title": "Official project PNG Logo — original raster asset"
+      },
+      {
+        "url": "https://github.com/hotovo/aider-desk/releases/tag/v0.98.0",
+        "title": "GitHub Releases · v0.98.0（2026-12-27；桌面 dmg/zip/setup.exe/AppImage 等；2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-11"
@@ -5057,6 +5169,10 @@
       {
         "url": "https://raw.githubusercontent.com/charmbracelet/crush/df5b024a929d2eb88b308d0288d97130a90e0c15/internal/ui/notification/crush-icon-solo.png",
         "title": "Official project PNG Logo — original raster asset"
+      },
+      {
+        "url": "https://github.com/charmbracelet/crush/releases/tag/v1.2.1",
+        "title": "GitHub Releases · v1.2.1（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-11"
@@ -5139,6 +5255,10 @@
       {
         "url": "https://forgecode.dev/shared/brand/favicon-light.svg",
         "title": "SVG Logo — official brand asset"
+      },
+      {
+        "url": "https://github.com/tailcallhq/forgecode/releases/tag/v2.14.0",
+        "title": "GitHub Releases · v2.14.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-11"
@@ -5191,6 +5311,10 @@
       {
         "url": "https://raw.githubusercontent.com/lvndry/jazz/main/.github/assets/jazz-icon.svg",
         "title": "Official website asset — original SVG asset"
+      },
+      {
+        "url": "https://github.com/lvndry/jazz/releases/tag/v0.17.9",
+        "title": "GitHub Releases · v0.17.9（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-10"
@@ -5219,6 +5343,10 @@
       {
         "url": "https://raw.githubusercontent.com/coder/mux/529ff4d7d2faac911a78e52f50b36c1e7bf0415f/src/browser/assets/icons/xum.svg",
         "title": "SVG Logo — official brand asset"
+      },
+      {
+        "url": "https://github.com/coder/xum/releases/tag/v0.32.5",
+        "title": "GitHub Releases · v0.32.5（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-11"
@@ -5305,6 +5433,10 @@
       {
         "url": "https://raw.githubusercontent.com/TabbyML/pochi/7db5b136fafa2775db2f9b22c8809a05a64617e2/packages/vscode/assets/icons/pochi-logo.svg",
         "title": "SVG Logo — official brand asset"
+      },
+      {
+        "url": "https://github.com/TabbyML/pochi/releases/tag/vscode%400.88.0",
+        "title": "GitHub Releases · vscode@0.88.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-11"
@@ -5331,6 +5463,10 @@
       {
         "url": "https://raw.githubusercontent.com/esengine/DeepSeek-Reasonix/studio/docs/favicon.svg",
         "title": "Official product/repository SVG asset; downloaded unmodified and checked for active/raster content"
+      },
+      {
+        "url": "https://github.com/esengine/DeepSeek-Reasonix/releases/tag/v2.61.0",
+        "title": "GitHub Releases · v2.61.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-10"
@@ -5375,6 +5511,10 @@
       {
         "url": "https://raw.githubusercontent.com/RooCodeInc/Roo-Code/b867ec9145750d0ae1ff7f02d35406e9bf2a0b16/src/assets/images/roo-logo.svg",
         "title": "SVG Logo — official brand asset"
+      },
+      {
+        "url": "https://github.com/RooCodeInc/Roo-Code/releases/tag/v3.54.0",
+        "title": "GitHub Releases · v3.54.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-11"
@@ -5533,6 +5673,10 @@
       {
         "url": "https://chromewebstore.google.com/detail/chatgpt-search/ejcfepkfckglbgocfkanmcdngdijcgld",
         "title": "ChatGPT search — Chrome Web Store"
+      },
+      {
+        "url": "https://chromewebstore.google.com/detail/ejcfepkfckglbgocfkanmcdngdijcgld",
+        "title": "Chrome Web Store 1.11（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-11"
@@ -5581,6 +5725,10 @@
       {
         "url": "https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn",
         "title": "Claude — Chrome Web Store"
+      },
+      {
+        "url": "https://chromewebstore.google.com/detail/fcoeoabgfenejglbffodgkkbkcdhcgfn",
+        "title": "Chrome Web Store 1.0.124（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-11"
@@ -5631,6 +5779,10 @@
       {
         "url": "https://chromewebstore.google.com/detail/fireflies-ai-meeting-note/meimoidfecamngeoanhnpdjjdcefoldn",
         "title": "Fireflies: AI meeting notes — Chrome Web Store"
+      },
+      {
+        "url": "https://chromewebstore.google.com/detail/meimoidfecamngeoanhnpdjjdcefoldn",
+        "title": "Chrome Web Store 7.1.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-11"
@@ -5687,6 +5839,10 @@
       {
         "url": "https://support.grammarly.com/hc/en-us/articles/115000091552-How-to-install-the-Grammarly-browser-extension",
         "title": "Grammarly official Chrome and Edge installation links"
+      },
+      {
+        "url": "https://chromewebstore.google.com/detail/kbfnbcaeplbcioakkpcpgfkobkghlhen",
+        "title": "Chrome Web Store 14.1356.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-11"
@@ -5763,6 +5919,10 @@
       {
         "url": "https://github.com/mistralai/mistral-vibe",
         "title": "官方 Vibe CLI 仓库；开源许可仅按 CLI 记录关联"
+      },
+      {
+        "url": "https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.9",
+        "title": "GitHub Releases · v3.2.9（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-02"
@@ -5839,6 +5999,10 @@
       {
         "url": "https://chromewebstore.google.com/detail/otterai-record-transcribe/bnmojkbbkkonlmlfgejehefjldooiedp",
         "title": "Otter.ai: Record & Transcribe Meetings - Google Meet & Web Audio — Chrome Web Store"
+      },
+      {
+        "url": "https://chromewebstore.google.com/detail/bnmojkbbkkonlmlfgejehefjldooiedp",
+        "title": "Chrome Web Store 3.12.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-11"
@@ -5909,6 +6073,10 @@
       {
         "url": "https://support.wordtune.com/en/articles/5775553-what-websites-and-platforms-is-wordtune-available-on",
         "title": "Wordtune official browser store links"
+      },
+      {
+        "url": "https://chromewebstore.google.com/detail/nllcnknpjnininklegdoijpljgdjkijc",
+        "title": "Chrome Web Store 9.20.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-11"
@@ -6067,6 +6235,10 @@
       {
         "url": "https://coder.com/brand/images/logo/sections/0/content/1/value/images/0/image.svg",
         "title": "Coder official brand Primary logo SVG; original unmodified asset"
+      },
+      {
+        "url": "https://github.com/coder/coder/releases/tag/v2.40.4",
+        "title": "GitHub Releases · v2.40.4（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-09"
@@ -6204,7 +6376,7 @@
       },
       {
         "url": "https://sfile.chatglm.cn/apk/xinyu/windows/chatglm_2.0.0_win32.exe",
-        "title": "官方 JS 明确 win 下载目标；2026-10-09 HEAD HTTP 200，Content-Type application/x-msdownload，159825088 bytes。win32 文件名不能直接当作 CPU 为 32 位的证据。"
+        "title": "官方 JS 仍指向 chatglm_2.0.0 安装包（2026-12-28 核验）"
       },
       {
         "url": "https://chatglm.cn/legal/minorsNotice",
@@ -6380,7 +6552,7 @@
       },
       {
         "url": "https://github.com/langchain-ai/deepagents/blob/main/libs/code/CHANGELOG.md",
-        "title": "官方 changelog 明确 deepagents-code 在2026-05-12 v0.1.0从 deepagents-cli fork；2026-10-07仍有发布记录，支持 active。不是把整个 SDK 简单改名。"
+        "title": "官方 changelog / PyPI deepagents-code：0.2.30（2026-12-23）"
       },
       {
         "url": "https://docs.langchain.com/oss/python/deepagents/cli/overview",
@@ -6437,6 +6609,10 @@
       {
         "url": "https://moxby.com/brand/moxby-mark.png",
         "title": "官方品牌素材原始 PNG"
+      },
+      {
+        "url": "https://chromewebstore.google.com/detail/kogdciljkfifplhdainlinbppfpeenii",
+        "title": "Chrome Web Store 3.2.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-11"
@@ -6579,6 +6755,10 @@
       {
         "url": "https://raw.githubusercontent.com/esengine/DeepSeek-Reasonix/studio-v2.33.0/LICENSE",
         "title": "该已发布 tag 的许可证另行核实 MIT。"
+      },
+      {
+        "url": "https://github.com/esengine/DeepSeek-Reasonix/releases/tag/studio-v2.61.0",
+        "title": "GitHub Releases · studio-v2.61.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-09"
@@ -6617,6 +6797,10 @@
       {
         "url": "https://raw.githubusercontent.com/esengine/DeepSeek-Reasonix/studio/docs/favicon.svg",
         "title": "Official product/repository SVG asset; downloaded unmodified and checked for active/raster content"
+      },
+      {
+        "url": "https://github.com/esengine/DeepSeek-Reasonix/releases/tag/desktop-v1.39.11",
+        "title": "GitHub Releases · desktop-v1.39.11（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-09"
@@ -6677,6 +6861,10 @@
       {
         "url": "https://raw.githubusercontent.com/esengine/DeepSeek-Reasonix/studio/docs/favicon.svg",
         "title": "Official SVG asset — byte-for-byte verified against PR #1"
+      },
+      {
+        "url": "https://github.com/SivanCola/reasonix-vscode/releases/tag/v0.3.3",
+        "title": "GitHub Releases · v0.3.3（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-09"
@@ -7795,6 +7983,10 @@
       {
         "url": "https://www.strix.ai/logo-transparent.png",
         "title": "官方原始 PNG 品牌素材"
+      },
+      {
+        "url": "https://github.com/usestrix/strix/releases/tag/v1.8.1",
+        "title": "GitHub Releases · v1.8.1（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-11"
@@ -7843,6 +8035,10 @@
       {
         "url": "https://sillytavern.app/img/apple-icon-144x144.png",
         "title": "官方原始 PNG 品牌素材"
+      },
+      {
+        "url": "https://github.com/SillyTavern/SillyTavern/releases/tag/1.20.1",
+        "title": "GitHub Releases · 1.20.1（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-11"
@@ -7985,6 +8181,10 @@
       {
         "url": "https://gdevelop.io/favicons/safari-pinned-tab.svg",
         "title": "官方原始 SVG 品牌素材"
+      },
+      {
+        "url": "https://github.com/4ian/GDevelop/releases/tag/v5.7.290",
+        "title": "GitHub Releases · v5.7.290（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-11"
@@ -8125,6 +8325,10 @@
       {
         "url": "https://docs.letta.com/favicon.svg",
         "title": "Official website asset — original SVG asset"
+      },
+      {
+        "url": "https://github.com/letta-ai/letta-code/releases/tag/v0.34.127",
+        "title": "GitHub Releases · v0.34.127（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-11"
@@ -8292,7 +8496,7 @@
       },
       {
         "url": "https://server.dropstone.io/api/changelog/cli",
-        "title": "官方 CLI changelog API：最新 v1.0.59（2026-10-07）"
+        "title": "官方 CLI changelog API：最新 1.0.75（2026-12-23）"
       },
       {
         "url": "https://docs.dropstone.io/getting-started/welcome",
@@ -8318,7 +8522,7 @@
       },
       {
         "url": "https://dev.meta.ai/docs/muse-code/changelog",
-        "title": "Muse Code changelog：核验日最新 1.4.6"
+        "title": "官方 changelog：最新 1.5.5（2026-12-23）"
       },
       {
         "url": "https://dev.meta.ai/resources/blog/muse-code-new-plans-and-features",
@@ -8369,6 +8573,10 @@
       {
         "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3",
         "title": "Hermes Agent GitHub Releases · v1.0.3（2026-12-12，最新非预发布）"
+      },
+      {
+        "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+        "title": "GitHub Releases · v1.1.2（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-12-14"
@@ -8391,6 +8599,10 @@
       {
         "url": "https://github.com/xuxueli/xxl-ai/releases/tag/1.1.1",
         "title": "GitHub Releases · XXL-AI v1.1.1（2026-10-08）"
+      },
+      {
+        "url": "https://github.com/xuxueli/xxl-ai/releases/tag/2.1.1",
+        "title": "GitHub Releases · 2.1.1（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-13"
@@ -8413,6 +8625,10 @@
       {
         "url": "https://github.com/xuxueli/xxl-ai/releases/tag/1.1.1",
         "title": "GitHub Releases · XXL-AI v1.1.1（2026-10-08）"
+      },
+      {
+        "url": "https://github.com/xuxueli/xxl-ai/releases/tag/2.1.1",
+        "title": "GitHub Releases · 2.1.1（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-13"
@@ -8601,6 +8817,10 @@
       {
         "url": "https://xiryn.com/icon.svg",
         "title": "Xiryn 官方原始 SVG 品牌素材"
+      },
+      {
+        "url": "https://github.com/SouravBeraAkaSpeed/xiryn/releases/tag/v0.7.0",
+        "title": "GitHub Releases · v0.7.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-14"
@@ -8695,6 +8915,10 @@
       {
         "url": "https://github.com/nitrictech/sugabots/blob/main/packages/avatars/README.md",
         "title": "官方品牌资产声明：Logo 不在 MIT 范围内"
+      },
+      {
+        "url": "https://github.com/nitrictech/sugabots/releases/tag/v0.5.0",
+        "title": "GitHub Releases · v0.5.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-14"
@@ -8789,6 +9013,10 @@
       {
         "url": "https://github.com/jnMetaCode/agency-orchestrator/releases/tag/desktop-v0.4.12",
         "title": "GitHub Releases · desktop-v0.4.12：macOS 与 Linux 发行资产"
+      },
+      {
+        "url": "https://github.com/jnMetaCode/agency-orchestrator/releases/tag/desktop-v0.4.16",
+        "title": "GitHub Releases · desktop-v0.4.16（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-14"
@@ -8905,6 +9133,10 @@
       {
         "url": "https://www.onorca.dev/icon.png",
         "title": "官方品牌素材原始 PNG"
+      },
+      {
+        "url": "https://github.com/stablyai/orca/releases/tag/v1.4.324",
+        "title": "GitHub Releases · v1.4.324（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-19"
@@ -8935,6 +9167,10 @@
       {
         "url": "https://raw.githubusercontent.com/OpenBMB/PilotDeck/main/ui/public/favicon.svg",
         "title": "官方仓库原始 SVG 品牌素材"
+      },
+      {
+        "url": "https://github.com/OpenBMB/PilotDeck/releases/tag/v2026.12.28",
+        "title": "GitHub Releases · v2026.12.28（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-19"
@@ -8965,6 +9201,10 @@
       {
         "url": "https://raw.githubusercontent.com/OpenBMB/PilotDeck/main/ui/public/favicon.svg",
         "title": "官方仓库原始 SVG 品牌素材"
+      },
+      {
+        "url": "https://github.com/OpenBMB/PilotDeck/releases/tag/v2026.12.28",
+        "title": "GitHub Releases · v2026.12.28（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-19"
@@ -9017,6 +9257,10 @@
       {
         "url": "https://github.com/GCWing/OpenBitFun/releases/tag/v1.0.6",
         "title": "GitHub Releases · OpenBitFun v1.0.6（2026-10-15）桌面资产"
+      },
+      {
+        "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v1.0.13",
+        "title": "GitHub Releases · v1.0.13（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-19"
@@ -9043,6 +9287,10 @@
       {
         "url": "https://github.com/GCWing/OpenBitFun/releases/tag/v1.0.6",
         "title": "GitHub Releases · v1.0.6：Linux CLI tarball"
+      },
+      {
+        "url": "https://github.com/openBitFun/OpenBitFun/releases/tag/v1.0.13",
+        "title": "GitHub Releases · v1.0.13（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-19"
@@ -9077,6 +9325,10 @@
       {
         "url": "https://agents.craft.do/favicon.svg",
         "title": "Craft Agents 官方原始 SVG 品牌素材"
+      },
+      {
+        "url": "https://github.com/craft-ai-agents/craft-agents-oss/releases/tag/v0.16.5",
+        "title": "GitHub Releases · v0.16.5（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-19"
@@ -9111,6 +9363,10 @@
       {
         "url": "https://cdn.autonomous.ai/assets/icons/apple-touch-icon.png",
         "title": "官方品牌素材原始 PNG"
+      },
+      {
+        "url": "https://github.com/autonomous-ai/openharness/releases/tag/v1.5.2_desktop",
+        "title": "GitHub Releases · v1.5.2_desktop（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-19"
@@ -9145,6 +9401,10 @@
       {
         "url": "https://cdn.autonomous.ai/assets/icons/apple-touch-icon.png",
         "title": "官方品牌素材原始 PNG"
+      },
+      {
+        "url": "https://github.com/autonomous-ai/openharness/releases/tag/v0.8.4_cli",
+        "title": "GitHub Releases · v0.8.4_cli（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-19"
@@ -9175,6 +9435,10 @@
       {
         "url": "https://rociiu.github.io/talorys/favicon.svg",
         "title": "Talorys 官方原始 SVG 品牌素材"
+      },
+      {
+        "url": "https://github.com/rociiu/talorys/releases/tag/create-talorys%400.6.0",
+        "title": "GitHub Releases · create-talorys@0.6.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-19"
@@ -9231,6 +9495,10 @@
       {
         "url": "https://github.com/reason-machines/reason-agent",
         "title": "reason-machines/reason-agent：文档/基准仓库，不是产品源码"
+      },
+      {
+        "url": "https://reason.bot/blog/introducing-reason-agent-1-1",
+        "title": "官方博客 Introducing Reason 1.1；首页未公布更新的产品版本（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-19"
@@ -9309,6 +9577,10 @@
       {
         "url": "https://docs.octop.cloud/favicon.svg",
         "title": "官方文档站原始 SVG 品牌素材"
+      },
+      {
+        "url": "https://github.com/TencentCloud/Octop/releases/tag/v1.0.3",
+        "title": "GitHub Releases · v1.0.3（2026-12-25；2026-12-28 核验，非 b15 等预发布标签）"
       }
     ],
     "verified_at": "2026-10-20"
@@ -9339,6 +9611,10 @@
       {
         "url": "https://github.com/TencentCloud/Octop/releases/tag/v1.0.2",
         "title": "GitHub Releases · v1.0.2（含 Python wheel / sdist）"
+      },
+      {
+        "url": "https://github.com/TencentCloud/Octop/releases/tag/v1.0.3",
+        "title": "GitHub Releases · v1.0.3（2026-12-25；2026-12-28 核验，非 b15 等预发布标签）"
       }
     ],
     "verified_at": "2026-10-20"
@@ -9373,6 +9649,10 @@
       {
         "url": "https://docs.octop.cloud/favicon.svg",
         "title": "官方文档站原始 SVG 品牌素材"
+      },
+      {
+        "url": "https://github.com/TencentCloud/Octop/releases/tag/v1.0.3",
+        "title": "GitHub Releases · v1.0.3（2026-12-25；2026-12-28 核验，非 b15 等预发布标签）"
       }
     ],
     "verified_at": "2026-10-20"
@@ -9403,6 +9683,10 @@
       {
         "url": "https://github.com/netease-youdao.png?size=460",
         "title": "Official GitHub organization avatar — original PNG asset"
+      },
+      {
+        "url": "https://github.com/netease-youdao/LobsterAI/releases/tag/2026.12.22",
+        "title": "GitHub Releases · 2026.12.22（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-20"
@@ -9412,7 +9696,7 @@
     "sources": [
       {
         "url": "https://starkomand.com/",
-        "title": "Starkomand 官方首页：v1.0.7 · Apple silicon"
+        "title": "官网当前产品版本 v1.0.8（2026-12-28 核验）"
       },
       {
         "url": "https://starkomand.com/index.md",
@@ -9523,6 +9807,10 @@
       {
         "url": "https://rea.tools/assets/favicon.svg",
         "title": "官方网站原始 SVG favicon"
+      },
+      {
+        "url": "https://github.com/morluto/rea/releases/tag/rea-agents-7.2.0",
+        "title": "GitHub Releases · rea-agents-7.2.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-21"
@@ -9561,6 +9849,10 @@
       {
         "url": "https://openfilm.dev/favicon.svg",
         "title": "官方网站原始 SVG favicon"
+      },
+      {
+        "url": "https://github.com/openfilm/openfilm/releases/tag/v0.6.0",
+        "title": "GitHub Releases · v0.6.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-21"
@@ -9599,6 +9891,10 @@
       {
         "url": "https://openfilm.dev/favicon.svg",
         "title": "官方网站原始 SVG favicon"
+      },
+      {
+        "url": "https://github.com/openfilm/openfilm/releases/tag/v0.6.0",
+        "title": "GitHub Releases · v0.6.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-21"
@@ -9641,6 +9937,10 @@
       {
         "url": "https://github.com/openfilm/openfilm/blob/main/apps/desktop/README.md",
         "title": "官方桌面 README：Electron Studio + agent chat"
+      },
+      {
+        "url": "https://github.com/openfilm/openfilm/releases/tag/v0.6.0",
+        "title": "GitHub Releases · v0.6.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-21"
@@ -9675,6 +9975,10 @@
       {
         "url": "https://craig-cli.com/favicon.svg",
         "title": "官方网站原始 SVG favicon"
+      },
+      {
+        "url": "https://github.com/hallsamuel90/craig/releases/tag/craig-cli%400.23.6",
+        "title": "GitHub Releases · craig-cli@0.23.6（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-21"
@@ -9777,6 +10081,10 @@
       {
         "url": "https://raw.githubusercontent.com/generalaction/emdash/main/apps/emdash-desktop/src/assets/images/emdash/icon-light.png",
         "title": "官方桌面应用原始 PNG 图标"
+      },
+      {
+        "url": "https://github.com/generalaction/emdash/releases/tag/v1.2.29",
+        "title": "GitHub Releases · v1.2.29（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-21"
@@ -9837,6 +10145,10 @@
       {
         "url": "https://raw.githubusercontent.com/aicodeking/pandacode/main/website/public/favicon.svg",
         "title": "官方仓库 website/public/favicon.svg 纯矢量 SVG"
+      },
+      {
+        "url": "https://github.com/aicodeking/pandacode/releases/tag/v0.3.199",
+        "title": "GitHub Releases · v0.3.199（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-22"
@@ -9953,6 +10265,10 @@
       {
         "url": "https://raw.githubusercontent.com/Steve-pixel-cpu/aulos/main/static/icon-default.png",
         "title": "官方仓库 static/icon-default.png 原始 PNG"
+      },
+      {
+        "url": "https://github.com/Steve-pixel-cpu/aulos/releases/tag/v5.7.0",
+        "title": "GitHub Releases · v5.7.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-22"
@@ -9979,6 +10295,10 @@
       {
         "url": "https://raw.githubusercontent.com/Steve-pixel-cpu/aulos/main/static/icon-default.png",
         "title": "官方仓库 static/icon-default.png 原始 PNG"
+      },
+      {
+        "url": "https://github.com/Steve-pixel-cpu/aulos/releases/tag/v5.7.0",
+        "title": "GitHub Releases · v5.7.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-22"
@@ -10038,7 +10358,7 @@
       },
       {
         "url": "https://release.monkeycode-ai.com/public/monkeyai/desktop/win/x64/latest.yml",
-        "title": "官方 Windows 发布清单：MonkeyAI 26.1021.5"
+        "title": "官方 latest.yml / latest-mac.yml：26.1224.2（2026-12-28 核验，Win/Mac 一致）"
       },
       {
         "url": "https://release.monkeycode-ai.com/public/monkeyai/desktop/mac/arm64/latest-mac.yml",
@@ -10093,6 +10413,10 @@
       {
         "url": "https://fx.sh/icon.svg",
         "title": "fx 官方原始 SVG 品牌素材"
+      },
+      {
+        "url": "https://github.com/vercel-labs/fx/releases/tag/v0.0.21",
+        "title": "GitHub Releases · v0.0.21（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-23"
@@ -10184,7 +10508,7 @@
       },
       {
         "url": "https://offrun.dev/changelog/",
-        "title": "官方 changelog：6.5.1 发布于 14 October 2026"
+        "title": "官方 changelog：最新 6.7.4（2026-12-20）"
       },
       {
         "url": "https://offrun.dev/docs/install/",
@@ -10279,6 +10603,10 @@
       {
         "url": "https://dev.fast/favicon.svg",
         "title": "dev.fast 官方原始 SVG 品牌素材"
+      },
+      {
+        "url": "https://github.com/devdotfast/whiteboard/releases/tag/v0.5.2",
+        "title": "GitHub Releases · v0.5.2（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-23"
@@ -10335,6 +10663,10 @@
       {
         "url": "https://thinkrail.ai/favicon.svg",
         "title": "官方原始 SVG 品牌素材"
+      },
+      {
+        "url": "https://github.com/JetBrains/thinkrail/releases/tag/v0.6.1",
+        "title": "GitHub Releases · v0.6.1（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-26"
@@ -10369,6 +10701,10 @@
       {
         "url": "https://thinkrail.ai/favicon.svg",
         "title": "官方原始 SVG 品牌素材"
+      },
+      {
+        "url": "https://github.com/JetBrains/thinkrail/releases/tag/v0.6.1",
+        "title": "GitHub Releases · v0.6.1（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-26"
@@ -10395,6 +10731,10 @@
       {
         "url": "https://cindy.app/icon.svg",
         "title": "官方原始 SVG 品牌素材"
+      },
+      {
+        "url": "https://github.com/makecindy/cindy/releases/tag/v0.1.206",
+        "title": "GitHub Releases · v0.1.206（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-26"
@@ -10468,7 +10808,7 @@
       },
       {
         "url": "https://vibeide.dev/changelog/",
-        "title": "官方 changelog：最新桌面版本 0.8.21（2026-10-23）"
+        "title": "官方 changelog：最新 Version 0.10.51（2026-12-28 核验）"
       },
       {
         "url": "https://vibeide.dev/docs/quick-start/",
@@ -10499,6 +10839,10 @@
       {
         "url": "https://manyagents.app/icon-512.png",
         "title": "官方应用图标 PNG（未找到可核验 SVG）"
+      },
+      {
+        "url": "https://manyagents.app/download/appcast.xml",
+        "title": "官方 Sparkle appcast：1.4.44（2026-12-24）"
       }
     ],
     "verified_at": "2026-10-27"
@@ -10551,6 +10895,10 @@
       {
         "url": "https://github.com/ParadevAI/Paradev/releases/tag/desktop-v2.0.0",
         "title": "GitHub Releases · Paradev Desktop desktop-v2.0.0（2026-10-26）"
+      },
+      {
+        "url": "https://github.com/ParadevAI/Paradev/releases/tag/desktop-v2.1.0",
+        "title": "GitHub Releases · desktop-v2.1.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-27"
@@ -10603,6 +10951,10 @@
       {
         "url": "https://tabsh.cc/favicon.svg",
         "title": "官方原始 SVG 品牌素材"
+      },
+      {
+        "url": "https://github.com/Blaise1030/tabsh/releases/tag/v1.22.0",
+        "title": "GitHub Releases · v1.22.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-27"
@@ -10629,6 +10981,10 @@
       {
         "url": "https://tabsh.cc/favicon.svg",
         "title": "官方原始 SVG 品牌素材"
+      },
+      {
+        "url": "https://github.com/Blaise1030/tabsh/releases/tag/v1.22.0",
+        "title": "GitHub Releases · v1.22.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-27"
@@ -10659,6 +11015,10 @@
       {
         "url": "https://hob.chat/marketing/assets/hob-favicon.svg",
         "title": "官方原始 SVG 品牌素材"
+      },
+      {
+        "url": "https://github.com/FrigadeHQ/hob/releases/tag/v0.2.6",
+        "title": "GitHub Releases · v0.2.6（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-27"
@@ -10819,6 +11179,10 @@
       {
         "url": "https://raw.githubusercontent.com/nightly-labs/openbot/main/build/icon.svg",
         "title": "官方仓库原始 SVG 品牌素材 build/icon.svg"
+      },
+      {
+        "url": "https://github.com/openbot-hub/openbot/releases/tag/v0.96.9",
+        "title": "GitHub Releases · v0.96.9（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-29"
@@ -10849,6 +11213,10 @@
       {
         "url": "https://github.com/pingdotgg/t3code/blob/main/LICENSE",
         "title": "官方 LICENSE：MIT（Copyright 2026 T3 Tools Inc.）"
+      },
+      {
+        "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.18",
+        "title": "GitHub Releases · v0.1.18（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-29"
@@ -10879,6 +11247,10 @@
       {
         "url": "https://github.com/pingdotgg/t3code/blob/main/LICENSE",
         "title": "官方 LICENSE：MIT"
+      },
+      {
+        "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.18",
+        "title": "GitHub Releases · v0.1.18（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-29"
@@ -10977,6 +11349,10 @@
       {
         "url": "https://github.com/sandbox-quantum/switch/blob/main/LICENSE",
         "title": "官方 LICENSE：Apache 2.0 + Commons Clause"
+      },
+      {
+        "url": "https://github.com/sandbox-quantum/switch/releases/tag/switch-console-v0.43.0",
+        "title": "GitHub Releases · switch-console-v0.43.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-29"
@@ -11066,7 +11442,7 @@
       },
       {
         "url": "https://trymao.dev/changelog",
-        "title": "官方 changelog：MAO 0.12.1（2026-10-29）"
+        "title": "官方 changelog：最新 0.18.38（2026-12-24）"
       },
       {
         "url": "https://trymao.dev/docs",
@@ -11113,6 +11489,10 @@
       {
         "url": "https://yardlet.app/assets/favicon.svg",
         "title": "官方原始 SVG 品牌素材"
+      },
+      {
+        "url": "https://github.com/zzunkie/yardlet/releases/tag/v0.11.36",
+        "title": "GitHub Releases · Yardlet 0.11.36 / v0.11.36（2026-12-25；2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-30"
@@ -11139,6 +11519,10 @@
       {
         "url": "https://github.com/Kernel-Hunter/mudroom/blob/main/LICENSE",
         "title": "官方 LICENSE：MIT（Karim Masmoudi）"
+      },
+      {
+        "url": "https://github.com/Kernel-Hunter/mudroom/releases/tag/v0.7.3",
+        "title": "GitHub Releases · v0.7.3（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-30"
@@ -11161,6 +11545,10 @@
       {
         "url": "https://github.com/Kernel-Hunter/mudroom/blob/main/LICENSE",
         "title": "官方 LICENSE：MIT"
+      },
+      {
+        "url": "https://github.com/Kernel-Hunter/mudroom/releases/tag/v0.7.3",
+        "title": "GitHub Releases · v0.7.3（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-30"
@@ -11174,7 +11562,7 @@
       },
       {
         "url": "https://zest.dashovia.app/appcast.xml",
-        "title": "官方 Sparkle appcast：1.1.0（2026-10-29）"
+        "title": "官方 Sparkle appcast：2.1.2（2026-11-22）"
       },
       {
         "url": "https://zest.dashovia.app/terms.html",
@@ -11196,7 +11584,7 @@
       },
       {
         "url": "https://jimmy.vedanshh.dev/changelog",
-        "title": "官方 changelog：0.3.1（2026-10-25）"
+        "title": "官方 changelog：最新 0.3.1 Latest（2026-10-25；2026-12-28 核验仍为当前）"
       },
       {
         "url": "https://jimmy.vedanshh.dev/help",
@@ -11282,7 +11670,7 @@
     "sources": [
       {
         "url": "https://appsbymo.app/mo/",
-        "title": "Mo 官方产品页：macOS 屏幕助手与版本历史"
+        "title": "官方产品页 Version history：最新 2.0.7（2026-12-17）"
       },
       {
         "url": "https://appsbymo.app/",
@@ -11332,7 +11720,7 @@
       },
       {
         "url": "https://clawsgo.ai/download",
-        "title": "官方下载页：桌面端 v1.1.4 macOS / Windows"
+        "title": "官方下载页：macOS/Windows v1.1.5（2026-12-28 核验）"
       },
       {
         "url": "https://clawsgo.ai/terms",
@@ -11359,6 +11747,10 @@
       {
         "url": "https://fluentmac.app/imprint",
         "title": "官方 Imprint：Vadim Ermolin / support@epicbits.net"
+      },
+      {
+        "url": "https://fluentmac.app/changelog.md",
+        "title": "官方 changelog.md：Fluent 2.5.0（2026-12-23）"
       }
     ],
     "verified_at": "2026-11-02"
@@ -11465,6 +11857,10 @@
       {
         "url": "https://github.com/storytold/craft-anything/blob/main/LICENSE-MIT",
         "title": "官方 LICENSE-MIT：MIT（双许可另一侧）"
+      },
+      {
+        "url": "https://github.com/storytold/craft-anything/releases/tag/v0.7.0",
+        "title": "GitHub Releases · v0.7.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-02"
@@ -11487,6 +11883,10 @@
       {
         "url": "https://github.com/storytold/craft-anything/blob/main/LICENSE-APACHE",
         "title": "官方 LICENSE-APACHE：Apache-2.0"
+      },
+      {
+        "url": "https://github.com/storytold/craft-anything/releases/tag/v0.7.0",
+        "title": "GitHub Releases · v0.7.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-02"
@@ -11505,6 +11905,10 @@
       {
         "url": "https://github.com/storytold/craft-anything/releases/tag/v0.2.0",
         "title": "GitHub Releases · v0.2.0"
+      },
+      {
+        "url": "https://github.com/storytold/craft-anything/releases/tag/v0.7.0",
+        "title": "GitHub Releases · v0.7.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-02"
@@ -11527,6 +11931,10 @@
       {
         "url": "https://github.com/agent-labs-dev/fastbrowse/blob/main/LICENSE",
         "title": "官方 LICENSE：MIT"
+      },
+      {
+        "url": "https://github.com/agent-labs-dev/fastbrowse/releases/tag/v0.14.0",
+        "title": "GitHub Releases · v0.14.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-02"
@@ -11611,6 +12019,10 @@
       {
         "url": "https://github.com/apoorvdarshan/coincide/blob/main/LICENSE",
         "title": "官方 LICENSE：MIT（Copyright 2026 Apoorv Darshan）"
+      },
+      {
+        "url": "https://github.com/apoorvdarshan/coincide/releases/tag/v0.3.1",
+        "title": "GitHub Releases · v0.3.1（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-03"
@@ -11645,6 +12057,10 @@
       {
         "url": "https://raw.githubusercontent.com/dspv/caprock/master/ui/public/favicon.svg",
         "title": "官方仓库原始 SVG 品牌素材 ui/public/favicon.svg"
+      },
+      {
+        "url": "https://github.com/dspv/caprock/releases/tag/v0.250.11",
+        "title": "GitHub Releases · v0.250.11（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-03"
@@ -11713,6 +12129,10 @@
       {
         "url": "https://mercury-cli.ai/favicon.svg",
         "title": "官网原始 SVG 品牌素材 favicon.svg"
+      },
+      {
+        "url": "https://github.com/Whq02/MercuryCLI/releases/tag/2.0.3",
+        "title": "GitHub Releases · 2.0.3（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-03"
@@ -11747,6 +12167,10 @@
       {
         "url": "https://raw.githubusercontent.com/splashxmoon/friday/main/public/favicon.svg",
         "title": "官方仓库原始 SVG 品牌素材 public/favicon.svg"
+      },
+      {
+        "url": "https://github.com/splashxmoon/friday-code/releases/tag/v0.4.25",
+        "title": "GitHub Releases · v0.4.25（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-03"
@@ -11777,6 +12201,10 @@
       {
         "url": "https://raw.githubusercontent.com/stoyan-stoyanov/wavefunction/main/assets/branding/wavefunction-mark.svg",
         "title": "官方仓库原始 SVG 品牌素材 assets/branding/wavefunction-mark.svg"
+      },
+      {
+        "url": "https://github.com/stoyan-stoyanov/wavefunction/releases/tag/v0.12.0",
+        "title": "GitHub Releases · v0.12.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-04"
@@ -11794,7 +12222,7 @@
       },
       {
         "url": "https://github.com/Areshkew/nana/releases/tag/v0.1.0-beta.6",
-        "title": "GitHub Releases · nana v0.1.0-beta.6（2026-11-02，prerelease）"
+        "title": "GitHub Releases · Nana v0.1.0-beta.6（2026-11-02；当前公开最新官方版本，无稳定 GA）"
       },
       {
         "url": "https://nana.areshk.dev/llms-full.txt",
@@ -11894,7 +12322,7 @@
       },
       {
         "url": "https://docs.navier.ai/prism/changelog",
-        "title": "官方 changelog：最新 v0.6.0（2026-11-02）"
+        "title": "官方 changelog：最新 v0.7.3（2026-12-23）"
       },
       {
         "url": "https://docs.navier.ai/prism/install",
@@ -11968,7 +12396,7 @@
       },
       {
         "url": "https://gapi.vulbox.com/whats-ai/system/version/latest",
-        "title": "官方 latest 版本接口：darwin/win32 当前 2.3.17 与安装包文件名"
+        "title": "官方 latest 版本接口：darwin/win32 均为 2.3.18（2026-12-28 核验）"
       },
       {
         "url": "https://www.digpool.cn/community",
@@ -12068,6 +12496,10 @@
       {
         "url": "https://news.ycombinator.com/item?id=50365294",
         "title": "Hacker News：AutoCua 发布讨论"
+      },
+      {
+        "url": "https://github.com/ComputerUseAgent/AutoCua/releases/tag/v4.2.0",
+        "title": "GitHub Releases · v4.2.0（2026-12-28 核验）"
       }
     ]
   },
@@ -12090,6 +12522,10 @@
       {
         "url": "https://www.npmjs.com/package/@one-ai/one-code",
         "title": "npm @one-ai/one-code"
+      },
+      {
+        "url": "https://github.com/IsuruMaduranga/one-code/releases/tag/v0.10.0",
+        "title": "GitHub Releases · v0.10.0（2026-12-28 核验）"
       }
     ]
   },
@@ -12156,6 +12592,10 @@
       {
         "url": "https://nickprotop.github.io/cxagent/favicon.svg",
         "title": "官方文档站 favicon.svg 纯矢量"
+      },
+      {
+        "url": "https://github.com/nickprotop/cxagent/releases/tag/v0.10.11",
+        "title": "GitHub Releases · v0.10.11（2026-12-28 核验）"
       }
     ]
   },
@@ -12213,7 +12653,7 @@
       },
       {
         "url": "https://kino.ai/download",
-        "title": "官方桌面下载页，版本 1.5.95"
+        "title": "官方下载页：Latest release 1.5.203（2026-12-28 核验）"
       },
       {
         "url": "https://kino.ai/privacy",
@@ -12299,6 +12739,10 @@
       {
         "url": "https://github.com/rerun-build/rerun/blob/main/LICENSE",
         "title": "官方 LICENSE：GNU AGPL v3.0"
+      },
+      {
+        "url": "https://github.com/rerun-build/rerun/releases/tag/v0.47.1",
+        "title": "GitHub Releases · v0.47.1（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-06"
@@ -12342,7 +12786,7 @@
       },
       {
         "url": "https://mooring.sh/changelog",
-        "title": "官方发布说明列表"
+        "title": "官方 changelog：最新 v1.8.0（2026-12-19）"
       },
       {
         "url": "https://mooring.sh/changelog/1.0.0",
@@ -12365,6 +12809,10 @@
       {
         "url": "https://github.com/ahuth/vector-issues/releases/tag/v0.1.11",
         "title": "GitHub Release Vector v0.1.11（2026-11-04，aarch64 DMG）"
+      },
+      {
+        "url": "https://github.com/ahuth/vector-issues/releases/tag/v1.0.7",
+        "title": "GitHub Releases · v1.0.7（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-06"
@@ -12475,6 +12923,10 @@
       {
         "url": "https://releases.myturnstone.ai/macos/stable/Turnstone-arm64.dmg",
         "title": "官方发布桶：Turnstone Apple silicon DMG"
+      },
+      {
+        "url": "https://turnstone.bot/changelog",
+        "title": "官方 changelog：最新 0.93.1（2026-12-22）"
       }
     ],
     "verified_at": "2026-11-09"
@@ -12526,7 +12978,7 @@
       },
       {
         "url": "https://crystl.dev/appcast.xml",
-        "title": "官方 Sparkle appcast：Version 2.284.0 与 v2.284.0.zip"
+        "title": "官方 Sparkle appcast：Version 2.338.0（2026-12-27）"
       },
       {
         "url": "https://crystl.dev/download/v2.284.0.zip",
@@ -12560,7 +13012,7 @@
       },
       {
         "url": "https://agentclan.app/config.js",
-        "title": "站点 config.js：version 0.1.8（2026-11-03）与官方安装包 URL"
+        "title": "站点 config.js：version 2.0.0；changelog 2.0.0（2026-12-19）"
       },
       {
         "url": "https://downloads.agentclan.app/mac/Agent-Clan-0.1.8-arm64.dmg",
@@ -12607,6 +13059,10 @@
       {
         "url": "https://github.com/gadlus/letronna/blob/main/LICENSE",
         "title": "官方 LICENSE：MIT（Copyright 2026 Gadlus LLC）"
+      },
+      {
+        "url": "https://github.com/gadlus/letronna/releases/tag/v1.1.1",
+        "title": "GitHub Releases · v1.1.1（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-09"
@@ -12633,6 +13089,10 @@
       {
         "url": "https://github.com/gadlus/letronna/blob/main/LICENSE",
         "title": "官方 LICENSE：MIT（Copyright 2026 Gadlus LLC）"
+      },
+      {
+        "url": "https://github.com/gadlus/letronna/releases/tag/v1.1.1",
+        "title": "GitHub Releases · v1.1.1（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-09"
@@ -12659,6 +13119,10 @@
       {
         "url": "https://github.com/AlysisAi/AlysisCode/releases/tag/v0.16.0",
         "title": "GitHub v0.16.0 说明：引擎源码随桌面包分开发行编号"
+      },
+      {
+        "url": "https://github.com/AlysisAi/AlysisCode/releases/tag/v0.18.14",
+        "title": "GitHub Releases · v0.18.14（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-09"
@@ -12685,6 +13149,10 @@
       {
         "url": "https://raw.githubusercontent.com/AlysisAi/AlysisCode/main/scripts/install.sh",
         "title": "官方 Linux/macOS/WSL 安装脚本"
+      },
+      {
+        "url": "https://github.com/AlysisAi/AlysisCode/releases/tag/v0.18.14",
+        "title": "GitHub Releases · v0.18.14（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-09"
@@ -12711,6 +13179,10 @@
       {
         "url": "https://github.com/gemron/Termexo/blob/main/LICENSE",
         "title": "官方 LICENSE：MIT（Copyright 2026 Termexo contributors）"
+      },
+      {
+        "url": "https://github.com/gemron/Termexo/releases/tag/v0.30.0",
+        "title": "GitHub Releases · v0.30.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-09"
@@ -12785,6 +13257,10 @@
       {
         "url": "https://github.com/relaycodehq/relay/blob/main/LICENSE",
         "title": "官方 LICENSE：MIT（Copyright 2026 Relay contributors）"
+      },
+      {
+        "url": "https://github.com/relaycodehq/relay/releases/tag/v0.33.1",
+        "title": "GitHub Releases · v0.33.1（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-09"
@@ -12815,6 +13291,10 @@
       {
         "url": "https://news.ycombinator.com/item?id=50430522",
         "title": "Show HN：Desk open-source macOS workspace for CLI coding agents"
+      },
+      {
+        "url": "https://github.com/s-nish/desk/releases/tag/v2.0.0",
+        "title": "GitHub Releases · v2.0.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-10"
@@ -12828,7 +13308,7 @@
       },
       {
         "url": "https://voyager.fm/changelog",
-        "title": "官方 changelog：最新 v0.11.4（2026-10-30）"
+        "title": "官方 changelog：最新 v0.16.4（2026-12-24）"
       },
       {
         "url": "https://voyager.fm/llms.txt",
@@ -12875,6 +13355,10 @@
       {
         "url": "https://byteask.ai/pricing",
         "title": "官方定价：Free / Pro / Max / Ultra"
+      },
+      {
+        "url": "https://github.com/ByteAsk/cli/releases/tag/v0.2.4",
+        "title": "GitHub Releases · v0.2.4（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-10"
@@ -12905,6 +13389,10 @@
       {
         "url": "https://raw.githubusercontent.com/srjn45/wdx/main/assets/brand/favicon.svg",
         "title": "官方仓库 assets/brand/favicon.svg 纯矢量 Logo"
+      },
+      {
+        "url": "https://github.com/srjn45/wdx/releases/tag/v0.5.0",
+        "title": "GitHub Releases · v0.5.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-10"
@@ -12931,6 +13419,10 @@
       {
         "url": "https://raw.githubusercontent.com/Harshil-Jani/nekotrail/main/brand/mark/nekotrail-mark.svg",
         "title": "官方 brand/mark/nekotrail-mark.svg 纯矢量 Logo"
+      },
+      {
+        "url": "https://github.com/Harshil-Jani/nekotrail/releases/tag/v0.27.1",
+        "title": "GitHub Releases · v0.27.1（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-10"
@@ -12961,6 +13453,10 @@
       {
         "url": "https://orkas.ai/pricing/",
         "title": "官方定价：Free 额度与 Lite/Pro/Max 等付费档"
+      },
+      {
+        "url": "https://github.com/Orkas-AI/Orkas/releases/tag/v2026.12.25",
+        "title": "GitHub Releases · v2026.12.25（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-10"
@@ -12999,6 +13495,10 @@
       {
         "url": "https://raw.githubusercontent.com/n8n-io/nod/main/public/favicon.svg",
         "title": "官方仓库 public/favicon.svg 产品图标"
+      },
+      {
+        "url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.11.4",
+        "title": "GitHub Releases · nod-v0.11.4（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-11"
@@ -13029,6 +13529,10 @@
       {
         "url": "https://raw.githubusercontent.com/simplexai-labs/linger/main/apps/assets/logo/logo-mark.svg",
         "title": "官方仓库 apps/assets/logo/logo-mark.svg 产品标"
+      },
+      {
+        "url": "https://github.com/simplexai-labs/linger/releases/tag/desktop-v0.2.9",
+        "title": "GitHub Releases · desktop-v0.2.9（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-11"
@@ -13085,6 +13589,10 @@
       {
         "url": "https://raw.githubusercontent.com/wey-gu/ducter/main/apps/site/public/icon.png",
         "title": "官方仓库 apps/site/public/icon.png 产品图标（位图）"
+      },
+      {
+        "url": "https://github.com/wey-gu/ducter/releases/tag/v0.1.327",
+        "title": "GitHub Releases · v0.1.327（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-11"
@@ -13111,6 +13619,10 @@
       {
         "url": "https://raw.githubusercontent.com/wey-gu/ducter/main/apps/site/public/icon.png",
         "title": "官方仓库 apps/site/public/icon.png 产品图标（位图）"
+      },
+      {
+        "url": "https://github.com/wey-gu/ducter/releases/tag/v0.1.327",
+        "title": "GitHub Releases · v0.1.327（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-11"
@@ -13141,6 +13653,10 @@
       {
         "url": "https://raw.githubusercontent.com/block/buzz-app/main/public/buzz-mark.svg",
         "title": "官方仓库 public/buzz-mark.svg 产品标"
+      },
+      {
+        "url": "https://github.com/block/buzz-app/releases/tag/v1.0.22",
+        "title": "GitHub Releases · v1.0.22（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-12"
@@ -13175,6 +13691,10 @@
       {
         "url": "https://raw.githubusercontent.com/alexsergivan/kwant/main/frontend/public/icon.svg",
         "title": "官方仓库 frontend/public/icon.svg 产品图标"
+      },
+      {
+        "url": "https://github.com/alexsergivan/kwant/releases/tag/mac-v0.12.45",
+        "title": "GitHub Releases · mac-v0.12.45（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-12"
@@ -13205,6 +13725,10 @@
       {
         "url": "https://raw.githubusercontent.com/alexsergivan/kwant/main/frontend/public/icon.svg",
         "title": "官方仓库 frontend/public/icon.svg 产品图标"
+      },
+      {
+        "url": "https://github.com/alexsergivan/kwant/releases/tag/mac-v0.12.45",
+        "title": "GitHub Releases · mac-v0.12.45（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-12"
@@ -13222,7 +13746,7 @@
       },
       {
         "url": "https://cursor.com/download/bot",
-        "title": "官方下载页：macOS / Windows / Linux；当前稳定构建 1.0.3"
+        "title": "官方下载页安装包 grok-bot_1.15.1_*.deb（2026-12-28 核验）"
       },
       {
         "url": "https://docs.x.ai/grok-bot/get-started",
@@ -13311,6 +13835,10 @@
       {
         "url": "https://rakazo.com/brand",
         "title": "官方品牌页：大写 R 文本名；wordmark 为小写；仅 wordmark SVG 与 PNG"
+      },
+      {
+        "url": "https://github.com/elie222/rakazo/releases/tag/v0.47.0",
+        "title": "GitHub Releases · v0.47.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-16"
@@ -13345,6 +13873,10 @@
       {
         "url": "https://github.com/elie222/rakazo/blob/main/LICENSE",
         "title": "官方 LICENSE：Apache-2.0"
+      },
+      {
+        "url": "https://github.com/elie222/rakazo/releases/tag/v0.47.0",
+        "title": "GitHub Releases · v0.47.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-16"
@@ -13378,7 +13910,7 @@
       },
       {
         "url": "https://download.caveman.so/code/mac/latest-mac.yml",
-        "title": "官方 auto-update 清单 latest-mac.yml：version 0.1.5（2026-11-13）"
+        "title": "官方 latest-mac.yml：version 0.1.6（2026-11-17；2026-12-28 核验）"
       },
       {
         "url": "https://caveman.so/about",
@@ -13455,6 +13987,10 @@
       {
         "url": "https://github.com/ai-timon/timon/blob/main/TRADEMARKS.md",
         "title": "TRADEMARKS.md：名称、Logo、吉祥物未由代码许可授权"
+      },
+      {
+        "url": "https://github.com/ai-timon/timon/releases/tag/v0.1.18",
+        "title": "GitHub Releases · v0.1.18（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-16"
@@ -13493,6 +14029,10 @@
       {
         "url": "https://timon-ai.com/legal-notice",
         "title": "Legal notice：Logo 禁止未经许可复制"
+      },
+      {
+        "url": "https://github.com/ai-timon/timon/releases/tag/v0.1.18",
+        "title": "GitHub Releases · v0.1.18（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-16"
@@ -13539,6 +14079,10 @@
       {
         "url": "https://open.bot/pricing",
         "title": "官方定价：个人桌面免费；OpenBot for Business 为付费档（托管为 early access）"
+      },
+      {
+        "url": "https://github.com/CopilotKit/OpenBot/releases/tag/v1.4.3",
+        "title": "GitHub Releases · v1.4.3（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-17"
@@ -13585,6 +14129,10 @@
       {
         "url": "https://raw.githubusercontent.com/Kilo-Org/kilocode/fb7e96eda5409517a05948b9efaf01c53997bf6e/packages/kilo-console/public/favicon.svg",
         "title": "SVG Logo — official brand asset"
+      },
+      {
+        "url": "https://github.com/Kilo-Org/kilo-desktop/releases/tag/v1.0.3",
+        "title": "GitHub Releases · v1.0.3（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-18"
@@ -13618,7 +14166,7 @@
       },
       {
         "url": "https://github.com/ProtonLumo/lumo-desktop/blob/master/package.json",
-        "title": "package.json：version 0.5.9，license GPL-3.0-only"
+        "title": "package.json 与 tauri.conf.json：0.5.12（2026-12-28 核验）"
       },
       {
         "url": "https://github.com/ProtonLumo/lumo-desktop/blob/master/src-tauri/tauri.conf.json",
@@ -13733,6 +14281,10 @@
       {
         "url": "https://dusk.bot/brand/bots/kit.svg",
         "title": "官方品牌 kit.svg 产品标"
+      },
+      {
+        "url": "https://github.com/DuskBotAI/duskbot/releases/tag/v0.2.50",
+        "title": "GitHub Releases · v0.2.50（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-19"
@@ -13754,7 +14306,7 @@
       },
       {
         "url": "https://trytoone.com/en/journal/releases",
-        "title": "官方 changelog：最新 1.0.81（2026-10-12）；此前 1.0.78（2026-10-01）"
+        "title": "官方 changelog：最新 1.1.0 / Toone 1.1（2026-12-25）"
       },
       {
         "url": "https://trytoone.com/assets/brand/toone-mark.svg",
@@ -13870,7 +14422,7 @@
     "sources": [
       {
         "url": "https://www.testsprite.com/",
-        "title": "官网：Introducing TestSprite 4.0 and our new testing agent；Browser · the agent"
+        "title": "官网仍写 Introducing TestSprite 4.0（2026-12-28 核验）；不与 CLI 混用"
       },
       {
         "url": "https://www.testsprite.com/dashboard",
@@ -13921,6 +14473,10 @@
       {
         "url": "https://www.testsprite.com/favicon.svg",
         "title": "官网 /favicon.svg 产品标"
+      },
+      {
+        "url": "https://github.com/TestSprite/testsprite-cli/releases/tag/v1.0.0",
+        "title": "GitHub Releases · v1.0.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-20"
@@ -14044,7 +14600,7 @@
       },
       {
         "url": "https://oovi.conuron.com/changelog",
-        "title": "官方 What’s new：oovi 0.15.3 Latest（2026-11-22）"
+        "title": "官方 changelog：oovi 0.15.8 Latest（2026-12-09）"
       },
       {
         "url": "https://oovi.conuron.com/terms",
@@ -14116,7 +14672,7 @@
       },
       {
         "url": "https://cli.builditomi.com/omi-cli.vsix",
-        "title": "官方 VSIX：omi-cli-0.4.0.vsix（application/vsix）"
+        "title": "官方 VSIX Content-Disposition filename=\"omi-cli-0.4.3.vsix\"（2026-12-28 核验；不是 CLI npm 0.9.8）"
       },
       {
         "url": "https://cli.builditomi.com/",
@@ -14155,6 +14711,10 @@
       {
         "url": "https://www.producthunt.com/products/openvorld",
         "title": "Product Hunt OpenVorld（2026-11-21）"
+      },
+      {
+        "url": "https://github.com/DigitalDreams-Lab/OpenVorld/releases/tag/v0.29.0",
+        "title": "GitHub Releases · v0.29.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-23"
@@ -14168,7 +14728,7 @@
       },
       {
         "url": "https://www.tamekoshi.com/download",
-        "title": "官方下载：Version 0.1.2；Windows 与 Linux 包；macOS Soon"
+        "title": "官方下载页：Version 0.1.11（2026-12-28 核验）"
       },
       {
         "url": "https://www.tamekoshi.com/terms",
@@ -14249,6 +14809,10 @@
       {
         "url": "https://chatwithwork.com/logo.svg",
         "title": "官方网站 logo.svg 产品标"
+      },
+      {
+        "url": "https://github.com/crmne/chatwithwork-desktop/releases/tag/v0.21.0",
+        "title": "GitHub Releases · v0.21.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-24"
@@ -14325,6 +14889,10 @@
       {
         "url": "https://mingent.org/img/mingent.svg",
         "title": "官方网站 img/mingent.svg 产品标"
+      },
+      {
+        "url": "https://github.com/zenpositive/MinGent/releases/tag/v2.0.0",
+        "title": "GitHub Releases · v2.0.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-24"
@@ -14363,6 +14931,10 @@
       {
         "url": "https://pibot.space/assets/logo.svg",
         "title": "官方网站 assets/logo.svg 产品标"
+      },
+      {
+        "url": "https://github.com/pibotspace/PiBot/releases/tag/v0.4.0",
+        "title": "GitHub Releases · v0.4.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-24"
@@ -14380,7 +14952,7 @@
       },
       {
         "url": "https://granular.build/changelog/",
-        "title": "官方 changelog：最新 v0.7.4（20 November 2026）"
+        "title": "官方 changelog：最新 v0.7.4（2026-11-20；2026-12-28 核验仍为当前）"
       },
       {
         "url": "https://granular.build/docs/what-is-granular/",
@@ -14439,6 +15011,10 @@
       {
         "url": "https://raw.githubusercontent.com/fleetifydev/fleetify/main/public/logo-mark-dark.svg",
         "title": "官方仓库 public/logo-mark-dark.svg 产品标"
+      },
+      {
+        "url": "https://github.com/fleetifydev/fleetify/releases/tag/v0.4.0",
+        "title": "GitHub Releases · v0.4.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-25"
@@ -14473,6 +15049,10 @@
       {
         "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/pydanticai-color.svg",
         "title": "Lobe Icons pydanticai-color.svg 原样矢量"
+      },
+      {
+        "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.84.0",
+        "title": "GitHub Releases · v2.84.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-30"
@@ -14503,6 +15083,10 @@
       {
         "url": "https://raw.githubusercontent.com/icons8/hub/main/modules/web/favicon.svg",
         "title": "官方 modules/web/favicon.svg 产品标"
+      },
+      {
+        "url": "https://github.com/icons8/hub/releases/tag/v1.20.3",
+        "title": "GitHub Releases · v1.20.3（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-30"
@@ -14559,6 +15143,10 @@
       {
         "url": "https://raw.githubusercontent.com/zds-xiaoxin/stardust/main/assets/brand/stardust-icon-animated.svg",
         "title": "官方 assets/brand/stardust-icon-animated.svg 产品标"
+      },
+      {
+        "url": "https://github.com/zds-xiaoxin/stardust/releases/tag/v1.2.10",
+        "title": "GitHub Releases · v1.2.10（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-30"
@@ -14581,6 +15169,10 @@
       {
         "url": "https://github.com/yet-another-ai/deskfleet/blob/main/LICENSE",
         "title": "官方 LICENSE：Apache-2.0；Copyright Yet Another AI Ltd."
+      },
+      {
+        "url": "https://github.com/yet-another-ai/deskfleet/releases/tag/v0.39.1",
+        "title": "GitHub Releases · v0.39.1（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-30"
@@ -14607,6 +15199,10 @@
       {
         "url": "https://github.com/yet-another-ai/deskfleet/blob/main/LICENSE",
         "title": "官方 LICENSE：Apache-2.0"
+      },
+      {
+        "url": "https://github.com/yet-another-ai/deskfleet/releases/tag/v0.39.1",
+        "title": "GitHub Releases · v0.39.1（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-30"
@@ -14762,7 +15358,7 @@
       },
       {
         "url": "https://lumo.protondownload.com/code/latest/VERSION",
-        "title": "官方 latest VERSION：0.6.7"
+        "title": "官方 latest VERSION：0.6.10（2026-12-28 核验）"
       },
       {
         "url": "https://raw.githubusercontent.com/ProtonMail/WebClients/634a0a2ad2cc749e8ecf76d8c98442ae5b61f3d2/applications/lumo/src/favicon.svg",
@@ -14801,6 +15397,10 @@
       {
         "url": "https://github.com/bubugx/lumo/releases/tag/v0.1.68",
         "title": "GitHub Releases · Lumo v0.1.68（2026-12-13）"
+      },
+      {
+        "url": "https://github.com/bubugx/lumo/releases/tag/v0.3.7",
+        "title": "GitHub Releases · v0.3.7（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-12-14"
@@ -14827,6 +15427,10 @@
       {
         "url": "https://github.com/emo-xiaoyu/Phasor/releases/tag/v0.2.0",
         "title": "GitHub Releases · Phasor v0.2.0（2026-12-14T01:25:10Z）"
+      },
+      {
+        "url": "https://github.com/emo-xiaoyu/Phasor/releases/tag/v4.6.0",
+        "title": "GitHub Releases · v4.6.0（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-12-14"
@@ -14860,6 +15464,10 @@
       {
         "url": "https://microsoft.github.io/FreeHand/favicon.svg",
         "title": "官方项目页 favicon.svg 原样矢量"
+      },
+      {
+        "url": "https://github.com/microsoft/FreeHand/releases/tag/v0.2.0",
+        "title": "GitHub Releases · v0.2.0（2026-12-28 核验）"
       }
     ],
     "notes": "Microsoft 出品的开源 Agent harness（Freehand / 仓库名 FreeHand）。LICENSE 正文为 MIT，版权 Microsoft Corporation；PyPI 作者栏同为 Microsoft Corporation，vendor 记 Microsoft，不另造研究部门名。GitHub 最新标签 **v0.1.3**（2026-12-06T12:29:37Z，标题 Freehand v0.1.3 (Preview)）；v0.1.0（2026-12-03，First public release）至 v0.1.3 全部为 GitHub prerelease，不作稳定 GA。PyPI 包 freehand-ai 同步 **0.1.3**。官方 README 推荐 CLI 与浏览器工作台（`freehand` / `freehand web`），支持 macOS 与 Linux，CLI/Web 可在 WSL2 使用；原生 Windows 尚未发布，不填写 Windows。本条仅 CLI。本地 Web 见 freehand-web；桌面预览见 freehand-desktop。官方写明无沙箱、命令以用户权限运行。官网/仓库/发布页/PyPI 资料核验，未做安装或运行测试。Logo 使用官方项目页 favicon.svg。官方品牌资产归权利人，未推定商标许可。",
@@ -14882,6 +15490,10 @@
       {
         "url": "https://microsoft.github.io/FreeHand/favicon.svg",
         "title": "官方项目页 favicon.svg 原样矢量"
+      },
+      {
+        "url": "https://github.com/microsoft/FreeHand/releases/tag/v0.2.0",
+        "title": "GitHub Releases · v0.2.0（2026-12-28 核验）"
       }
     ],
     "notes": "Freehand 官方本地浏览器工作台，由 `freehand web` 启动，与 CLI 共用会话，无统一公共应用主机，web_domain_status=self-hosted。与 CLI/桌面共用 product_id=freehand。版本与预发布状态同 CLI：**v0.1.3** Preview。不是托管 SaaS。官网/仓库资料核验，未做安装或运行测试。",
@@ -14908,6 +15520,10 @@
       {
         "url": "https://microsoft.github.io/FreeHand/favicon.svg",
         "title": "官方项目页 favicon.svg 原样矢量"
+      },
+      {
+        "url": "https://github.com/microsoft/FreeHand/releases/tag/v0.2.0",
+        "title": "GitHub Releases · v0.2.0（2026-12-28 核验）"
       }
     ],
     "notes": "官方将桌面端列为已发布接口（beta / unsigned preview），故收录 GUI。GitHub 预发布 **v0.1.3** 提供 macOS（Apple Silicon / Intel）与 Linux x86-64（AppImage / deb / RPM）安装包。官方反复写明这些是 **未签名预览**：macOS 为 ad-hoc signed，不是 Apple Developer ID 签名或公证；就地自动更新不受支持，须手动替换。原生 Windows 桌面尚未发布，不填写 Windows；Linux ARM64 与 WSL2 桌面 GUI 不在发布矩阵。更新独立 CLI 不会更新桌面端或其捆绑 CLI。官网/发布页资料核验，未做安装、Gatekeeper 或公证测试。",
@@ -14946,6 +15562,10 @@
       {
         "url": "https://www.soduwork.ai/assets/logo-soduwork.png",
         "title": "官网 logo-soduwork.png；未找到可核验官方纯矢量 SVG"
+      },
+      {
+        "url": "https://github.com/mdiri-ai/SoduWork/releases/tag/v1.15.0",
+        "title": "GitHub Releases · v1.15.0（2026-12-28 核验）"
       }
     ],
     "notes": "开源自托管团队 Agent 工作台（Electron 桌面客户端）。LICENSE 与开发者文档版权均为 **MDiRi**，vendor 记 MDiRi，不从 GitHub 组织 mdiri-ai 或联系邮箱推断公司全称。官网写明公开测试中。GitHub `/releases/latest` 当前为 **v1.13.22**（2026-12-04T08:45Z，prerelease=false、draft=false），资产含 Windows Setup.exe、macOS arm64/x64 DMG、Linux deb/rpm/tar.gz 与 Hub 镜像。该条 release body 仍写 “Draft for internal testing only.”，但 latest 指针与完整安装包已公开，故按 latest 记录 1.13.22，并保留该正文限制。不把 Hub 管理控制台或 service.soduwork.ai 后端单列为用户向 Web 应用：官方把 Client 定义为 chats/issues/plugins 的桌面工作区，Hub 是客户端连接的服务。不收录手机客户端。Logo 使用官网 PNG。官网/仓库/发布页资料核验，未做安装或运行测试。官方品牌资产归权利人，未推定商标许可。",
@@ -14963,7 +15583,7 @@
       },
       {
         "url": "https://mira.pro/changelog",
-        "title": "官方 changelog：2026-12-06 桌面/手机/CLI 稳定版 0.0.875"
+        "title": "官方 changelog：桌面/手机/CLI 稳定版 0.0.936（2026-12-27）"
       },
       {
         "url": "https://mira.pro/terms-of-service",
@@ -14989,7 +15609,7 @@
       },
       {
         "url": "https://mira.pro/changelog",
-        "title": "官方 changelog：更新覆盖 desktop、phone 与 CLI；最新 0.0.875"
+        "title": "官方 changelog：桌面/手机/CLI 共用稳定版 0.0.936（2026-12-27）；证据写明形态版本相同"
       },
       {
         "url": "https://mira.pro/download",
@@ -15053,7 +15673,7 @@
       },
       {
         "url": "https://ju.youdao.com/",
-        "title": "有道有据官网"
+        "title": "官网当前版本 0.3.23（2026-12-02；2026-12-28 核验）"
       },
       {
         "url": "https://ju.youdao.com/agent/service-agreement.html",
@@ -15210,7 +15830,7 @@
       },
       {
         "url": "https://dl.code.sakana.ai/cli/feeds/stable",
-        "title": "官方稳定通道 feed：0.2.1"
+        "title": "官方稳定通道 feed：0.2.1（2026-12-28 核验）"
       },
       {
         "url": "https://crates.io/crates/sakanacode",
@@ -15286,7 +15906,7 @@
       },
       {
         "url": "https://releases.perplexity.ai/install.sh",
-        "title": "官方安装脚本：核验日构件 2026.12.19.1797639550+cd581c9"
+        "title": "官方 install.sh 当前构件 2026.12.27.*；文档更新通知格式为 Perplexity YYYY.MM.DD（2026-12-28 核验）"
       },
       {
         "url": "https://www.perplexity.ai/",

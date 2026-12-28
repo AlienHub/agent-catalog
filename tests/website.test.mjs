@@ -185,6 +185,25 @@ test('edition labels, filter, detail field and CSV column are removed', async ()
  }finally{t.dom.window.close()}
 });
 
+test('application version appears in details, field dictionary and CSV', async () => {
+ const versionDd=root=>[...root.querySelectorAll('div')].find(el=>el.querySelector('dt')?.textContent==='版本')?.querySelector('dd');
+ const t=await setup();try{
+  await t.click('schemaButton');
+  assert(t.$('fields').textContent.includes('version'));
+  assert(t.$('fields').textContent.includes('本条应用形态已核验的产品版本'));
+  await t.click('closeSchema');
+  await t.change('search','chatgpt-gui');await t.click(t.w.document.querySelector('.appname'));
+  assert.equal(versionDd(t.$('detailContent')).textContent,'未核验');
+  await t.click('closeDetails');
+  const filled=apps.find(a=>a.version);
+  await t.change('search',filled.id);await t.click(t.w.document.querySelector('.appname'));
+  assert.equal(versionDd(t.$('detailContent')).textContent,filled.version);
+  await t.click('csvExport');
+  const header=t.downloads.at(-1).blob.parts.join('').split('\r\n')[0];
+  assert(header.includes('version'));
+ }finally{t.dom.window.close()}
+});
+
 test('PNG logos show the original format in cards and details and remain outside SVG-only results', async () => {
  const t=await setup();try{
   assert.equal(Number(t.$('svgCount').textContent),new Set(apps.filter(a=>a.icon.endsWith('.svg')).map(a=>a.product_id)).size);
