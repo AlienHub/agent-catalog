@@ -11,8 +11,8 @@ test('canonical snapshot preserved, including all record fields and IDs', () => 
   assert.deepEqual(catalog.apps, raw);
   assert.equal(catalog.catalogMeta.recordCount, raw.length);
   assert.equal(catalog.catalogMeta.productCount, new Set(raw.map(app => app.product_id)).size);
-  assert.equal(catalog.catalogMeta.dataVersion, '0.74');
-  for (const id of ['qwenwork-desktop-cn', 'qwenwork-web-cn', 'doubao-desktop', 'dropstone-cli', 'muse-code', 'hermes-agent-desktop', 'xxl-ai-web', 'manus-desktop', 'xiryn-web', 'kai-web', 'kai-desktop', 'sugabots-web', 'agency-orchestrator-cli', 'orca-desktop', 'pilotdeck-web', 'openbitfun-desktop', 'craft-agents-desktop', 'openharness-cli', 'talorys-web', 'openmuse-web', 'reason-agent-web', 'viktor-web', 'octop-web', 'lobsterai-desktop', 'starkomand-desktop', 'fade-cli', 'readywhen-web', 'rea-cli', 'openfilm-cli', 'openfilm-web', 'openfilm-desktop', 'craig-cli', 'halis-code-cli', 'halis-code-desktop', 'emdash-desktop', 'claude-duet-web', 'pandacode-desktop', 'maka-desktop', 'maka-cli', 'band-desktop', 'aulos-cli', 'aulos-desktop', 'monkeyai-web', 'monkeyai-desktop', 'fx-cli', 'bits-web', 'cutbay-web', 'heal-web', 'offrun-desktop', 'dumate-web', 'dumate-desktop', 'whiteboard-desktop', 'breken-web', 'thinkrail-cli', 'thinkrail-desktop', 'cindy-desktop', 'junior-desktop', 'shogunai-desktop', 'vibeide-desktop', 'manyagents-desktop', 'aibridge-desktop', 'paradev-desktop', 'paradev-cli', 'tabsh-cli', 'tabsh-web', 'hob-desktop', 'botnow-web', 'openduet-web', 'meta-muse-web', 'meta-muse-desktop', 'strawberry-desktop', 'openbot-desktop', 't3-code-desktop', 't3-code-web', 'cusp-desktop', 'cusp-cli', 'switch-desktop', 'herdr-desktop', 'herdr-cli', 'mao-desktop', 'yardlet-desktop', 'mudroom-desktop', 'mudroom-cli', 'zest-desktop', 'jimmy-desktop', 'empacer-web', 'intrascope-web', 'mo-desktop', 'pluto-door-desktop', 'clawsgo-science-web', 'clawsgo-science-desktop', 'fluent-desktop', 'agentmash-web', 'agentmash-cli', 'termy-desktop', 'aura-autopilot-ide', 'craft-anything-desktop', 'craft-anything-cli', 'craft-anything-web', 'fastbrowse-cli', 'fastbrowse-web', 'vaani-web', 'embage-web', 'coincide-desktop', 'caprock-desktop', 'ai-codeops-web', 'mercury-cli', 'friday-desktop', 'wavefunction-desktop', 'nana-desktop', 'teamily-web', 'teamily-desktop', 'looper-web', 'prism-desktop', 'testifly-web', 'momentic-mo-web', 'digpool-desktop', 'aipy-pro-desktop', 'aipyapp-cli', 'autocua-desktop', 'one-code-cli', 'soiawork-web', 'wanaka-studio-web', 'cxagent-cli', 'apus-reflex-desktop', 'cowboy-web', 'kino-desktop', 'cinnamon-web', 'dessn-web', 'rerun-web', 'everywhere-desktop', 'mooring-desktop', 'getvector-desktop', 'nico-desktop', 'ztc-cli', 'ztc-desktop', 'stitch-ai-web', 'turnstone-desktop', 'wonder-desktop', 'crystl-desktop', 'agent-clan-desktop', 'letronna-desktop', 'letronna-cli', 'alysis-code-desktop', 'alysis-code-cli', 'termexo-desktop', 'cobalt-web', 'cobalt-desktop', 'relay-desktop', 'desk-desktop', 'voyager-desktop', 'byteask-cli', 'wdx-cli', 'nekotrail-desktop', 'orkas-desktop', 'nod-desktop', 'linger-desktop', 'mimzie-desktop', 'ducter-desktop', 'ducter-cli', 'buzz-desktop', 'kwant-desktop', 'kwant-web', 'grok-bot-desktop', 'youart-desktop', 'rakazo-desktop', 'rakazo-web', 'caveman-code-desktop', 'caveman-code-web', 'timon-desktop', 'timon-web', 'copilotkit-openbot-desktop', 'kilo-code-desktop', 'lumo-desktop', 'lumo-web', 'hako-desktop', 'dusk-bot-desktop', 'toone-desktop', 's-space-desktop', 's-space-web', 'fieldwork-code-desktop', 'testsprite-web', 'testsprite-cli', 'gemini-desktop', 'mistral-vibe-desktop', 'tecla-desktop', 'oovi-desktop', 'omi-cli', 'omi-ide', 'openvorld-desktop', 'tamekoshi-desktop', 'chat-with-work-web', 'chat-with-work-desktop', 'omi-work-web', 'mingent-desktop', 'pi-bot-desktop', 'granular-desktop', 'fleetify-desktop', 'pax-cli', 'hub-web', 'myclaw-web', 'stardust-desktop', 'deskfleet-desktop', 'deskfleet-web', 'doodle-desktop', 'doubao-work-desktop', 'doubao-work-web', 'lumo-code-cli', 'lumo-workbench-desktop', 'phasor-desktop', 'freehand-cli', 'freehand-web', 'freehand-desktop', 'soduwork-desktop', 'mira-desktop', 'mira-cli', 'youju-web', 'youju-desktop', 'obvious-desktop', 'obvious-web', 'baizhi-cloud-web', 'sakana-code-cli', 'sakana-code-desktop', 'perplexity-cli']) assert(catalog.getApp(id));
+  assert.equal(catalog.catalogMeta.dataVersion, '0.75');
+  for (const id of ['qwenwork-desktop-cn', 'qwenwork-web-cn', 'doubao-desktop', 'dropstone-cli', 'muse-code', 'hermes-agent-desktop', 'xxl-ai-web', 'manus-desktop', 'xiryn-web', 'kai-web', 'kai-desktop', 'sugabots-web', 'agency-orchestrator-cli', 'orca-desktop', 'pilotdeck-web', 'openbitfun-desktop', 'craft-agents-desktop', 'openharness-cli', 'talorys-web', 'openmuse-web', 'reason-agent-web', 'viktor-web', 'octop-web', 'lobsterai-desktop', 'starkomand-desktop', 'fade-cli', 'readywhen-web', 'rea-cli', 'openfilm-cli', 'openfilm-web', 'openfilm-desktop', 'craig-cli', 'halis-code-cli', 'halis-code-desktop', 'emdash-desktop', 'claude-duet-web', 'pandacode-desktop', 'maka-desktop', 'maka-cli', 'band-desktop', 'aulos-cli', 'aulos-desktop', 'monkeyai-web', 'monkeyai-desktop', 'fx-cli', 'bits-web', 'cutbay-web', 'heal-web', 'offrun-desktop', 'dumate-web', 'dumate-desktop', 'whiteboard-desktop', 'breken-web', 'thinkrail-cli', 'thinkrail-desktop', 'cindy-desktop', 'junior-desktop', 'shogunai-desktop', 'vibeide-desktop', 'manyagents-desktop', 'aibridge-desktop', 'paradev-desktop', 'paradev-cli', 'tabsh-cli', 'tabsh-web', 'hob-desktop', 'botnow-web', 'openduet-web', 'meta-muse-web', 'meta-muse-desktop', 'strawberry-desktop', 'openbot-desktop', 't3-code-desktop', 't3-code-web', 'cusp-desktop', 'cusp-cli', 'switch-desktop', 'herdr-desktop', 'herdr-cli', 'mao-desktop', 'yardlet-desktop', 'mudroom-desktop', 'mudroom-cli', 'zest-desktop', 'jimmy-desktop', 'empacer-web', 'intrascope-web', 'mo-desktop', 'pluto-door-desktop', 'clawsgo-science-web', 'clawsgo-science-desktop', 'fluent-desktop', 'agentmash-web', 'agentmash-cli', 'termy-desktop', 'aura-autopilot-ide', 'craft-anything-desktop', 'craft-anything-cli', 'craft-anything-web', 'fastbrowse-cli', 'fastbrowse-web', 'vaani-web', 'embage-web', 'coincide-desktop', 'caprock-desktop', 'ai-codeops-web', 'mercury-cli', 'friday-desktop', 'wavefunction-desktop', 'nana-desktop', 'teamily-web', 'teamily-desktop', 'looper-web', 'prism-desktop', 'testifly-web', 'momentic-mo-web', 'digpool-desktop', 'aipy-pro-desktop', 'aipyapp-cli', 'autocua-desktop', 'one-code-cli', 'soiawork-web', 'wanaka-studio-web', 'cxagent-cli', 'apus-reflex-desktop', 'cowboy-web', 'kino-desktop', 'cinnamon-web', 'dessn-web', 'rerun-web', 'everywhere-desktop', 'mooring-desktop', 'getvector-desktop', 'nico-desktop', 'ztc-cli', 'ztc-desktop', 'stitch-ai-web', 'turnstone-desktop', 'wonder-desktop', 'crystl-desktop', 'agent-clan-desktop', 'letronna-desktop', 'letronna-cli', 'alysis-code-desktop', 'alysis-code-cli', 'termexo-desktop', 'cobalt-web', 'cobalt-desktop', 'relay-desktop', 'desk-desktop', 'voyager-desktop', 'byteask-cli', 'wdx-cli', 'nekotrail-desktop', 'orkas-desktop', 'nod-desktop', 'linger-desktop', 'mimzie-desktop', 'ducter-desktop', 'ducter-cli', 'buzz-desktop', 'kwant-desktop', 'kwant-web', 'grok-bot-desktop', 'youart-desktop', 'rakazo-desktop', 'rakazo-web', 'caveman-code-desktop', 'caveman-code-web', 'timon-desktop', 'timon-web', 'copilotkit-openbot-desktop', 'kilo-code-desktop', 'lumo-desktop', 'lumo-web', 'hako-desktop', 'dusk-bot-desktop', 'toone-desktop', 's-space-desktop', 's-space-web', 'fieldwork-code-desktop', 'testsprite-web', 'testsprite-cli', 'gemini-desktop', 'mistral-vibe-desktop', 'tecla-desktop', 'oovi-desktop', 'omi-cli', 'omi-ide', 'openvorld-desktop', 'tamekoshi-desktop', 'chat-with-work-web', 'chat-with-work-desktop', 'omi-work-web', 'mingent-desktop', 'pi-bot-desktop', 'granular-desktop', 'fleetify-desktop', 'pax-cli', 'hub-web', 'myclaw-web', 'stardust-desktop', 'deskfleet-desktop', 'deskfleet-web', 'doodle-desktop', 'doubao-work-desktop', 'doubao-work-web', 'lumo-code-cli', 'lumo-workbench-desktop', 'phasor-desktop', 'freehand-cli', 'freehand-web', 'freehand-desktop', 'soduwork-desktop', 'mira-desktop', 'mira-cli', 'youju-web', 'youju-desktop', 'obvious-desktop', 'obvious-web', 'baizhi-cloud-web', 'sakana-code-cli', 'sakana-code-desktop', 'perplexity-cli', 'pi-roam-web', 'pi-roam-desktop', 'ling-harness-cli', 'openhack-cli', 'openhack-web', 'vibe-trading-cli', 'vibe-trading-web']) assert(catalog.getApp(id));
   assert.equal(catalog.getApp('not-an-app'), undefined);
 });
 test('ESM and CommonJS core exports agree', () => {
@@ -2565,6 +2565,91 @@ test('2026-12-21 weekly: Sakana Code CLI/desktop and Perplexity CLI; mobile stil
   assert.equal(catalog.getApp('bird-mobile'), undefined);
   assert.equal(catalog.getApp('naver-bird'), undefined);
   assert(catalog.apps.every(a => !a.platforms.some(p => ['iOS', 'iPadOS', 'Android', 'Mobile'].includes(p))));
+});
+
+test('2026-12-28 weekly: Pi Roam, Ling-Harness, OpenHack, Vibe-Trading; Agensh still out of scope', async () => {
+  const source = JSON.parse(await readFile(new URL('../data/open-source.json', import.meta.url)));
+  const chinese = new Set(catalog.collections.chinese_agents);
+
+  const roamWeb = catalog.getApp('pi-roam-web');
+  const roamDesktop = catalog.getApp('pi-roam-desktop');
+  assert.equal(roamWeb.name, 'Pi Roam');
+  assert.equal(roamDesktop.name, 'Pi Roam');
+  assert.equal(roamWeb.vendor_id, 'earendil-works');
+  assert.equal(roamWeb.vendor, catalog.getApp('pi-cli').vendor);
+  assert.equal(roamWeb.product_id, 'pi-roam');
+  assert.equal(roamDesktop.product_id, roamWeb.product_id);
+  assert.notEqual(roamWeb.product_id, catalog.getApp('pi-cli').product_id);
+  assert.equal(roamWeb.type, '通用任务 Agent');
+  assert.deepEqual(roamWeb.interfaces, ['Web']);
+  assert.deepEqual(roamDesktop.interfaces, ['GUI']);
+  assert.equal(roamWeb.web_domain_status, 'self-hosted');
+  assert.deepEqual(roamWeb.web_domains, []);
+  assert.deepEqual(roamDesktop.platforms, ['macOS', 'Windows']);
+  assert.equal(roamWeb.icon, 'icons/pi.svg');
+  assert.match(roamWeb.svg_status, /沿用已核验官方品牌 SVG/);
+  assert.equal(source['pi-roam-web'].source_model, 'open-source');
+  assert.equal(source['pi-roam-web'].license, 'MIT');
+  assert.match(catalog.getEvidence('pi-roam-web').notes, /v1\.12\.0/);
+  assert.equal(catalog.getApp('pi-roam-cli'), undefined);
+
+  const ling = catalog.getApp('ling-harness-cli');
+  assert.equal(ling.name, 'Ling-Harness');
+  assert.equal(ling.vendor, '蚂蚁集团 inclusionAI');
+  assert.equal(ling.vendor_id, 'inclusionai');
+  assert.equal(ling.product_id, 'ling-harness');
+  assert.notEqual(ling.product_id, catalog.getApp('lingcode-cli').product_id);
+  assert.notEqual(ling.vendor_id, catalog.getApp('lingcode-cli').vendor_id);
+  assert.equal(ling.type, 'AI 编程');
+  assert.deepEqual(ling.interfaces, ['CLI']);
+  assert.deepEqual(ling.platforms, ['macOS', 'Linux', 'Windows']);
+  assert.equal(ling.icon, '');
+  assert.match(ling.svg_status, /^缺失/);
+  assert(ling.aliases.includes('lingcode'));
+  assert.equal(source['ling-harness-cli'].license, 'MIT');
+  assert.equal(source['ling-harness-cli'].repository_url, 'https://github.com/inclusionAI/Ling-Harness');
+  assert.match(catalog.getEvidence('ling-harness-cli').notes, /v1\.0\.0/);
+  assert(chinese.has('ling-harness-cli'));
+
+  const ohCli = catalog.getApp('openhack-cli');
+  const ohWeb = catalog.getApp('openhack-web');
+  assert.equal(ohCli.name, 'OpenHack');
+  assert.equal(ohWeb.name, 'OpenHack');
+  assert.equal(ohCli.vendor, 'OpenHack, Inc.');
+  assert.equal(ohCli.product_id, 'openhack');
+  assert.equal(ohWeb.product_id, ohCli.product_id);
+  assert.equal(ohCli.type, 'AI 安全测试');
+  assert.deepEqual(ohCli.interfaces, ['CLI']);
+  assert.deepEqual(ohWeb.interfaces, ['Web']);
+  assert.deepEqual(ohCli.platforms, ['macOS', 'Linux']);
+  assert.equal(ohWeb.web_domain_status, 'self-hosted');
+  assert.equal(ohCli.icon, 'icons/openhack.png');
+  assert.match(ohCli.svg_status, /PNG/);
+  assert.equal(source['openhack-cli'].license, 'AGPL-3.0');
+  assert.match(catalog.getEvidence('openhack-cli').notes, /v2\.1\.1/);
+  assert.match(catalog.getEvidence('openhack-web').notes, /127\.0\.0\.1:6969/);
+
+  const vtCli = catalog.getApp('vibe-trading-cli');
+  const vtWeb = catalog.getApp('vibe-trading-web');
+  assert.equal(vtCli.name, 'Vibe-Trading');
+  assert.equal(vtCli.vendor, catalog.getApp('nanobot-cli').vendor);
+  assert.equal(vtCli.vendor_id, 'hkuds');
+  assert.equal(vtCli.vendor_id, catalog.getApp('nanobot-cli').vendor_id);
+  assert.equal(vtCli.product_id, 'vibe-trading');
+  assert.equal(vtWeb.product_id, vtCli.product_id);
+  assert.equal(vtCli.type, '研究助手');
+  assert.deepEqual(vtCli.interfaces, ['CLI']);
+  assert.deepEqual(vtWeb.interfaces, ['Web']);
+  assert.equal(vtWeb.web_domain_status, 'self-hosted');
+  assert.equal(vtCli.icon, 'icons/vibe-trading.png');
+  assert.equal(source['vibe-trading-cli'].license, 'MIT');
+  assert.match(catalog.getEvidence('vibe-trading-cli').notes, /v0\.1\.21/);
+  assert(chinese.has('vibe-trading-cli'));
+  assert(chinese.has('vibe-trading-web'));
+  assert.equal(catalog.getApp('vibe-trading-desktop'), undefined);
+
+  assert.equal(catalog.getApp('agensh-cli'), undefined);
+  assert.equal(catalog.getApp('agensh'), undefined);
 });
 
 test('Domain-only schema removes Web entry URLs and keeps frozen hostname arrays', () => {
