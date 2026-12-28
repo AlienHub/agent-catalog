@@ -9,13 +9,13 @@
 - 集合成员：`data/collections.json`
 - 归组、集合口径与受控词表：`docs/catalog-conventions.md`（周更时先读此文件）
 - 快照版本、日期、来源提交、`provider_count`（供应商条数）与 `provider_site_count`（站点/地址数）：`data/metadata.json`
-- 字段约束：`data/schema.json`（不要为供应商目录改动此文件）；`type` / `svg_status` 词表由 `scripts/catalog-vocabularies.mjs` 校验
+- 字段约束：`data/schema.json`（不要为供应商目录改动此文件；应用库 `version` 已在 schemaVersion 8 加入，周更只填值、不改 Schema）；`type` / `svg_status` 词表由 `scripts/catalog-vocabularies.mjs` 校验
 - 模型供应商 / 中转站：`data/providers.json`、`data/providers-schema.json`、`data/provider-evidence.json`。模型厂商与三方供应商按供应商写，一条记录的 `sites` 收录该供应商全部地址；中转站按运营域名各一条。同一服务的备用 API 节点、区域节点与文档给出的路径级 API 基址写入该条 `api_base_urls`，不要为额外 API 节点另建记录。各站点保留自己的 `id`、名称和网站；不要另加历史 ID 字段。
 - SVG：`assets/icons/`
 - 原始第三方许可：`licenses/`
 - 浏览界面：`website/`
 
-不要编辑生成的 SDK 文件或 `website-dist/` 来代替修改源文件，也不要在 `website/` 新增 JSON 快照。网站与包必须读取相同的规范数据。现有 `data/schema.json` 保持原样；数据修订不应顺带修改 Schema、放宽约束或改变已有字段含义。确需演进 Schema 时，另行提出兼容性方案与评审。
+不要编辑生成的 SDK 文件或 `website-dist/` 来代替修改源文件，也不要在 `website/` 新增 JSON 快照。网站与包必须读取相同的规范数据。例行周更不要改 `data/schema.json`、放宽约束或改变已有字段含义。schemaVersion 8 起每条应用有 `version`（本形态产品版本，空值表示未核验）；不要把它和供应商 `backend.version` 或快照 `dataVersion` 混用。确需再演进 Schema 时，另行提出兼容性方案与评审。
 
 ## 2. 更新记录与证据
 

@@ -18,6 +18,7 @@
       "product_id",
       "svg_status",
       "interfaces",
+      "version",
       "chrome_extension_id",
       "edge_extension_id",
       "web_domains",
@@ -89,6 +90,10 @@
         "minItems": 1,
         "maxItems": 1,
         "description": "Exactly one interaction form per independently identified application; product_id groups related applications."
+      },
+      "version": {
+        "type": "string",
+        "description": "Verified product version for this application record and interaction form; empty means unverified or not applicable. Do not copy a sibling form's version unless evidence confirms they share it."
       },
       "chrome_extension_id": {
         "type": "string",

@@ -95,6 +95,15 @@
 
 历史上部分 IDE 插件填了 OS 而不是宿主。没有逐条宿主证据时不要批量改写；只修正明确错误（如 `IDE`）和证据已写明宿主的空列表。
 
+## version
+
+`version` 是**本条应用记录、本形态**已核验的产品版本，不是目录快照 `dataVersion`，也不是供应商目录 `backend.version`。
+
+- 能从该条 evidence 或官方来源明确核验时写入；核验不到就留空字符串，不要写 `latest` / `stable` / `unknown`。
+- 不要把同一 `product_id` 下某一形态的版本自动复制到其他形态，除非该条证据写明这些形态共用同一版本。
+- CLI 发行标签不能直接当作桌面版或 Web 版版本；并行产品线（如 Reasonix 1.x / 2.x）各记各的。
+- 空值表示尚未核验或不适用，不是「没有版本」。
+
 ## 别名
 
 同一记录内别名大小写不敏感唯一，且不要再收一条只与 `name` 大小写不同的别名。搜索已经不区分大小写。
@@ -106,8 +115,9 @@
 3. CN/国际对共用 `product_id`
 4. `type`、`svg_status`、`vendor` 显示名用本文词表
 5. 命中 chinese_agents 规则时加入**该产品全部形态**（书面例外除外）
-6. 空 `platforms` / 空 `icon` 保持明确；不要刷新未复核记录的 `verified_at`
+6. 空 `platforms` / 空 `icon` / 空 `version` 保持明确；不要刷新未复核记录的 `verified_at`
 7. 同步 `metadata.json`、README changelog 与计数
+8. 不要为周更去改 `data/schema.json`；`version` 已在 schemaVersion 8 加入，后续只填值
 
 ## 模型供应商 / 中转站
 

@@ -18,6 +18,8 @@ export interface CatalogApp {
   readonly product_id: string;
   /** Kept as a one-element tuple for JSON/SDK field compatibility. */
   readonly interfaces: readonly [InteractionForm];
+  /** Verified product version for this interaction form; empty means unverified or not applicable. */
+  readonly version: string;
   /** Original status text, preserved verbatim rather than normalized to boolean. */
   readonly svg_status: string;
   /** Official store ID; empty means unverified or not applicable. */

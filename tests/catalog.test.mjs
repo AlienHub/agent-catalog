@@ -11,7 +11,7 @@ test('canonical snapshot preserved, including all record fields and IDs', () => 
   assert.deepEqual(catalog.apps, raw);
   assert.equal(catalog.catalogMeta.recordCount, raw.length);
   assert.equal(catalog.catalogMeta.productCount, new Set(raw.map(app => app.product_id)).size);
-  assert.equal(catalog.catalogMeta.dataVersion, '0.75');
+  assert.equal(catalog.catalogMeta.dataVersion, '0.76');
   for (const id of ['qwenwork-desktop-cn', 'qwenwork-web-cn', 'doubao-desktop', 'dropstone-cli', 'muse-code', 'hermes-agent-desktop', 'xxl-ai-web', 'manus-desktop', 'xiryn-web', 'kai-web', 'kai-desktop', 'sugabots-web', 'agency-orchestrator-cli', 'orca-desktop', 'pilotdeck-web', 'openbitfun-desktop', 'craft-agents-desktop', 'openharness-cli', 'talorys-web', 'openmuse-web', 'reason-agent-web', 'viktor-web', 'octop-web', 'lobsterai-desktop', 'starkomand-desktop', 'fade-cli', 'readywhen-web', 'rea-cli', 'openfilm-cli', 'openfilm-web', 'openfilm-desktop', 'craig-cli', 'halis-code-cli', 'halis-code-desktop', 'emdash-desktop', 'claude-duet-web', 'pandacode-desktop', 'maka-desktop', 'maka-cli', 'band-desktop', 'aulos-cli', 'aulos-desktop', 'monkeyai-web', 'monkeyai-desktop', 'fx-cli', 'bits-web', 'cutbay-web', 'heal-web', 'offrun-desktop', 'dumate-web', 'dumate-desktop', 'whiteboard-desktop', 'breken-web', 'thinkrail-cli', 'thinkrail-desktop', 'cindy-desktop', 'junior-desktop', 'shogunai-desktop', 'vibeide-desktop', 'manyagents-desktop', 'aibridge-desktop', 'paradev-desktop', 'paradev-cli', 'tabsh-cli', 'tabsh-web', 'hob-desktop', 'botnow-web', 'openduet-web', 'meta-muse-web', 'meta-muse-desktop', 'strawberry-desktop', 'openbot-desktop', 't3-code-desktop', 't3-code-web', 'cusp-desktop', 'cusp-cli', 'switch-desktop', 'herdr-desktop', 'herdr-cli', 'mao-desktop', 'yardlet-desktop', 'mudroom-desktop', 'mudroom-cli', 'zest-desktop', 'jimmy-desktop', 'empacer-web', 'intrascope-web', 'mo-desktop', 'pluto-door-desktop', 'clawsgo-science-web', 'clawsgo-science-desktop', 'fluent-desktop', 'agentmash-web', 'agentmash-cli', 'termy-desktop', 'aura-autopilot-ide', 'craft-anything-desktop', 'craft-anything-cli', 'craft-anything-web', 'fastbrowse-cli', 'fastbrowse-web', 'vaani-web', 'embage-web', 'coincide-desktop', 'caprock-desktop', 'ai-codeops-web', 'mercury-cli', 'friday-desktop', 'wavefunction-desktop', 'nana-desktop', 'teamily-web', 'teamily-desktop', 'looper-web', 'prism-desktop', 'testifly-web', 'momentic-mo-web', 'digpool-desktop', 'aipy-pro-desktop', 'aipyapp-cli', 'autocua-desktop', 'one-code-cli', 'soiawork-web', 'wanaka-studio-web', 'cxagent-cli', 'apus-reflex-desktop', 'cowboy-web', 'kino-desktop', 'cinnamon-web', 'dessn-web', 'rerun-web', 'everywhere-desktop', 'mooring-desktop', 'getvector-desktop', 'nico-desktop', 'ztc-cli', 'ztc-desktop', 'stitch-ai-web', 'turnstone-desktop', 'wonder-desktop', 'crystl-desktop', 'agent-clan-desktop', 'letronna-desktop', 'letronna-cli', 'alysis-code-desktop', 'alysis-code-cli', 'termexo-desktop', 'cobalt-web', 'cobalt-desktop', 'relay-desktop', 'desk-desktop', 'voyager-desktop', 'byteask-cli', 'wdx-cli', 'nekotrail-desktop', 'orkas-desktop', 'nod-desktop', 'linger-desktop', 'mimzie-desktop', 'ducter-desktop', 'ducter-cli', 'buzz-desktop', 'kwant-desktop', 'kwant-web', 'grok-bot-desktop', 'youart-desktop', 'rakazo-desktop', 'rakazo-web', 'caveman-code-desktop', 'caveman-code-web', 'timon-desktop', 'timon-web', 'copilotkit-openbot-desktop', 'kilo-code-desktop', 'lumo-desktop', 'lumo-web', 'hako-desktop', 'dusk-bot-desktop', 'toone-desktop', 's-space-desktop', 's-space-web', 'fieldwork-code-desktop', 'testsprite-web', 'testsprite-cli', 'gemini-desktop', 'mistral-vibe-desktop', 'tecla-desktop', 'oovi-desktop', 'omi-cli', 'omi-ide', 'openvorld-desktop', 'tamekoshi-desktop', 'chat-with-work-web', 'chat-with-work-desktop', 'omi-work-web', 'mingent-desktop', 'pi-bot-desktop', 'granular-desktop', 'fleetify-desktop', 'pax-cli', 'hub-web', 'myclaw-web', 'stardust-desktop', 'deskfleet-desktop', 'deskfleet-web', 'doodle-desktop', 'doubao-work-desktop', 'doubao-work-web', 'lumo-code-cli', 'lumo-workbench-desktop', 'phasor-desktop', 'freehand-cli', 'freehand-web', 'freehand-desktop', 'soduwork-desktop', 'mira-desktop', 'mira-cli', 'youju-web', 'youju-desktop', 'obvious-desktop', 'obvious-web', 'baizhi-cloud-web', 'sakana-code-cli', 'sakana-code-desktop', 'perplexity-cli', 'pi-roam-web', 'pi-roam-desktop', 'ling-harness-cli', 'openhack-cli', 'openhack-web', 'vibe-trading-cli', 'vibe-trading-web']) assert(catalog.getApp(id));
   assert.equal(catalog.getApp('not-an-app'), undefined);
 });
@@ -163,10 +163,25 @@ test('display names omit form suffixes and China editions use CN', () => {
 });
 
 test('edition field is removed from records and schema', () => {
- assert.equal(catalog.catalogMeta.schemaVersion,7);
+ assert.equal(catalog.catalogMeta.schemaVersion,8);
  assert(catalog.apps.every(a=>!Object.hasOwn(a,'edition')));
  assert(!catalog.schema.items.required.includes('edition'));
  assert(!Object.hasOwn(catalog.schema.items.properties,'edition'));
+});
+
+test('application version is per record and is not copied across forms', () => {
+  assert(catalog.schema.items.required.includes('version'));
+  assert.equal(catalog.schema.items.properties.version.type, 'string');
+  for (const app of catalog.apps) {
+    assert.equal(typeof app.version, 'string', app.id);
+    assert(!/^(latest|stable|current|unknown)$/i.test(app.version), app.id);
+  }
+  assert.match(catalog.getApp('aider').version, /^v?\d/);
+  assert.equal(catalog.getApp('chatgpt').version, '');
+  assert(catalog.getApp('opencode').version);
+  assert.equal(catalog.getApp('opencode-desktop').version, '');
+  assert.notEqual(catalog.getApp('reasonix-cli').version, catalog.getApp('reasonix-desktop').version);
+  assert(catalog.searchApps(catalog.getApp('aider').version).some(app => app.id === 'aider'));
 });
 
 test('coding logo assets retain verified hashes and provenance across application forms', async () => {
@@ -2653,7 +2668,7 @@ test('2026-12-28 weekly: Pi Roam, Ling-Harness, OpenHack, Vibe-Trading; Agensh s
 });
 
 test('Domain-only schema removes Web entry URLs and keeps frozen hostname arrays', () => {
-  assert.equal(catalog.catalogMeta.schemaVersion, 7);
+  assert.equal(catalog.catalogMeta.schemaVersion, 8);
   assert(!catalog.schema.items.required.includes('web_url'));
   assert(!Object.hasOwn(catalog.schema.items.properties, 'web_url'));
   assert(!Object.hasOwn(catalog.schema.items.properties, 'web_domain_entries'));

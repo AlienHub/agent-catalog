@@ -35,6 +35,7 @@ assert((await file('website-dist/dataset.csv')).toString().startsWith('\uFEFF'))
 const csvHeader = (await file('website-dist/dataset.csv')).toString().split('\r\n')[0];
 assert(!csvHeader.includes('"web_url"'), 'Removed Web entry URL must not be exported');
 assert(csvHeader.includes('"web_domains"'), 'Application domains must remain in CSV');
+assert(csvHeader.includes('"version"'), 'Application version must be exported in CSV');
 console.log('PASS: website data, SVG and license source parity; CSV/ZIP exports, version, local links and DOM targets');
 
 assert((await file('website-dist/open-source.csv')).toString().startsWith('\uFEFF'));
