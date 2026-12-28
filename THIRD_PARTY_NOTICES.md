@@ -439,6 +439,15 @@ PNG 原样保存，未改后缀、未矢量化。官方站点素材以其来源�
 | --- | --- | --- |
 | `assets/icons/sakana.svg` | [Lobe Icons `sakana-color.svg`](https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/sakana-color.svg) | `a635d8f584502c97d16b7682664c2420331c770445ae181f1c2673d6d97d0f38` |
 
+## v0.75 Logo 收录（2026-12-28）
+
+本批 PNG 原样保存为位图，未转换成 SVG。Pi Roam 沿用已核验 `assets/icons/pi.svg`，不另增文件。Ling-Harness 未找到可核验纯矢量 SVG 或官方产品 PNG，保持空 `icon`。官方品牌与商标权仍归权利人，公开下载不授予商标或背书授权。
+
+| 文件 | 来源 | SHA-256 |
+| --- | --- | --- |
+| `assets/icons/openhack.png` | [OpenHack 官网 `apple-touch-icon.png`](https://openhack.com/apple-touch-icon.png) | `05f9efae54484db236495bf530ff08cb900d9f18453b693809f1f9e782b8dd06` |
+| `assets/icons/vibe-trading.png` | [Vibe-Trading wiki `icon.png`](https://vibetrading.wiki/assets/icon.png) | `bdfc907626f4c988a149f879d7adccff352ecf2d6e4d09affd6b368b2259fd1e` |
+
 ## v0.61 Logo 收录（2026-12-14）
 
 本批未新增 SVG 或 PNG 文件。Lumo Code 沿用已核验官方 Lumo 产品标 `assets/icons/lumo.svg`，不另增文件。bubugx/lumo 与 emo-xiaoyu/Phasor 仓库图标为 PNG/ICNS/ICO，未找到可核验纯矢量 SVG，保持空 `icon`。官方品牌资产归权利人，未推定商标许可。

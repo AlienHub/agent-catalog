@@ -16376,5 +16376,178 @@
     "web_domains": [],
     "web_domain_status": "not-applicable",
     "web_domain_verified_at": ""
+  },
+  {
+    "id": "pi-roam-web",
+    "name": "Pi Roam",
+    "aliases": [],
+    "vendor": "Earendil Works / Mario Zechner",
+    "type": "通用任务 Agent",
+    "website": "https://pi.dev",
+    "platforms": [
+      "Web"
+    ],
+    "icon": "icons/pi.svg",
+    "vendor_id": "earendil-works",
+    "product_id": "pi-roam",
+    "svg_status": "沿用已核验官方品牌 SVG",
+    "interfaces": [
+      "Web"
+    ],
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [],
+    "web_domain_status": "self-hosted",
+    "web_domain_verified_at": ""
+  },
+  {
+    "id": "pi-roam-desktop",
+    "name": "Pi Roam",
+    "aliases": [],
+    "vendor": "Earendil Works / Mario Zechner",
+    "type": "通用任务 Agent",
+    "website": "https://pi.dev",
+    "platforms": [
+      "macOS",
+      "Windows"
+    ],
+    "icon": "icons/pi.svg",
+    "vendor_id": "earendil-works",
+    "product_id": "pi-roam",
+    "svg_status": "沿用已核验官方品牌 SVG",
+    "interfaces": [
+      "GUI"
+    ],
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [],
+    "web_domain_status": "not-applicable",
+    "web_domain_verified_at": ""
+  },
+  {
+    "id": "ling-harness-cli",
+    "name": "Ling-Harness",
+    "aliases": [
+      "lingcode"
+    ],
+    "vendor": "蚂蚁集团 inclusionAI",
+    "type": "AI 编程",
+    "website": "https://github.com/inclusionAI/Ling-Harness",
+    "platforms": [
+      "macOS",
+      "Linux",
+      "Windows"
+    ],
+    "icon": "",
+    "vendor_id": "inclusionai",
+    "product_id": "ling-harness",
+    "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
+    "interfaces": [
+      "CLI"
+    ],
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [],
+    "web_domain_status": "not-applicable",
+    "web_domain_verified_at": ""
+  },
+  {
+    "id": "openhack-cli",
+    "name": "OpenHack",
+    "aliases": [],
+    "vendor": "OpenHack, Inc.",
+    "type": "AI 安全测试",
+    "website": "https://openhack.com",
+    "platforms": [
+      "macOS",
+      "Linux"
+    ],
+    "icon": "icons/openhack.png",
+    "vendor_id": "openhack",
+    "product_id": "openhack",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
+    "interfaces": [
+      "CLI"
+    ],
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [],
+    "web_domain_status": "not-applicable",
+    "web_domain_verified_at": ""
+  },
+  {
+    "id": "openhack-web",
+    "name": "OpenHack",
+    "aliases": [],
+    "vendor": "OpenHack, Inc.",
+    "type": "AI 安全测试",
+    "website": "https://openhack.com",
+    "platforms": [
+      "Web"
+    ],
+    "icon": "icons/openhack.png",
+    "vendor_id": "openhack",
+    "product_id": "openhack",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
+    "interfaces": [
+      "Web"
+    ],
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [],
+    "web_domain_status": "self-hosted",
+    "web_domain_verified_at": ""
+  },
+  {
+    "id": "vibe-trading-cli",
+    "name": "Vibe-Trading",
+    "aliases": [
+      "vibe-trading-ai"
+    ],
+    "vendor": "HKUDS / Xubin Ren",
+    "type": "研究助手",
+    "website": "https://vibetrading.wiki/",
+    "platforms": [
+      "macOS",
+      "Windows",
+      "Linux"
+    ],
+    "icon": "icons/vibe-trading.png",
+    "vendor_id": "hkuds",
+    "product_id": "vibe-trading",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
+    "interfaces": [
+      "CLI"
+    ],
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [],
+    "web_domain_status": "not-applicable",
+    "web_domain_verified_at": ""
+  },
+  {
+    "id": "vibe-trading-web",
+    "name": "Vibe-Trading",
+    "aliases": [
+      "vibe-trading-ai"
+    ],
+    "vendor": "HKUDS / Xubin Ren",
+    "type": "研究助手",
+    "website": "https://vibetrading.wiki/",
+    "platforms": [
+      "Web"
+    ],
+    "icon": "icons/vibe-trading.png",
+    "vendor_id": "hkuds",
+    "product_id": "vibe-trading",
+    "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
+    "interfaces": [
+      "Web"
+    ],
+    "chrome_extension_id": "",
+    "edge_extension_id": "",
+    "web_domains": [],
+    "web_domain_status": "self-hosted",
+    "web_domain_verified_at": ""
   }
 ]

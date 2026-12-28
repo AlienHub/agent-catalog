@@ -5594,5 +5594,181 @@
         "title": "Official product page: core and CLI Apache 2.0"
       }
     ]
+  },
+  "pi-roam-web": {
+    "repository_url": "https://github.com/earendil-works/pi",
+    "source_model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/earendil-works/pi/blob/main/LICENSE",
+    "maintenance": {
+      "status": "maintained",
+      "checked_at": "2026-12-28",
+      "github_archived": false,
+      "last_push_at": "2026-12-28T00:59:56Z"
+    },
+    "classification": "application",
+    "notes": "根 LICENSE 为 MIT。结论仅限已核查的公开仓库源码（含 apps/roam），不外推 Radius 付费服务。维护状态参考公开 tag v1.12.0，非仅依据 push 时间。未运行或安装。",
+    "sources": [
+      {
+        "url": "https://github.com/earendil-works/pi/blob/main/LICENSE",
+        "title": "Official MIT license"
+      },
+      {
+        "url": "https://github.com/earendil-works/pi/blob/main/README.md",
+        "title": "Official README"
+      },
+      {
+        "url": "https://github.com/earendil-works/pi/blob/main/apps/roam/package.json",
+        "title": "Official pi-roam package.json 1.12.0"
+      }
+    ]
+  },
+  "pi-roam-desktop": {
+    "repository_url": "https://github.com/earendil-works/pi",
+    "source_model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/earendil-works/pi/blob/main/LICENSE",
+    "maintenance": {
+      "status": "maintained",
+      "checked_at": "2026-12-28",
+      "github_archived": false,
+      "last_push_at": "2026-12-28T00:59:56Z"
+    },
+    "classification": "application",
+    "notes": "根 LICENSE 为 MIT。结论仅限已核查的公开仓库源码（含 apps/roam），不外推 Radius 付费服务。维护状态参考公开 tag v1.12.0，非仅依据 push 时间。未运行或安装。",
+    "sources": [
+      {
+        "url": "https://github.com/earendil-works/pi/blob/main/LICENSE",
+        "title": "Official MIT license"
+      },
+      {
+        "url": "https://github.com/earendil-works/pi/blob/main/README.md",
+        "title": "Official README"
+      },
+      {
+        "url": "https://github.com/earendil-works/pi/blob/main/apps/roam/package.json",
+        "title": "Official pi-roam package.json 1.12.0"
+      }
+    ]
+  },
+  "ling-harness-cli": {
+    "repository_url": "https://github.com/inclusionAI/Ling-Harness",
+    "source_model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/inclusionAI/Ling-Harness/blob/main/LICENSE",
+    "maintenance": {
+      "status": "maintained",
+      "checked_at": "2026-12-28",
+      "github_archived": false,
+      "last_push_at": "2026-12-24T14:49:25Z"
+    },
+    "classification": "runnable-application-and-harness",
+    "notes": "LICENSE 正文为 MIT（Copyright 2025 Mario Zechner；2026 Ant Group）。结论仅限已核查的 inclusionAI/Ling-Harness 公开源码，不外推上游 earendil-works/pi 或所连接的模型供应商。维护状态参考公开 latest v1.0.0，非仅依据 push 时间。未运行或安装。",
+    "sources": [
+      {
+        "url": "https://github.com/inclusionAI/Ling-Harness/blob/main/LICENSE",
+        "title": "Official MIT license"
+      },
+      {
+        "url": "https://github.com/inclusionAI/Ling-Harness/blob/main/README.md",
+        "title": "Official README"
+      }
+    ]
+  },
+  "openhack-cli": {
+    "repository_url": "https://github.com/openhackai/OpenHack",
+    "source_model": "open-source",
+    "license": "AGPL-3.0",
+    "license_url": "https://github.com/openhackai/OpenHack/blob/main/LICENSE",
+    "maintenance": {
+      "status": "maintained",
+      "checked_at": "2026-12-28",
+      "github_archived": false,
+      "last_push_at": "2026-12-27T16:37:11Z"
+    },
+    "classification": "runnable-application-and-harness",
+    "notes": "GitHub SPDX 与 LICENSE 正文为 GNU AGPL v3.0；README 写 AGPL-3.0-only。v2.0.0 及更早修订保留 MIT。结论仅限已核查的公开仓库源码，不外推 OpenHack Pro / 托管平台。维护状态参考公开 latest v2.1.1，非仅依据 push 时间。未运行或安装。",
+    "sources": [
+      {
+        "url": "https://github.com/openhackai/OpenHack/blob/main/LICENSE",
+        "title": "Official AGPL-3.0 license"
+      },
+      {
+        "url": "https://github.com/openhackai/OpenHack/blob/main/README.md",
+        "title": "Official README"
+      }
+    ]
+  },
+  "openhack-web": {
+    "repository_url": "https://github.com/openhackai/OpenHack",
+    "source_model": "open-source",
+    "license": "AGPL-3.0",
+    "license_url": "https://github.com/openhackai/OpenHack/blob/main/LICENSE",
+    "maintenance": {
+      "status": "maintained",
+      "checked_at": "2026-12-28",
+      "github_archived": false,
+      "last_push_at": "2026-12-27T16:37:11Z"
+    },
+    "classification": "runnable-application-and-harness",
+    "notes": "GitHub SPDX 与 LICENSE 正文为 GNU AGPL v3.0；README 写 AGPL-3.0-only。v2.0.0 及更早修订保留 MIT。结论仅限已核查的公开仓库源码，不外推 OpenHack Pro / 托管平台。维护状态参考公开 latest v2.1.1，非仅依据 push 时间。未运行或安装。",
+    "sources": [
+      {
+        "url": "https://github.com/openhackai/OpenHack/blob/main/LICENSE",
+        "title": "Official AGPL-3.0 license"
+      },
+      {
+        "url": "https://github.com/openhackai/OpenHack/blob/main/README.md",
+        "title": "Official README"
+      }
+    ]
+  },
+  "vibe-trading-cli": {
+    "repository_url": "https://github.com/HKUDS/Vibe-Trading",
+    "source_model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/HKUDS/Vibe-Trading/blob/main/LICENSE",
+    "maintenance": {
+      "status": "maintained",
+      "checked_at": "2026-12-28",
+      "github_archived": false,
+      "last_push_at": "2026-12-27T17:29:53Z"
+    },
+    "classification": "application",
+    "notes": "LICENSE 正文为 MIT，版权 2026 Vibe-Trading Contributors。结论仅限已核查的公开仓库源码，不外推所连接的券商或模型供应商。维护状态参考公开 latest v0.1.21，非仅依据 push 时间。未运行或安装。",
+    "sources": [
+      {
+        "url": "https://github.com/HKUDS/Vibe-Trading/blob/main/LICENSE",
+        "title": "Official MIT license"
+      },
+      {
+        "url": "https://github.com/HKUDS/Vibe-Trading/blob/main/README.md",
+        "title": "Official README"
+      }
+    ]
+  },
+  "vibe-trading-web": {
+    "repository_url": "https://github.com/HKUDS/Vibe-Trading",
+    "source_model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/HKUDS/Vibe-Trading/blob/main/LICENSE",
+    "maintenance": {
+      "status": "maintained",
+      "checked_at": "2026-12-28",
+      "github_archived": false,
+      "last_push_at": "2026-12-27T17:29:53Z"
+    },
+    "classification": "application",
+    "notes": "LICENSE 正文为 MIT，版权 2026 Vibe-Trading Contributors。结论仅限已核查的公开仓库源码，不外推所连接的券商或模型供应商。维护状态参考公开 latest v0.1.21，非仅依据 push 时间。未运行或安装。",
+    "sources": [
+      {
+        "url": "https://github.com/HKUDS/Vibe-Trading/blob/main/LICENSE",
+        "title": "Official MIT license"
+      },
+      {
+        "url": "https://github.com/HKUDS/Vibe-Trading/blob/main/README.md",
+        "title": "Official README"
+      }
+    ]
   }
 }

@@ -178,7 +178,7 @@ import dataset from '@alienhub/agent-atlas/dataset.json' with { type: 'json' };
 
 ## 数据含义与限制
 
-当前导入快照为 v0.74（2026-12-24），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围、`provider_count`（供应商条数）与 `provider_site_count`（站点/地址数）。`website/` 中不维护第二份数据。产品归组、`chinese_agents` 口径与 `type`/`svg_status` 词表见 [目录约定](./docs/catalog-conventions.md)。
+当前导入快照为 v0.75（2026-12-28），SDK 包版本独立演进。规范文件位于 `data/`，图标位于 `assets/icons/`；`data/metadata.json` 记录快照版本、日期、源提交、核验范围、`provider_count`（供应商条数）与 `provider_site_count`（站点/地址数）。`website/` 中不维护第二份数据。产品归组、`chinese_agents` 口径与 `type`/`svg_status` 词表见 [目录约定](./docs/catalog-conventions.md)。
 
 - `id` 标识应用的具体条目、形态或版本；已有 ID 应保持稳定
 - `product_id` 关联同一产品的不同条目，`vendor_id` 关联供应商，不能用条目数量冒充独立产品数量
@@ -1124,3 +1124,19 @@ Logo：Lumo Code 沿用已核验 `lumo.svg`。bubugx Lumo / Phasor 无纯矢量 
 | model-vendor | 24 | 24 |
 | third-party | 88 | 88 |
 | relay | 109 | **193** |
+
+## v0.75 周更：Pi Roam、Ling-Harness、OpenHack、Vibe-Trading（2026-12-28）
+
+新增 7 条应用、4 个产品，目录共 **647** 条应用、**444** 个产品。未改 `data/schema.json`。未恢复 `former_ids`。供应商目录不变。共享 `dataVersion` **0.75**，相对 v0.74 / `main` @ `932e802`。
+
+- **Pi Roam Web**（`pi-roam-web`）与 **Pi Roam desktop**（`pi-roam-desktop`）：Earendil 于 2026-12-21 公告的自托管 agentic OS / 多智能体工作区。独立 `product_id=pi-roam`，不并入已有 Pi CLI（`product_id=pi`）。Web 为本机 Pi 服务器的浏览器工作区，记 self-hosted；桌面为 `Pi Roam.app`（macOS，Apple silicon）与 Windows 原生应用。`pi-roam` 命令是服务器入口，不单列 CLI。不收录手机端。monorepo **v1.12.0**，MIT。Logo 沿用 `icons/pi.svg`。
+- **Ling-Harness CLI**（`ling-harness-cli`）：蚂蚁集团 inclusionAI 开源终端 coding agent（命令 `lingcode`）。与 Aurelian Labs LingCode 不是同一产品。GitHub **v1.0.0**（2026-12-24），macOS / Linux / Windows。MIT。无可靠 SVG/PNG，icon 留空。
+- **OpenHack CLI**（`openhack-cli`）与 **OpenHack Web**（`openhack-web`）：OpenHack, Inc. 开源本地 AI 安全扫描器。CLI 为 `openhack scan`；Web 为本机仪表盘 `127.0.0.1:6969`，记 self-hosted。GitHub **v2.1.1**（2026-12-18）。macOS / Linux（原生 Windows 推迟）。AGPL-3.0。Logo 收录官网 `apple-touch-icon.png`。不单列 Slack/Linear；不收录托管平台 / OpenHack Pro。
+- **Vibe-Trading CLI**（`vibe-trading-cli`）与 **Vibe-Trading Web**（`vibe-trading-web`）：HKUDS 开源金融研究 Agent。与已收录 nanobot 共用 `vendor_id=hkuds`，显示名沿用 **HKUDS / Xubin Ren**。CLI 为 `vibe-trading`；Web 为 Docker / `vibe-trading serve` 的 localhost:8899，记 self-hosted。GitHub **v0.1.21**。MIT。Logo 收录 wiki `icon.png`。官方 Quick Start 未给出独立桌面安装入口，不单列 GUI。
+- **未收录**：Microsoft Research Agensh（论文复现 / Docker 实验 harness，不是终端用户 agent 产品）。
+
+| 口径 | v0.74 | v0.75 |
+| --- | ---: | ---: |
+| 应用 / 产品 | 640 / 440 | **647 / 444** |
+| 供应商记录 | 305 | 305 |
+| 站点 / 地址 | 325 | 325 |

@@ -5182,6 +5182,60 @@
         }
       ],
       "notes": "2026-12-18 新增已核验 Web 入口 baizhi.cloud。work.baizhi.cloud 仍是百智办公产品站，不写入本条 web_domains。"
+    },
+    {
+      "id": "pi-roam-web",
+      "name": "Pi Roam",
+      "website": "https://pi.dev",
+      "status": "self-hosted",
+      "domains": [],
+      "sources": [
+        {
+          "url": "https://pi.dev",
+          "title": "Pi 官方站点：Pi Roam 自托管工作区"
+        },
+        {
+          "url": "https://github.com/earendil-works/pi/blob/main/apps/roam/docs/pi-roam.md",
+          "title": "官方文档：本机 Pi 服务器，从浏览器使用"
+        }
+      ],
+      "notes": "2026-12-28 新增自托管 Web；无统一公共应用域名。"
+    },
+    {
+      "id": "openhack-web",
+      "name": "OpenHack",
+      "website": "https://openhack.com",
+      "status": "self-hosted",
+      "domains": [],
+      "sources": [
+        {
+          "url": "https://openhack.com",
+          "title": "OpenHack 官网"
+        },
+        {
+          "url": "https://github.com/openhackai/OpenHack/blob/main/README.md",
+          "title": "官方 README：本机仪表盘 127.0.0.1:6969"
+        }
+      ],
+      "notes": "2026-12-28 新增自托管 Web；openhack.com 不是应用主机。"
+    },
+    {
+      "id": "vibe-trading-web",
+      "name": "Vibe-Trading",
+      "website": "https://vibetrading.wiki/",
+      "status": "self-hosted",
+      "domains": [],
+      "sources": [
+        {
+          "url": "https://vibetrading.wiki/",
+          "title": "Vibe-Trading 官方 wiki"
+        },
+        {
+          "url": "https://github.com/HKUDS/Vibe-Trading/blob/main/README.md",
+          "title": "官方 README：Docker Web 于 localhost:8899"
+        }
+      ],
+      "notes": "2026-12-28 新增自托管 Web；vibetrading.wiki 不是应用主机。"
     }
   ],
   "added_web_records_20261013": 4,
@@ -5210,5 +5264,6 @@
   "added_web_records_20261130": 3,
   "added_web_records_20261203": 1,
   "added_web_records_20261207": 3,
-  "added_web_records_20261218": 1
+  "added_web_records_20261218": 1,
+  "added_web_records_20261228": 3
 }

@@ -15294,5 +15294,255 @@
       }
     ],
     "verified_at": "2026-12-21"
+  },
+  "pi-roam-web": {
+    "notes": "Earendil Inc. 于 2026-12-21 公告公开 alpha 的自托管多智能体工作区 / agentic OS，与已收录终端 coding agent Pi（id=pi-cli，product_id=pi）不是同一产品。官方文档：每人在本机跑一个 Pi 服务器，人与 agent 从浏览器一起使用；另有原生 macOS 应用 `Pi Roam.app`（apps/roam-mac，Apple silicon，macOS 26.2+）与 Windows 应用（apps/roam-windows）。本条为自托管 Web：无统一公共应用主机，记 self-hosted。`pi-roam` 命令是服务器启动/安装入口，不是独立的 agent TUI，不单列 CLI。不收录手机端。npm 包 `@earendil-works/pi-roam` 与 monorepo 标签 **v1.12.0**（2026-12 核验日仓库最新 tag）；LICENSE 为 MIT。Logo 沿用已核验 icons/pi.svg。官网/仓库资料核验，未做安装、运行或区域可用性测试。官方品牌资产归权利人，未推定商标许可。",
+    "sources": [
+      {
+        "url": "https://pi.dev",
+        "title": "Pi 官方站点：Pi CLI / Pi Roam / Pi Durable"
+      },
+      {
+        "url": "https://earendil.com/posts/announcing-roam-and-seed/",
+        "title": "Earendil 公告：Announcing Pi Roam & Our Seed Round（2026-12-21）"
+      },
+      {
+        "url": "https://github.com/earendil-works/pi",
+        "title": "earendil-works/pi 官方仓库"
+      },
+      {
+        "url": "https://github.com/earendil-works/pi/blob/main/apps/roam/docs/pi-roam.md",
+        "title": "官方文档 pi-roam.md：自托管服务器与浏览器工作区"
+      },
+      {
+        "url": "https://github.com/earendil-works/pi/blob/main/apps/roam/docs/install.md",
+        "title": "官方 install.md：pi-roam 命令、Mac/Windows 应用包"
+      },
+      {
+        "url": "https://github.com/earendil-works/pi/blob/main/apps/roam/package.json",
+        "title": "apps/roam/package.json：@earendil-works/pi-roam 1.12.0，bin pi-roam"
+      },
+      {
+        "url": "https://github.com/earendil-works/pi/blob/main/LICENSE",
+        "title": "官方 LICENSE：MIT"
+      },
+      {
+        "url": "https://github.com/earendil-works/pi/releases/tag/v1.12.0",
+        "title": "GitHub Releases · v1.12.0"
+      },
+      {
+        "url": "https://pi.dev/logo-auto.svg",
+        "title": "SVG Logo — 沿用已核验官方品牌素材"
+      }
+    ],
+    "verified_at": "2026-12-28"
+  },
+  "pi-roam-desktop": {
+    "notes": "Earendil Inc. 出品的 Pi Roam 原生桌面端，与自托管 Web 共用 product_id=pi-roam，与 Pi CLI（product_id=pi）不是同一产品。官方仓库含 macOS 应用 `Pi Roam.app`（apps/roam-mac：SwiftUI WebView，Apple silicon，macOS 26.2+）与 Windows 应用（apps/roam-windows）。平台填 macOS 与 Windows；Linux 用户走自托管浏览器，不把 Linux 记为 GUI。不收录手机端。版本与 Web 条一致，取 monorepo **v1.12.0**。LICENSE 为 MIT。Logo 沿用已核验 icons/pi.svg。官网/仓库资料核验，未做安装、运行或区域可用性测试。官方品牌资产归权利人，未推定商标许可。",
+    "sources": [
+      {
+        "url": "https://pi.dev",
+        "title": "Pi 官方站点：Pi CLI / Pi Roam / Pi Durable"
+      },
+      {
+        "url": "https://earendil.com/posts/announcing-roam-and-seed/",
+        "title": "Earendil 公告：Announcing Pi Roam & Our Seed Round（2026-12-21）"
+      },
+      {
+        "url": "https://github.com/earendil-works/pi",
+        "title": "earendil-works/pi 官方仓库"
+      },
+      {
+        "url": "https://github.com/earendil-works/pi/blob/main/apps/roam/docs/pi-roam.md",
+        "title": "官方文档 pi-roam.md：自托管服务器与浏览器工作区"
+      },
+      {
+        "url": "https://github.com/earendil-works/pi/blob/main/apps/roam/docs/install.md",
+        "title": "官方 install.md：pi-roam 命令、Mac/Windows 应用包"
+      },
+      {
+        "url": "https://github.com/earendil-works/pi/blob/main/apps/roam/package.json",
+        "title": "apps/roam/package.json：@earendil-works/pi-roam 1.12.0，bin pi-roam"
+      },
+      {
+        "url": "https://github.com/earendil-works/pi/blob/main/LICENSE",
+        "title": "官方 LICENSE：MIT"
+      },
+      {
+        "url": "https://github.com/earendil-works/pi/releases/tag/v1.12.0",
+        "title": "GitHub Releases · v1.12.0"
+      },
+      {
+        "url": "https://github.com/earendil-works/pi/blob/main/apps/roam-mac/README.md",
+        "title": "官方 roam-mac README：Pi Roam.app"
+      },
+      {
+        "url": "https://github.com/earendil-works/pi/tree/main/apps/roam-windows",
+        "title": "官方 roam-windows：Windows 原生应用"
+      },
+      {
+        "url": "https://pi.dev/logo-auto.svg",
+        "title": "SVG Logo — 沿用已核验官方品牌素材"
+      }
+    ],
+    "verified_at": "2026-12-28"
+  },
+  "ling-harness-cli": {
+    "notes": "蚂蚁集团 inclusionAI 于 2026-12-24 发布的开源终端 coding agent CLI（命令 lingcode），面向长程自主编码。与已收录 Aurelian Labs LingCode（id=lingcode-cli，product_id=lingcode，vendor_id=lingcode）不是同一产品。官方 README：交互式终端 TUI，另可 headless / RPC / SDK 嵌入，不把 SDK/RPC 单列为目录形态。GitHub Release **v1.0.0**（2026-12-24）提供 macOS / Linux / Windows（x64 与 arm64）自包含二进制。LICENSE 正文为 MIT（Copyright 2025 Mario Zechner；2026 Ant Group），衍生自 earendil-works/pi。无独立产品官网，website 用仓库。未找到可核验纯矢量 SVG 或官方产品 PNG（GitHub 头像不收录），icon 留空。官网/仓库资料核验，未做安装、运行或区域可用性测试。",
+    "sources": [
+      {
+        "url": "https://github.com/inclusionAI/Ling-Harness",
+        "title": "inclusionAI/Ling-Harness 官方仓库"
+      },
+      {
+        "url": "https://github.com/inclusionAI/Ling-Harness/blob/main/README.md",
+        "title": "官方 README：终端 coding agent，命令 lingcode"
+      },
+      {
+        "url": "https://github.com/inclusionAI/Ling-Harness/blob/main/LICENSE",
+        "title": "官方 LICENSE：MIT（Mario Zechner / Ant Group）"
+      },
+      {
+        "url": "https://github.com/inclusionAI/Ling-Harness/releases/tag/v1.0.0",
+        "title": "GitHub Releases · v1.0.0（2026-12-24）"
+      }
+    ],
+    "verified_at": "2026-12-28"
+  },
+  "openhack-cli": {
+    "notes": "OpenHack, Inc. 开源本地 AI 安全扫描 / pentest harness。本条为 CLI：`curl -fsSL https://install.openhack.com | sh` 安装 `openhack`，`openhack scan` 在终端扫描。GitHub Release **v2.1.1**（2026-12-18）提供 macOS（Apple silicon / Intel，已签名公证）与 Linux（x64 / arm64）归档；官方 README 写明原生 Windows 下载推迟至 publisher signing，Windows 仅 WSL 2，故平台只填 macOS 与 Linux。LICENSE / GitHub SPDX 为 AGPL-3.0；README 写 AGPL-3.0-only。Slack / Linear 为 IM 渠道，按规范不单列。托管平台 / OpenHack Pro 是另一商业产品，本条只收录开源本地扫描器。Logo 收录官网 apple-touch-icon.png 位图，未找到纯矢量 SVG。官网/仓库资料核验，未做安装、扫描、渗透或区域可用性测试。官方品牌资产归权利人，未推定商标许可。",
+    "sources": [
+      {
+        "url": "https://openhack.com",
+        "title": "OpenHack 官网"
+      },
+      {
+        "url": "https://github.com/openhackai/OpenHack",
+        "title": "openhackai/OpenHack 官方仓库"
+      },
+      {
+        "url": "https://github.com/openhackai/OpenHack/blob/main/README.md",
+        "title": "官方 README：CLI、本机仪表盘 127.0.0.1:6969、平台范围"
+      },
+      {
+        "url": "https://github.com/openhackai/OpenHack/blob/main/LICENSE",
+        "title": "官方 LICENSE：GNU AGPL v3"
+      },
+      {
+        "url": "https://github.com/openhackai/OpenHack/releases/tag/v2.1.1",
+        "title": "GitHub Releases · v2.1.1（2026-12-18）"
+      },
+      {
+        "url": "https://install.openhack.com",
+        "title": "官方安装脚本入口"
+      },
+      {
+        "url": "https://openhack.com/apple-touch-icon.png",
+        "title": "官方品牌素材原始 PNG（apple-touch-icon）"
+      }
+    ],
+    "verified_at": "2026-12-28"
+  },
+  "openhack-web": {
+    "notes": "OpenHack 开源本地扫描器的浏览器仪表盘：运行 `openhack` 后在本机 **http://127.0.0.1:6969** 打开（可用 `--no-open` / `--port`）。这是独立 Web 交互形态，无统一公共应用主机，记 self-hosted；openhack.com 是营销/产品站，不是应用主机，不写入 web_domains。与 CLI 共用 product_id=openhack。版本 **v2.1.1**（2026-12-18）。AGPL-3.0。Logo 同 CLI 条。官网/仓库资料核验，未做安装、运行或区域可用性测试。官方品牌资产归权利人，未推定商标许可。",
+    "sources": [
+      {
+        "url": "https://openhack.com",
+        "title": "OpenHack 官网"
+      },
+      {
+        "url": "https://github.com/openhackai/OpenHack",
+        "title": "openhackai/OpenHack 官方仓库"
+      },
+      {
+        "url": "https://github.com/openhackai/OpenHack/blob/main/README.md",
+        "title": "官方 README：CLI、本机仪表盘 127.0.0.1:6969、平台范围"
+      },
+      {
+        "url": "https://github.com/openhackai/OpenHack/blob/main/LICENSE",
+        "title": "官方 LICENSE：GNU AGPL v3"
+      },
+      {
+        "url": "https://github.com/openhackai/OpenHack/releases/tag/v2.1.1",
+        "title": "GitHub Releases · v2.1.1（2026-12-18）"
+      },
+      {
+        "url": "https://install.openhack.com",
+        "title": "官方安装脚本入口"
+      },
+      {
+        "url": "https://openhack.com/apple-touch-icon.png",
+        "title": "官方品牌素材原始 PNG（apple-touch-icon）"
+      }
+    ],
+    "verified_at": "2026-12-28"
+  },
+  "vibe-trading-cli": {
+    "notes": "香港大学数据科学实验室 HKUDS（与已收录 nanobot 同一 vendor_id=hkuds，显示名保持 HKUDS / Xubin Ren）开源个人金融研究 Agent。官方定位为 finance research agent：自然语言研究、回测、paper trading；活体交易需用户自行授权券商且默认只读。本条为 CLI：`pip install vibe-trading-ai` 后 `vibe-trading init` / `vibe-trading`。PyPI 包覆盖 CLI、API 与 MCP；MCP 与 REST 不是独立目录形态，不单列。GitHub Release **v0.1.21**（2026-12-18/19）。LICENSE 为 MIT。新闻提到 Web and Desktop，官方 Quick Start 只给出 Terminal 与 Docker Web；Electron 桌面构建存在于依赖锁，但无独立官方安装入口，本轮不单列 GUI。Logo 收录 wiki 官方 icon.png 位图，未找到纯矢量产品 SVG。官网/仓库资料核验，未做安装、交易或区域可用性测试。官方品牌资产归权利人，未推定商标许可。",
+    "sources": [
+      {
+        "url": "https://vibetrading.wiki/",
+        "title": "Vibe-Trading 官方 wiki / 产品站"
+      },
+      {
+        "url": "https://github.com/HKUDS/Vibe-Trading",
+        "title": "HKUDS/Vibe-Trading 官方仓库"
+      },
+      {
+        "url": "https://github.com/HKUDS/Vibe-Trading/blob/main/README.md",
+        "title": "官方 README：CLI Quick Start 与 Docker Web"
+      },
+      {
+        "url": "https://github.com/HKUDS/Vibe-Trading/blob/main/LICENSE",
+        "title": "官方 LICENSE：MIT"
+      },
+      {
+        "url": "https://github.com/HKUDS/Vibe-Trading/releases/tag/v0.1.21",
+        "title": "GitHub Releases · v0.1.21"
+      },
+      {
+        "url": "https://pypi.org/project/vibe-trading-ai/",
+        "title": "PyPI：vibe-trading-ai"
+      },
+      {
+        "url": "https://vibetrading.wiki/assets/icon.png",
+        "title": "官方品牌素材原始 PNG"
+      }
+    ],
+    "verified_at": "2026-12-28"
+  },
+  "vibe-trading-web": {
+    "notes": "Vibe-Trading 自托管 Web：官方 Quick Start 用 Docker Compose 在 **http://localhost:8899** 提供前端与 API，或 `vibe-trading serve --port 8899`。无统一公共应用主机，记 self-hosted；vibetrading.wiki 是文档站，不是应用主机，不写入 web_domains。与 CLI 共用 product_id=vibe-trading。版本 **v0.1.21**。MIT。Logo 同 CLI 条。官网/仓库资料核验，未做安装、运行或区域可用性测试。官方品牌资产归权利人，未推定商标许可。",
+    "sources": [
+      {
+        "url": "https://vibetrading.wiki/",
+        "title": "Vibe-Trading 官方 wiki / 产品站"
+      },
+      {
+        "url": "https://github.com/HKUDS/Vibe-Trading",
+        "title": "HKUDS/Vibe-Trading 官方仓库"
+      },
+      {
+        "url": "https://github.com/HKUDS/Vibe-Trading/blob/main/README.md",
+        "title": "官方 README：CLI Quick Start 与 Docker Web"
+      },
+      {
+        "url": "https://github.com/HKUDS/Vibe-Trading/blob/main/LICENSE",
+        "title": "官方 LICENSE：MIT"
+      },
+      {
+        "url": "https://github.com/HKUDS/Vibe-Trading/releases/tag/v0.1.21",
+        "title": "GitHub Releases · v0.1.21"
+      },
+      {
+        "url": "https://pypi.org/project/vibe-trading-ai/",
+        "title": "PyPI：vibe-trading-ai"
+      },
+      {
+        "url": "https://vibetrading.wiki/assets/icon.png",
+        "title": "官方品牌素材原始 PNG"
+      }
+    ],
+    "verified_at": "2026-12-28"
   }
 }
