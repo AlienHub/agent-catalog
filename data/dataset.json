@@ -5052,7 +5052,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "5.14.1",
     "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -8086,7 +8086,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "2.0.0",
     "svg_status": "沿用已核验官方品牌 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -10590,7 +10590,7 @@
     "interfaces": [
       "CLI"
     ],
-    "version": "",
+    "version": "1.0.75",
     "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -10616,7 +10616,7 @@
     "interfaces": [
       "CLI"
     ],
-    "version": "",
+    "version": "1.5.5",
     "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -11520,7 +11520,7 @@
     "interfaces": [
       "Web"
     ],
-    "version": "",
+    "version": "1.1",
     "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -11599,7 +11599,7 @@
     "interfaces": [
       "Web"
     ],
-    "version": "v1.0.3b1",
+    "version": "v1.0.3",
     "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -11625,7 +11625,7 @@
     "interfaces": [
       "CLI"
     ],
-    "version": "v1.0.3b1",
+    "version": "v1.0.3",
     "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -11651,7 +11651,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "v1.0.3b1",
+    "version": "v1.0.3",
     "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -11702,7 +11702,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "v1.0.8",
     "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -12227,7 +12227,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "26.1224.2",
     "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -12356,7 +12356,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "6.7.4",
     "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -12625,7 +12625,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "0.10.51",
     "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -12649,7 +12649,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "1.4.44",
     "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -13188,7 +13188,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "0.18.38",
     "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -13212,7 +13212,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "cef-154.0.28-yardlet",
+    "version": "v0.11.36",
     "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -13286,7 +13286,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "2.1.2",
     "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -13310,7 +13310,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "0.3.1",
     "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -13472,7 +13472,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "v1.1.5",
     "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -13499,7 +13499,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "2.5.0",
     "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -13975,7 +13975,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "v0.1.0-beta.6",
+    "version": "",
     "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -14087,7 +14087,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "v0.7.3",
     "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -14171,7 +14171,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "2.3.18",
     "svg_status": "未收录 SVG · 已验证 PNG 位图 · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -14458,7 +14458,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "1.5.203",
     "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -14588,7 +14588,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "v1.8.0",
     "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -14746,7 +14746,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "0.93.1",
     "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -14797,7 +14797,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "2.338.0",
     "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -14822,7 +14822,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "2.0.0",
     "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -15084,7 +15084,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "v0.16.4",
     "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -15418,7 +15418,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "1.15.1",
     "svg_status": "已验证 SVG · 图标库",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -15522,7 +15522,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "0.1.6",
     "svg_status": "缺失：未找到可再分发的官方/Lobe/Simple Icons/svgl 纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -15682,7 +15682,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "0.5.12",
     "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -15708,7 +15708,7 @@
     "interfaces": [
       "Web"
     ],
-    "version": "proton-authenticator@1.1.7",
+    "version": "",
     "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -15790,7 +15790,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "1.1.0",
     "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -15889,7 +15889,7 @@
     "interfaces": [
       "Web"
     ],
-    "version": "",
+    "version": "4.0",
     "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -16025,7 +16025,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "0.15.8",
     "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -16132,7 +16132,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "0.1.11",
     "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -16291,7 +16291,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "v0.7.4",
     "svg_status": "缺失：未找到并验证可用的纯矢量 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -16586,7 +16586,7 @@
     "interfaces": [
       "CLI"
     ],
-    "version": "",
+    "version": "0.6.10",
     "svg_status": "沿用已核验官方品牌 SVG",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -16773,7 +16773,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "0.0.875",
+    "version": "0.0.936",
     "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -16801,7 +16801,7 @@
     "interfaces": [
       "CLI"
     ],
-    "version": "",
+    "version": "0.0.936",
     "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -16856,7 +16856,7 @@
     "interfaces": [
       "GUI"
     ],
-    "version": "",
+    "version": "0.3.23",
     "svg_status": "已验证 SVG · 官方素材",
     "chrome_extension_id": "",
     "edge_extension_id": "",
@@ -16961,7 +16961,7 @@
     "interfaces": [
       "CLI"
     ],
-    "version": "",
+    "version": "0.2.1",
     "chrome_extension_id": "",
     "edge_extension_id": "",
     "web_domains": [],

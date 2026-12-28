@@ -1146,12 +1146,12 @@ Logo：Lumo Code 沿用已核验 `lumo.svg`。bubugx Lumo / Phasor 无纯矢量 
 
 Schema v8 为每条应用记录增加必填字符串 `version`：本条形态已核验的产品版本，空字符串表示尚未核验或不适用。不是目录快照 `dataVersion`，也不是供应商目录 `backend.version`。SDK 类型、搜索、CSV/ZIP 与网站详情/字段定义同步导出；空值在详情中显示为「未核验」。
 
-覆盖全部 **647** 条应用记录。能从该条 evidence 或官方 GitHub Releases / npm / VS Marketplace / Chrome Web Store 明确核验的写入 **198** 条；其余 **449** 条留空。不把同一 `product_id` 下某一形态的版本自动复制到其他形态（例如 OpenCode CLI `v2.6.7` 不套到桌面版；Reasonix CLI `v2.61.0`、Studio `studio-v2.61.0`、1.x 桌面 `desktop-v1.39.11` 分记）。平台拆分标签无法统一时留空（如 OpenClaw 桌面）。未改供应商目录，未恢复 `former_ids`，未收录 loomyad。未删除已有应用。
+覆盖全部 **647** 条应用记录。能从该条 evidence 或官方 GitHub Releases / npm / VS Marketplace / Chrome Web Store / changelog / VERSION / appcast 明确核验的写入 **231** 条；其余 **416** 条留空。不把同一 `product_id` 下某一形态的版本自动复制到其他形态（例如 OpenCode CLI `v2.6.7` 不套到桌面版；Reasonix CLI `v2.61.0`、Studio `studio-v2.61.0`、1.x 桌面 `desktop-v1.39.11` 分记）。平台拆分标签无法统一时留空（如 OpenClaw 桌面、豆包工作 mac/Windows 发行号不一致）。修正误把 Proton Authenticator 发行标签写成 Lumo Web、把 Yardlet CEF 构建输入标签写成产品版本的回填；nana 仅有 GitHub prerelease，改回留空。未改供应商目录，未恢复 `former_ids`，未收录 loomyad。未删除已有应用。
 
 | 口径 | v0.75 | v0.76 |
 | --- | ---: | ---: |
 | 应用 / 产品 | 647 / 444 | 647 / 444 |
-| 已填 version | — | **198** |
-| 空 version | — | **449** |
+| 已填 version | — | **231** |
+| 空 version | — | **416** |
 | schemaVersion | 7 | **8** |
 | 供应商记录 | 305 | 305 |

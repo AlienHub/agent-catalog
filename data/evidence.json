@@ -3583,7 +3583,7 @@
       },
       {
         "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog",
-        "title": "持续发布更新，并明确出现海外版修复，支持国内/国际是地区形态而非异厂同名产品。"
+        "title": "官方 changelog：最新 5.14.1（2026-12-25，标注灰度中）"
       },
       {
         "url": "https://www.workbuddy.cn/",
@@ -6372,7 +6372,7 @@
       },
       {
         "url": "https://sfile.chatglm.cn/apk/xinyu/windows/chatglm_2.0.0_win32.exe",
-        "title": "官方 JS 明确 win 下载目标；2026-10-09 HEAD HTTP 200，Content-Type application/x-msdownload，159825088 bytes。win32 文件名不能直接当作 CPU 为 32 位的证据。"
+        "title": "官方 JS 仍指向 chatglm_2.0.0 安装包（2026-12-28 核验）"
       },
       {
         "url": "https://chatglm.cn/legal/minorsNotice",
@@ -8492,7 +8492,7 @@
       },
       {
         "url": "https://server.dropstone.io/api/changelog/cli",
-        "title": "官方 CLI changelog API：最新 v1.0.59（2026-10-07）"
+        "title": "官方 CLI changelog API：最新 1.0.75（2026-12-23）"
       },
       {
         "url": "https://docs.dropstone.io/getting-started/welcome",
@@ -8518,7 +8518,7 @@
       },
       {
         "url": "https://dev.meta.ai/docs/muse-code/changelog",
-        "title": "Muse Code changelog：核验日最新 1.4.6"
+        "title": "官方 changelog：最新 1.5.5（2026-12-23）"
       },
       {
         "url": "https://dev.meta.ai/resources/blog/muse-code-new-plans-and-features",
@@ -9491,6 +9491,10 @@
       {
         "url": "https://github.com/reason-machines/reason-agent",
         "title": "reason-machines/reason-agent：文档/基准仓库，不是产品源码"
+      },
+      {
+        "url": "https://reason.bot/blog/introducing-reason-agent-1-1",
+        "title": "官方博客 Introducing Reason 1.1；首页未公布更新的产品版本（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-19"
@@ -9571,8 +9575,8 @@
         "title": "官方文档站原始 SVG 品牌素材"
       },
       {
-        "url": "https://github.com/TencentCloud/Octop/releases/tag/v1.0.3b1",
-        "title": "GitHub Releases · v1.0.3b1（2026-12-28 核验）"
+        "url": "https://github.com/TencentCloud/Octop/releases/tag/v1.0.3",
+        "title": "GitHub Releases · v1.0.3（2026-12-25；2026-12-28 核验，非 b15 等预发布标签）"
       }
     ],
     "verified_at": "2026-10-20"
@@ -9605,8 +9609,8 @@
         "title": "GitHub Releases · v1.0.2（含 Python wheel / sdist）"
       },
       {
-        "url": "https://github.com/TencentCloud/Octop/releases/tag/v1.0.3b1",
-        "title": "GitHub Releases · v1.0.3b1（2026-12-28 核验）"
+        "url": "https://github.com/TencentCloud/Octop/releases/tag/v1.0.3",
+        "title": "GitHub Releases · v1.0.3（2026-12-25；2026-12-28 核验，非 b15 等预发布标签）"
       }
     ],
     "verified_at": "2026-10-20"
@@ -9643,8 +9647,8 @@
         "title": "官方文档站原始 SVG 品牌素材"
       },
       {
-        "url": "https://github.com/TencentCloud/Octop/releases/tag/v1.0.3b1",
-        "title": "GitHub Releases · v1.0.3b1（2026-12-28 核验）"
+        "url": "https://github.com/TencentCloud/Octop/releases/tag/v1.0.3",
+        "title": "GitHub Releases · v1.0.3（2026-12-25；2026-12-28 核验，非 b15 等预发布标签）"
       }
     ],
     "verified_at": "2026-10-20"
@@ -9688,7 +9692,7 @@
     "sources": [
       {
         "url": "https://starkomand.com/",
-        "title": "Starkomand 官方首页：v1.0.7 · Apple silicon"
+        "title": "官网当前产品版本 v1.0.8（2026-12-28 核验）"
       },
       {
         "url": "https://starkomand.com/index.md",
@@ -10350,7 +10354,7 @@
       },
       {
         "url": "https://release.monkeycode-ai.com/public/monkeyai/desktop/win/x64/latest.yml",
-        "title": "官方 Windows 发布清单：MonkeyAI 26.1021.5"
+        "title": "官方 latest.yml / latest-mac.yml：26.1224.2（2026-12-28 核验，Win/Mac 一致）"
       },
       {
         "url": "https://release.monkeycode-ai.com/public/monkeyai/desktop/mac/arm64/latest-mac.yml",
@@ -10500,7 +10504,7 @@
       },
       {
         "url": "https://offrun.dev/changelog/",
-        "title": "官方 changelog：6.5.1 发布于 14 October 2026"
+        "title": "官方 changelog：最新 6.7.4（2026-12-20）"
       },
       {
         "url": "https://offrun.dev/docs/install/",
@@ -10800,7 +10804,7 @@
       },
       {
         "url": "https://vibeide.dev/changelog/",
-        "title": "官方 changelog：最新桌面版本 0.8.21（2026-10-23）"
+        "title": "官方 changelog：最新 Version 0.10.51（2026-12-28 核验）"
       },
       {
         "url": "https://vibeide.dev/docs/quick-start/",
@@ -10831,6 +10835,10 @@
       {
         "url": "https://manyagents.app/icon-512.png",
         "title": "官方应用图标 PNG（未找到可核验 SVG）"
+      },
+      {
+        "url": "https://manyagents.app/download/appcast.xml",
+        "title": "官方 Sparkle appcast：1.4.44（2026-12-24）"
       }
     ],
     "verified_at": "2026-10-27"
@@ -11430,7 +11438,7 @@
       },
       {
         "url": "https://trymao.dev/changelog",
-        "title": "官方 changelog：MAO 0.12.1（2026-10-29）"
+        "title": "官方 changelog：最新 0.18.38（2026-12-24）"
       },
       {
         "url": "https://trymao.dev/docs",
@@ -11479,8 +11487,8 @@
         "title": "官方原始 SVG 品牌素材"
       },
       {
-        "url": "https://github.com/zzunkie/yardlet/releases/tag/cef-154.0.28-yardlet",
-        "title": "GitHub Releases · cef-154.0.28-yardlet（2026-12-28 核验）"
+        "url": "https://github.com/zzunkie/yardlet/releases/tag/v0.11.36",
+        "title": "GitHub Releases · Yardlet 0.11.36 / v0.11.36（2026-12-25；2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-10-30"
@@ -11550,7 +11558,7 @@
       },
       {
         "url": "https://zest.dashovia.app/appcast.xml",
-        "title": "官方 Sparkle appcast：1.1.0（2026-10-29）"
+        "title": "官方 Sparkle appcast：2.1.2（2026-11-22）"
       },
       {
         "url": "https://zest.dashovia.app/terms.html",
@@ -11572,7 +11580,7 @@
       },
       {
         "url": "https://jimmy.vedanshh.dev/changelog",
-        "title": "官方 changelog：0.3.1（2026-10-25）"
+        "title": "官方 changelog：最新 0.3.1 Latest（2026-10-25；2026-12-28 核验仍为当前）"
       },
       {
         "url": "https://jimmy.vedanshh.dev/help",
@@ -11708,7 +11716,7 @@
       },
       {
         "url": "https://clawsgo.ai/download",
-        "title": "官方下载页：桌面端 v1.1.4 macOS / Windows"
+        "title": "官方下载页：macOS/Windows v1.1.5（2026-12-28 核验）"
       },
       {
         "url": "https://clawsgo.ai/terms",
@@ -11735,6 +11743,10 @@
       {
         "url": "https://fluentmac.app/imprint",
         "title": "官方 Imprint：Vadim Ermolin / support@epicbits.net"
+      },
+      {
+        "url": "https://fluentmac.app/changelog.md",
+        "title": "官方 changelog.md：Fluent 2.5.0（2026-12-23）"
       }
     ],
     "verified_at": "2026-11-02"
@@ -12306,7 +12318,7 @@
       },
       {
         "url": "https://docs.navier.ai/prism/changelog",
-        "title": "官方 changelog：最新 v0.6.0（2026-11-02）"
+        "title": "官方 changelog：最新 v0.7.3（2026-12-23）"
       },
       {
         "url": "https://docs.navier.ai/prism/install",
@@ -12380,7 +12392,7 @@
       },
       {
         "url": "https://gapi.vulbox.com/whats-ai/system/version/latest",
-        "title": "官方 latest 版本接口：darwin/win32 当前 2.3.17 与安装包文件名"
+        "title": "官方 latest 版本接口：darwin/win32 均为 2.3.18（2026-12-28 核验）"
       },
       {
         "url": "https://www.digpool.cn/community",
@@ -12637,7 +12649,7 @@
       },
       {
         "url": "https://kino.ai/download",
-        "title": "官方桌面下载页，版本 1.5.95"
+        "title": "官方下载页：Latest release 1.5.203（2026-12-28 核验）"
       },
       {
         "url": "https://kino.ai/privacy",
@@ -12770,7 +12782,7 @@
       },
       {
         "url": "https://mooring.sh/changelog",
-        "title": "官方发布说明列表"
+        "title": "官方 changelog：最新 v1.8.0（2026-12-19）"
       },
       {
         "url": "https://mooring.sh/changelog/1.0.0",
@@ -12907,6 +12919,10 @@
       {
         "url": "https://releases.myturnstone.ai/macos/stable/Turnstone-arm64.dmg",
         "title": "官方发布桶：Turnstone Apple silicon DMG"
+      },
+      {
+        "url": "https://turnstone.bot/changelog",
+        "title": "官方 changelog：最新 0.93.1（2026-12-22）"
       }
     ],
     "verified_at": "2026-11-09"
@@ -12958,7 +12974,7 @@
       },
       {
         "url": "https://crystl.dev/appcast.xml",
-        "title": "官方 Sparkle appcast：Version 2.284.0 与 v2.284.0.zip"
+        "title": "官方 Sparkle appcast：Version 2.338.0（2026-12-27）"
       },
       {
         "url": "https://crystl.dev/download/v2.284.0.zip",
@@ -12992,7 +13008,7 @@
       },
       {
         "url": "https://agentclan.app/config.js",
-        "title": "站点 config.js：version 0.1.8（2026-11-03）与官方安装包 URL"
+        "title": "站点 config.js：version 2.0.0；changelog 2.0.0（2026-12-19）"
       },
       {
         "url": "https://downloads.agentclan.app/mac/Agent-Clan-0.1.8-arm64.dmg",
@@ -13288,7 +13304,7 @@
       },
       {
         "url": "https://voyager.fm/changelog",
-        "title": "官方 changelog：最新 v0.11.4（2026-10-30）"
+        "title": "官方 changelog：最新 v0.16.4（2026-12-24）"
       },
       {
         "url": "https://voyager.fm/llms.txt",
@@ -13726,7 +13742,7 @@
       },
       {
         "url": "https://cursor.com/download/bot",
-        "title": "官方下载页：macOS / Windows / Linux；当前稳定构建 1.0.3"
+        "title": "官方下载页安装包 grok-bot_1.15.1_*.deb（2026-12-28 核验）"
       },
       {
         "url": "https://docs.x.ai/grok-bot/get-started",
@@ -13890,7 +13906,7 @@
       },
       {
         "url": "https://download.caveman.so/code/mac/latest-mac.yml",
-        "title": "官方 auto-update 清单 latest-mac.yml：version 0.1.5（2026-11-13）"
+        "title": "官方 latest-mac.yml：version 0.1.6（2026-11-17；2026-12-28 核验）"
       },
       {
         "url": "https://caveman.so/about",
@@ -14146,7 +14162,7 @@
       },
       {
         "url": "https://github.com/ProtonLumo/lumo-desktop/blob/master/package.json",
-        "title": "package.json：version 0.5.9，license GPL-3.0-only"
+        "title": "package.json 与 tauri.conf.json：0.5.12（2026-12-28 核验）"
       },
       {
         "url": "https://github.com/ProtonLumo/lumo-desktop/blob/master/src-tauri/tauri.conf.json",
@@ -14193,10 +14209,6 @@
       {
         "url": "https://raw.githubusercontent.com/ProtonMail/WebClients/634a0a2ad2cc749e8ecf76d8c98442ae5b61f3d2/applications/lumo/src/favicon.svg",
         "title": "官方 WebClients applications/lumo/src/favicon.svg 产品标"
-      },
-      {
-        "url": "https://github.com/ProtonMail/WebClients/releases/tag/proton-authenticator%401.1.7",
-        "title": "GitHub Releases · proton-authenticator@1.1.7（2026-12-28 核验）"
       }
     ],
     "verified_at": "2026-11-18"
@@ -14290,7 +14302,7 @@
       },
       {
         "url": "https://trytoone.com/en/journal/releases",
-        "title": "官方 changelog：最新 1.0.81（2026-10-12）；此前 1.0.78（2026-10-01）"
+        "title": "官方 changelog：最新 1.1.0 / Toone 1.1（2026-12-25）"
       },
       {
         "url": "https://trytoone.com/assets/brand/toone-mark.svg",
@@ -14406,7 +14418,7 @@
     "sources": [
       {
         "url": "https://www.testsprite.com/",
-        "title": "官网：Introducing TestSprite 4.0 and our new testing agent；Browser · the agent"
+        "title": "官网仍写 Introducing TestSprite 4.0（2026-12-28 核验）；不与 CLI 混用"
       },
       {
         "url": "https://www.testsprite.com/dashboard",
@@ -14584,7 +14596,7 @@
       },
       {
         "url": "https://oovi.conuron.com/changelog",
-        "title": "官方 What’s new：oovi 0.15.3 Latest（2026-11-22）"
+        "title": "官方 changelog：oovi 0.15.8 Latest（2026-12-09）"
       },
       {
         "url": "https://oovi.conuron.com/terms",
@@ -14712,7 +14724,7 @@
       },
       {
         "url": "https://www.tamekoshi.com/download",
-        "title": "官方下载：Version 0.1.2；Windows 与 Linux 包；macOS Soon"
+        "title": "官方下载页：Version 0.1.11（2026-12-28 核验）"
       },
       {
         "url": "https://www.tamekoshi.com/terms",
@@ -14936,7 +14948,7 @@
       },
       {
         "url": "https://granular.build/changelog/",
-        "title": "官方 changelog：最新 v0.7.4（20 November 2026）"
+        "title": "官方 changelog：最新 v0.7.4（2026-11-20；2026-12-28 核验仍为当前）"
       },
       {
         "url": "https://granular.build/docs/what-is-granular/",
@@ -15342,7 +15354,7 @@
       },
       {
         "url": "https://lumo.protondownload.com/code/latest/VERSION",
-        "title": "官方 latest VERSION：0.6.7"
+        "title": "官方 latest VERSION：0.6.10（2026-12-28 核验）"
       },
       {
         "url": "https://raw.githubusercontent.com/ProtonMail/WebClients/634a0a2ad2cc749e8ecf76d8c98442ae5b61f3d2/applications/lumo/src/favicon.svg",
@@ -15567,7 +15579,7 @@
       },
       {
         "url": "https://mira.pro/changelog",
-        "title": "官方 changelog：2026-12-06 桌面/手机/CLI 稳定版 0.0.875"
+        "title": "官方 changelog：桌面/手机/CLI 稳定版 0.0.936（2026-12-27）"
       },
       {
         "url": "https://mira.pro/terms-of-service",
@@ -15593,7 +15605,7 @@
       },
       {
         "url": "https://mira.pro/changelog",
-        "title": "官方 changelog：更新覆盖 desktop、phone 与 CLI；最新 0.0.875"
+        "title": "官方 changelog：桌面/手机/CLI 共用稳定版 0.0.936（2026-12-27）；证据写明形态版本相同"
       },
       {
         "url": "https://mira.pro/download",
@@ -15657,7 +15669,7 @@
       },
       {
         "url": "https://ju.youdao.com/",
-        "title": "有道有据官网"
+        "title": "官网当前版本 0.3.23（2026-12-02；2026-12-28 核验）"
       },
       {
         "url": "https://ju.youdao.com/agent/service-agreement.html",
@@ -15814,7 +15826,7 @@
       },
       {
         "url": "https://dl.code.sakana.ai/cli/feeds/stable",
-        "title": "官方稳定通道 feed：0.2.1"
+        "title": "官方稳定通道 feed：0.2.1（2026-12-28 核验）"
       },
       {
         "url": "https://crates.io/crates/sakanacode",
